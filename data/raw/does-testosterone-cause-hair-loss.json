@@ -1,0 +1,69 @@
+﻿{
+    "num":  27,
+    "slug":  "/does-testosterone-cause-hair-loss",
+    "title":  "Does Testosterone Cause Hair Loss? What the Data Show",
+    "h1":  "Does Testosterone Cause Hair Loss?",
+    "metaDescription":  "About 50% of men have pattern hair loss by 50 and 80% by 70. Blood testosterone levels do not predict who goes bald.",
+    "shortAnswer":  "Not by its level in the blood. A German population study found no link between measured sex hormones and hair loss. Balding depends on how sensitive hair follicles are to androgens, and about 80% of that is inherited.",
+    "plainWords":  "Testosterone is turned into DHT in the body, and DHT shrinks hair follicles in men who carry the genes for it. Men with more testosterone are not more likely to go bald. The medicine finasteride works by blocking the enzyme that makes DHT.",
+    "faq":  [
+                {
+                    "q":  "Does TRT cause hair loss?",
+                    "a":  "[To be written from a citable trial; not covered by the sources found so far]"
+                }
+            ],
+    "sources":  [
+                    {
+                        "label":  "JAMA Dermatology cohort stud",
+                        "url":  "https://pmc.ncbi.nlm.nih.gov/articles/PMC5817427"
+                    },
+                    {
+                        "label":  "y (SHIP-TREND)",
+                        "url":  "https://pmc.ncbi.nlm.nih.gov/articles/PMC5817427"
+                    },
+                    {
+                        "label":  "StatPearls: Androgenetic Alopecia",
+                        "url":  "https://www.ncbi.nlm.nih.gov/books/NBK430924/"
+                    },
+                    {
+                        "label":  "Endotext: Male Androgenetic Alopecia",
+                        "url":  "https://ncbi.nlm.nih.gov/books/NBK278957"
+                    }
+                ],
+    "tables":  [
+                   {
+                       "caption":  "how common male pattern hair loss is",
+                       "note":  "",
+                       "header":  [
+                                      "Age",
+                                      "Share of men affected",
+                                      "Source"
+                                  ],
+                       "rows":  [
+                                    [
+                                        "By 50",
+                                        "about 50%",
+                                        "StatPearls"
+                                    ],
+                                    [
+                                        "By 70",
+                                        "about 80%",
+                                        "StatPearls"
+                                    ],
+                                    [
+                                        "40 to 55, crown or full baldness",
+                                        "31%",
+                                        "Australian study of 1,390 men"
+                                    ],
+                                    [
+                                        "65 to 69, crown or full baldness",
+                                        "53%",
+                                        "Australian study of 1,390 men"
+                                    ]
+                                ]
+                   }
+               ],
+    "extras":  [
+
+               ]
+}

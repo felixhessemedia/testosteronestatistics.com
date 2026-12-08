@@ -1,0 +1,51 @@
+{
+    "id":  "trt-use-by-year",
+    "page":  "/trt-statistics",
+    "type":  "line",
+    "title":  "Testosterone use among insured US men 30 and older",
+    "unit":  "%",
+    "tableCaption":  "testosterone use among US men 30 and older (commercial insurance claims)",
+    "sourceLine":  "Source: Baillargeon 2018",
+    "series":  [
+                   {
+                       "name":  "All users",
+                       "points":  [
+                                      {
+                                          "label":  "2002",
+                                          "raw":  "0.52%",
+                                          "value":  0.52
+                                      },
+                                      {
+                                          "label":  "2013",
+                                          "raw":  "3.20%",
+                                          "value":  3.2
+                                      },
+                                      {
+                                          "label":  "2016",
+                                          "raw":  "1.67%",
+                                          "value":  1.67
+                                      }
+                                  ]
+                   },
+                   {
+                       "name":  "New users",
+                       "points":  [
+                                      {
+                                          "label":  "2002",
+                                          "raw":  "0.28%",
+                                          "value":  0.28
+                                      },
+                                      {
+                                          "label":  "2013",
+                                          "raw":  "1.26%",
+                                          "value":  1.26
+                                      },
+                                      {
+                                          "label":  "2016",
+                                          "raw":  "0.48%",
+                                          "value":  0.48
+                                      }
+                                  ]
+                   }
+               ]
+}

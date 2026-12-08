@@ -1,0 +1,41 @@
+{
+    "id":  "average-testosterone-studies",
+    "page":  "/average-testosterone-levels",
+    "type":  "bar",
+    "title":  "Average testosterone in five large studies",
+    "unit":  "ng/dL",
+    "tableCaption":  "the average in five large studies",
+    "sourceLine":  "Source: Zhu 2022, Travison 2017, Platz 2019, Bhasin 2011",
+    "series":  [
+                   {
+                       "name":  "Average",
+                       "points":  [
+                                      {
+                                          "label":  "Zhu 2022 â€“ 1,486 US men, 20 to 44",
+                                          "raw":  "466 (mean)",
+                                          "value":  466
+                                      },
+                                      {
+                                          "label":  "Travison 2017 â€“ Healthy non-obese men, 19 to 39, four cohorts",
+                                          "raw":  "531 (median)",
+                                          "value":  531
+                                      },
+                                      {
+                                          "label":  "Platz 2019 â€“ All US men 20 to 39, 1999 to 2004",
+                                          "raw":  "542 (median)",
+                                          "value":  542
+                                      },
+                                      {
+                                          "label":  "Platz 2019 â€“ Lean, never-smoking, healthy US men 20 to 39",
+                                          "raw":  "626 (median)",
+                                          "value":  626
+                                      },
+                                      {
+                                          "label":  "Bhasin 2011 â€“ 456 healthy non-obese men, 19 to 40, Framingham",
+                                          "raw":  "699 (median), 724 (mean)",
+                                          "value":  699
+                                      }
+                                  ]
+                   }
+               ]
+}

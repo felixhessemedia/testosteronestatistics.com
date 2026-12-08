@@ -1,0 +1,76 @@
+{
+    "num":  8,
+    "slug":  "/what-is-a-good-testosterone-level",
+    "title":  "What Is a Good Testosterone Level? Percentiles Explained",
+    "h1":  "What Is a Good Testosterone Level?",
+    "metaDescription":  "Is 400, 500 or 600 ng/dL good? See where each testosterone level sits among healthy men, based on 9,054 men in four studies.",
+    "shortAnswer":  "For a healthy man aged 19 to 39, 531 ng/dL is exactly average. Anything between 303 and 852 ng/dL is where 90 out of 100 healthy young men fall.",
+    "plainWords":  "A good level is one inside the normal range without symptoms. A higher number inside the range is not proven to be better. Age matters: for men 40 to 44, the middle third is 350 to 473 ng/dL, so 400 ng/dL is typical at that age.",
+    "faq":  [
+                {
+                    "q":  "Is 500 ng/dL good?",
+                    "a":  "Yes. It is close to the median for healthy young men."
+                },
+                {
+                    "q":  "Is 600 ng/dL good?",
+                    "a":  "Yes. It sits in the upper half of the normal range."
+                },
+                {
+                    "q":  "Is 900 ng/dL too high?",
+                    "a":  "It is inside the normal range, just below the 97.5th percentile of 916 ng/dL."
+                }
+            ],
+    "sources":  [
+                    {
+                        "label":  "Travison 2017",
+                        "url":  "https://pmc.ncbi.nlm.nih.gov/articles/PMC5460736"
+                    },
+                    {
+                        "label":  "Zhu 2022",
+                        "url":  "https://www.pubmed.gov/36282060/"
+                    }
+                ],
+    "tables":  [
+                   {
+                       "caption":  "where a result sits (healthy non-obese men, 19 to 39)",
+                       "note":  "",
+                       "header":  [
+                                      "Result (ng/dL)",
+                                      "What it means"
+                                  ],
+                       "rows":  [
+                                    [
+                                        "Below 264",
+                                        "Lower than 97.5% of healthy young men"
+                                    ],
+                                    [
+                                        "264 to 303",
+                                        "Bottom 5%, still inside the normal range"
+                                    ],
+                                    [
+                                        "303 to 531",
+                                        "Lower half of the normal range"
+                                    ],
+                                    [
+                                        "531",
+                                        "Median: half of men are above, half below"
+                                    ],
+                                    [
+                                        "531 to 852",
+                                        "Upper half of the normal range"
+                                    ],
+                                    [
+                                        "Above 852",
+                                        "Top 5%"
+                                    ],
+                                    [
+                                        "Above 916",
+                                        "Higher than 97.5% of healthy young men"
+                                    ]
+                                ]
+                   }
+               ],
+    "extras":  [
+
+               ]
+}

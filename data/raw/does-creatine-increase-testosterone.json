@@ -1,0 +1,62 @@
+﻿{
+    "num":  26,
+    "slug":  "/does-creatine-increase-testosterone",
+    "title":  "Does Creatine Increase Testosterone or DHT? Every Study",
+    "h1":  "Does Creatine Increase Testosterone?",
+    "metaDescription":  "10 of 12 studies found no change in testosterone with creatine. One 2009 study found a 56% rise in DHT that has never been repeated.",
+    "shortAnswer":  "No. A 2021 review counted 12 studies of creatine and testosterone: 10 found no change and 2 found small rises within normal limits. The one study showing a 56% rise in DHT, from 2009, has not been repeated.",
+    "plainWords":  "The worry that creatine causes hair loss comes from a single small study that never looked at hair. When researchers measured hair directly over 12 weeks, creatine made no difference.",
+    "sources":  [
+                    {
+                        "label":  "2025 randomized trial",
+                        "url":  "https://pmc.ncbi.nlm.nih.gov/articles/PMC12020143/"
+                    },
+                    {
+                        "label":  "Summary of Antonio 2021 and van der Merwe 2009",
+                        "url":  "https://acibademinternational.com/blog/creatine-and-hair-loss-the-single-study-behind-the-myth-and-what-newer-data-show/"
+                    },
+                    {
+                        "label":  "GoodRx overview",
+                        "url":  "https://www.goodrx.com/well-being/supplements-herbs/does-creatine-cause-hair-loss"
+                    },
+                    {
+                        "label":  "van der Merwe 2009, Clinical Journal of Sport Medicine",
+                        "url":  "https://pubmed.ncbi.nlm.nih.gov/19741313/"
+                    },
+                    {
+                        "label":  "[Antonio 2021, PMID 33557850, to be linked at build]",
+                        "url":  null
+                    }
+                ],
+    "tables":  [
+                   {
+                       "caption":  "the key studies",
+                       "note":  "",
+                       "header":  [
+                                      "Study",
+                                      "Who",
+                                      "Finding"
+                                  ],
+                       "rows":  [
+                                    [
+                                        "van der Merwe 2009",
+                                        "20 rugby players, 3 weeks",
+                                        "DHT up 56% after 7 days of loading (25 g a day) and 40% above baseline after 14 days of maintenance (5 g a day); testosterone unchanged; hair not measured"
+                                    ],
+                                    [
+                                        "Antonio 2021, review",
+                                        "12 studies",
+                                        "10 no change in testosterone, 2 small increases"
+                                    ],
+                                    [
+                                        "Randomized trial, 2025",
+                                        "Resistance-trained men, 12 weeks",
+                                        "No difference in DHT, DHT-to-testosterone ratio or hair growth versus placebo"
+                                    ]
+                                ]
+                   }
+               ],
+    "extras":  [
+
+               ]
+}

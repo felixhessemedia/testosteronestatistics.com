@@ -1,0 +1,49 @@
+﻿{
+    "num":  14,
+    "slug":  "/low-testosterone-in-young-men",
+    "title":  "Low Testosterone in Young Men: How Common and Why",
+    "h1":  "Low Testosterone in Young Men",
+    "metaDescription":  "About 20% of adolescent and young adult men have testosterone deficiency. See the numbers, the age-specific cutoffs and the measured causes.",
+    "shortAnswer":  "Testosterone deficiency affects an estimated 20% of adolescent and young adult men aged 15 to 39. Average levels in this age group fell from 605 to 451 ng/dL between 1999 and 2016.",
+    "keyStats":  [
+                     "20% prevalence in men 15 to 39",
+                     "minus 25% in mean level since 1999",
+                     "409 ng/dL proposed low cutoff at ages 20 to 24",
+                     "665 to 529 ng/dL decline even in men with normal BMI"
+                 ],
+    "plainWords":  "Higher body weight goes with lower testosterone, and it is the best documented cause. Reviews also name diabetes and the use of anabolic steroids or illicit drugs. Young men with low testosterone more often report low energy than the sexual symptoms typical in older men. Because the standard 300 ng/dL cutoff was developed in older men, a young man can be low for his age while still above 300.",
+    "faq":  [
+                {
+                    "q":  "What is low for a man in his 20s?",
+                    "a":  "Researchers propose below 409 ng/dL (ages 20 to 24) and below 413 ng/dL (ages 25 to 29)."
+                },
+                {
+                    "q":  "What causes it?",
+                    "a":  "Measured links are strongest for obesity; diabetes, anabolic steroids and drug use are also named."
+                }
+            ],
+    "sources":  [
+                    {
+                        "label":  "Lokeshwar 2020",
+                        "url":  "https://pubmed.ncbi.nlm.nih.gov/32081788/"
+                    },
+                    {
+                        "label":  "Zhu 2022",
+                        "url":  "https://www.pubmed.gov/36282060/"
+                    },
+                    {
+                        "label":  "Frontiers in Endocrinology review, 2020",
+                        "url":  "https://www.frontiersin.org/articles/10.3389/fendo.2019.00916"
+                    },
+                    {
+                        "label":  "AUA press release 2020",
+                        "url":  "https://www.auanet.org/press-center/studies-highlight-key-relationships-between-lifestyle-sexual-health"
+                    }
+                ],
+    "tables":  [
+
+               ],
+    "extras":  [
+
+               ]
+}

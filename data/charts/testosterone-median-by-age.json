@@ -1,0 +1,31 @@
+{
+    "id":  "testosterone-median-by-age",
+    "page":  "/testosterone-levels-by-age",
+    "type":  "bar",
+    "title":  "Median testosterone by age, all US men",
+    "unit":  "ng/dL",
+    "tableCaption":  "median for all US men (NHANES 1999 to 2004, Platz 2019)",
+    "sourceLine":  "Source: Platz 2019",
+    "series":  [
+                   {
+                       "name":  "Median",
+                       "points":  [
+                                      {
+                                          "label":  "20 to 39",
+                                          "raw":  "542",
+                                          "value":  542
+                                      },
+                                      {
+                                          "label":  "40 to 59",
+                                          "raw":  "445",
+                                          "value":  445
+                                      },
+                                      {
+                                          "label":  "60 and older",
+                                          "raw":  "392",
+                                          "value":  392
+                                      }
+                                  ]
+                   }
+               ]
+}

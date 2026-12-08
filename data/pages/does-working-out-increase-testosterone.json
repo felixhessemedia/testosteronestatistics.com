@@ -1,0 +1,59 @@
+{
+    "num":  20,
+    "slug":  "/does-working-out-increase-testosterone",
+    "title":  "Does Working Out Increase Testosterone? What Trials Show",
+    "h1":  "Does Working Out Increase Testosterone?",
+    "metaDescription":  "Exercise raises testosterone for a short time after a session, but 10 controlled trials found no lasting rise in resting levels.",
+    "shortAnswer":  "Only briefly. Testosterone rises right after a workout, but a meta-analysis of 10 randomized trials with 389 men found that exercise training does not change resting testosterone in previously inactive men with normal levels.",
+    "plainWords":  "The short spike after lifting weights is real, but it fades within hours and depends on the type and intensity of training. Regular exercise has many proven benefits. A lasting higher testosterone level is not one of them for men who start out in the normal range.",
+    "faq":  [
+                {
+                    "q":  "Does lifting weights increase testosterone?",
+                    "a":  "For a short time after the session. Resting levels did not change in pooled trials."
+                },
+                {
+                    "q":  "Do endurance athletes have more testosterone?",
+                    "a":  "One comparison found older endurance runners had higher total testosterone than inactive men (about 19 versus 15 nmol/L) but a lower free androgen index."
+                }
+            ],
+    "sources":  [
+                    {
+                        "label":  "Potter 2022",
+                        "url":  "https://www.pubmed.gov/35134000/"
+                    },
+                    {
+                        "label":  "Hayes and Elliott 2019, Frontiers in Physiology",
+                        "url":  "https://pubmed.ncbi.nlm.nih.gov/30692929/"
+                    },
+                    {
+                        "label":  "Riachy 2020",
+                        "url":  "https://pmc.ncbi.nlm.nih.gov/articles/PMC7739287/"
+                    }
+                ],
+    "tables":  [
+                   {
+                       "caption":  "what the pooled studies found",
+                       "note":  "",
+                       "header":  [
+                                      "Analysis",
+                                      "Who",
+                                      "Result"
+                                  ],
+                       "rows":  [
+                                    [
+                                        "Potter 2022, 10 randomized trials",
+                                        "389 men aged 20 to 70, median 12 weeks of training",
+                                        "No effect on resting total testosterone, whatever the training type, age or weight"
+                                    ],
+                                    [
+                                        "Hayes and Elliott 2019, 22 studies",
+                                        "Men aged 60 and older",
+                                        "Resistance training did not significantly change basal testosterone; results differed by which testosterone fraction was measured"
+                                    ]
+                                ]
+                   }
+               ],
+    "extras":  [
+
+               ]
+}

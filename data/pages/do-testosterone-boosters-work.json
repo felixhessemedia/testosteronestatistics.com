@@ -1,0 +1,74 @@
+{
+    "num":  24,
+    "slug":  "/do-testosterone-boosters-work",
+    "title":  "Do Testosterone Boosters Work? 50 Products Checked",
+    "h1":  "Do Testosterone Boosters Work?",
+    "metaDescription":  "90% of testosterone boosters claim to raise testosterone. Only 24.8% of their ingredients have any data showing an increase.",
+    "shortAnswer":  "Mostly not. Researchers checked the first 50 testosterone boosters found on Google. 90% claimed to boost testosterone, but only 24.8% of the ingredients had published data showing an increase.",
+    "keyStats":  [
+                     "8.3 ingredients per product on average",
+                     "1,291% of the daily allowance of vitamin B12 in the median product",
+                     "808% of vitamin B6",
+                     "272% of zinc"
+                 ],
+    "plainWords":  "Most boosters are mixes of vitamins, minerals and herbs. For six in ten ingredients nobody has tested the effect on testosterone in men. The percentages add up to more than 100 because some ingredients have studies pointing in different directions.",
+    "sources":  [
+                    {
+                        "label":  "Clemesha 2020, World Journal of Men\u0027s Health",
+                        "url":  "https://pmc.ncbi.nlm.nih.gov/articles/PMC6920068"
+                    },
+                    {
+                        "label":  "ScienceDaily summary",
+                        "url":  "https://sciencedaily.com/releases/2019/06/190626125034.htm"
+                    }
+                ],
+    "tables":  [
+                   {
+                       "caption":  "evidence for the 109 ingredients found in 50 products",
+                       "note":  "",
+                       "header":  [
+                                      "Published evidence",
+                                      "Share of ingredients"
+                                  ],
+                       "rows":  [
+                                    [
+                                        "Data showing an increase in testosterone",
+                                        "24.8%"
+                                    ],
+                                    [
+                                        "Data showing no change",
+                                        "18.3%"
+                                    ],
+                                    [
+                                        "Data showing a decrease",
+                                        "10.1%"
+                                    ],
+                                    [
+                                        "No data at all",
+                                        "61.5%"
+                                    ]
+                                ]
+                   }
+               ],
+    "extras":  [
+
+               ],
+    "pills":  [
+                  {
+                      "value":  "8.3",
+                      "label":  "ingredients per product on average"
+                  },
+                  {
+                      "value":  "1,291%",
+                      "label":  "of the daily allowance of vitamin B12 in the median product"
+                  },
+                  {
+                      "value":  "808%",
+                      "label":  "of vitamin B6"
+                  },
+                  {
+                      "value":  "272%",
+                      "label":  "of zinc"
+                  }
+              ]
+}

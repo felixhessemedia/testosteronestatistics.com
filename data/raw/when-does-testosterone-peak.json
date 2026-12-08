@@ -1,0 +1,74 @@
+﻿{
+    "num":  11,
+    "slug":  "/when-does-testosterone-peak",
+    "title":  "When Does Testosterone Peak? Age and Decline in Numbers",
+    "h1":  "When Does Testosterone Peak?",
+    "metaDescription":  "Testosterone peaks at about age 19, at an average of 15.4 nmol/L (444 ng/dL). See how fast it falls afterwards.",
+    "shortAnswer":  "Total testosterone peaks at an average age of 19, at 15.4 nmol/L (about 444 ng/dL). By age 40 the average is 13.0 nmol/L (about 375 ng/dL). This comes from a model built on 13 studies of healthy males.",
+    "plainWords":  "The steepest drop happens between 19 and 40. After 40, the model found no further fall in the average for healthy men, but the spread between men grows. Studies that follow the same men for years find a faster decline than studies that compare age groups at one point in time, partly because health and weight change with age.",
+    "faq":  [
+                {
+                    "q":  "When does testosterone start to decline?",
+                    "a":  "In healthy men, from about age 20."
+                },
+                {
+                    "q":  "Do all older men have low testosterone?",
+                    "a":  "No. One long-running study found low levels in up to 20% of men over 60, 30% over 70 and 50% over 80."
+                }
+            ],
+    "sources":  [
+                    {
+                        "label":  "Kelsey 2014, PLOS ONE",
+                        "url":  "https://pmc.ncbi.nlm.nih.gov/articles/PMC4190174"
+                    },
+                    {
+                        "label":  "Zhu 2022",
+                        "url":  "https://www.pubmed.gov/36282060/"
+                    },
+                    {
+                        "label":  "Travison 2007, JCEM",
+                        "url":  "https://pubmed.ncbi.nlm.nih.gov/17062768/"
+                    }
+                ],
+    "tables":  [
+                   {
+                       "caption":  "how fast testosterone falls, by type of study",
+                       "note":  "",
+                       "header":  [
+                                      "Measure",
+                                      "Result",
+                                      "Source"
+                                  ],
+                       "rows":  [
+                                    [
+                                        "Average at peak (age 19)",
+                                        "15.4 nmol/L, range 7.2 to 31.1",
+                                        "Kelsey 2014"
+                                    ],
+                                    [
+                                        "Average at age 40",
+                                        "13.0 nmol/L, range 6.6 to 25.3",
+                                        "Kelsey 2014"
+                                    ],
+                                    [
+                                        "Per year of age, men 20 to 44",
+                                        "minus 4.3 ng/dL",
+                                        "Zhu 2022"
+                                    ],
+                                    [
+                                        "Comparing men of different ages",
+                                        "minus 0.4% per year",
+                                        "Travison 2007"
+                                    ],
+                                    [
+                                        "Following the same men over time",
+                                        "minus 1.6% per year",
+                                        "Travison 2007"
+                                    ]
+                                ]
+                   }
+               ],
+    "extras":  [
+
+               ]
+}

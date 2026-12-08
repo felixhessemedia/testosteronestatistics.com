@@ -1,0 +1,753 @@
+{
+    "domain":  "testosteronestatistics.com",
+    "name":  "Testosterone Statistics",
+    "key":  "testosterone",
+    "topic":  "testosterone levels",
+    "word":  [
+                 "testosterone",
+                 "statistics",
+                 ".com"
+             ],
+    "advice":  "Information only, not medical advice.",
+    "nav":  [
+                {
+                    "href":  "/",
+                    "label":  "Home"
+                },
+                {
+                    "href":  "/#library",
+                    "label":  "Statistics library"
+                },
+                {
+                    "href":  "/testosterone-calculator",
+                    "label":  "Testosterone calculator"
+                },
+                {
+                    "href":  "/sources",
+                    "label":  "Sources"
+                }
+            ],
+    "categories":  [
+                       {
+                           "name":  "Levels and ranges",
+                           "pages":  [
+                                         "/testosterone-levels-by-age",
+                                         "/average-testosterone-levels",
+                                         "/normal-testosterone-levels",
+                                         "/testosterone-levels-in-women",
+                                         "/free-testosterone-levels"
+                                     ]
+                       },
+                       {
+                           "name":  "Check your level",
+                           "pages":  [
+                                         "/testosterone-calculator",
+                                         "/what-is-a-good-testosterone-level",
+                                         "/low-testosterone-levels",
+                                         "/high-testosterone-levels"
+                                     ]
+                       },
+                       {
+                           "name":  "Age and time",
+                           "pages":  [
+                                         "/when-does-testosterone-peak",
+                                         "/testosterone-levels-over-time",
+                                         "/testosterone-levels-throughout-the-day",
+                                         "/low-testosterone-in-young-men"
+                                     ]
+                       },
+                       {
+                           "name":  "Prevalence",
+                           "pages":  [
+                                         "/low-testosterone-statistics",
+                                         "/low-testosterone-in-women",
+                                         "/high-testosterone-in-women"
+                                     ]
+                       },
+                       {
+                           "name":  "Comparisons",
+                           "pages":  [
+                                         "/testosterone-levels-by-country",
+                                         "/testosterone-levels-by-race"
+                                     ]
+                       },
+                       {
+                           "name":  "Lifestyle and supplements",
+                           "pages":  [
+                                         "/does-working-out-increase-testosterone",
+                                         "/does-alcohol-lower-testosterone",
+                                         "/does-masturbation-decrease-testosterone",
+                                         "/does-nicotine-lower-testosterone",
+                                         "/do-testosterone-boosters-work",
+                                         "/does-ashwagandha-increase-testosterone",
+                                         "/does-creatine-increase-testosterone",
+                                         "/does-testosterone-cause-hair-loss"
+                                     ]
+                       },
+                       {
+                           "name":  "TRT",
+                           "pages":  [
+                                         "/trt-statistics",
+                                         "/trt-cost",
+                                         "/trt-before-and-after"
+                                     ]
+                       }
+                   ],
+    "partnerSites":  [
+                         "penisstatistics.com",
+                         "sexstatisticshub.com",
+                         "onlyfansstatistics.com"
+                     ],
+    "publisher":  "Felix Hesse Media",
+    "extraPages":  [
+                       "/sources",
+                       "/about",
+                       "/contact",
+                       "/privacy",
+                       "/terms",
+                       "/legal-notice"
+                   ],
+    "library":  [
+                    {
+                        "slug":  "/testosterone-levels-by-age",
+                        "h1":  "Testosterone Levels by Age: Chart and Averages",
+                        "category":  "Levels and ranges",
+                        "teaser":  "Typical testosterone levels for men at every age, from 20 to 79, in one chart and table. Based on NHANES and large cohort studies."
+                    },
+                    {
+                        "slug":  "/average-testosterone-levels",
+                        "h1":  "Average Testosterone Levels in Men",
+                        "category":  "Levels and ranges",
+                        "teaser":  "The average testosterone level for a man is between 450 and 530 ng/dL in recent studies. See how the number changes by study, age and health."
+                    },
+                    {
+                        "slug":  "/normal-testosterone-levels",
+                        "h1":  "Normal Testosterone Levels",
+                        "category":  "Levels and ranges",
+                        "teaser":  "The normal testosterone range for men is 264 to 916 ng/dL (9.2 to 31.8 nmol/L). See the percentiles, the units and how labs differ."
+                    },
+                    {
+                        "slug":  "/testosterone-levels-in-women",
+                        "h1":  "Testosterone Levels in Women",
+                        "category":  "Levels and ranges",
+                        "teaser":  "Women have a small fraction of the testosterone men have. Typical lab ranges are 8 to 55 ng/dL before menopause. See levels by age."
+                    },
+                    {
+                        "slug":  "/free-testosterone-levels",
+                        "h1":  "Free Testosterone Levels",
+                        "category":  "Levels and ranges",
+                        "teaser":  "About 2% of testosterone circulates free. In healthy young men the median is 134 pg/mL; below 70 pg/mL counts as low. See ranges by age."
+                    },
+                    {
+                        "slug":  "/testosterone-calculator",
+                        "h1":  "Testosterone Calculator",
+                        "category":  "Check your level",
+                        "teaser":  "Calculate free testosterone from total testosterone and SHBG, see your percentile for your age, and convert ng/dL to nmol/L."
+                    },
+                    {
+                        "slug":  "/what-is-a-good-testosterone-level",
+                        "h1":  "What Is a Good Testosterone Level?",
+                        "category":  "Check your level",
+                        "teaser":  "Is 400, 500 or 600 ng/dL good? See where each testosterone level sits among healthy men, based on 9,054 men in four studies."
+                    },
+                    {
+                        "slug":  "/low-testosterone-levels",
+                        "h1":  "What Is Considered Low Testosterone?",
+                        "category":  "Check your level",
+                        "teaser":  "Low testosterone starts below 300 ng/dL (AUA) or 264 ng/dL (Endocrine Society). For men under 45, researchers propose higher cutoffs."
+                    },
+                    {
+                        "slug":  "/high-testosterone-levels",
+                        "h1":  "High Testosterone Levels in Men",
+                        "category":  "Check your level",
+                        "teaser":  "The upper limit of normal testosterone is 916 ng/dL in healthy young men. Only 1 in 40 scores higher. See the top of the range by age."
+                    },
+                    {
+                        "slug":  "/when-does-testosterone-peak",
+                        "h1":  "When Does Testosterone Peak?",
+                        "category":  "Age and time",
+                        "teaser":  "Testosterone peaks at about age 19, at an average of 15.4 nmol/L (444 ng/dL). See how fast it falls afterwards."
+                    },
+                    {
+                        "slug":  "/testosterone-levels-over-time",
+                        "h1":  "Testosterone Levels in Men Over Time",
+                        "category":  "Age and time",
+                        "teaser":  "Average testosterone in young US men fell from 605 to 451 ng/dL between 1999 and 2016. See every long-term study in one table."
+                    },
+                    {
+                        "slug":  "/testosterone-levels-throughout-the-day",
+                        "h1":  "Testosterone Levels Throughout the Day",
+                        "category":  "Age and time",
+                        "teaser":  "Testosterone is highest in the early morning and 20 to 25% lower by 4 pm in men in their 30s. See the daily curve by age."
+                    },
+                    {
+                        "slug":  "/low-testosterone-in-young-men",
+                        "h1":  "Low Testosterone in Young Men",
+                        "category":  "Age and time",
+                        "teaser":  "About 20% of adolescent and young adult men have testosterone deficiency. See the numbers, the age-specific cutoffs and the measured causes."
+                    },
+                    {
+                        "slug":  "/low-testosterone-statistics",
+                        "h1":  "Low Testosterone Statistics",
+                        "category":  "Prevalence",
+                        "teaser":  "Between 2% and 39% of men have low testosterone, depending on the definition. See the prevalence by study, age and criteria."
+                    },
+                    {
+                        "slug":  "/low-testosterone-in-women",
+                        "h1":  "Low Testosterone in Women",
+                        "category":  "Prevalence",
+                        "teaser":  "There is no agreed blood level that defines low testosterone in women. See what 11 medical societies concluded and how levels change with age."
+                    },
+                    {
+                        "slug":  "/high-testosterone-in-women",
+                        "h1":  "High Testosterone in Women",
+                        "category":  "Prevalence",
+                        "teaser":  "PCOS, the main cause of high testosterone in women, affects about 12% of adult women worldwide. Up to 70% of cases are undiagnosed."
+                    },
+                    {
+                        "slug":  "/testosterone-levels-by-country",
+                        "h1":  "Testosterone Levels by Country",
+                        "category":  "Comparisons",
+                        "teaser":  "Only one large study measured testosterone the same way in several countries. Men in Hong Kong and Japan scored about 20% higher."
+                    },
+                    {
+                        "slug":  "/testosterone-levels-by-race",
+                        "h1":  "Testosterone Levels by Race and Ethnicity",
+                        "category":  "Comparisons",
+                        "teaser":  "Median testosterone by race and age in nationally representative US data. Differences shrink with age and in lean, healthy men."
+                    },
+                    {
+                        "slug":  "/does-working-out-increase-testosterone",
+                        "h1":  "Does Working Out Increase Testosterone?",
+                        "category":  "Lifestyle and supplements",
+                        "teaser":  "Exercise raises testosterone for a short time after a session, but 10 controlled trials found no lasting rise in resting levels."
+                    },
+                    {
+                        "slug":  "/does-alcohol-lower-testosterone",
+                        "h1":  "Does Alcohol Lower Testosterone?",
+                        "category":  "Lifestyle and supplements",
+                        "teaser":  "Regular drinking is linked to lower testosterone in a meta-analysis of 21 studies and 10,199 men. A small amount can briefly raise it."
+                    },
+                    {
+                        "slug":  "/does-masturbation-decrease-testosterone",
+                        "h1":  "Does Masturbation Decrease Testosterone?",
+                        "category":  "Lifestyle and supplements",
+                        "teaser":  "No. Orgasm did not change testosterone in a controlled study. The famous claim of a 45% rise after 7 days of abstinence comes from a retracted paper."
+                    },
+                    {
+                        "slug":  "/does-nicotine-lower-testosterone",
+                        "h1":  "Does Nicotine Lower Testosterone?",
+                        "category":  "Lifestyle and supplements",
+                        "teaser":  "Smokers have slightly higher testosterone than non-smokers: 1.53 nmol/L more across 22 studies. Here is what that does and does not mean."
+                    },
+                    {
+                        "slug":  "/do-testosterone-boosters-work",
+                        "h1":  "Do Testosterone Boosters Work?",
+                        "category":  "Lifestyle and supplements",
+                        "teaser":  "90% of testosterone boosters claim to raise testosterone. Only 24.8% of their ingredients have any data showing an increase."
+                    },
+                    {
+                        "slug":  "/does-ashwagandha-increase-testosterone",
+                        "h1":  "Does Ashwagandha Increase Testosterone?",
+                        "category":  "Lifestyle and supplements",
+                        "teaser":  "In two placebo-controlled trials, ashwagandha raised testosterone by about 15% to 18% over 8 weeks. The trials were small."
+                    },
+                    {
+                        "slug":  "/does-creatine-increase-testosterone",
+                        "h1":  "Does Creatine Increase Testosterone?",
+                        "category":  "Lifestyle and supplements",
+                        "teaser":  "10 of 12 studies found no change in testosterone with creatine. One 2009 study found a 56% rise in DHT that has never been repeated."
+                    },
+                    {
+                        "slug":  "/does-testosterone-cause-hair-loss",
+                        "h1":  "Does Testosterone Cause Hair Loss?",
+                        "category":  "Lifestyle and supplements",
+                        "teaser":  "About 50% of men have pattern hair loss by 50 and 80% by 70. Blood testosterone levels do not predict who goes bald."
+                    },
+                    {
+                        "slug":  "/trt-statistics",
+                        "h1":  "TRT Statistics",
+                        "category":  "TRT",
+                        "teaser":  "Testosterone use in US men rose from 0.52% in 2002 to 3.20% in 2013, then fell to 1.67% in 2016. It is rising again."
+                    },
+                    {
+                        "slug":  "/trt-cost",
+                        "h1":  "How Much Does TRT Cost?",
+                        "category":  "TRT",
+                        "teaser":  "TRT costs from about 30 dollars a month for generic injections to over 1,000 dollars for brand products. See prices with and without insurance."
+                    },
+                    {
+                        "slug":  "/trt-before-and-after",
+                        "h1":  "TRT Before and After: What Changes and When",
+                        "category":  "TRT",
+                        "teaser":  "Sex drive improves after 3 weeks of TRT, mood after 3 to 6 weeks, muscle and fat after 12 to 16 weeks. See the full timeline."
+                    }
+                ],
+    "pages":  {
+                  "/testosterone-levels-by-age":  {
+                                                      "category":  "Levels and ranges",
+                                                      "related":  [
+                                                                      "/average-testosterone-levels",
+                                                                      "/normal-testosterone-levels",
+                                                                      "/testosterone-levels-in-women",
+                                                                      "/free-testosterone-levels"
+                                                                  ],
+                                                      "calculator":  "/testosterone-calculator",
+                                                      "clusterLinks":  {
+
+                                                                       },
+                                                      "firstParagraphLink":  null
+                                                  },
+                  "/average-testosterone-levels":  {
+                                                       "category":  "Levels and ranges",
+                                                       "related":  [
+                                                                       "/testosterone-levels-by-age",
+                                                                       "/normal-testosterone-levels",
+                                                                       "/testosterone-levels-in-women",
+                                                                       "/free-testosterone-levels"
+                                                                   ],
+                                                       "calculator":  "/testosterone-calculator",
+                                                       "clusterLinks":  {
+
+                                                                        },
+                                                       "firstParagraphLink":  "/testosterone-levels-by-age"
+                                                   },
+                  "/normal-testosterone-levels":  {
+                                                      "category":  "Levels and ranges",
+                                                      "related":  [
+                                                                      "/testosterone-levels-by-age",
+                                                                      "/average-testosterone-levels",
+                                                                      "/testosterone-levels-in-women",
+                                                                      "/free-testosterone-levels"
+                                                                  ],
+                                                      "calculator":  "/testosterone-calculator",
+                                                      "clusterLinks":  {
+
+                                                                       },
+                                                      "firstParagraphLink":  "/testosterone-levels-by-age"
+                                                  },
+                  "/testosterone-levels-in-women":  {
+                                                        "category":  "Levels and ranges",
+                                                        "related":  [
+                                                                        "/testosterone-levels-by-age",
+                                                                        "/average-testosterone-levels",
+                                                                        "/normal-testosterone-levels",
+                                                                        "/free-testosterone-levels"
+                                                                    ],
+                                                        "calculator":  "/testosterone-calculator",
+                                                        "clusterLinks":  {
+
+                                                                         },
+                                                        "firstParagraphLink":  null
+                                                    },
+                  "/free-testosterone-levels":  {
+                                                    "category":  "Levels and ranges",
+                                                    "related":  [
+                                                                    "/testosterone-levels-by-age",
+                                                                    "/average-testosterone-levels",
+                                                                    "/normal-testosterone-levels",
+                                                                    "/testosterone-levels-in-women"
+                                                                ],
+                                                    "calculator":  "/testosterone-calculator",
+                                                    "clusterLinks":  {
+
+                                                                     },
+                                                    "firstParagraphLink":  null
+                                                },
+                  "/testosterone-calculator":  {
+                                                   "category":  "Check your level",
+                                                   "related":  [
+                                                                   "/what-is-a-good-testosterone-level",
+                                                                   "/low-testosterone-levels",
+                                                                   "/high-testosterone-levels",
+                                                                   "/testosterone-levels-by-age"
+                                                               ],
+                                                   "calculator":  "/testosterone-calculator",
+                                                   "clusterLinks":  {
+
+                                                                    },
+                                                   "firstParagraphLink":  null
+                                               },
+                  "/what-is-a-good-testosterone-level":  {
+                                                             "category":  "Check your level",
+                                                             "related":  [
+                                                                             "/testosterone-levels-by-age",
+                                                                             "/low-testosterone-levels",
+                                                                             "/high-testosterone-levels",
+                                                                             "/average-testosterone-levels"
+                                                                         ],
+                                                             "calculator":  "/testosterone-calculator",
+                                                             "clusterLinks":  {
+
+                                                                              },
+                                                             "firstParagraphLink":  "/testosterone-levels-by-age"
+                                                         },
+                  "/low-testosterone-levels":  {
+                                                   "category":  "Check your level",
+                                                   "related":  [
+                                                                   "/testosterone-levels-by-age",
+                                                                   "/what-is-a-good-testosterone-level",
+                                                                   "/high-testosterone-levels",
+                                                                   "/average-testosterone-levels"
+                                                               ],
+                                                   "calculator":  "/testosterone-calculator",
+                                                   "clusterLinks":  {
+
+                                                                    },
+                                                   "firstParagraphLink":  "/testosterone-levels-by-age"
+                                               },
+                  "/high-testosterone-levels":  {
+                                                    "category":  "Check your level",
+                                                    "related":  [
+                                                                    "/testosterone-levels-by-age",
+                                                                    "/what-is-a-good-testosterone-level",
+                                                                    "/low-testosterone-levels",
+                                                                    "/average-testosterone-levels"
+                                                                ],
+                                                    "calculator":  "/testosterone-calculator",
+                                                    "clusterLinks":  {
+
+                                                                     },
+                                                    "firstParagraphLink":  "/testosterone-levels-by-age"
+                                                },
+                  "/when-does-testosterone-peak":  {
+                                                       "category":  "Age and time",
+                                                       "related":  [
+                                                                       "/testosterone-levels-over-time",
+                                                                       "/testosterone-levels-throughout-the-day",
+                                                                       "/low-testosterone-in-young-men",
+                                                                       "/testosterone-levels-by-age"
+                                                                   ],
+                                                       "calculator":  "/testosterone-calculator",
+                                                       "clusterLinks":  {
+
+                                                                        },
+                                                       "firstParagraphLink":  null
+                                                   },
+                  "/testosterone-levels-over-time":  {
+                                                         "category":  "Age and time",
+                                                         "related":  [
+                                                                         "/when-does-testosterone-peak",
+                                                                         "/testosterone-levels-throughout-the-day",
+                                                                         "/low-testosterone-in-young-men",
+                                                                         "/testosterone-levels-by-age"
+                                                                     ],
+                                                         "calculator":  "/testosterone-calculator",
+                                                         "clusterLinks":  {
+
+                                                                          },
+                                                         "firstParagraphLink":  null
+                                                     },
+                  "/testosterone-levels-throughout-the-day":  {
+                                                                  "category":  "Age and time",
+                                                                  "related":  [
+                                                                                  "/when-does-testosterone-peak",
+                                                                                  "/testosterone-levels-over-time",
+                                                                                  "/low-testosterone-in-young-men",
+                                                                                  "/testosterone-levels-by-age"
+                                                                              ],
+                                                                  "calculator":  "/testosterone-calculator",
+                                                                  "clusterLinks":  {
+
+                                                                                   },
+                                                                  "firstParagraphLink":  null
+                                                              },
+                  "/low-testosterone-in-young-men":  {
+                                                         "category":  "Age and time",
+                                                         "related":  [
+                                                                         "/when-does-testosterone-peak",
+                                                                         "/testosterone-levels-over-time",
+                                                                         "/testosterone-levels-throughout-the-day",
+                                                                         "/testosterone-levels-by-age"
+                                                                     ],
+                                                         "calculator":  "/testosterone-calculator",
+                                                         "clusterLinks":  {
+
+                                                                          },
+                                                         "firstParagraphLink":  null
+                                                     },
+                  "/low-testosterone-statistics":  {
+                                                       "category":  "Prevalence",
+                                                       "related":  [
+                                                                       "/low-testosterone-in-women",
+                                                                       "/high-testosterone-in-women",
+                                                                       "/testosterone-levels-by-age",
+                                                                       "/average-testosterone-levels"
+                                                                   ],
+                                                       "calculator":  "/testosterone-calculator",
+                                                       "clusterLinks":  {
+
+                                                                        },
+                                                       "firstParagraphLink":  null
+                                                   },
+                  "/low-testosterone-in-women":  {
+                                                     "category":  "Prevalence",
+                                                     "related":  [
+                                                                     "/low-testosterone-statistics",
+                                                                     "/high-testosterone-in-women",
+                                                                     "/testosterone-levels-by-age",
+                                                                     "/average-testosterone-levels"
+                                                                 ],
+                                                     "calculator":  "/testosterone-calculator",
+                                                     "clusterLinks":  {
+
+                                                                      },
+                                                     "firstParagraphLink":  null
+                                                 },
+                  "/high-testosterone-in-women":  {
+                                                      "category":  "Prevalence",
+                                                      "related":  [
+                                                                      "/low-testosterone-statistics",
+                                                                      "/low-testosterone-in-women",
+                                                                      "/testosterone-levels-by-age",
+                                                                      "/average-testosterone-levels"
+                                                                  ],
+                                                      "calculator":  "/testosterone-calculator",
+                                                      "clusterLinks":  {
+
+                                                                       },
+                                                      "firstParagraphLink":  null
+                                                  },
+                  "/testosterone-levels-by-country":  {
+                                                          "category":  "Comparisons",
+                                                          "related":  [
+                                                                          "/testosterone-levels-by-race",
+                                                                          "/testosterone-levels-by-age",
+                                                                          "/average-testosterone-levels",
+                                                                          "/normal-testosterone-levels"
+                                                                      ],
+                                                          "calculator":  "/testosterone-calculator",
+                                                          "clusterLinks":  {
+
+                                                                           },
+                                                          "firstParagraphLink":  null
+                                                      },
+                  "/testosterone-levels-by-race":  {
+                                                       "category":  "Comparisons",
+                                                       "related":  [
+                                                                       "/testosterone-levels-by-country",
+                                                                       "/testosterone-levels-by-age",
+                                                                       "/average-testosterone-levels",
+                                                                       "/normal-testosterone-levels"
+                                                                   ],
+                                                       "calculator":  "/testosterone-calculator",
+                                                       "clusterLinks":  {
+
+                                                                        },
+                                                       "firstParagraphLink":  null
+                                                   },
+                  "/does-working-out-increase-testosterone":  {
+                                                                  "category":  "Lifestyle and supplements",
+                                                                  "related":  [
+                                                                                  "/do-testosterone-boosters-work",
+                                                                                  "/does-alcohol-lower-testosterone",
+                                                                                  "/does-masturbation-decrease-testosterone",
+                                                                                  "/does-nicotine-lower-testosterone",
+                                                                                  "/does-ashwagandha-increase-testosterone"
+                                                                              ],
+                                                                  "calculator":  "/testosterone-calculator",
+                                                                  "clusterLinks":  [
+                                                                                       "/does-alcohol-lower-testosterone",
+                                                                                       "/does-masturbation-decrease-testosterone",
+                                                                                       "/does-nicotine-lower-testosterone",
+                                                                                       "/do-testosterone-boosters-work",
+                                                                                       "/does-ashwagandha-increase-testosterone",
+                                                                                       "/does-creatine-increase-testosterone",
+                                                                                       "/does-testosterone-cause-hair-loss"
+                                                                                   ],
+                                                                  "firstParagraphLink":  null
+                                                              },
+                  "/does-alcohol-lower-testosterone":  {
+                                                           "category":  "Lifestyle and supplements",
+                                                           "related":  [
+                                                                           "/do-testosterone-boosters-work",
+                                                                           "/does-working-out-increase-testosterone",
+                                                                           "/does-masturbation-decrease-testosterone",
+                                                                           "/does-nicotine-lower-testosterone",
+                                                                           "/does-ashwagandha-increase-testosterone"
+                                                                       ],
+                                                           "calculator":  "/testosterone-calculator",
+                                                           "clusterLinks":  [
+                                                                                "/does-working-out-increase-testosterone",
+                                                                                "/does-masturbation-decrease-testosterone",
+                                                                                "/does-nicotine-lower-testosterone",
+                                                                                "/do-testosterone-boosters-work",
+                                                                                "/does-ashwagandha-increase-testosterone",
+                                                                                "/does-creatine-increase-testosterone",
+                                                                                "/does-testosterone-cause-hair-loss"
+                                                                            ],
+                                                           "firstParagraphLink":  null
+                                                       },
+                  "/does-masturbation-decrease-testosterone":  {
+                                                                   "category":  "Lifestyle and supplements",
+                                                                   "related":  [
+                                                                                   "/do-testosterone-boosters-work",
+                                                                                   "/does-working-out-increase-testosterone",
+                                                                                   "/does-alcohol-lower-testosterone",
+                                                                                   "/does-nicotine-lower-testosterone",
+                                                                                   "/does-ashwagandha-increase-testosterone"
+                                                                               ],
+                                                                   "calculator":  "/testosterone-calculator",
+                                                                   "clusterLinks":  [
+                                                                                        "/does-working-out-increase-testosterone",
+                                                                                        "/does-alcohol-lower-testosterone",
+                                                                                        "/does-nicotine-lower-testosterone",
+                                                                                        "/do-testosterone-boosters-work",
+                                                                                        "/does-ashwagandha-increase-testosterone",
+                                                                                        "/does-creatine-increase-testosterone",
+                                                                                        "/does-testosterone-cause-hair-loss"
+                                                                                    ],
+                                                                   "firstParagraphLink":  null
+                                                               },
+                  "/does-nicotine-lower-testosterone":  {
+                                                            "category":  "Lifestyle and supplements",
+                                                            "related":  [
+                                                                            "/do-testosterone-boosters-work",
+                                                                            "/does-working-out-increase-testosterone",
+                                                                            "/does-alcohol-lower-testosterone",
+                                                                            "/does-masturbation-decrease-testosterone",
+                                                                            "/does-ashwagandha-increase-testosterone"
+                                                                        ],
+                                                            "calculator":  "/testosterone-calculator",
+                                                            "clusterLinks":  [
+                                                                                 "/does-working-out-increase-testosterone",
+                                                                                 "/does-alcohol-lower-testosterone",
+                                                                                 "/does-masturbation-decrease-testosterone",
+                                                                                 "/do-testosterone-boosters-work",
+                                                                                 "/does-ashwagandha-increase-testosterone",
+                                                                                 "/does-creatine-increase-testosterone",
+                                                                                 "/does-testosterone-cause-hair-loss"
+                                                                             ],
+                                                            "firstParagraphLink":  null
+                                                        },
+                  "/do-testosterone-boosters-work":  {
+                                                         "category":  "Lifestyle and supplements",
+                                                         "related":  [
+                                                                         "/does-working-out-increase-testosterone",
+                                                                         "/does-alcohol-lower-testosterone",
+                                                                         "/does-masturbation-decrease-testosterone",
+                                                                         "/does-nicotine-lower-testosterone",
+                                                                         "/does-ashwagandha-increase-testosterone"
+                                                                     ],
+                                                         "calculator":  "/testosterone-calculator",
+                                                         "clusterLinks":  [
+                                                                              "/does-working-out-increase-testosterone",
+                                                                              "/does-alcohol-lower-testosterone",
+                                                                              "/does-masturbation-decrease-testosterone",
+                                                                              "/does-nicotine-lower-testosterone",
+                                                                              "/does-ashwagandha-increase-testosterone",
+                                                                              "/does-creatine-increase-testosterone",
+                                                                              "/does-testosterone-cause-hair-loss"
+                                                                          ],
+                                                         "firstParagraphLink":  null
+                                                     },
+                  "/does-ashwagandha-increase-testosterone":  {
+                                                                  "category":  "Lifestyle and supplements",
+                                                                  "related":  [
+                                                                                  "/do-testosterone-boosters-work",
+                                                                                  "/does-working-out-increase-testosterone",
+                                                                                  "/does-alcohol-lower-testosterone",
+                                                                                  "/does-masturbation-decrease-testosterone",
+                                                                                  "/does-nicotine-lower-testosterone"
+                                                                              ],
+                                                                  "calculator":  "/testosterone-calculator",
+                                                                  "clusterLinks":  [
+                                                                                       "/does-working-out-increase-testosterone",
+                                                                                       "/does-alcohol-lower-testosterone",
+                                                                                       "/does-masturbation-decrease-testosterone",
+                                                                                       "/does-nicotine-lower-testosterone",
+                                                                                       "/do-testosterone-boosters-work",
+                                                                                       "/does-creatine-increase-testosterone",
+                                                                                       "/does-testosterone-cause-hair-loss"
+                                                                                   ],
+                                                                  "firstParagraphLink":  null
+                                                              },
+                  "/does-creatine-increase-testosterone":  {
+                                                               "category":  "Lifestyle and supplements",
+                                                               "related":  [
+                                                                               "/do-testosterone-boosters-work",
+                                                                               "/does-working-out-increase-testosterone",
+                                                                               "/does-alcohol-lower-testosterone",
+                                                                               "/does-masturbation-decrease-testosterone",
+                                                                               "/does-nicotine-lower-testosterone"
+                                                                           ],
+                                                               "calculator":  "/testosterone-calculator",
+                                                               "clusterLinks":  [
+                                                                                    "/does-working-out-increase-testosterone",
+                                                                                    "/does-alcohol-lower-testosterone",
+                                                                                    "/does-masturbation-decrease-testosterone",
+                                                                                    "/does-nicotine-lower-testosterone",
+                                                                                    "/do-testosterone-boosters-work",
+                                                                                    "/does-ashwagandha-increase-testosterone",
+                                                                                    "/does-testosterone-cause-hair-loss"
+                                                                                ],
+                                                               "firstParagraphLink":  null
+                                                           },
+                  "/does-testosterone-cause-hair-loss":  {
+                                                             "category":  "Lifestyle and supplements",
+                                                             "related":  [
+                                                                             "/do-testosterone-boosters-work",
+                                                                             "/does-working-out-increase-testosterone",
+                                                                             "/does-alcohol-lower-testosterone",
+                                                                             "/does-masturbation-decrease-testosterone",
+                                                                             "/does-nicotine-lower-testosterone"
+                                                                         ],
+                                                             "calculator":  "/testosterone-calculator",
+                                                             "clusterLinks":  [
+                                                                                  "/does-working-out-increase-testosterone",
+                                                                                  "/does-alcohol-lower-testosterone",
+                                                                                  "/does-masturbation-decrease-testosterone",
+                                                                                  "/does-nicotine-lower-testosterone",
+                                                                                  "/do-testosterone-boosters-work",
+                                                                                  "/does-ashwagandha-increase-testosterone",
+                                                                                  "/does-creatine-increase-testosterone"
+                                                                              ],
+                                                             "firstParagraphLink":  null
+                                                         },
+                  "/trt-statistics":  {
+                                          "category":  "TRT",
+                                          "related":  [
+                                                          "/low-testosterone-levels",
+                                                          "/trt-cost",
+                                                          "/trt-before-and-after",
+                                                          "/testosterone-levels-by-age"
+                                                      ],
+                                          "calculator":  "/testosterone-calculator",
+                                          "clusterLinks":  [
+                                                               "/trt-cost",
+                                                               "/trt-before-and-after"
+                                                           ],
+                                          "firstParagraphLink":  null
+                                      },
+                  "/trt-cost":  {
+                                    "category":  "TRT",
+                                    "related":  [
+                                                    "/low-testosterone-levels",
+                                                    "/trt-statistics",
+                                                    "/trt-before-and-after",
+                                                    "/testosterone-levels-by-age"
+                                                ],
+                                    "calculator":  "/testosterone-calculator",
+                                    "clusterLinks":  [
+                                                         "/trt-statistics",
+                                                         "/trt-before-and-after"
+                                                     ],
+                                    "firstParagraphLink":  null
+                                },
+                  "/trt-before-and-after":  {
+                                                "category":  "TRT",
+                                                "related":  [
+                                                                "/low-testosterone-levels",
+                                                                "/trt-statistics",
+                                                                "/trt-cost",
+                                                                "/testosterone-levels-by-age"
+                                                            ],
+                                                "calculator":  "/testosterone-calculator",
+                                                "clusterLinks":  [
+                                                                     "/trt-statistics",
+                                                                     "/trt-cost"
+                                                                 ],
+                                                "firstParagraphLink":  null
+                                            }
+              }
+}

@@ -1,0 +1,58 @@
+{
+    "num":  25,
+    "slug":  "/does-ashwagandha-increase-testosterone",
+    "title":  "Does Ashwagandha Increase Testosterone? Trial Results",
+    "h1":  "Does Ashwagandha Increase Testosterone?",
+    "metaDescription":  "In two placebo-controlled trials, ashwagandha raised testosterone by about 15% to 18% over 8 weeks. The trials were small.",
+    "shortAnswer":  "In small trials, yes. Over 8 weeks, ashwagandha raised testosterone by 14.7% more than placebo in one trial and from 403 to 475 ng/dL in another.",
+    "plainWords":  "The rise is real in these trials but modest, and all values stayed inside the normal range. In the Lopresti trial the men did not feel different: fatigue, vigor and sexual well-being were no better than with placebo. The trials had 43 to 57 men each and lasted 8 weeks.",
+    "sources":  [
+                    {
+                        "label":  "Lopresti 2019, American Journal of Men\u0027s Health",
+                        "url":  "https://pubmed.ncbi.nlm.nih.gov/30854916/"
+                    },
+                    {
+                        "label":  "Health Science Reports trial, 2022",
+                        "url":  "https://pubmed.ncbi.nlm.nih.gov/35873404/"
+                    },
+                    {
+                        "label":  "Wankhede 2015",
+                        "url":  "https://pubmed.ncbi.nlm.nih.gov/26609282/"
+                    }
+                ],
+    "tables":  [
+                   {
+                       "caption":  "placebo-controlled trials",
+                       "note":  "",
+                       "header":  [
+                                      "Trial",
+                                      "Men",
+                                      "Dose and length",
+                                      "Testosterone result"
+                                  ],
+                       "rows":  [
+                                    [
+                                        "Lopresti 2019",
+                                        "43 completed; overweight, aged 40 to 70",
+                                        "Extract with 21 mg withanolide glycosides a day, 8 weeks",
+                                        "14.7% greater increase than placebo (saliva test)"
+                                    ],
+                                    [
+                                        "Health Science Reports trial, 2022",
+                                        "50 with low sexual desire",
+                                        "300 mg root extract twice a day, 8 weeks",
+                                        "403 to 475 ng/dL; placebo 416 to 421 ng/dL"
+                                    ],
+                                    [
+                                        "Wankhede 2015",
+                                        "57 aged 18 to 50, with strength training",
+                                        "8 weeks",
+                                        "Testosterone was a secondary measure"
+                                    ]
+                                ]
+                   }
+               ],
+    "extras":  [
+
+               ]
+}

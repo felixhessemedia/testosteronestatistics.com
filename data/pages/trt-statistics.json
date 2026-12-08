@@ -1,0 +1,86 @@
+{
+    "num":  28,
+    "slug":  "/trt-statistics",
+    "title":  "TRT Statistics: How Many Men Are on Testosterone?",
+    "h1":  "TRT Statistics",
+    "metaDescription":  "Testosterone use in US men rose from 0.52% in 2002 to 3.20% in 2013, then fell to 1.67% in 2016. It is rising again.",
+    "shortAnswer":  "Among insured US men aged 30 and older, 1.67% used testosterone in 2016, down from a peak of 3.20% in 2013 and up from 0.52% in 2002. A 2026 analysis of 109 million men reports that prescribing is rising again.",
+    "keyStats":  [
+                     "9,962,538 men in the claims analysis",
+                     "minus 48% in established users and minus 62% in new users between 2013 and 2016",
+                     "Medicare spending on testosterone rose from 108 million dollars in 2007 to 402 million dollars in 2016",
+                     "up to 25% of men on testosterone were never tested first"
+                 ],
+    "plainWords":  "Use tripled in the 2000s, mostly in men without a clear medical reason. It fell sharply after two studies in 2013 and 2014 linked testosterone to heart attack and stroke and the FDA issued a warning. In February 2025 the FDA removed that boxed warning after the TRAVERSE trial, and prescribing has been climbing since.",
+    "sources":  [
+                    {
+                        "label":  "Baillargeon 2018, JAMA",
+                        "url":  "https://pmc.ncbi.nlm.nih.gov/articles/PMC6396809"
+                    },
+                    {
+                        "label":  "UTMB press summary",
+                        "url":  "https://medicalxpress.com/news/2018-07-testosterone-prescriptions-sharply-years.pdf"
+                    },
+                    {
+                        "label":  "Epic Research 2026",
+                        "url":  "https://www.epicresearch.org/articles/after-nearly-a-decade-long-decrease-testosterone-prescribing-rates-rising-again"
+                    },
+                    {
+                        "label":  "JAMA Internal Medicine, Medicare analysis",
+                        "url":  "https://jamanetwork.com/journals/jamainternalmedicine/fullarticle/2719423"
+                    },
+                    {
+                        "label":  "AUA guideline",
+                        "url":  "https://www.auanet.org/Guidelines-and-Quality/Guidelines/Testosterone-Deficiency-Guideline"
+                    }
+                ],
+    "tables":  [
+                   {
+                       "caption":  "testosterone use among US men 30 and older (commercial insurance claims)",
+                       "note":  "",
+                       "header":  [
+                                      "Year",
+                                      "All users",
+                                      "New users"
+                                  ],
+                       "rows":  [
+                                    [
+                                        "2002",
+                                        "0.52%",
+                                        "0.28%"
+                                    ],
+                                    [
+                                        "2013",
+                                        "3.20%",
+                                        "1.26%"
+                                    ],
+                                    [
+                                        "2016",
+                                        "1.67%",
+                                        "0.48%"
+                                    ]
+                                ]
+                   }
+               ],
+    "extras":  [
+
+               ],
+    "pills":  [
+                  {
+                      "value":  "9,962,538",
+                      "label":  "men in the claims analysis"
+                  },
+                  {
+                      "value":  "minus 48%",
+                      "label":  "in established users and minus 62% in new users between 2013 and 2016"
+                  },
+                  {
+                      "value":  null,
+                      "label":  "Medicare spending on testosterone rose from 108 million dollars in 2007 to 402 million dollars in 2016"
+                  },
+                  {
+                      "value":  "up to 25%",
+                      "label":  "of men on testosterone were never tested first"
+                  }
+              ]
+}

@@ -1,0 +1,77 @@
+﻿{
+    "num":  9,
+    "slug":  "/low-testosterone-levels",
+    "title":  "What Is Considered Low Testosterone? Cutoffs by Guideline",
+    "h1":  "What Is Considered Low Testosterone?",
+    "metaDescription":  "Low testosterone starts below 300 ng/dL (AUA) or 264 ng/dL (Endocrine Society). For men under 45, researchers propose higher cutoffs.",
+    "shortAnswer":  "The American Urological Association defines low testosterone as below 300 ng/dL. The Endocrine Society uses 264 ng/dL for certified labs. Both require symptoms and two morning tests.",
+    "plainWords":  "A low number alone is not a diagnosis. Guidelines ask for symptoms as well. Very low values, below 150 ng/dL, lead doctors to check the pituitary gland with a scan.",
+    "faq":  [
+                {
+                    "q":  "Is 300 ng/dL low?",
+                    "a":  "It is exactly at the AUA cutoff and above the Endocrine Society limit of 264 ng/dL."
+                },
+                {
+                    "q":  "What is a dangerously low level?",
+                    "a":  "Guidelines single out values below 150 ng/dL for further tests of the pituitary."
+                }
+            ],
+    "sources":  [
+                    {
+                        "label":  "AUA guideline 2018",
+                        "url":  "https://pubmed.ncbi.nlm.nih.gov/29601923/"
+                    },
+                    {
+                        "label":  "Endocrine Society guideline 2018",
+                        "url":  "https://pubmed.ncbi.nlm.nih.gov/29562364/"
+                    },
+                    {
+                        "label":  "Wu 2010, NEJM",
+                        "url":  "https://pubmed.ncbi.nlm.nih.gov/20554979/"
+                    },
+                    {
+                        "label":  "Zhu 2022",
+                        "url":  "https://www.pubmed.gov/36282060/"
+                    },
+                    {
+                        "label":  "Diagnostic algorithm (PMC9552794)",
+                        "url":  "https://pmc.ncbi.nlm.nih.gov/articles/PMC9552794/figure/f0001"
+                    }
+                ],
+    "tables":  [
+                   {
+                       "caption":  "cutoffs in use",
+                       "note":  "",
+                       "header":  [
+                                      "Source",
+                                      "Cutoff (ng/dL)",
+                                      "Applies to"
+                                  ],
+                       "rows":  [
+                                    [
+                                        "American Urological Association, 2018",
+                                        "300",
+                                        "Adult men, two morning tests"
+                                    ],
+                                    [
+                                        "Endocrine Society, 2018",
+                                        "264",
+                                        "Labs calibrated to the CDC standard"
+                                    ],
+                                    [
+                                        "European Male Ageing Study, 2010",
+                                        "320 (11 nmol/L) plus three sexual symptoms",
+                                        "Men 40 to 79"
+                                    ],
+                                    [
+                                        "Zhu 2022, proposed",
+                                        "409 / 413 / 359 / 352 / 350",
+                                        "Ages 20 to 24 / 25 to 29 / 30 to 34 / 35 to 39 / 40 to 44"
+                                    ]
+                                ]
+                   }
+               ],
+    "extras":  [
+
+               ]
+}

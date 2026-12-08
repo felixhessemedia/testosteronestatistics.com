@@ -1,0 +1,58 @@
+{
+    "num":  17,
+    "slug":  "/high-testosterone-in-women",
+    "title":  "High Testosterone in Women: How Common Is It?",
+    "h1":  "High Testosterone in Women",
+    "metaDescription":  "PCOS, the main cause of high testosterone in women, affects about 12% of adult women worldwide. Up to 70% of cases are undiagnosed.",
+    "shortAnswer":  "Polycystic ovary syndrome (PCOS) is the condition most often behind high testosterone in women. A 2026 meta-analysis put its global prevalence in adult women at 12.1% with the Rotterdam criteria and 7.9% with the stricter NIH criteria. The WHO estimates that up to 70% of affected women are undiagnosed.",
+    "plainWords":  "High androgen levels, shown by a blood test or by signs such as excess hair growth, are one of the three features used to diagnose PCOS. Many experts treat a total testosterone above 50 ng/dL as a reason to look for a cause, even though some lab ranges go higher.",
+    "sources":  [
+                    {
+                        "label":  "Neven 2026, Human Reproduction Update",
+                        "url":  "https://academic.oup.com/humupd/article/32/3/277/8424333"
+                    },
+                    {
+                        "label":  "WHO fact sheet on PCOS, via Euronews",
+                        "url":  "https://www.euronews.com/2024/09/12/pcos-patient-advocates-call-out-lack-of-research-as-up-to-70-of-women-remain-undiagnosed-w"
+                    },
+                    {
+                        "label":  "Braunstein 1999",
+                        "url":  "https://pubmed.ncbi.nlm.nih.gov/15251653/"
+                    },
+                    {
+                        "label":  "Rothman 2011",
+                        "url":  "https://pmc.ncbi.nlm.nih.gov/articles/PMC3005029"
+                    }
+                ],
+    "tables":  [
+                   {
+                       "caption":  "testosterone by symptoms in 271 women (Braunstein 1999)",
+                       "note":  "",
+                       "header":  [
+                                      "Group",
+                                      "Mean testosterone (ng/dL)"
+                                  ],
+                       "rows":  [
+                                    [
+                                        "No acne, excess hair or cycle problems",
+                                        "14.1"
+                                    ],
+                                    [
+                                        "Cycle problems only",
+                                        "17.9"
+                                    ],
+                                    [
+                                        "Mild excess hair growth",
+                                        "38.4"
+                                    ],
+                                    [
+                                        "Moderate to severe excess hair growth",
+                                        "49.0"
+                                    ]
+                                ]
+                   }
+               ],
+    "extras":  [
+
+               ]
+}

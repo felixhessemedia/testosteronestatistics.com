@@ -1,0 +1,78 @@
+﻿{
+    "num":  3,
+    "slug":  "/average-testosterone-levels",
+    "title":  "Average Testosterone Levels in Men: What Studies Found",
+    "h1":  "Average Testosterone Levels in Men",
+    "metaDescription":  "The average testosterone level for a man is between 450 and 530 ng/dL in recent studies. See how the number changes by study, age and health.",
+    "shortAnswer":  "Recent US data put the average for men aged 20 to 44 at 466 ng/dL. In healthy, non-obese men aged 19 to 39 the median is 531 ng/dL. The number depends on who is measured: lean, healthy men score higher than the general population.",
+    "plainWords":  "There is no single average. Studies that only include lean, healthy young men report higher numbers. Lab methods also differ; one study found that much of the gap between cohorts came from the assay, not the men. For a typical adult man today, a value around 450 to 550 ng/dL is average.",
+    "faq":  [
+                {
+                    "q":  "How much testosterone does a man have?",
+                    "a":  "Most healthy young men fall between 264 and 916 ng/dL of total testosterone in blood."
+                },
+                {
+                    "q":  "Is the average falling?",
+                    "a":  "Yes, in US data: see Testosterone levels over time."
+                }
+            ],
+    "sources":  [
+                    {
+                        "label":  "Zhu 2022",
+                        "url":  "https://www.pubmed.gov/36282060/"
+                    },
+                    {
+                        "label":  "Travison 2017",
+                        "url":  "https://pmc.ncbi.nlm.nih.gov/articles/PMC5460736"
+                    },
+                    {
+                        "label":  "Platz 2019",
+                        "url":  "https://pmc.ncbi.nlm.nih.gov/articles/PMC6735742/"
+                    },
+                    {
+                        "label":  "Bhasin 2011",
+                        "url":  "https://pmc.ncbi.nlm.nih.gov/articles/3146796"
+                    }
+                ],
+    "tables":  [
+                   {
+                       "caption":  "the average in five large studies",
+                       "note":  "",
+                       "header":  [
+                                      "Study",
+                                      "Who was measured",
+                                      "Average (ng/dL)"
+                                  ],
+                       "rows":  [
+                                    [
+                                        "Zhu 2022",
+                                        "1,486 US men, 20 to 44",
+                                        "466 (mean)"
+                                    ],
+                                    [
+                                        "Travison 2017",
+                                        "Healthy non-obese men, 19 to 39, four cohorts",
+                                        "531 (median)"
+                                    ],
+                                    [
+                                        "Platz 2019",
+                                        "All US men 20 to 39, 1999 to 2004",
+                                        "542 (median)"
+                                    ],
+                                    [
+                                        "Platz 2019",
+                                        "Lean, never-smoking, healthy US men 20 to 39",
+                                        "626 (median)"
+                                    ],
+                                    [
+                                        "Bhasin 2011",
+                                        "456 healthy non-obese men, 19 to 40, Framingham",
+                                        "699 (median), 724 (mean)"
+                                    ]
+                                ]
+                   }
+               ],
+    "extras":  [
+
+               ]
+}

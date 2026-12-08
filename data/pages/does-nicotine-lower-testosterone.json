@@ -1,0 +1,48 @@
+{
+    "num":  23,
+    "slug":  "/does-nicotine-lower-testosterone",
+    "title":  "Does Nicotine Lower Testosterone? Data From 13,317 Men",
+    "h1":  "Does Nicotine Lower Testosterone?",
+    "metaDescription":  "Smokers have slightly higher testosterone than non-smokers: 1.53 nmol/L more across 22 studies. Here is what that does and does not mean.",
+    "shortAnswer":  "The data point the other way. Across 22 studies with 13,317 men, smokers had higher total testosterone than non-smokers, by 1.53 nmol/L on average (about 44 ng/dL).",
+    "plainWords":  "These studies are about cigarette smoking, not nicotine alone, and they only show a link. Former smokers had the same levels as men who never smoked, so the difference disappears after quitting. Despite the higher number, smokers in the Chinese study reported more symptoms of low testosterone, and the link between smoking and testosterone weakened with age.",
+    "faq":  [
+
+            ],
+    "sources":  [
+                    {
+                        "label":  "Zhao 2016, Preventive Medicine",
+                        "url":  "https://hub.hku.hk/handle/10722/249739"
+                    },
+                    {
+                        "label":  "Chinese multi-centre study",
+                        "url":  "https://pmc.ncbi.nlm.nih.gov/articles/PMC7950239"
+                    }
+                ],
+    "tables":  [
+                   {
+                       "caption":  "smokers versus non-smokers",
+                       "note":  "",
+                       "header":  [
+                                      "Study",
+                                      "Men",
+                                      "Result"
+                                  ],
+                       "rows":  [
+                                    [
+                                        "Zhao 2016, meta-analysis of 22 studies",
+                                        "13,317",
+                                        "Smokers 1.53 nmol/L higher"
+                                    ],
+                                    [
+                                        "Chinese multi-centre study, 2013 to 2016",
+                                        "5,965 aged 40 to 79",
+                                        "Current smokers 15.74 nmol/L, never smokers 14.73 nmol/L"
+                                    ]
+                                ]
+                   }
+               ],
+    "extras":  [
+
+               ]
+}

@@ -1,0 +1,86 @@
+{
+    "num":  30,
+    "slug":  "/trt-before-and-after",
+    "title":  "TRT Before and After: Results by Week and Month",
+    "h1":  "TRT Before and After: What Changes and When",
+    "metaDescription":  "Sex drive improves after 3 weeks of TRT, mood after 3 to 6 weeks, muscle and fat after 12 to 16 weeks. See the full timeline.",
+    "shortAnswer":  "Effects arrive in a set order. Sexual interest improves after 3 weeks and levels off at 6 weeks. Mood improves after 3 to 6 weeks. Changes in fat, muscle and strength show after 12 to 16 weeks and settle at 6 to 12 months.",
+    "plainWords":  "There is no single before and after moment. Men usually notice sex drive and mood first, body changes later. The timeline varies with the type of testosterone used. The rise in red blood cells is why doctors check blood counts during treatment.",
+    "faq":  [
+                {
+                    "q":  "How long does testosterone take to work?",
+                    "a":  "Three weeks for the first effects, 6 to 12 months for the full effect on body composition."
+                },
+                {
+                    "q":  "What changes after 3 months?",
+                    "a":  "Fat mass, lean mass and strength have started to change, and red blood cell count begins to rise."
+                }
+            ],
+    "sources":  [
+                    {
+                        "label":  "Saad 2011, European Journal of Endocrinology",
+                        "url":  "https://pmc.ncbi.nlm.nih.gov/articles/PMC3188848/"
+                    }
+                ],
+    "tables":  [
+                   {
+                       "caption":  "timeline of effects in men treated for low testosterone (Saad 2011, review of studies from 1976 to 2011)",
+                       "note":  "",
+                       "header":  [
+                                      "Effect",
+                                      "First change",
+                                      "Maximum"
+                                  ],
+                       "rows":  [
+                                    [
+                                        "Sexual interest",
+                                        "3 weeks",
+                                        "6 weeks"
+                                    ],
+                                    [
+                                        "Quality of life",
+                                        "3 to 4 weeks",
+                                        "Later"
+                                    ],
+                                    [
+                                        "Depressive mood",
+                                        "3 to 6 weeks",
+                                        "18 to 30 weeks"
+                                    ],
+                                    [
+                                        "Blood fats",
+                                        "4 weeks",
+                                        "6 to 12 months"
+                                    ],
+                                    [
+                                        "Erections and ejaculation",
+                                        "Up to 6 months",
+                                        ""
+                                    ],
+                                    [
+                                        "Fat mass, lean mass, muscle strength",
+                                        "12 to 16 weeks",
+                                        "6 to 12 months"
+                                    ],
+                                    [
+                                        "Red blood cell count",
+                                        "3 months",
+                                        "9 to 12 months"
+                                    ],
+                                    [
+                                        "Blood sugar control",
+                                        "3 to 12 months",
+                                        ""
+                                    ],
+                                    [
+                                        "Bone density",
+                                        "6 months",
+                                        "Continues for at least 3 years"
+                                    ]
+                                ]
+                   }
+               ],
+    "extras":  [
+
+               ]
+}

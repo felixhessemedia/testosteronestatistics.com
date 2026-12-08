@@ -1,0 +1,57 @@
+{
+    "id":  "women-reference-ranges",
+    "page":  "/testosterone-levels-in-women",
+    "type":  "range",
+    "title":  "Lab reference ranges for testosterone in women",
+    "unit":  "ng/dL",
+    "tableCaption":  "lab reference ranges for women (mass spectrometry)",
+    "sourceLine":  "Source: Penn State Health, ARUP",
+    "series":  [
+                   {
+                       "name":  "Penn State Health",
+                       "points":  [
+                                      {
+                                          "label":  "18 to 39",
+                                          "raw":  "8 to 50",
+                                          "low":  8,
+                                          "high":  50
+                                      },
+                                      {
+                                          "label":  "40 to 59",
+                                          "raw":  "8 to 50",
+                                          "low":  8,
+                                          "high":  50
+                                      },
+                                      {
+                                          "label":  "60 and older",
+                                          "raw":  "5 to 29",
+                                          "low":  5,
+                                          "high":  29
+                                      }
+                                  ]
+                   },
+                   {
+                       "name":  "ARUP Laboratories",
+                       "points":  [
+                                      {
+                                          "label":  "18 to 39",
+                                          "raw":  "9 to 55",
+                                          "low":  9,
+                                          "high":  55
+                                      },
+                                      {
+                                          "label":  "40 to 59",
+                                          "raw":  "9 to 55",
+                                          "low":  9,
+                                          "high":  55
+                                      },
+                                      {
+                                          "label":  "60 and older",
+                                          "raw":  "5 to 32",
+                                          "low":  5,
+                                          "high":  32
+                                      }
+                                  ]
+                   }
+               ]
+}

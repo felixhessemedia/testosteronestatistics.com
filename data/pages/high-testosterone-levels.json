@@ -1,0 +1,67 @@
+{
+    "num":  10,
+    "slug":  "/high-testosterone-levels",
+    "title":  "High Testosterone Levels in Men: Where the Range Ends",
+    "h1":  "High Testosterone Levels in Men",
+    "metaDescription":  "The upper limit of normal testosterone is 916 ng/dL in healthy young men. Only 1 in 40 scores higher. See the top of the range by age.",
+    "shortAnswer":  "In healthy, non-obese men aged 19 to 39, 95% score below 852 ng/dL and 97.5% below 916 ng/dL. At the peak age of 19, the 97.5th percentile is 31.1 nmol/L, about 896 ng/dL.",
+    "plainWords":  "High testosterone in a healthy man is simply the top end of the normal spread. The upper limit hardly moves with age, even though the average falls: the spread between men gets wider after 40.",
+    "faq":  [
+
+            ],
+    "sources":  [
+                    {
+                        "label":  "Travison 2017",
+                        "url":  "https://pmc.ncbi.nlm.nih.gov/articles/PMC5460736"
+                    },
+                    {
+                        "label":  "Kelsey 2014, PLOS ONE",
+                        "url":  "https://pmc.ncbi.nlm.nih.gov/articles/PMC4190174"
+                    },
+                    {
+                        "label":  "Mohr 2005 (MMAS)",
+                        "url":  "https://pubmed.ncbi.nlm.nih.gov/15638872/"
+                    }
+                ],
+    "tables":  [
+                   {
+                       "caption":  "top of the normal range",
+                       "note":  "",
+                       "header":  [
+                                      "Group",
+                                      "97.5th percentile (ng/dL)",
+                                      "Source"
+                                  ],
+                       "rows":  [
+                                    [
+                                        "Healthy men 19 to 39",
+                                        "916",
+                                        "Travison 2017"
+                                    ],
+                                    [
+                                        "Age 19 (model of 13 studies)",
+                                        "896",
+                                        "Kelsey 2014"
+                                    ],
+                                    [
+                                        "Age 40 (model of 13 studies)",
+                                        "729",
+                                        "Kelsey 2014"
+                                    ],
+                                    [
+                                        "Healthy men in their 40s",
+                                        "914",
+                                        "MMAS"
+                                    ],
+                                    [
+                                        "Healthy men in their 70s",
+                                        "818",
+                                        "MMAS"
+                                    ]
+                                ]
+                   }
+               ],
+    "extras":  [
+
+               ]
+}

@@ -1,0 +1,68 @@
+{
+    "num":  22,
+    "slug":  "/does-masturbation-decrease-testosterone",
+    "title":  "Does Masturbation Decrease Testosterone? The Studies",
+    "h1":  "Does Masturbation Decrease Testosterone?",
+    "metaDescription":  "No. Orgasm did not change testosterone in a controlled study. The famous claim of a 45% rise after 7 days of abstinence comes from a retracted paper.",
+    "shortAnswer":  "No. In a controlled study, masturbation to orgasm did not change blood testosterone. The widely shared claim that 7 days of abstinence raises testosterone by 45% comes from a 2003 study of 28 men that was retracted in 2021.",
+    "plainWords":  "The evidence is thin: a handful of studies with 7 to 28 men each. None shows that masturbation lowers testosterone. The 145.7% figure is often misquoted as a 145% increase; it meant 45.7% above baseline, on one day only, and the paper has since been withdrawn.",
+    "faq":  [
+                {
+                    "q":  "Does abstaining raise testosterone?",
+                    "a":  "One study of 10 men found higher levels after 3 weeks. It has not been confirmed in a larger trial."
+                }
+            ],
+    "sources":  [
+                    {
+                        "label":  "Exton 2001, World Journal of Urology",
+                        "url":  "https://link.springer.com/article/10.1007/s003450100222"
+                    },
+                    {
+                        "label":  "Jiang 2003 (retracted)",
+                        "url":  "https://pubmed.ncbi.nlm.nih.gov/12659241/"
+                    },
+                    {
+                        "label":  "Snopes fact check",
+                        "url":  "https://www.snopes.com/fact-check/increase-testosterone-45-percent/"
+                    },
+                    {
+                        "label":  "Ro overview citing Fox 1972",
+                        "url":  "https://ro.co/erectile-dysfunction/does-not-masturbating-increase-testosterone/"
+                    }
+                ],
+    "tables":  [
+                   {
+                       "caption":  "the three studies people cite",
+                       "note":  "",
+                       "header":  [
+                                      "Study",
+                                      "Men",
+                                      "Finding",
+                                      "Status"
+                                  ],
+                       "rows":  [
+                                    [
+                                        "Exton 2001",
+                                        "10",
+                                        "Orgasm did not change testosterone; levels were higher after 3 weeks of abstinence",
+                                        "Published, very small"
+                                    ],
+                                    [
+                                        "Jiang 2003",
+                                        "28",
+                                        "Peak of 145.7% of baseline on day 7 of abstinence, back to baseline afterwards",
+                                        "Retracted in 2021"
+                                    ],
+                                    [
+                                        "Fox 1972",
+                                        "7",
+                                        "No effect of masturbation on testosterone",
+                                        "Published, very small"
+                                    ]
+                                ]
+                   }
+               ],
+    "extras":  [
+
+               ]
+}

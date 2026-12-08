@@ -1,0 +1,41 @@
+{
+    "id":  "top-of-normal-range",
+    "page":  "/high-testosterone-levels",
+    "type":  "bar",
+    "title":  "Top of the normal testosterone range (97.5th percentile)",
+    "unit":  "ng/dL",
+    "tableCaption":  "top of the normal range",
+    "sourceLine":  "Source: Travison 2017, Kelsey 2014, MMAS",
+    "series":  [
+                   {
+                       "name":  "97.5th percentile",
+                       "points":  [
+                                      {
+                                          "label":  "Healthy men 19 to 39",
+                                          "raw":  "916",
+                                          "value":  916
+                                      },
+                                      {
+                                          "label":  "Age 19 (model of 13 studies)",
+                                          "raw":  "896",
+                                          "value":  896
+                                      },
+                                      {
+                                          "label":  "Age 40 (model of 13 studies)",
+                                          "raw":  "729",
+                                          "value":  729
+                                      },
+                                      {
+                                          "label":  "Healthy men in their 40s",
+                                          "raw":  "914",
+                                          "value":  914
+                                      },
+                                      {
+                                          "label":  "Healthy men in their 70s",
+                                          "raw":  "818",
+                                          "value":  818
+                                      }
+                                  ]
+                   }
+               ]
+}

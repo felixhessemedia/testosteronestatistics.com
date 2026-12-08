@@ -1,0 +1,212 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Testosterone Statistics homepage</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+<style>
+body{margin:0;font-family:Inter,system-ui,sans-serif;color:#131a26;background:#f5f6f8}
+a{color:#b23c0a}a:hover{color:#8a2d06}
+.wrap{max-width:1200px;margin:0 auto;padding:0 32px}
+.g4{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+.g3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.navy a{color:#dfe6f3}.navy a:hover{color:#ffffff}
+.card{background:#ffffff;border:1px solid #e2e5ea;border-radius:12px;padding:20px;display:flex;flex-direction:column;gap:8px;text-decoration:none;color:#131a26}
+.card:hover{border-color:#b23c0a;color:#131a26}
+.chip{min-height:44px;padding:0 16px;border-radius:22px;border:1px solid #cfd4dc;background:#ffffff;font:500 14px Inter,sans-serif;color:#131a26;cursor:pointer}
+.chip.on{background:#0a1424;border-color:#0a1424;color:#ffffff}
+@media(max-width:900px){.g4,.g3{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){.g4,.g3{grid-template-columns:repeat(1,minmax(0,1fr))}.wrap{padding:0 16px}}
+</style>
+</helmet>
+<div>
+<header class="navy" style="background: #0a1424; color: #ffffff">
+<div class="wrap" style="display: flex; flex-wrap: wrap; align-items: center; gap: 16px; padding-top: 16px; padding-bottom: 16px">
+<a href="#top" style="font-family: 'Space Grotesk', sans-serif; font-size: 22px; text-decoration: none; color: #ffffff">testosterone<b style="color: #ff9a62">statistics</b></a>
+<div style="flex: 1 1 240px; display: flex">
+<label for="q" style="position: absolute; left: -9999px">Search statistics</label>
+<input id="q" type="search" placeholder="Search 29 statistics" style="flex: 1; min-height: 44px; max-width: 420px; border-radius: 8px; border: 1px solid #33415c; background: #121f36; color: #ffffff; padding: 0 14px; font: 400 15px Inter, sans-serif">
+</div>
+<nav style="display: flex; flex-wrap: wrap; gap: 20px; font-size: 15px; font-weight: 500">
+<a href="#top" style="text-decoration: none; padding: 12px 0">Home</a>
+<a href="#library" style="text-decoration: none; padding: 12px 0">Statistics library</a>
+<a href="#calculator" style="text-decoration: none; padding: 12px 0">Testosterone calculator</a>
+<a href="#sources" style="text-decoration: none; padding: 12px 0">Sources</a>
+</nav>
+</div>
+<div style="border-top: 1px solid #1d2b45">
+<div class="wrap" style="display: flex; flex-wrap: wrap; gap: 22px; font-size: 14px; padding-top: 4px; padding-bottom: 4px">
+<a href="#library" style="text-decoration: none; padding: 12px 0">Levels and ranges</a>
+<a href="#library" style="text-decoration: none; padding: 12px 0">Check your level</a>
+<a href="#library" style="text-decoration: none; padding: 12px 0">Age and time</a>
+<a href="#library" style="text-decoration: none; padding: 12px 0">Prevalence</a>
+<a href="#library" style="text-decoration: none; padding: 12px 0">Comparisons</a>
+<a href="#library" style="text-decoration: none; padding: 12px 0">Lifestyle and supplements</a>
+<a href="#library" style="text-decoration: none; padding: 12px 0">TRT</a>
+</div>
+</div>
+</header>
+
+<section id="top" style="background: #0a1424; color: #ffffff; padding: 56px 0 72px">
+<div class="wrap" style="display: flex; flex-direction: column; gap: 20px">
+<div style="font-size: 14px; color: #b9c3d6">Independent data hub · updated 7 December 2026</div>
+<h1 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: clamp(40px, 6vw, 68px); line-height: 1.05; font-weight: 700">Testosterone Statistics</h1>
+<p style="margin: 0; max-width: 640px; font-size: 19px; line-height: 1.5; color: #dfe6f3">What the studies say about testosterone levels, in plain numbers. Every figure is sourced and free to cite.</p>
+<div style="display: flex; flex-wrap: wrap; gap: 12px; margin-top: 8px">
+<a href="#library" style="display: inline-flex; align-items: center; min-height: 48px; padding: 0 22px; border-radius: 8px; background: #ff9a62; color: #0a1424; font-weight: 600; text-decoration: none">Browse all 29 statistics</a>
+<a href="#calculator" style="display: inline-flex; align-items: center; min-height: 48px; padding: 0 22px; border-radius: 8px; border: 1px solid #5b6b8a; color: #ffffff; font-weight: 600; text-decoration: none">Testosterone calculator</a>
+</div>
+</div>
+</section>
+
+<section style="margin-top: -36px">
+<div class="wrap">
+<div style="background: #ffffff; border: 1px solid #e2e5ea; border-radius: 16px; padding: 28px; display: flex; flex-wrap: wrap; gap: 32px">
+<div style="flex: 1 1 300px; display: flex; flex-direction: column; gap: 8px">
+<div style="font-size: 13px; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; color: #b23c0a">Featured statistic</div>
+<div style="font-family: 'Space Grotesk', sans-serif; font-size: 64px; font-weight: 700; line-height: 1">531 ng/dL</div>
+<div style="font-size: 17px; line-height: 1.5">Median total testosterone in healthy, non-obese men aged 19 to 39. The normal range (2.5th to 97.5th percentile) runs from 264 to 916 ng/dL.</div>
+<div style="font-size: 14px; color: #55607a">Travison et al., Journal of Clinical Endocrinology and Metabolism, 2017 · 9,054 men in four cohorts</div>
+<a href="StatPage.dc.html" style="font-weight: 600; padding: 10px 0">See testosterone levels by age</a>
+</div>
+<div style="flex: 2 1 480px">
+<div class="g4" style="height: 100%">
+<div style="background: #f5f6f8; border-radius: 12px; padding: 18px; display: flex; flex-direction: column; gap: 6px"><div style="font-family: 'Space Grotesk', sans-serif; font-size: 30px; font-weight: 700">466 ng/dL</div><div style="font-size: 14px; line-height: 1.45; color: #3b4660">Mean for US men aged 20 to 44 (NHANES 2011 to 2016)</div></div>
+<div style="background: #f5f6f8; border-radius: 12px; padding: 18px; display: flex; flex-direction: column; gap: 6px"><div style="font-family: 'Space Grotesk', sans-serif; font-size: 30px; font-weight: 700">300 ng/dL</div><div style="font-size: 14px; line-height: 1.45; color: #3b4660">Standard clinical cutoff for low testosterone</div></div>
+<div style="background: #f5f6f8; border-radius: 12px; padding: 18px; display: flex; flex-direction: column; gap: 6px"><div style="font-family: 'Space Grotesk', sans-serif; font-size: 30px; font-weight: 700">605 → 451</div><div style="font-size: 14px; line-height: 1.45; color: #3b4660">Mean ng/dL in young US men, 1999 to 2000 versus 2015 to 2016</div></div>
+<div style="background: #f5f6f8; border-radius: 12px; padding: 18px; display: flex; flex-direction: column; gap: 6px"><div style="font-family: 'Space Grotesk', sans-serif; font-size: 30px; font-weight: 700">409 ng/dL</div><div style="font-size: 14px; line-height: 1.45; color: #3b4660">Age-specific low cutoff proposed for men aged 20 to 24</div></div>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+<section style="padding: 48px 0 0">
+<div class="wrap" style="display: flex; flex-direction: column; gap: 16px">
+<h2 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: 28px">Browse by topic</h2>
+<div class="g4">
+<a class="card" href="#library"><b style="font-size: 17px">Levels and ranges</b><span style="font-size: 14px; color: #55607a">Average, normal and free testosterone, for men and women</span></a>
+<a class="card" href="#library"><b style="font-size: 17px">Check your level</b><span style="font-size: 14px; color: #55607a">Calculator, percentiles, what counts as low or high</span></a>
+<a class="card" href="#library"><b style="font-size: 17px">Age and time</b><span style="font-size: 14px; color: #55607a">Peak age, daily rhythm and the decline across generations</span></a>
+<a class="card" href="#library"><b style="font-size: 17px">Prevalence</b><span style="font-size: 14px; color: #55607a">How common low and high testosterone are</span></a>
+<a class="card" href="#library"><b style="font-size: 17px">Comparisons</b><span style="font-size: 14px; color: #55607a">By country and by race or ethnicity</span></a>
+<a class="card" href="#library"><b style="font-size: 17px">Lifestyle and supplements</b><span style="font-size: 14px; color: #55607a">Exercise, alcohol, nicotine, boosters: what trials measured</span></a>
+<a class="card" href="#library"><b style="font-size: 17px">TRT</b><span style="font-size: 14px; color: #55607a">Prescriptions, market size, cost and results over time</span></a>
+<a class="card" id="calculator" href="#calculator" style="background: #fdf0e8; border-color: #f3c9ae"><b style="font-size: 17px">Testosterone calculator</b><span style="font-size: 14px; color: #5a3a26">Free testosterone, percentile for your age, ng/dL to nmol/L</span></a>
+</div>
+</div>
+</section>
+
+<section id="sources" style="padding: 48px 0 0">
+<div class="wrap" style="display: flex; flex-direction: column; gap: 16px">
+<h2 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: 28px">Primary sources</h2>
+<div class="g4">
+<div class="card"><b>J Clin Endocrinol Metab, 2017</b><span style="font-size: 14px; color: #55607a">Harmonized reference ranges, 9,054 men</span><a href="https://doi.org/10.1210/jc.2016-2935" style="font-size: 14px; padding: 8px 0">doi.org/10.1210/jc.2016-2935</a></div>
+<div class="card"><b>Journal of Urology, 2022</b><span style="font-size: 14px; color: #55607a">Age-specific cutoffs, men aged 20 to 44</span><a href="https://doi.org/10.1097/JU.0000000000002928" style="font-size: 14px; padding: 8px 0">doi.org/10.1097/JU.0000000000002928</a></div>
+<div class="card"><b>European Urology Focus, 2020</b><span style="font-size: 14px; color: #55607a">Decline in young US men, 1999 to 2016</span><a href="https://pubmed.ncbi.nlm.nih.gov/32081788/" style="font-size: 14px; padding: 8px 0">PubMed 32081788</a></div>
+<div class="card"><b>CDC NHANES</b><span style="font-size: 14px; color: #55607a">Nationally representative US lab data</span><span style="font-size: 14px; color: #55607a">[LINK TO DATASET]</span></div>
+</div>
+</div>
+</section>
+
+<section id="library" style="padding: 56px 0 0">
+<div class="wrap" style="display: flex; flex-direction: column; gap: 20px">
+<div style="display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 12px">
+<h2 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: 28px">Statistics library</h2>
+<div style="font-size: 14px; color: #55607a">{{shown}} of 29 statistics</div>
+</div>
+<div style="display: flex; flex-wrap: wrap; gap: 8px">
+<sc-for list="{{filters}}" as="f" hint-placeholder-count="8">
+<button type="button" class="{{f.cls}}" onClick="{{f.pick}}">{{f.label}}</button>
+</sc-for>
+</div>
+<div class="g3">
+<sc-for list="{{cards}}" as="c" hint-placeholder-count="9">
+<a class="card" href="StatPage.dc.html">
+<span style="font-size: 12px; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; color: #b23c0a">{{c.cat}}</span>
+<b style="font-size: 18px; line-height: 1.3">{{c.title}}</b>
+<span style="font-size: 14px; line-height: 1.45; color: #55607a">{{c.desc}}</span>
+<span style="font-size: 13px; color: #55607a; margin-top: auto; padding-top: 8px">{{c.slug}}</span>
+</a>
+</sc-for>
+</div>
+</div>
+</section>
+
+<section style="padding: 56px 0">
+<div class="wrap" style="display: flex; flex-direction: column; gap: 16px">
+<h2 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: 28px">How the numbers are made</h2>
+<div class="g3">
+<div class="card"><b style="font-size: 17px">Measured, not guessed</b><span style="font-size: 15px; line-height: 1.5; color: #3b4660">Figures come from blood tests in peer-reviewed studies and national health surveys, not from online polls.</span></div>
+<div class="card"><b style="font-size: 17px">Every figure is cited</b><span style="font-size: 15px; line-height: 1.5; color: #3b4660">Each statistic links to its study with a DOI. Sample size, age group and year are stated next to the number.</span></div>
+<div class="card"><b style="font-size: 17px">Free to reuse</b><span style="font-size: 15px; line-height: 1.5; color: #3b4660">Charts and tables can be quoted with a link back. Corrections are logged with a date.</span></div>
+</div>
+</div>
+</section>
+
+<footer class="navy" style="background: #0a1424; color: #b9c3d6; padding: 48px 0 32px; font-size: 14px">
+<div class="wrap" style="display: flex; flex-direction: column; gap: 28px">
+<div class="g4">
+<div style="display: flex; flex-direction: column; gap: 10px"><b style="color: #ffffff">Levels</b><a href="#library">Testosterone levels by age</a><a href="#library">Average testosterone levels</a><a href="#library">Normal testosterone levels</a><a href="#library">Free testosterone levels</a></div>
+<div style="display: flex; flex-direction: column; gap: 10px"><b style="color: #ffffff">Trends and groups</b><a href="#library">Testosterone levels over time</a><a href="#library">Low testosterone statistics</a><a href="#library">Testosterone levels by country</a><a href="#library">TRT statistics</a></div>
+<div style="display: flex; flex-direction: column; gap: 10px"><b style="color: #ffffff">Site</b><a href="#sources">Sources and methodology</a><a href="#top">About</a><a href="#top">Contact</a><a href="#top">Privacy</a><a href="#top">Terms</a><a href="#top">Legal notice</a></div>
+<div style="display: flex; flex-direction: column; gap: 10px"><b style="color: #ffffff">Partner sites</b><a href="https://penisstatistics.com">penisstatistics.com</a><a href="https://sexstatisticshub.com">sexstatisticshub.com</a><a href="https://onlyfansstatistics.com">onlyfansstatistics.com</a></div>
+</div>
+<div style="border-top: 1px solid #1d2b45; padding-top: 20px; display: flex; flex-wrap: wrap; gap: 12px; justify-content: space-between">
+<span>Independent data hub. Information only, not medical advice. Last updated: 2026-12-07</span>
+<span>© 2026 testosteronestatistics.com · Published by Felix Hesse Media</span>
+</div>
+</div>
+</footer>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1360,"height":4120}}'>
+class Component extends DCLogic {
+renderVals() {
+var all = [
+['Levels and ranges','Testosterone levels by age','Chart and table of typical total testosterone for each age group.','/testosterone-levels-by-age'],
+['Levels and ranges','Average testosterone levels','The mean and median for adult men, and how studies differ.','/average-testosterone-levels'],
+['Levels and ranges','Normal testosterone levels','Reference ranges in ng/dL and nmol/L, and where they come from.','/normal-testosterone-levels'],
+['Levels and ranges','Testosterone levels in women','Normal ranges for women by age and life stage.','/testosterone-levels-in-women'],
+['Levels and ranges','Free testosterone levels','Free versus total testosterone and the ranges by age.','/free-testosterone-levels'],
+['Check your level','Testosterone calculator','Free testosterone, age percentile and unit converter.','/testosterone-calculator'],
+['Check your level','What is a good testosterone level','Where a result sits in the distribution, value by value.','/what-is-a-good-testosterone-level'],
+['Check your level','Low testosterone levels','The cutoffs doctors use and how they vary by age.','/low-testosterone-levels'],
+['Check your level','High testosterone levels','The upper end of the range and the highest values on record.','/high-testosterone-levels'],
+['Age and time','When does testosterone peak','Peak age and the rate of decline after it.','/when-does-testosterone-peak'],
+['Age and time','Testosterone levels over time','Generational decline: what the long-running studies found.','/testosterone-levels-over-time'],
+['Age and time','Testosterone levels throughout the day','The daily rhythm and why tests are taken in the morning.','/testosterone-levels-throughout-the-day'],
+['Age and time','Low testosterone in young men','How common it is under 40 and the main measured causes.','/low-testosterone-in-young-men'],
+['Prevalence','Low testosterone statistics','How many men have low testosterone, by age group.','/low-testosterone-statistics'],
+['Prevalence','Low testosterone in women','Prevalence and ranges around menopause.','/low-testosterone-in-women'],
+['Prevalence','High testosterone in women','How common it is and the share linked to PCOS.','/high-testosterone-in-women'],
+['Comparisons','Testosterone levels by country','Measured averages by country, with sample sizes.','/testosterone-levels-by-country'],
+['Comparisons','Testosterone levels by race','What nationally representative US data show.','/testosterone-levels-by-race'],
+['Lifestyle and supplements','Does working out increase testosterone','Effect sizes from resistance and endurance training trials.','/does-working-out-increase-testosterone'],
+['Lifestyle and supplements','Does alcohol lower testosterone','Dose and duration effects measured in studies.','/does-alcohol-lower-testosterone'],
+['Lifestyle and supplements','Does masturbation decrease testosterone','What abstinence and sexual activity studies measured.','/does-masturbation-decrease-testosterone'],
+['Lifestyle and supplements','Does nicotine lower testosterone','Smokers versus non-smokers in large samples.','/does-nicotine-lower-testosterone'],
+['Lifestyle and supplements','Do testosterone boosters work','How many products are backed by a trial.','/do-testosterone-boosters-work'],
+['Lifestyle and supplements','Does ashwagandha increase testosterone','Results of the randomized trials, side by side.','/does-ashwagandha-increase-testosterone'],
+['Lifestyle and supplements','Does creatine increase testosterone','Every trial that measured testosterone or DHT.','/does-creatine-increase-testosterone'],
+['Lifestyle and supplements','Does testosterone cause hair loss','Testosterone, DHT and balding in numbers.','/does-testosterone-cause-hair-loss'],
+['TRT','TRT statistics','Prescriptions, users and market size by year.','/trt-statistics'],
+['TRT','TRT cost','Monthly cost by treatment type, with and without insurance.','/trt-cost'],
+['TRT','TRT before and after','Measured changes by week and month in clinical trials.','/trt-before-and-after']
+];
+var cats = ['All','Levels and ranges','Check your level','Age and time','Prevalence','Comparisons','Lifestyle and supplements','TRT'];
+var cur = (this.state && this.state.cat) || 'All';
+var self = this;
+var cards = all.filter(function (r) { return cur === 'All' || r[0] === cur; }).map(function (r) { return { cat: r[0], title: r[1], desc: r[2], slug: r[3] }; });
+var filters = cats.map(function (c) { return { label: c, cls: c === cur ? 'chip on' : 'chip', pick: function () { self.setState({ cat: c }); } }; });
+return { cards: cards, filters: filters, shown: cards.length };
+}
+}
+</script>
+</body>
+</html>

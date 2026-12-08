@@ -1,0 +1,38 @@
+{
+    "id":  "free-testosterone-by-age",
+    "page":  "/free-testosterone-levels",
+    "type":  "range",
+    "title":  "Estimated free testosterone by age, all US men",
+    "unit":  "pg/mL",
+    "tableCaption":  "estimated free testosterone, all US men (NHANES 1999 to 2004)",
+    "sourceLine":  "Source: Platz 2019",
+    "series":  [
+                   {
+                       "name":  "Middle half of men",
+                       "points":  [
+                                      {
+                                          "label":  "20 to 39",
+                                          "raw":  "100 to 140",
+                                          "low":  100,
+                                          "high":  140,
+                                          "marker":  120
+                                      },
+                                      {
+                                          "label":  "40 to 59",
+                                          "raw":  "70 to 110",
+                                          "low":  70,
+                                          "high":  110,
+                                          "marker":  90
+                                      },
+                                      {
+                                          "label":  "60 and older",
+                                          "raw":  "50 to 80",
+                                          "low":  50,
+                                          "high":  80,
+                                          "marker":  60
+                                      }
+                                  ]
+                   }
+               ],
+    "markerName":  "Median"
+}

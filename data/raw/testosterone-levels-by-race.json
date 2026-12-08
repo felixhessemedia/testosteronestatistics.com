@@ -1,0 +1,80 @@
+﻿{
+    "num":  19,
+    "slug":  "/testosterone-levels-by-race",
+    "title":  "Testosterone Levels by Race and Ethnicity (US Data)",
+    "h1":  "Testosterone Levels by Race and Ethnicity",
+    "metaDescription":  "Median testosterone by race and age in nationally representative US data. Differences shrink with age and in lean, healthy men.",
+    "shortAnswer":  "In US national data from 1999 to 2004, non-Hispanic Black men aged 20 to 39 had a median of 644 ng/dL, Mexican-American men 545 ng/dL and non-Hispanic white men 520 ng/dL. By age 60 and older the medians were close: 426, 398 and 385 ng/dL.",
+    "plainWords":  "Health and body weight move the numbers more than group membership: lean, healthy men in every group scored well above the average for their group. In the earlier survey from 1988 to 1991 the groups were much closer, with medians of 604, 623 and 584 ng/dL at ages 20 to 39. Estimated free testosterone was nearly identical across groups.",
+    "sources":  [
+                    {
+                        "label":  "Platz 2019, Journal of the Endocrine Society",
+                        "url":  "https://pmc.ncbi.nlm.nih.gov/articles/PMC6735742/"
+                    }
+                ],
+    "tables":  [
+                   {
+                       "caption":  "median total testosterone, all men, NHANES 1999 to 2004 (ng/dL)",
+                       "note":  "",
+                       "header":  [
+                                      "Group",
+                                      "20 to 39",
+                                      "40 to 59",
+                                      "60 and older"
+                                  ],
+                       "rows":  [
+                                    [
+                                        "Non-Hispanic white",
+                                        "520",
+                                        "438",
+                                        "385"
+                                    ],
+                                    [
+                                        "Non-Hispanic Black",
+                                        "644",
+                                        "583",
+                                        "426"
+                                    ],
+                                    [
+                                        "Mexican-American",
+                                        "545",
+                                        "433",
+                                        "398"
+                                    ]
+                                ]
+                   },
+                   {
+                       "caption":  "same survey, lean men without health conditions (ng/dL)",
+                       "note":  "",
+                       "header":  [
+                                      "Group",
+                                      "20 to 39",
+                                      "40 to 59",
+                                      "60 and older"
+                                  ],
+                       "rows":  [
+                                    [
+                                        "Non-Hispanic white",
+                                        "645",
+                                        "574",
+                                        "511"
+                                    ],
+                                    [
+                                        "Non-Hispanic Black",
+                                        "793",
+                                        "644",
+                                        "493"
+                                    ],
+                                    [
+                                        "Mexican-American",
+                                        "622",
+                                        "595",
+                                        "377"
+                                    ]
+                                ]
+                   }
+               ],
+    "extras":  [
+
+               ]
+}

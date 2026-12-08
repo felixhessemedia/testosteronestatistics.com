@@ -1,0 +1,88 @@
+{
+    "num":  12,
+    "slug":  "/testosterone-levels-over-time",
+    "title":  "Testosterone Levels Over Time: Are They Declining?",
+    "h1":  "Testosterone Levels in Men Over Time",
+    "metaDescription":  "Average testosterone in young US men fell from 605 to 451 ng/dL between 1999 and 2016. See every long-term study in one table.",
+    "shortAnswer":  "Yes, measured testosterone has fallen. In US men aged 15 to 39, the mean dropped from 605 ng/dL in 1999 to 2000 to 451 ng/dL in 2015 to 2016, about 25%. In Boston-area men aged 45 to 79, age-matched levels fell 1.2% per year between 1987 and 2004.",
+    "plainWords":  "A 60-year-old measured in the 2000s had less testosterone than a 60-year-old measured in the 1980s. Rising body weight explains part of it, but the drop also shows up in men with normal BMI. Lab methods changed over these years, which adds uncertainty. Claims of a 50% drop are not supported by these studies.",
+    "faq":  [
+                {
+                    "q":  "Why is testosterone declining?",
+                    "a":  "The studies point to more obesity and illness, but those did not explain the whole trend."
+                },
+                {
+                    "q":  "What was the average in the 1980s?",
+                    "a":  "Median 501 ng/dL in Boston-area men aged 45 to 79, measured 1987 to 1989."
+                }
+            ],
+    "sources":  [
+                    {
+                        "label":  "Lokeshwar 2020",
+                        "url":  "https://pubmed.ncbi.nlm.nih.gov/32081788/"
+                    },
+                    {
+                        "label":  "AUA press release 2020",
+                        "url":  "https://www.auanet.org/press-center/studies-highlight-key-relationships-between-lifestyle-sexual-health"
+                    },
+                    {
+                        "label":  "Travison 2007",
+                        "url":  "https://pubmed.ncbi.nlm.nih.gov/17062768/"
+                    },
+                    {
+                        "label":  "Healio summary of Travison 2007",
+                        "url":  "https://www.healio.com/news/endocrinology/20120325/generational-decline-in-testosterone-levels-observed"
+                    },
+                    {
+                        "label":  "Platz 2019",
+                        "url":  "https://pmc.ncbi.nlm.nih.gov/articles/PMC6735742/"
+                    }
+                ],
+    "tables":  [
+                   {
+                       "caption":  "long-term studies",
+                       "note":  "",
+                       "header":  [
+                                      "Study",
+                                      "Who",
+                                      "Period",
+                                      "Change"
+                                  ],
+                       "rows":  [
+                                    [
+                                        "Lokeshwar 2020",
+                                        "4,045 US men, 15 to 39",
+                                        "1999 to 2016",
+                                        "Mean 605 to 451 ng/dL"
+                                    ],
+                                    [
+                                        "Lokeshwar 2020",
+                                        "Same study, normal BMI only",
+                                        "1999 to 2016",
+                                        "Mean 665 to 529 ng/dL"
+                                    ],
+                                    [
+                                        "Travison 2007",
+                                        "1,532 Boston-area men, 45 to 79",
+                                        "1987 to 2004",
+                                        "Median 501 to 435 to 391 ng/dL across three waves"
+                                    ],
+                                    [
+                                        "Travison 2007",
+                                        "Same study, age-matched",
+                                        "1987 to 2004",
+                                        "Minus 1.2% per year"
+                                    ],
+                                    [
+                                        "Platz 2019",
+                                        "US men 20 to 39",
+                                        "1988 to 1991 vs 1999 to 2004",
+                                        "Median 599 to 542 ng/dL"
+                                    ]
+                                ]
+                   }
+               ],
+    "extras":  [
+
+               ]
+}

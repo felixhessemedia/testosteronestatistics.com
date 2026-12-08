@@ -1,0 +1,78 @@
+﻿{
+    "num":  4,
+    "slug":  "/normal-testosterone-levels",
+    "title":  "Normal Testosterone Levels: Ranges in ng/dL and nmol/L",
+    "h1":  "Normal Testosterone Levels",
+    "metaDescription":  "The normal testosterone range for men is 264 to 916 ng/dL (9.2 to 31.8 nmol/L). See the percentiles, the units and how labs differ.",
+    "shortAnswer":  "The harmonized normal range for healthy, non-obese men aged 19 to 39 is 264 to 916 ng/dL, or 9.2 to 31.8 nmol/L. It comes from 9,054 men in four US and European cohorts, with all lab methods calibrated to a CDC reference.",
+    "plainWords":  "Normal means where 95 out of 100 healthy young men land. Your lab report may show a different range, such as 270 to 972 or 300 to 1,080 ng/dL, because each lab sets its own. The Endocrine Society uses 264 ng/dL as the lower limit for labs that are CDC certified. The American Urological Association uses 300 ng/dL. Both ask for two morning tests before a diagnosis.",
+    "faq":  [
+                {
+                    "q":  "What is normal in ng/mL?",
+                    "a":  "Divide ng/dL by 100: the range is 2.64 to 9.16 ng/mL."
+                },
+                {
+                    "q":  "Why morning tests?",
+                    "a":  "Levels are highest in the morning and can be 20 to 25% lower by late afternoon in men in their 30s."
+                }
+            ],
+    "sources":  [
+                    {
+                        "label":  "Travison 2017",
+                        "url":  "https://pmc.ncbi.nlm.nih.gov/articles/PMC5460736"
+                    },
+                    {
+                        "label":  "Endocrine Society guideline 2018",
+                        "url":  "https://pubmed.ncbi.nlm.nih.gov/29562364/"
+                    },
+                    {
+                        "label":  "AUA guideline 2018",
+                        "url":  "https://pubmed.ncbi.nlm.nih.gov/29601923/"
+                    },
+                    {
+                        "label":  "Brambilla 2009",
+                        "url":  "https://pubmed.ncbi.nlm.nih.gov/19088162/"
+                    }
+                ],
+    "tables":  [
+                   {
+                       "caption":  "percentiles in healthy non-obese men, 19 to 39 (Travison 2017)",
+                       "note":  "",
+                       "header":  [
+                                      "Percentile",
+                                      "ng/dL",
+                                      "nmol/L"
+                                  ],
+                       "rows":  [
+                                    [
+                                        "2.5th",
+                                        "264",
+                                        "9.2"
+                                    ],
+                                    [
+                                        "5th",
+                                        "303",
+                                        "10.5"
+                                    ],
+                                    [
+                                        "50th",
+                                        "531",
+                                        "18.4"
+                                    ],
+                                    [
+                                        "95th",
+                                        "852",
+                                        "29.5"
+                                    ],
+                                    [
+                                        "97.5th",
+                                        "916",
+                                        "31.8"
+                                    ]
+                                ]
+                   }
+               ],
+    "extras":  [
+
+               ]
+}

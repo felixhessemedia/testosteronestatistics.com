@@ -1,0 +1,36 @@
+{
+    "id":  "low-testosterone-prevalence",
+    "page":  "/low-testosterone-statistics",
+    "type":  "bar",
+    "title":  "Prevalence of low testosterone by study and definition",
+    "unit":  "%",
+    "tableCaption":  "prevalence by study",
+    "sourceLine":  "Source: Mulligan 2006, Araujo 2007, Wu 2010, Lokeshwar 2020",
+    "series":  [
+                   {
+                       "name":  "Prevalence",
+                       "points":  [
+                                      {
+                                          "label":  "HIM study, 2006",
+                                          "raw":  "38.7%",
+                                          "value":  38.7
+                                      },
+                                      {
+                                          "label":  "Boston Area Community Health Survey, 2007",
+                                          "raw":  "5.6%",
+                                          "value":  5.6
+                                      },
+                                      {
+                                          "label":  "European Male Ageing Study, 2010",
+                                          "raw":  "2.1%",
+                                          "value":  2.1
+                                      },
+                                      {
+                                          "label":  "Lokeshwar 2020",
+                                          "raw":  "20%",
+                                          "value":  20
+                                      }
+                                  ]
+                   }
+               ]
+}

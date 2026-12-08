@@ -1,0 +1,44 @@
+﻿{
+    "num":  16,
+    "slug":  "/low-testosterone-in-women",
+    "title":  "Low Testosterone in Women: What the Data Show",
+    "h1":  "Low Testosterone in Women",
+    "metaDescription":  "There is no agreed blood level that defines low testosterone in women. See what 11 medical societies concluded and how levels change with age.",
+    "shortAnswer":  "No blood level defines low testosterone in women. A 2019 position statement from 11 medical societies found that no cutoff separates women with and without sexual problems. Because of that, no reliable prevalence figure exists.",
+    "keyStats":  [
+                     "11 medical societies behind the statement",
+                     "1 evidence-based use of testosterone therapy in women: low sexual desire (HSDD) after menopause",
+                     "5 ng/dL lower end of lab ranges after age 60"
+                 ],
+    "plainWords":  "Testosterone in women falls during the reproductive years and then stays roughly level after 65. A low reading alone does not explain symptoms such as tiredness or low desire. Testosterone therapy is supported only for postmenopausal women with distressing low sexual desire, at doses that keep blood levels in the range of healthy young women.",
+    "faq":  [
+                {
+                    "q":  "What level is low for a woman?",
+                    "a":  "Labs flag values below about 8 to 9 ng/dL before menopause and below 5 ng/dL after 60, but these are not diagnostic cutoffs."
+                }
+            ],
+    "sources":  [
+                    {
+                        "label":  "Global Consensus Position Statement 2019",
+                        "url":  "https://pmc.ncbi.nlm.nih.gov/articles/PMC6821450"
+                    },
+                    {
+                        "label":  "Endocrine Society press release",
+                        "url":  "https://www.endocrine.org/news-and-advocacy/news-room/2019/coalition-issues-international-consensus-on-testosterone-treatment-for-women"
+                    },
+                    {
+                        "label":  "Skiba 2019",
+                        "url":  "https://research.monash.edu/en/publications/androgens-during-the-reproductive-years-whats-normal-for-women/"
+                    },
+                    {
+                        "label":  "ARUP reference intervals",
+                        "url":  "https://ltd.aruplab.com/api/ltd/hotline/0081057/1"
+                    }
+                ],
+    "tables":  [
+
+               ],
+    "extras":  [
+
+               ]
+}

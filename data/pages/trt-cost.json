@@ -1,0 +1,94 @@
+{
+    "num":  29,
+    "slug":  "/trt-cost",
+    "title":  "TRT Cost in 2026: Monthly Price by Treatment Type",
+    "h1":  "How Much Does TRT Cost?",
+    "metaDescription":  "TRT costs from about 30 dollars a month for generic injections to over 1,000 dollars for brand products. See prices with and without insurance.",
+    "shortAnswer":  "Generic testosterone injections are the cheapest form, at roughly 30 to 110 dollars a month without insurance. Brand gels, nasal gel, capsules and pellets cost several hundred to more than 1,000 dollars a month.",
+    "plainWords":  "The medicine itself can be cheap; doctor visits and blood tests add to the bill. With insurance, copays for generic injections are typically 15 to 50 dollars a month. Insurers often want proof of low testosterone first: in Medicare, 49% of testosterone prescriptions needed prior authorization in 2016, up from 21% in 2012.",
+    "sources":  [
+                    {
+                        "label":  "SingleCare: testosterone cypionate",
+                        "url":  "https://www.singlecare.com/blog/testosterone-cypionate-without-insurance/"
+                    },
+                    {
+                        "label":  "SingleCare: testosterone cost",
+                        "url":  "https://www.singlecare.com/blog/how-much-does-testosterone-cost/"
+                    },
+                    {
+                        "label":  "CoveredUSA",
+                        "url":  "https://coveredusa.org/en/drug/testosterone-replacement-cost"
+                    },
+                    {
+                        "label":  "Haute Living cost guide",
+                        "url":  "https://hauteliving.com/hautemd/costs/trt-cost"
+                    },
+                    {
+                        "label":  "MedSwitcher",
+                        "url":  "https://medswitcher.com/blog/trt-cost-without-insurance-2026"
+                    },
+                    {
+                        "label":  "PolicyLab",
+                        "url":  "https://policylab.us/testosterone-replacement-therapy/cost/"
+                    },
+                    {
+                        "label":  "JAMA Internal Medicine, Medicare analysis",
+                        "url":  "https://jamanetwork.com/journals/jamainternalmedicine/fullarticle/2719423"
+                    }
+                ],
+    "tables":  [
+                   {
+                       "caption":  "monthly cost without insurance, US price guides 2026",
+                       "note":  "",
+                       "header":  [
+                                      "Form",
+                                      "Reported price",
+                                      "Source"
+                                  ],
+                       "rows":  [
+                                    [
+                                        "Generic cypionate injection",
+                                        "about 105 dollars retail; 30 to 50 dollars with discount cards",
+                                        "SingleCare; CoveredUSA"
+                                    ],
+                                    [
+                                        "Generic gel",
+                                        "41 to 150 dollars",
+                                        "CoveredUSA"
+                                    ],
+                                    [
+                                        "Brand gel (AndroGel and similar)",
+                                        "400 to 700 dollars",
+                                        "Haute Living cost guide"
+                                    ],
+                                    [
+                                        "Nasal gel (Natesto)",
+                                        "about 1,000 dollars",
+                                        "SingleCare"
+                                    ],
+                                    [
+                                        "Oral capsules",
+                                        "1,000 to 2,000 dollars",
+                                        "SingleCare"
+                                    ],
+                                    [
+                                        "Pellets",
+                                        "1,200 to 1,800 dollars per insertion every 3 to 5 months",
+                                        "Haute Living cost guide"
+                                    ],
+                                    [
+                                        "Telehealth clinic, all-inclusive",
+                                        "149 to 250 dollars",
+                                        "MedSwitcher"
+                                    ]
+                                ]
+                   }
+               ],
+    "extras":  [
+                   {
+                       "label":  "Note",
+                       "html":  "Prices come from commercial price guides, not from studies, and they disagree with each other. Each figure should be re-checked at publication and dated on the page."
+                   }
+               ],
+    "pricesRetrieved":  null
+}

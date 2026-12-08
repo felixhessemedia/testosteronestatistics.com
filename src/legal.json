@@ -1,0 +1,42 @@
+[
+  {
+    "slug": "/about",
+    "title": "About Testosterone Statistics",
+    "desc": "Who publishes testosteronestatistics.com, what the site covers and how the figures are sourced.",
+    "h1": "About",
+    "lead": "What the studies say about testosterone levels, in plain numbers.",
+    "body": "<h2>What this site is</h2><p>testosteronestatistics.com collects the numbers that peer-reviewed studies, national health surveys and medical guidelines report about testosterone: levels by age, normal ranges, how common low and high testosterone are, long-term trends, lifestyle factors and testosterone therapy.</p><h2>How the numbers are made</h2><ul><li><strong>Measured, not guessed.</strong> Figures come from blood tests in peer-reviewed studies and national health surveys, not from online polls.</li><li><strong>Every figure is cited.</strong> Each statistic links to its study with a DOI. Sample size, age group and year are stated next to the number.</li><li><strong>Free to reuse.</strong> Charts and tables can be quoted with a link back.</li></ul><p>All sources are listed on the <a href=\"/sources\">sources page</a>.</p><h2>Who publishes it</h2><p>testosteronestatistics.com is published by Felix Hesse Media, which also runs <a href=\"https://penisstatistics.com/\">penisstatistics.com</a>, <a href=\"https://sexstatisticshub.com/\">sexstatisticshub.com</a> and <a href=\"https://onlyfansstatistics.com/\">onlyfansstatistics.com</a>. Full details are in the <a href=\"/legal-notice\">legal notice</a>.</p><h2>Medical note</h2><p><strong>Information only, not medical advice.</strong> The figures describe groups of people in studies. They cannot tell you whether your own result needs treatment. Talk to a doctor about your own results.</p>"
+  },
+  {
+    "slug": "/contact",
+    "title": "Contact | Testosterone Statistics",
+    "desc": "How to reach testosteronestatistics.com: data corrections, advertising and legal matters.",
+    "h1": "Contact",
+    "lead": "How to reach a person behind the site.",
+    "body": "<h2>Data corrections</h2><p>Spotted a number that does not match its source? Write to <a href=\"mailto:data@testosteronestatistics.com\">data@testosteronestatistics.com</a> and name the page and the source.</p><h2>Advertising and partnerships</h2><p><a href=\"mailto:info@testosteronestatistics.com\">info@testosteronestatistics.com</a></p><h2>Legal matters</h2><p><a href=\"mailto:legal@testosteronestatistics.com\">legal@testosteronestatistics.com</a>. Postal addresses are listed in the <a href=\"/legal-notice\">legal notice</a>.</p><p><strong>Information only, not medical advice.</strong> We cannot answer questions about personal test results.</p>"
+  },
+  {
+    "slug": "/legal-notice",
+    "title": "Legal Notice | Testosterone Statistics",
+    "desc": "Publisher, postal addresses and contact details of testosteronestatistics.com.",
+    "h1": "Legal notice",
+    "lead": "Information in accordance with Section 5 DDG.",
+    "body": "<h2>Publisher</h2><ul><li><strong>Website:</strong> testosteronestatistics.com</li><li><strong>Owner:</strong> Felix Hesse</li><li><strong>Published by:</strong> Felix Hesse Media</li><li><strong>EU address:</strong> Wiener Str. 46a, 01069 Dresden, Germany</li><li><strong>US address:</strong> 100 Park Ave, Manhattan, NY 10017, USA</li></ul><h2>Contact</h2><ul><li><strong>Phone:</strong> +49 1567 9632521</li><li><strong>Legal notices:</strong> <a href=\"mailto:legal@testosteronestatistics.com\">legal@testosteronestatistics.com</a></li><li><strong>Data corrections:</strong> <a href=\"mailto:data@testosteronestatistics.com\">data@testosteronestatistics.com</a></li><li><strong>Internet address:</strong> https://testosteronestatistics.com/</li></ul><h2>Editorially responsible</h2><p>Responsible for the editorial content of this site within the meaning of Section 18 (2) MStV: Felix Hesse, Wiener Str. 46a, 01069 Dresden, Germany.</p><h2>Accountability for content</h2><p>The contents of our pages have been created with the utmost care. Every figure is tied to a cited source. However, we cannot guarantee the contents' accuracy, completeness or topicality. The content is information only and not medical advice.</p><p>According to statutory provisions, we are responsible for our own content on these web pages. We are not obliged to monitor transmitted or stored information of third parties, or to investigate circumstances pointing to illegal activity. Our obligations to remove or block the use of information under generally applicable laws remain unaffected.</p><h2>Accountability for links</h2><p>Responsibility for the content of external links (to web pages of third parties) lies solely with the operators of the linked pages. No violations were evident to us at the time of linking. Should any legal infringement become known to us, we will remove the respective link immediately.</p><h2>Copyright</h2><p>Charts and tables may be quoted with a link back to the source page. All other texts and the site design are subject to German copyright law; any use beyond the limits of copyright law requires our prior consent.</p>"
+  },
+  {
+    "slug": "/privacy",
+    "title": "Privacy Policy | Testosterone Statistics",
+    "desc": "What data testosteronestatistics.com collects: server logs and cookie-free page-view counts. No marketing cookies.",
+    "h1": "Privacy policy",
+    "lead": "Short version: no cookies, no tracking across sites, only cookie-free page-view counts and the standard server logs of our host.",
+    "body": "<h2>Who we are</h2><p>testosteronestatistics.com (the \"Site\") is published by Felix Hesse Media, Wiener Str. 46a, 01069 Dresden, Germany. For data-protection purposes we are the data controller for any personal data processed via the Site. To exercise your GDPR rights or for any privacy question, write to <a href=\"mailto:legal@testosteronestatistics.com\">legal@testosteronestatistics.com</a>.</p><h2>What data we collect</h2><ul><li><strong>Server logs (Vercel).</strong> Our hosting provider Vercel automatically records standard request logs (IP address, timestamp, requested URL, referrer, user agent) for security, abuse prevention and operational diagnostics. Vercel retains these per its own retention policy.</li><li><strong>Vercel Web Analytics.</strong> We use Vercel's cookie-free analytics to count page views and aggregate referrers. It sets no cookies, does not track you across sites and does not build a profile about you.</li><li><strong>Email correspondence.</strong> If you write to us, we keep your message and address only as long as needed to answer it.</li></ul><h2>What we do not collect</h2><p>The calculator runs entirely in your browser. Values you enter are not sent to us or stored. We set no marketing or advertising cookies.</p><h2>Your rights</h2><p>Under the GDPR you have the right to access, correct, delete and restrict the processing of your personal data, to data portability and to object to processing. You may also complain to a data-protection supervisory authority.</p>"
+  },
+  {
+    "slug": "/terms",
+    "title": "Terms of Use | Testosterone Statistics",
+    "desc": "Terms for using testosteronestatistics.com: information only, not medical advice; reuse of charts with attribution.",
+    "h1": "Terms of use",
+    "lead": "The rules for using this site.",
+    "body": "<h2>Information only, not medical advice</h2><p>The content of testosteronestatistics.com summarises published studies, surveys and guidelines. It is information only and not medical advice. It does not replace a consultation with a doctor, and it must not be used to diagnose or treat any condition. The calculator gives a statistical comparison, not a diagnosis.</p><h2>Accuracy</h2><p>Every figure is tied to a cited source. We cannot guarantee that the content is complete, correct or up to date. If you find an error, please write to <a href=\"mailto:data@testosteronestatistics.com\">data@testosteronestatistics.com</a>.</p><h2>Reuse</h2><p>Charts and tables may be quoted with a link back to the source page. All other use requires our prior consent.</p><h2>External links</h2><p>We link to studies and other third-party pages. We are not responsible for their content.</p><h2>Publisher</h2><p>Felix Hesse Media. See the <a href=\"/legal-notice\">legal notice</a>.</p>"
+  }
+]

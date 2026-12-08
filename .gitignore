@@ -1,0 +1,4 @@
+dist/
+node_modules/
+.vercel/
+.claude/settings.local.json

@@ -1,0 +1,36 @@
+{
+    "id":  "booster-ingredient-evidence",
+    "page":  "/do-testosterone-boosters-work",
+    "type":  "bar",
+    "title":  "Published evidence for 109 testosterone booster ingredients",
+    "unit":  "%",
+    "tableCaption":  "evidence for the 109 ingredients found in 50 products",
+    "sourceLine":  "Source: Clemesha 2020, World Journal of Men\u0027s Health, ScienceDaily summary",
+    "series":  [
+                   {
+                       "name":  "Share of ingredients",
+                       "points":  [
+                                      {
+                                          "label":  "Data showing an increase in testosterone",
+                                          "raw":  "24.8%",
+                                          "value":  24.8
+                                      },
+                                      {
+                                          "label":  "Data showing no change",
+                                          "raw":  "18.3%",
+                                          "value":  18.3
+                                      },
+                                      {
+                                          "label":  "Data showing a decrease",
+                                          "raw":  "10.1%",
+                                          "value":  10.1
+                                      },
+                                      {
+                                          "label":  "No data at all",
+                                          "raw":  "61.5%",
+                                          "value":  61.5
+                                      }
+                                  ]
+                   }
+               ]
+}

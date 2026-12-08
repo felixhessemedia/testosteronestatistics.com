@@ -1,0 +1,40 @@
+{
+    "id":  "testosterone-by-age-mmas",
+    "page":  "/testosterone-levels-by-age",
+    "type":  "range",
+    "title":  "Normal testosterone range by age, healthy men 40 to 79",
+    "unit":  "ng/dL",
+    "tableCaption":  "normal range in healthy men 40 to 79 (Massachusetts Male Aging Study, 2.5th to 97.5th percentile)",
+    "sourceLine":  "Source: MMAS",
+    "series":  [
+                   {
+                       "name":  "Normal range",
+                       "points":  [
+                                      {
+                                          "label":  "40s",
+                                          "raw":  "251 to 914",
+                                          "low":  251,
+                                          "high":  914
+                                      },
+                                      {
+                                          "label":  "50s",
+                                          "raw":  "216 to 876",
+                                          "low":  216,
+                                          "high":  876
+                                      },
+                                      {
+                                          "label":  "60s",
+                                          "raw":  "196 to 859",
+                                          "low":  196,
+                                          "high":  859
+                                      },
+                                      {
+                                          "label":  "70s",
+                                          "raw":  "156 to 818",
+                                          "low":  156,
+                                          "high":  818
+                                      }
+                                  ]
+                   }
+               ]
+}

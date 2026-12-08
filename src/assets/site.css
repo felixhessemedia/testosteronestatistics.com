@@ -1,0 +1,103 @@
+/* testosteronestatistics.com additions on top of the network theme (base.css) */
+.brand{display:inline-flex;align-items:center;gap:10px;text-decoration:none}
+.brand-mark{flex:0 0 auto;border-radius:8px}
+.brand-name{color:var(--ink);font-weight:700;letter-spacing:-0.01em}
+.brand-name b{color:var(--accent)}
+
+/* hero meta + short answer */
+.meta-src{font-family:var(--font-mono);font-size:12px;color:var(--ink-3);padding-inline-start:10px;margin-inline-start:10px;border-inline-start:1px solid var(--line-strong)}
+.short-answer{background:linear-gradient(135deg,rgba(255,138,61,0.08),rgba(255,138,61,0.02));border:1px solid var(--line-strong);border-inline-start:3px solid var(--accent);border-radius:var(--radius);padding:16px 20px;margin:14px 0 18px;max-width:900px}
+.short-answer p{margin:0;color:var(--ink);font-size:1.05rem;line-height:1.6}
+.short-answer .sa-label{font-family:var(--font-mono);font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--accent);margin-bottom:6px}
+.first-link{margin:-6px 0 16px;color:var(--ink-2);font-size:.95rem}
+.first-link a,.legal a,.note-box a,.faq-item a,.article-body p a{color:var(--accent);text-underline-offset:3px}
+
+/* pills: longer labels than the template, keep them readable */
+.stat-pill-label{text-transform:none;letter-spacing:0;font-size:12.5px;line-height:1.35;color:var(--ink-2);font-weight:500}
+.stat-pill-text .stat-pill-label{font-size:13px;color:var(--ink)}
+.hero-grid:not(:has(figure)) .stat-pills{grid-template-columns:repeat(auto-fit,minmax(200px,1fr))}
+.hero-grid:not(:has(figure)){display:block}
+
+/* article blocks */
+.toc-row{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:0 0 28px}
+.toc-row .toc-h{font-family:var(--font-mono);font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--ink-3);margin-inline-end:6px}
+.toc-row a{font-size:13px;color:var(--ink-2);background:var(--bg-2);border:1px solid var(--line);border-radius:999px;padding:5px 12px;text-decoration:none}
+.toc-row a:hover{border-color:var(--accent);color:var(--ink)}
+.table-h{font-size:1rem;margin:28px 0 10px;color:var(--ink)}
+.table-note{font-size:.85rem;color:var(--ink-3);margin:8px 0 20px}
+.article-body .hero-chart-wrap{margin:20px 0 8px}
+.article-body .hero-chart-wrap img{width:100%;height:auto;border-radius:14px;border:1px solid var(--line)}
+.note-box{background:var(--bg-2);border:1px solid var(--line);border-radius:var(--radius);padding:14px 18px;margin:20px 0}
+.note-box .note-h{font-weight:700;margin:0 0 6px}
+.note-box p{margin:0}
+.faq-list{display:grid;gap:10px;margin:12px 0 8px}
+.faq-item{background:var(--bg-2);border:1px solid var(--line);border-radius:var(--radius);padding:0}
+.faq-item summary{cursor:pointer;list-style:none;padding:14px 44px 14px 18px;font-weight:600;color:var(--ink);position:relative}
+.faq-item summary::-webkit-details-marker{display:none}
+.faq-item summary::after{content:"+";position:absolute;inset-inline-end:18px;top:11px;font-size:20px;color:var(--accent)}
+.faq-item[open] summary::after{content:"–"}
+.faq-item p{margin:0;padding:0 18px 16px;color:var(--ink-2)}
+.chip-links{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0 8px}
+.med-note{margin:24px 0 8px;padding:12px 16px;border-radius:10px;background:rgba(251,191,36,0.07);border:1px solid rgba(251,191,36,0.25);color:var(--ink-2);font-size:.92rem}
+.med-note strong{color:var(--warn)}
+.sources-list a{color:var(--ink)}
+
+/* right rail */
+.rail-h{font-family:var(--font-mono);font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--ink-3);margin:18px 4px 8px}
+.rail-calc{display:flex;gap:12px;align-items:flex-start;padding:14px;border-radius:14px;background:linear-gradient(135deg,rgba(255,138,61,0.14),rgba(255,138,61,0.03));border:1px solid rgba(255,138,61,0.35);text-decoration:none;color:var(--ink)}
+.rail-calc:hover{border-color:var(--accent)}
+.rail-calc-ic{flex:0 0 36px;height:36px;border-radius:10px;background:var(--accent);color:#0a1424;display:grid;place-items:center}
+.rail-calc b{display:block;margin-bottom:2px}
+.rail-calc small{color:var(--ink-2);font-size:12.5px;line-height:1.4;display:block}
+.rail-ad{display:block;margin-top:16px;padding:16px;border:1px dashed var(--line-strong);border-radius:14px;text-decoration:none;text-align:center}
+.rail-ad small{display:block;font-family:var(--font-mono);font-size:10.5px;text-transform:uppercase;letter-spacing:.08em;color:var(--ink-3);margin-bottom:4px}
+.rail-ad b{color:var(--ink-2);font-weight:600;font-size:13px}
+.rail-thumb img{width:100%;height:100%;object-fit:cover;object-position:top}
+
+/* thumbnail placeholder for pages without a chart */
+.thumb-ph{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;gap:10px;background:radial-gradient(circle at 30% 20%,rgba(255,138,61,0.18),transparent 60%),var(--bg-3);color:var(--accent)}
+.lib-thumb,.rail-thumb{position:relative;overflow:hidden}
+.thumb-ph b{font-family:var(--font-mono);font-size:clamp(14px,1.8vw,22px);color:var(--ink)}
+.rail-thumb .thumb-ph b{font-size:12px}
+.rail-thumb .thumb-ic svg{width:16px;height:16px}
+
+/* home */
+.lib-count{color:var(--ink-3);font-size:14px}
+.lib-card[hidden]{display:none!important}
+.cat-anchor{position:relative;top:-80px}
+.how-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px}
+.how-card{background:var(--bg-2);border:1px solid var(--line);border-radius:var(--radius-lg);padding:20px}
+.how-card h3{margin:0 0 8px;font-size:1.05rem;color:var(--ink)}
+.how-card p{margin:0;color:var(--ink-2);font-size:.95rem}
+.feat .stat-pills{margin:12px 0 10px}
+.feat-h{font-size:1.05rem!important;line-height:1.45}
+
+/* calculator */
+.calc-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:16px;margin:0 0 12px}
+.calc-card{background:var(--bg-2);border:1px solid var(--line-strong);border-radius:var(--radius-lg);padding:20px}
+.calc-card h2{margin:0 0 6px;font-size:1.15rem;border:none;padding:0}
+.calc-intro{color:var(--ink-3);font-size:.88rem;margin:0 0 14px}
+.calc-row{display:grid;gap:6px;margin-bottom:12px}
+.calc-row label{font-size:13px;color:var(--ink-2);font-weight:600}
+.calc-unit{display:flex;gap:8px}
+.calc-card input,.calc-card select{background:var(--bg);color:var(--ink);border:1px solid var(--line-strong);border-radius:10px;padding:10px 12px;font:inherit;min-width:0}
+.calc-card input{flex:1}
+.calc-card input:focus,.calc-card select:focus{outline:2px solid var(--accent);outline-offset:1px}
+.calc-out{margin-top:8px;padding:14px 16px;border-radius:12px;background:var(--bg);border:1px solid var(--line)}
+.calc-out p{margin:0 0 8px}
+.calc-big{font-family:var(--font-mono);font-size:1.6rem;font-weight:700;color:var(--accent)}
+.calc-empty{color:var(--ink-3);font-size:.9rem}
+.calc-src{font-size:.8rem;color:var(--ink-3)}
+.calc-src a{color:var(--ink-2)}
+.calc-list{list-style:none;margin:0;padding:0;display:grid;gap:6px;font-family:var(--font-mono)}
+.calc-list b{color:var(--accent);font-size:1.15rem}
+
+/* legal and simple pages */
+.legal h2{margin-top:28px}
+.legal ul{padding-inline-start:1.2em}
+
+/* search */
+.shell-results a b{font-weight:600}
+.shell-results a small{color:var(--ink-3)}
+.hero-topics .tt b{white-space:normal;overflow:visible;text-overflow:clip}
+.thumb-ph .thumb-ic svg{width:34px;height:34px}

@@ -1,0 +1,46 @@
+{
+    "id":  "testosterone-by-age-zhu",
+    "page":  "/testosterone-levels-by-age",
+    "type":  "range",
+    "title":  "Typical testosterone range by age, men 20 to 44",
+    "unit":  "ng/dL",
+    "tableCaption":  "typical range by age group, men 20 to 44 (Zhu 2022, middle third of men)",
+    "sourceLine":  "Source: Zhu 2022",
+    "series":  [
+                   {
+                       "name":  "Typical range",
+                       "points":  [
+                                      {
+                                          "label":  "20 to 24",
+                                          "raw":  "409 to 558",
+                                          "low":  409,
+                                          "high":  558
+                                      },
+                                      {
+                                          "label":  "25 to 29",
+                                          "raw":  "413 to 575",
+                                          "low":  413,
+                                          "high":  575
+                                      },
+                                      {
+                                          "label":  "30 to 34",
+                                          "raw":  "359 to 498",
+                                          "low":  359,
+                                          "high":  498
+                                      },
+                                      {
+                                          "label":  "35 to 39",
+                                          "raw":  "352 to 478",
+                                          "low":  352,
+                                          "high":  478
+                                      },
+                                      {
+                                          "label":  "40 to 44",
+                                          "raw":  "350 to 473",
+                                          "low":  350,
+                                          "high":  473
+                                      }
+                                  ]
+                   }
+               ]
+}

@@ -1,0 +1,145 @@
+﻿{
+    "num":  2,
+    "slug":  "/testosterone-levels-by-age",
+    "title":  "Testosterone Levels by Age: Chart and Averages (2026)",
+    "h1":  "Testosterone Levels by Age: Chart and Averages",
+    "metaDescription":  "Typical testosterone levels for men at every age, from 20 to 79, in one chart and table. Based on NHANES and large cohort studies.",
+    "shortAnswer":  "US men aged 20 to 44 average 466 ng/dL of total testosterone. The typical middle range falls from 409 to 558 ng/dL at ages 20 to 24 to 350 to 473 ng/dL at ages 40 to 44. In healthy men, the wider normal range narrows only slowly with age: 251 to 914 ng/dL in the 40s and 156 to 818 ng/dL in the 70s.",
+    "keyStats":  [
+                     "466 ng/dL mean (men 20 to 44)",
+                     "minus 4.3 ng/dL per year of age",
+                     "264 to 916 ng/dL normal range (healthy men 19 to 39)",
+                     "1,486 men in the age-specific analysis"
+                 ],
+    "plainWords":  "Testosterone is highest around age 19 to 20 and falls slowly after that. A result that is normal for a 60-year-old can be low for a 25-year-old. That is why researchers proposed age-specific cutoffs instead of the single 300 ng/dL line. The two tables use different yardsticks: Table 1 shows the middle third of men, Tables 2 and 3 show wider ranges.",
+    "faq":  [
+                {
+                    "q":  "What is a good testosterone level by age?",
+                    "a":  "For men 20 to 44, the middle third sits between about 350 and 575 ng/dL depending on age."
+                },
+                {
+                    "q":  "Does testosterone drop every year?",
+                    "a":  "In men 20 to 44, each extra year of age went with a 4.3 ng/dL lower level on average."
+                },
+                {
+                    "q":  "Is 300 ng/dL low for a young man?",
+                    "a":  "It is below the proposed age-specific cutoffs for every group from 20 to 44, which range from 350 to 413 ng/dL."
+                }
+            ],
+    "sources":  [
+                    {
+                        "label":  "Zhu 2022, Journal of Urology",
+                        "url":  "https://www.pubmed.gov/36282060/"
+                    },
+                    {
+                        "label":  "Mohr 2005, Clinical Endocrinology (MMAS)",
+                        "url":  "https://pubmed.ncbi.nlm.nih.gov/15638872/"
+                    },
+                    {
+                        "label":  "Platz 2019, J Endocr Soc",
+                        "url":  "https://pmc.ncbi.nlm.nih.gov/articles/PMC6735742/"
+                    },
+                    {
+                        "label":  "Travison 2017, JCEM",
+                        "url":  "https://pmc.ncbi.nlm.nih.gov/articles/PMC5460736"
+                    }
+                ],
+    "tables":  [
+                   {
+                       "caption":  "typical range by age group, men 20 to 44 (Zhu 2022, middle third of men)",
+                       "note":  "",
+                       "header":  [
+                                      "Age group",
+                                      "Typical range (ng/dL)",
+                                      "Low below (ng/dL)"
+                                  ],
+                       "rows":  [
+                                    [
+                                        "20 to 24",
+                                        "409 to 558",
+                                        "409"
+                                    ],
+                                    [
+                                        "25 to 29",
+                                        "413 to 575",
+                                        "413"
+                                    ],
+                                    [
+                                        "30 to 34",
+                                        "359 to 498",
+                                        "359"
+                                    ],
+                                    [
+                                        "35 to 39",
+                                        "352 to 478",
+                                        "352"
+                                    ],
+                                    [
+                                        "40 to 44",
+                                        "350 to 473",
+                                        "350"
+                                    ]
+                                ]
+                   },
+                   {
+                       "caption":  "normal range in healthy men 40 to 79 (Massachusetts Male Aging Study, 2.5th to 97.5th percentile)",
+                       "note":  "",
+                       "header":  [
+                                      "Age",
+                                      "Normal range (ng/dL)",
+                                      "In nmol/L"
+                                  ],
+                       "rows":  [
+                                    [
+                                        "40s",
+                                        "251 to 914",
+                                        "8.7 to 31.7"
+                                    ],
+                                    [
+                                        "50s",
+                                        "216 to 876",
+                                        "7.5 to 30.4"
+                                    ],
+                                    [
+                                        "60s",
+                                        "196 to 859",
+                                        "6.8 to 29.8"
+                                    ],
+                                    [
+                                        "70s",
+                                        "156 to 818",
+                                        "5.4 to 28.4"
+                                    ]
+                                ]
+                   },
+                   {
+                       "caption":  "median for all US men (NHANES 1999 to 2004, Platz 2019)",
+                       "note":  "",
+                       "header":  [
+                                      "Age",
+                                      "Median (ng/dL)",
+                                      "Middle half of men (ng/dL)"
+                                  ],
+                       "rows":  [
+                                    [
+                                        "20 to 39",
+                                        "542",
+                                        "434 to 685"
+                                    ],
+                                    [
+                                        "40 to 59",
+                                        "445",
+                                        "339 to 590"
+                                    ],
+                                    [
+                                        "60 and older",
+                                        "392",
+                                        "274 to 514"
+                                    ]
+                                ]
+                   }
+               ],
+    "extras":  [
+
+               ]
+}

@@ -1,0 +1,13 @@
+﻿7 /testosterone-calculator | extra item placeholder stripped
+10 /high-testosterone-levels | FAQ dropped: What is the highest testosterone level ever recorded?
+18 /testosterone-levels-by-country | FAQ placeholder stripped: Which country has the highest testosterone?
+21 /does-alcohol-lower-testosterone | keyStat dropped: total testosterone lower by a mean difference of 4.02 and free testosterone by 0.17 [the abstract states no units; to be taken from the full text]
+21 /does-alcohol-lower-testosterone | keyStat dropped (unit missing, same meta-analysis): estradiol higher by 7.65
+21 /does-alcohol-lower-testosterone | FAQ dropped: Is the effect permanent?
+22 /does-masturbation-decrease-testosterone | FAQ dropped: Does sex increase testosterone?
+23 /does-nicotine-lower-testosterone | FAQ dropped: Do vapes or nicotine pouches change testosterone?
+25 /does-ashwagandha-increase-testosterone | table cell placeholder stripped: Testosterone was a secondary measure [value to be taken from the full text]
+26 /does-creatine-increase-testosterone | source linked: Antonio 2021 PMID 33557850
+27 /does-testosterone-cause-hair-loss | FAQ dropped: Does TRT cause hair loss?
+28 /trt-statistics | extra dropped: Open
+29 /trt-cost | pricesRetrieved date missing (owner)

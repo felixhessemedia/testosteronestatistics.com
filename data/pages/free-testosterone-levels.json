@@ -1,0 +1,68 @@
+{
+    "num":  6,
+    "slug":  "/free-testosterone-levels",
+    "title":  "Free Testosterone Levels: Normal Range by Age",
+    "h1":  "Free Testosterone Levels",
+    "metaDescription":  "About 2% of testosterone circulates free. In healthy young men the median is 134 pg/mL; below 70 pg/mL counts as low. See ranges by age.",
+    "shortAnswer":  "Around 98% of testosterone in blood is bound to proteins and about 2% is free. In 456 healthy, non-obese men aged 19 to 40, median free testosterone was 134 pg/mL, and values below 70 pg/mL (the 2.5th percentile) were classed as low.",
+    "plainWords":  "Total testosterone counts everything in the blood. Free testosterone counts only the small part that is not attached to a carrier protein. Free testosterone falls faster with age than total, because the carrier protein SHBG rises as men get older. Doctors look at free testosterone when the total is near the lower limit.",
+    "faq":  [
+                {
+                    "q":  "Total vs free testosterone: which matters?",
+                    "a":  "Guidelines start with total and add free testosterone when the total is borderline or SHBG is abnormal."
+                },
+                {
+                    "q":  "How is free testosterone measured?",
+                    "a":  "By equilibrium dialysis, or calculated from total testosterone, SHBG and albumin."
+                }
+            ],
+    "sources":  [
+                    {
+                        "label":  "Bhasin 2011, JCEM",
+                        "url":  "https://pmc.ncbi.nlm.nih.gov/articles/3146796"
+                    },
+                    {
+                        "label":  "Platz 2019",
+                        "url":  "https://pmc.ncbi.nlm.nih.gov/articles/PMC6735742/"
+                    },
+                    {
+                        "label":  "Kelsey 2014",
+                        "url":  "https://pmc.ncbi.nlm.nih.gov/articles/PMC4190174"
+                    },
+                    {
+                        "label":  "Endocrine Society guideline 2018",
+                        "url":  "https://pubmed.ncbi.nlm.nih.gov/29562364/"
+                    }
+                ],
+    "tables":  [
+                   {
+                       "caption":  "estimated free testosterone, all US men (NHANES 1999 to 2004)",
+                       "note":  "",
+                       "header":  [
+                                      "Age",
+                                      "Median (pg/mL)",
+                                      "Middle half of men (pg/mL)"
+                                  ],
+                       "rows":  [
+                                    [
+                                        "20 to 39",
+                                        "120",
+                                        "100 to 140"
+                                    ],
+                                    [
+                                        "40 to 59",
+                                        "90",
+                                        "70 to 110"
+                                    ],
+                                    [
+                                        "60 and older",
+                                        "60",
+                                        "50 to 80"
+                                    ]
+                                ]
+                   }
+               ],
+    "extras":  [
+
+               ]
+}

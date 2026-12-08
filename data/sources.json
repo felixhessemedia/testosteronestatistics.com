@@ -1,0 +1,523 @@
+[
+    {
+        "label":  "Travison 2017",
+        "url":  "https://pmc.ncbi.nlm.nih.gov/articles/PMC5460736",
+        "usedOn":  [
+                       "/",
+                       "/testosterone-levels-by-age",
+                       "/average-testosterone-levels",
+                       "/normal-testosterone-levels",
+                       "/testosterone-calculator",
+                       "/what-is-a-good-testosterone-level",
+                       "/high-testosterone-levels",
+                       "/testosterone-levels-by-country"
+                   ]
+    },
+    {
+        "label":  "Zhu 2022",
+        "url":  "https://www.pubmed.gov/36282060/",
+        "usedOn":  [
+                       "/",
+                       "/testosterone-levels-by-age",
+                       "/average-testosterone-levels",
+                       "/testosterone-calculator",
+                       "/what-is-a-good-testosterone-level",
+                       "/low-testosterone-levels",
+                       "/when-does-testosterone-peak",
+                       "/low-testosterone-in-young-men"
+                   ]
+    },
+    {
+        "label":  "Lokeshwar 2020",
+        "url":  "https://pubmed.ncbi.nlm.nih.gov/32081788/",
+        "usedOn":  [
+                       "/",
+                       "/testosterone-levels-over-time",
+                       "/low-testosterone-in-young-men",
+                       "/low-testosterone-statistics"
+                   ]
+    },
+    {
+        "label":  "Mulligan 2006",
+        "url":  "https://pmc.ncbi.nlm.nih.gov/articles/PMC1569444",
+        "usedOn":  [
+                       "/",
+                       "/low-testosterone-statistics"
+                   ]
+    },
+    {
+        "label":  "Mohr 2005, Clinical Endocrinology (MMAS)",
+        "url":  "https://pubmed.ncbi.nlm.nih.gov/15638872/",
+        "usedOn":  [
+                       "/testosterone-levels-by-age",
+                       "/high-testosterone-levels"
+                   ]
+    },
+    {
+        "label":  "Platz 2019, J Endocr Soc",
+        "url":  "https://pmc.ncbi.nlm.nih.gov/articles/PMC6735742/",
+        "usedOn":  [
+                       "/testosterone-levels-by-age",
+                       "/average-testosterone-levels",
+                       "/free-testosterone-levels",
+                       "/testosterone-levels-over-time",
+                       "/testosterone-levels-by-race"
+                   ]
+    },
+    {
+        "label":  "Bhasin 2011",
+        "url":  "https://pmc.ncbi.nlm.nih.gov/articles/3146796",
+        "usedOn":  [
+                       "/average-testosterone-levels",
+                       "/free-testosterone-levels"
+                   ]
+    },
+    {
+        "label":  "Endocrine Society guideline 2018",
+        "url":  "https://pubmed.ncbi.nlm.nih.gov/29562364/",
+        "usedOn":  [
+                       "/normal-testosterone-levels",
+                       "/free-testosterone-levels",
+                       "/low-testosterone-levels"
+                   ]
+    },
+    {
+        "label":  "AUA guideline 2018",
+        "url":  "https://pubmed.ncbi.nlm.nih.gov/29601923/",
+        "usedOn":  [
+                       "/normal-testosterone-levels",
+                       "/low-testosterone-levels"
+                   ]
+    },
+    {
+        "label":  "Brambilla 2009",
+        "url":  "https://pubmed.ncbi.nlm.nih.gov/19088162/",
+        "usedOn":  [
+                       "/normal-testosterone-levels",
+                       "/testosterone-levels-throughout-the-day"
+                   ]
+    },
+    {
+        "label":  "Skiba 2019, JCEM",
+        "url":  "https://research.monash.edu/en/publications/androgens-during-the-reproductive-years-whats-normal-for-women/",
+        "usedOn":  [
+                       "/testosterone-levels-in-women",
+                       "/low-testosterone-in-women"
+                   ]
+    },
+    {
+        "label":  "Penn State Health test catalogue",
+        "url":  "https://pennstatehealth.org/pathology-test/testosterone-total-lc-msms",
+        "usedOn":  [
+                       "/testosterone-levels-in-women"
+                   ]
+    },
+    {
+        "label":  "ARUP reference intervals",
+        "url":  "https://ltd.aruplab.com/api/ltd/hotline/0081057/1",
+        "usedOn":  [
+                       "/testosterone-levels-in-women",
+                       "/low-testosterone-in-women"
+                   ]
+    },
+    {
+        "label":  "Rothman 2011",
+        "url":  "https://pmc.ncbi.nlm.nih.gov/articles/PMC3005029",
+        "usedOn":  [
+                       "/testosterone-levels-in-women",
+                       "/high-testosterone-in-women"
+                   ]
+    },
+    {
+        "label":  "Kelsey 2014",
+        "url":  "https://pmc.ncbi.nlm.nih.gov/articles/PMC4190174",
+        "usedOn":  [
+                       "/free-testosterone-levels",
+                       "/high-testosterone-levels",
+                       "/when-does-testosterone-peak"
+                   ]
+    },
+    {
+        "label":  "Wu 2010, NEJM",
+        "url":  "https://pubmed.ncbi.nlm.nih.gov/20554979/",
+        "usedOn":  [
+                       "/low-testosterone-levels",
+                       "/low-testosterone-statistics"
+                   ]
+    },
+    {
+        "label":  "Diagnostic algorithm (PMC9552794)",
+        "url":  "https://pmc.ncbi.nlm.nih.gov/articles/PMC9552794/figure/f0001",
+        "usedOn":  [
+                       "/low-testosterone-levels"
+                   ]
+    },
+    {
+        "label":  "Travison 2007, JCEM",
+        "url":  "https://pubmed.ncbi.nlm.nih.gov/17062768/",
+        "usedOn":  [
+                       "/when-does-testosterone-peak",
+                       "/testosterone-levels-over-time"
+                   ]
+    },
+    {
+        "label":  "AUA press release 2020",
+        "url":  "https://www.auanet.org/press-center/studies-highlight-key-relationships-between-lifestyle-sexual-health",
+        "usedOn":  [
+                       "/testosterone-levels-over-time",
+                       "/low-testosterone-in-young-men"
+                   ]
+    },
+    {
+        "label":  "Healio summary of Travison 2007",
+        "url":  "https://www.healio.com/news/endocrinology/20120325/generational-decline-in-testosterone-levels-observed",
+        "usedOn":  [
+                       "/testosterone-levels-over-time"
+                   ]
+    },
+    {
+        "label":  "NEJM Journal Watch summary",
+        "url":  "https://clinician.nejm.org/nejm-jw.NA35179",
+        "usedOn":  [
+                       "/testosterone-levels-throughout-the-day"
+                   ]
+    },
+    {
+        "label":  "Diver 2003",
+        "url":  "https://pubmed.ncbi.nlm.nih.gov/12780747/",
+        "usedOn":  [
+                       "/testosterone-levels-throughout-the-day"
+                   ]
+    },
+    {
+        "label":  "Journal of Family Practice review",
+        "url":  "https://pmc.ncbi.nlm.nih.gov/articles/PMC4501456",
+        "usedOn":  [
+                       "/testosterone-levels-throughout-the-day"
+                   ]
+    },
+    {
+        "label":  "Frontiers in Endocrinology review, 2020",
+        "url":  "https://www.frontiersin.org/articles/10.3389/fendo.2019.00916",
+        "usedOn":  [
+                       "/low-testosterone-in-young-men"
+                   ]
+    },
+    {
+        "label":  "Araujo 2007",
+        "url":  "https://pubmed.ncbi.nlm.nih.gov/17698901",
+        "usedOn":  [
+                       "/low-testosterone-statistics"
+                   ]
+    },
+    {
+        "label":  "EMAS follow-up analysis, 2012",
+        "url":  "https://pubmed.ncbi.nlm.nih.gov/22419720/",
+        "usedOn":  [
+                       "/low-testosterone-statistics"
+                   ]
+    },
+    {
+        "label":  "Global Consensus Position Statement 2019",
+        "url":  "https://pmc.ncbi.nlm.nih.gov/articles/PMC6821450",
+        "usedOn":  [
+                       "/low-testosterone-in-women"
+                   ]
+    },
+    {
+        "label":  "Endocrine Society press release",
+        "url":  "https://www.endocrine.org/news-and-advocacy/news-room/2019/coalition-issues-international-consensus-on-testosterone-treatment-for-women",
+        "usedOn":  [
+                       "/low-testosterone-in-women"
+                   ]
+    },
+    {
+        "label":  "Neven 2026, Human Reproduction Update",
+        "url":  "https://academic.oup.com/humupd/article/32/3/277/8424333",
+        "usedOn":  [
+                       "/high-testosterone-in-women"
+                   ]
+    },
+    {
+        "label":  "WHO fact sheet on PCOS, via Euronews",
+        "url":  "https://www.euronews.com/2024/09/12/pcos-patient-advocates-call-out-lack-of-research-as-up-to-70-of-women-remain-undiagnosed-w",
+        "usedOn":  [
+                       "/high-testosterone-in-women"
+                   ]
+    },
+    {
+        "label":  "Braunstein 1999",
+        "url":  "https://pubmed.ncbi.nlm.nih.gov/15251653/",
+        "usedOn":  [
+                       "/high-testosterone-in-women"
+                   ]
+    },
+    {
+        "label":  "Orwoll 2010, JCEM",
+        "url":  "https://pmc.ncbi.nlm.nih.gov/articles/PMC3050097",
+        "usedOn":  [
+                       "/testosterone-levels-by-country"
+                   ]
+    },
+    {
+        "label":  "Healio summary",
+        "url":  "https://cm.healio.com/news/endocrinology/20120325/geography-race-influence-sex-steroid-levels-in-older-men",
+        "usedOn":  [
+                       "/testosterone-levels-by-country"
+                   ]
+    },
+    {
+        "label":  "Potter 2022",
+        "url":  "https://www.pubmed.gov/35134000/",
+        "usedOn":  [
+                       "/does-working-out-increase-testosterone"
+                   ]
+    },
+    {
+        "label":  "Hayes and Elliott 2019, Frontiers in Physiology",
+        "url":  "https://pubmed.ncbi.nlm.nih.gov/30692929/",
+        "usedOn":  [
+                       "/does-working-out-increase-testosterone"
+                   ]
+    },
+    {
+        "label":  "Riachy 2020",
+        "url":  "https://pmc.ncbi.nlm.nih.gov/articles/PMC7739287/",
+        "usedOn":  [
+                       "/does-working-out-increase-testosterone"
+                   ]
+    },
+    {
+        "label":  "Santi 2024, Andrology",
+        "url":  "https://pubmed.ncbi.nlm.nih.gov/37705506/",
+        "usedOn":  [
+                       "/does-alcohol-lower-testosterone"
+                   ]
+    },
+    {
+        "label":  "Smith 2023, review",
+        "url":  "https://pubmed.ncbi.nlm.nih.gov/36880700/",
+        "usedOn":  [
+                       "/does-alcohol-lower-testosterone"
+                   ]
+    },
+    {
+        "label":  "Exton 2001, World Journal of Urology",
+        "url":  "https://link.springer.com/article/10.1007/s003450100222",
+        "usedOn":  [
+                       "/does-masturbation-decrease-testosterone"
+                   ]
+    },
+    {
+        "label":  "Jiang 2003 (retracted)",
+        "url":  "https://pubmed.ncbi.nlm.nih.gov/12659241/",
+        "usedOn":  [
+                       "/does-masturbation-decrease-testosterone"
+                   ]
+    },
+    {
+        "label":  "Snopes fact check",
+        "url":  "https://www.snopes.com/fact-check/increase-testosterone-45-percent/",
+        "usedOn":  [
+                       "/does-masturbation-decrease-testosterone"
+                   ]
+    },
+    {
+        "label":  "Ro overview citing Fox 1972",
+        "url":  "https://ro.co/erectile-dysfunction/does-not-masturbating-increase-testosterone/",
+        "usedOn":  [
+                       "/does-masturbation-decrease-testosterone"
+                   ]
+    },
+    {
+        "label":  "Zhao 2016, Preventive Medicine",
+        "url":  "https://hub.hku.hk/handle/10722/249739",
+        "usedOn":  [
+                       "/does-nicotine-lower-testosterone"
+                   ]
+    },
+    {
+        "label":  "Chinese multi-centre study",
+        "url":  "https://pmc.ncbi.nlm.nih.gov/articles/PMC7950239",
+        "usedOn":  [
+                       "/does-nicotine-lower-testosterone"
+                   ]
+    },
+    {
+        "label":  "Clemesha 2020, World Journal of Men\u0027s Health",
+        "url":  "https://pmc.ncbi.nlm.nih.gov/articles/PMC6920068",
+        "usedOn":  [
+                       "/do-testosterone-boosters-work"
+                   ]
+    },
+    {
+        "label":  "ScienceDaily summary",
+        "url":  "https://sciencedaily.com/releases/2019/06/190626125034.htm",
+        "usedOn":  [
+                       "/do-testosterone-boosters-work"
+                   ]
+    },
+    {
+        "label":  "Lopresti 2019, American Journal of Men\u0027s Health",
+        "url":  "https://pubmed.ncbi.nlm.nih.gov/30854916/",
+        "usedOn":  [
+                       "/does-ashwagandha-increase-testosterone"
+                   ]
+    },
+    {
+        "label":  "Health Science Reports trial, 2022",
+        "url":  "https://pubmed.ncbi.nlm.nih.gov/35873404/",
+        "usedOn":  [
+                       "/does-ashwagandha-increase-testosterone"
+                   ]
+    },
+    {
+        "label":  "Wankhede 2015",
+        "url":  "https://pubmed.ncbi.nlm.nih.gov/26609282/",
+        "usedOn":  [
+                       "/does-ashwagandha-increase-testosterone"
+                   ]
+    },
+    {
+        "label":  "2025 randomized trial",
+        "url":  "https://pmc.ncbi.nlm.nih.gov/articles/PMC12020143/",
+        "usedOn":  [
+                       "/does-creatine-increase-testosterone"
+                   ]
+    },
+    {
+        "label":  "Summary of Antonio 2021 and van der Merwe 2009",
+        "url":  "https://acibademinternational.com/blog/creatine-and-hair-loss-the-single-study-behind-the-myth-and-what-newer-data-show/",
+        "usedOn":  [
+                       "/does-creatine-increase-testosterone"
+                   ]
+    },
+    {
+        "label":  "GoodRx overview",
+        "url":  "https://www.goodrx.com/well-being/supplements-herbs/does-creatine-cause-hair-loss",
+        "usedOn":  [
+                       "/does-creatine-increase-testosterone"
+                   ]
+    },
+    {
+        "label":  "van der Merwe 2009, Clinical Journal of Sport Medicine",
+        "url":  "https://pubmed.ncbi.nlm.nih.gov/19741313/",
+        "usedOn":  [
+                       "/does-creatine-increase-testosterone"
+                   ]
+    },
+    {
+        "label":  "Antonio 2021",
+        "url":  "https://pubmed.ncbi.nlm.nih.gov/33557850/",
+        "usedOn":  [
+                       "/does-creatine-increase-testosterone"
+                   ]
+    },
+    {
+        "label":  "JAMA Dermatology cohort stud",
+        "url":  "https://pmc.ncbi.nlm.nih.gov/articles/PMC5817427",
+        "usedOn":  [
+                       "/does-testosterone-cause-hair-loss",
+                       "/does-testosterone-cause-hair-loss"
+                   ]
+    },
+    {
+        "label":  "StatPearls: Androgenetic Alopecia",
+        "url":  "https://www.ncbi.nlm.nih.gov/books/NBK430924/",
+        "usedOn":  [
+                       "/does-testosterone-cause-hair-loss"
+                   ]
+    },
+    {
+        "label":  "Endotext: Male Androgenetic Alopecia",
+        "url":  "https://ncbi.nlm.nih.gov/books/NBK278957",
+        "usedOn":  [
+                       "/does-testosterone-cause-hair-loss"
+                   ]
+    },
+    {
+        "label":  "Baillargeon 2018, JAMA",
+        "url":  "https://pmc.ncbi.nlm.nih.gov/articles/PMC6396809",
+        "usedOn":  [
+                       "/trt-statistics"
+                   ]
+    },
+    {
+        "label":  "UTMB press summary",
+        "url":  "https://medicalxpress.com/news/2018-07-testosterone-prescriptions-sharply-years.pdf",
+        "usedOn":  [
+                       "/trt-statistics"
+                   ]
+    },
+    {
+        "label":  "Epic Research 2026",
+        "url":  "https://www.epicresearch.org/articles/after-nearly-a-decade-long-decrease-testosterone-prescribing-rates-rising-again",
+        "usedOn":  [
+                       "/trt-statistics"
+                   ]
+    },
+    {
+        "label":  "JAMA Internal Medicine, Medicare analysis",
+        "url":  "https://jamanetwork.com/journals/jamainternalmedicine/fullarticle/2719423",
+        "usedOn":  [
+                       "/trt-statistics",
+                       "/trt-cost"
+                   ]
+    },
+    {
+        "label":  "AUA guideline",
+        "url":  "https://www.auanet.org/Guidelines-and-Quality/Guidelines/Testosterone-Deficiency-Guideline",
+        "usedOn":  [
+                       "/trt-statistics"
+                   ]
+    },
+    {
+        "label":  "SingleCare: testosterone cypionate",
+        "url":  "https://www.singlecare.com/blog/testosterone-cypionate-without-insurance/",
+        "usedOn":  [
+                       "/trt-cost"
+                   ]
+    },
+    {
+        "label":  "SingleCare: testosterone cost",
+        "url":  "https://www.singlecare.com/blog/how-much-does-testosterone-cost/",
+        "usedOn":  [
+                       "/trt-cost"
+                   ]
+    },
+    {
+        "label":  "CoveredUSA",
+        "url":  "https://coveredusa.org/en/drug/testosterone-replacement-cost",
+        "usedOn":  [
+                       "/trt-cost"
+                   ]
+    },
+    {
+        "label":  "Haute Living cost guide",
+        "url":  "https://hauteliving.com/hautemd/costs/trt-cost",
+        "usedOn":  [
+                       "/trt-cost"
+                   ]
+    },
+    {
+        "label":  "MedSwitcher",
+        "url":  "https://medswitcher.com/blog/trt-cost-without-insurance-2026",
+        "usedOn":  [
+                       "/trt-cost"
+                   ]
+    },
+    {
+        "label":  "PolicyLab",
+        "url":  "https://policylab.us/testosterone-replacement-therapy/cost/",
+        "usedOn":  [
+                       "/trt-cost"
+                   ]
+    },
+    {
+        "label":  "Saad 2011, European Journal of Endocrinology",
+        "url":  "https://pmc.ncbi.nlm.nih.gov/articles/PMC3188848/",
+        "usedOn":  [
+                       "/trt-before-and-after"
+                   ]
+    }
+]

@@ -1,0 +1,36 @@
+{
+    "id":  "testosterone-women-symptoms",
+    "page":  "/high-testosterone-in-women",
+    "type":  "bar",
+    "title":  "Mean testosterone by symptoms in 271 women",
+    "unit":  "ng/dL",
+    "tableCaption":  "testosterone by symptoms in 271 women (Braunstein 1999)",
+    "sourceLine":  "Source: Braunstein 1999",
+    "series":  [
+                   {
+                       "name":  "Mean testosterone",
+                       "points":  [
+                                      {
+                                          "label":  "No acne, excess hair or cycle problems",
+                                          "raw":  "14.1",
+                                          "value":  14.1
+                                      },
+                                      {
+                                          "label":  "Cycle problems only",
+                                          "raw":  "17.9",
+                                          "value":  17.9
+                                      },
+                                      {
+                                          "label":  "Mild excess hair growth",
+                                          "raw":  "38.4",
+                                          "value":  38.4
+                                      },
+                                      {
+                                          "label":  "Moderate to severe excess hair growth",
+                                          "raw":  "49.0",
+                                          "value":  49
+                                      }
+                                  ]
+                   }
+               ]
+}

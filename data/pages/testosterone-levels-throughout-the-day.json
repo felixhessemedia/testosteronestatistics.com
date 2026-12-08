@@ -1,0 +1,64 @@
+{
+    "num":  13,
+    "slug":  "/testosterone-levels-throughout-the-day",
+    "title":  "Testosterone Levels Throughout the Day: Morning vs Evening",
+    "h1":  "Testosterone Levels Throughout the Day",
+    "metaDescription":  "Testosterone is highest in the early morning and 20 to 25% lower by 4 pm in men in their 30s. See the daily curve by age.",
+    "shortAnswer":  "Testosterone peaks in the early morning. In men aged 30 to 40, levels at 4 pm were 20 to 25% lower than at 8 am. The swing gets smaller with age.",
+    "plainWords":  "This is why guidelines ask for a morning blood test. An afternoon test can make a normal level look low. Over a full 24 hours the fall from peak to lowest point is at least 43%. For men 45 and older, one analysis found that testing any time before 2 pm is acceptable.",
+    "faq":  [
+                {
+                    "q":  "When is testosterone lowest?",
+                    "a":  "In the late afternoon and evening."
+                },
+                {
+                    "q":  "Does the rhythm disappear with age?",
+                    "a":  "It gets weaker but does not vanish."
+                }
+            ],
+    "sources":  [
+                    {
+                        "label":  "Brambilla 2009, JCEM",
+                        "url":  "https://pubmed.ncbi.nlm.nih.gov/19088162/"
+                    },
+                    {
+                        "label":  "NEJM Journal Watch summary",
+                        "url":  "https://clinician.nejm.org/nejm-jw.NA35179"
+                    },
+                    {
+                        "label":  "Diver 2003",
+                        "url":  "https://pubmed.ncbi.nlm.nih.gov/12780747/"
+                    },
+                    {
+                        "label":  "Journal of Family Practice review",
+                        "url":  "https://pmc.ncbi.nlm.nih.gov/articles/PMC4501456"
+                    }
+                ],
+    "tables":  [
+                   {
+                       "caption":  "mean level by time of blood draw, men under 45",
+                       "note":  "",
+                       "header":  [
+                                      "Time",
+                                      "Mean (ng/dL)"
+                                  ],
+                       "rows":  [
+                                    [
+                                        "7 am",
+                                        "about 600"
+                                    ],
+                                    [
+                                        "10 am",
+                                        "about 500"
+                                    ],
+                                    [
+                                        "2 pm",
+                                        "400 to 450"
+                                    ]
+                                ]
+                   }
+               ],
+    "extras":  [
+
+               ]
+}

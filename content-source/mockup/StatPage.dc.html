@@ -1,0 +1,155 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Testosterone levels by age statistic page</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+<style>
+body{margin:0;font-family:Inter,system-ui,sans-serif;color:#131a26;background:#f5f6f8}
+a{color:#b23c0a}a:hover{color:#8a2d06}
+.wrap{max-width:1200px;margin:0 auto;padding:0 32px}
+.navy a{color:#dfe6f3}.navy a:hover{color:#ffffff}
+.g4{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+.box{background:#ffffff;border:1px solid #e2e5ea;border-radius:12px;padding:24px}
+th,td{padding:12px 14px;text-align:left;border-bottom:1px solid #e2e5ea;font-size:15px}
+th{font-size:13px;color:#55607a;font-weight:600}
+.row{display:grid;grid-template-columns:72px minmax(0,1fr);align-items:center;gap:12px}
+.track{position:relative;height:28px;background:#eef0f4;border-radius:6px}
+.bar{position:absolute;top:0;bottom:0;background:#b8470f;border-radius:6px;color:#ffffff;font-size:12px;font-weight:600;display:flex;align-items:center;justify-content:center;white-space:nowrap}
+@media(max-width:900px){.g4{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){.wrap{padding:0 16px}}
+</style>
+</helmet>
+<div>
+<header class="navy" style="background: #0a1424; color: #ffffff">
+<div class="wrap" style="display: flex; flex-wrap: wrap; align-items: center; gap: 16px; padding-top: 16px; padding-bottom: 16px">
+<a href="Main.dc.html" style="font-family: 'Space Grotesk', sans-serif; font-size: 22px; text-decoration: none; color: #ffffff">testosterone<b style="color: #ff9a62">statistics</b></a>
+<div style="flex: 1 1 240px; display: flex">
+<label for="q2" style="position: absolute; left: -9999px">Search statistics</label>
+<input id="q2" type="search" placeholder="Search 29 statistics" style="flex: 1; min-height: 44px; max-width: 420px; border-radius: 8px; border: 1px solid #33415c; background: #121f36; color: #ffffff; padding: 0 14px; font: 400 15px Inter, sans-serif">
+</div>
+<nav style="display: flex; flex-wrap: wrap; gap: 20px; font-size: 15px; font-weight: 500">
+<a href="Main.dc.html" style="text-decoration: none; padding: 12px 0">Home</a>
+<a href="Main.dc.html" style="text-decoration: none; padding: 12px 0">Statistics library</a>
+<a href="Main.dc.html" style="text-decoration: none; padding: 12px 0">Testosterone calculator</a>
+<a href="#sources" style="text-decoration: none; padding: 12px 0">Sources</a>
+</nav>
+</div>
+</header>
+
+<div class="wrap" style="padding-top: 28px; padding-bottom: 56px; display: flex; flex-wrap: wrap; gap: 32px">
+<main style="flex: 999 1 560px; min-width: 0; display: flex; flex-direction: column; gap: 24px">
+<div style="font-size: 14px; color: #55607a"><a href="Main.dc.html">Home</a> / Levels and ranges / Testosterone levels by age</div>
+<h1 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: clamp(34px, 5vw, 52px); line-height: 1.08">Testosterone Levels by Age: Chart and Averages</h1>
+<div style="font-size: 14px; color: #55607a">Updated 7 December 2026 · 3 sources · [REVIEWER NAME, if a medical reviewer is used]</div>
+
+<div class="box" style="background: #fdf0e8; border-color: #f3c9ae">
+<div style="font-size: 13px; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; color: #8a2d06">The short answer</div>
+<p style="margin: 8px 0 0; font-size: 19px; line-height: 1.55">US men aged 20 to 44 average <b>466 ng/dL</b> of total testosterone. The typical middle range falls from <b>409 to 558 ng/dL</b> at ages 20 to 24 to <b>350 to 473 ng/dL</b> at ages 40 to 44.</p>
+</div>
+
+<div class="g4">
+<div class="box" style="padding: 18px"><div style="font-family: 'Space Grotesk', sans-serif; font-size: 30px; font-weight: 700">466 ng/dL</div><div style="font-size: 14px; line-height: 1.45; color: #3b4660; margin-top: 6px">Mean, men aged 20 to 44</div></div>
+<div class="box" style="padding: 18px"><div style="font-family: 'Space Grotesk', sans-serif; font-size: 30px; font-weight: 700">−4.3 ng/dL</div><div style="font-size: 14px; line-height: 1.45; color: #3b4660; margin-top: 6px">Change per year of age</div></div>
+<div class="box" style="padding: 18px"><div style="font-family: 'Space Grotesk', sans-serif; font-size: 30px; font-weight: 700">264 to 916</div><div style="font-size: 14px; line-height: 1.45; color: #3b4660; margin-top: 6px">Normal range in ng/dL, healthy men aged 19 to 39</div></div>
+<div class="box" style="padding: 18px"><div style="font-family: 'Space Grotesk', sans-serif; font-size: 30px; font-weight: 700">1,486</div><div style="font-size: 14px; line-height: 1.45; color: #3b4660; margin-top: 6px">Men in the age-specific analysis</div></div>
+</div>
+
+<div class="box" style="display: flex; flex-direction: column; gap: 14px">
+<h2 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: 24px">Typical testosterone range by age group</h2>
+<div style="font-size: 14px; color: #55607a">Middle third of men in each age group, total testosterone in ng/dL. Scale 300 to 600.</div>
+<div role="img" aria-label="Range chart: middle third of total testosterone by age group, from 409 to 558 at ages 20 to 24 down to 350 to 473 at ages 40 to 44" style="display: flex; flex-direction: column; gap: 10px">
+<div class="row"><b style="font-size: 14px">20 to 24</b><div class="track"><div class="bar" style="left: 36.3%; width: 49.7%">409 to 558</div></div></div>
+<div class="row"><b style="font-size: 14px">25 to 29</b><div class="track"><div class="bar" style="left: 37.7%; width: 54%">413 to 575</div></div></div>
+<div class="row"><b style="font-size: 14px">30 to 34</b><div class="track"><div class="bar" style="left: 19.7%; width: 46.3%">359 to 498</div></div></div>
+<div class="row"><b style="font-size: 14px">35 to 39</b><div class="track"><div class="bar" style="left: 17.3%; width: 42%">352 to 478</div></div></div>
+<div class="row"><b style="font-size: 14px">40 to 44</b><div class="track"><div class="bar" style="left: 16.7%; width: 41%">350 to 473</div></div></div>
+<div class="row"><span></span><div style="display: flex; justify-content: space-between; font-size: 12px; color: #55607a"><span>300</span><span>400</span><span>500</span><span>600</span></div></div>
+</div>
+<div style="font-size: 14px; color: #55607a">Source: Zhu et al., Journal of Urology, 2022 (NHANES 2011 to 2016). <a href="#embed">Embed this chart</a> · <a href="#csv">Download CSV</a></div>
+</div>
+
+<div class="box" style="display: flex; flex-direction: column; gap: 12px">
+<h2 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: 24px">Testosterone levels by age: table</h2>
+<div style="overflow-x: auto">
+<table style="width: 100%; border-collapse: collapse; min-width: 520px">
+<thead><tr><th>Age group</th><th>Typical range (ng/dL)</th><th>Low below (ng/dL)</th><th>Source</th></tr></thead>
+<tbody>
+<tr><td>20 to 24</td><td>409 to 558</td><td>409</td><td>Zhu 2022</td></tr>
+<tr><td>25 to 29</td><td>413 to 575</td><td>413</td><td>Zhu 2022</td></tr>
+<tr><td>30 to 34</td><td>359 to 498</td><td>359</td><td>Zhu 2022</td></tr>
+<tr><td>35 to 39</td><td>352 to 478</td><td>352</td><td>Zhu 2022</td></tr>
+<tr><td>40 to 44</td><td>350 to 473</td><td>350</td><td>Zhu 2022</td></tr>
+<tr><td>45 and older</td><td>[VALUES FROM SOURCE CHOSEN IN CONTENT PHASE]</td><td>[VALUE]</td><td>[SOURCE]</td></tr>
+</tbody>
+</table>
+</div>
+</div>
+
+<div style="display: flex; flex-direction: column; gap: 12px">
+<h2 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: 24px">What this means in plain words</h2>
+<p style="margin: 0; font-size: 17px; line-height: 1.65; color: #26304a">Testosterone is highest in the twenties and falls slowly after that. A result that is normal for a 60-year-old can be low for a 25-year-old, which is why researchers proposed age-specific cutoffs instead of the single 300 ng/dL line.</p>
+<p style="margin: 0; font-size: 17px; line-height: 1.65; color: #26304a">[TWO TO THREE MORE SHORT PARAGRAPHS: women, units, time of day. Written in the content phase from the cited studies.]</p>
+</div>
+
+<div class="box" style="display: flex; flex-direction: column; gap: 4px">
+<h2 style="margin: 0 0 8px; font-family: 'Space Grotesk', sans-serif; font-size: 24px">Questions people ask</h2>
+<a href="#faq1" style="display: block; padding: 14px 0; border-bottom: 1px solid #e2e5ea; font-weight: 600; text-decoration: none; color: #131a26">What is a good testosterone level by age?</a>
+<a href="#faq2" style="display: block; padding: 14px 0; border-bottom: 1px solid #e2e5ea; font-weight: 600; text-decoration: none; color: #131a26">Are testosterone levels actually declining?</a>
+<a href="#faq3" style="display: block; padding: 14px 0; border-bottom: 1px solid #e2e5ea; font-weight: 600; text-decoration: none; color: #131a26">What was the average testosterone level in 1970?</a>
+<a href="#faq4" style="display: block; padding: 14px 0; font-weight: 600; text-decoration: none; color: #131a26">Is 900 ng/dL too high?</a>
+</div>
+
+<div id="sources" class="box" style="display: flex; flex-direction: column; gap: 10px">
+<h2 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: 24px">Sources</h2>
+<div style="font-size: 15px; line-height: 1.55">1. Zhu A, et al. What Is a Normal Testosterone Level for Young Men? Journal of Urology, 2022. <a href="https://doi.org/10.1097/JU.0000000000002928">doi.org/10.1097/JU.0000000000002928</a></div>
+<div style="font-size: 15px; line-height: 1.55">2. Travison TG, et al. Harmonized Reference Ranges for Circulating Testosterone Levels in Men. J Clin Endocrinol Metab, 2017. <a href="https://doi.org/10.1210/jc.2016-2935">doi.org/10.1210/jc.2016-2935</a></div>
+<div style="font-size: 15px; line-height: 1.55">3. Lokeshwar SD, et al. Decline in Serum Testosterone Levels Among Adolescent and Young Adult Men in the USA. European Urology Focus, 2020. <a href="https://pubmed.ncbi.nlm.nih.gov/32081788/">PubMed 32081788</a></div>
+<div style="font-size: 14px; color: #55607a">Information only, not medical advice. Lab ranges differ between laboratories.</div>
+</div>
+</main>
+
+<aside style="flex: 1 1 260px; display: flex; flex-direction: column; gap: 16px">
+<div class="box" style="display: flex; flex-direction: column; gap: 10px; background: #0a1424; border-color: #0a1424; color: #ffffff">
+<b style="font-size: 18px">Where does your level sit?</b>
+<span style="font-size: 14px; line-height: 1.5; color: #dfe6f3">Enter your age and result to see your percentile.</span>
+<a href="Main.dc.html" style="display: inline-flex; align-items: center; justify-content: center; min-height: 46px; border-radius: 8px; background: #ff9a62; color: #0a1424; font-weight: 600; text-decoration: none">Open the calculator</a>
+</div>
+<div class="box" style="display: flex; flex-direction: column; gap: 4px">
+<b style="font-size: 16px; margin-bottom: 6px">Related statistics</b>
+<a href="Main.dc.html" style="padding: 10px 0">Average testosterone levels</a>
+<a href="Main.dc.html" style="padding: 10px 0">Normal testosterone levels</a>
+<a href="Main.dc.html" style="padding: 10px 0">When does testosterone peak</a>
+<a href="Main.dc.html" style="padding: 10px 0">Testosterone levels over time</a>
+<a href="Main.dc.html" style="padding: 10px 0">Testosterone levels in women</a>
+</div>
+<div class="box" style="display: flex; flex-direction: column; gap: 8px; border-style: dashed">
+<b style="font-size: 14px; color: #55607a">Ad or partner slot</b>
+<span style="font-size: 14px; color: #55607a">[HEADER, SIDEBAR AND FOOTER PLACEMENTS AS IN THE NETWORK]</span>
+</div>
+</aside>
+</div>
+
+<footer class="navy" style="background: #0a1424; color: #b9c3d6; padding: 32px 0; font-size: 14px">
+<div class="wrap" style="display: flex; flex-wrap: wrap; gap: 12px; justify-content: space-between">
+<span>Independent data hub. Information only, not medical advice. Last updated: 2026-12-07</span>
+<span>Partner sites: <a href="https://penisstatistics.com">penisstatistics.com</a> · <a href="https://sexstatisticshub.com">sexstatisticshub.com</a> · <a href="https://onlyfansstatistics.com">onlyfansstatistics.com</a></span>
+<span>© 2026 testosteronestatistics.com · Published by Felix Hesse Media</span>
+</div>
+</footer>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1360,"height":2560}}'>
+class Component extends DCLogic {
+renderVals() {
+return {};
+}
+}
+</script>
+</body>
+</html>

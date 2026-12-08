@@ -1,0 +1,71 @@
+{
+    "id":  "testosterone-by-race-lean",
+    "page":  "/testosterone-levels-by-race",
+    "type":  "groupedBar",
+    "title":  "Median total testosterone by race and age, lean healthy US men",
+    "unit":  "ng/dL",
+    "tableCaption":  "same survey, lean men without health conditions (ng/dL)",
+    "sourceLine":  "Source: Platz 2019",
+    "series":  [
+                   {
+                       "name":  "20 to 39",
+                       "points":  [
+                                      {
+                                          "label":  "Non-Hispanic white",
+                                          "raw":  "645",
+                                          "value":  645
+                                      },
+                                      {
+                                          "label":  "Non-Hispanic Black",
+                                          "raw":  "793",
+                                          "value":  793
+                                      },
+                                      {
+                                          "label":  "Mexican-American",
+                                          "raw":  "622",
+                                          "value":  622
+                                      }
+                                  ]
+                   },
+                   {
+                       "name":  "40 to 59",
+                       "points":  [
+                                      {
+                                          "label":  "Non-Hispanic white",
+                                          "raw":  "574",
+                                          "value":  574
+                                      },
+                                      {
+                                          "label":  "Non-Hispanic Black",
+                                          "raw":  "644",
+                                          "value":  644
+                                      },
+                                      {
+                                          "label":  "Mexican-American",
+                                          "raw":  "595",
+                                          "value":  595
+                                      }
+                                  ]
+                   },
+                   {
+                       "name":  "60 and older",
+                       "points":  [
+                                      {
+                                          "label":  "Non-Hispanic white",
+                                          "raw":  "511",
+                                          "value":  511
+                                      },
+                                      {
+                                          "label":  "Non-Hispanic Black",
+                                          "raw":  "493",
+                                          "value":  493
+                                      },
+                                      {
+                                          "label":  "Mexican-American",
+                                          "raw":  "377",
+                                          "value":  377
+                                      }
+                                  ]
+                   }
+               ]
+}

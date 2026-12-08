@@ -1,0 +1,68 @@
+{
+    "num":  5,
+    "slug":  "/testosterone-levels-in-women",
+    "title":  "Normal Testosterone Levels in Women by Age",
+    "h1":  "Testosterone Levels in Women",
+    "metaDescription":  "Women have a small fraction of the testosterone men have. Typical lab ranges are 8 to 55 ng/dL before menopause. See levels by age.",
+    "shortAnswer":  "In a study of 588 healthy women aged 18 to 39, the median testosterone level was 0.34 nmol/L, about 10 ng/dL. Lab reference ranges for premenopausal women run from roughly 8 to 55 ng/dL, and 5 to 32 ng/dL after age 60.",
+    "plainWords":  "Women make testosterone too, in much smaller amounts. Levels fall during the reproductive years: women aged 35 to 39 had lower levels than women aged 18 to 25. Overweight women had lower median levels than normal-weight women. Many experts treat values above 50 ng/dL as a sign to look for a cause.",
+    "faq":  [
+                {
+                    "q":  "How much testosterone does a woman have?",
+                    "a":  "Typically around 10 to 15 ng/dL, against roughly 530 ng/dL in young men."
+                },
+                {
+                    "q":  "Does it change over the cycle?",
+                    "a":  "Yes, it is higher mid-cycle and in the luteal phase than in the early follicular phase."
+                }
+            ],
+    "sources":  [
+                    {
+                        "label":  "Skiba 2019, JCEM",
+                        "url":  "https://research.monash.edu/en/publications/androgens-during-the-reproductive-years-whats-normal-for-women/"
+                    },
+                    {
+                        "label":  "Penn State Health test catalogue",
+                        "url":  "https://pennstatehealth.org/pathology-test/testosterone-total-lc-msms"
+                    },
+                    {
+                        "label":  "ARUP reference intervals",
+                        "url":  "https://ltd.aruplab.com/api/ltd/hotline/0081057/1"
+                    },
+                    {
+                        "label":  "Rothman 2011",
+                        "url":  "https://pmc.ncbi.nlm.nih.gov/articles/PMC3005029"
+                    }
+                ],
+    "tables":  [
+                   {
+                       "caption":  "lab reference ranges for women (mass spectrometry)",
+                       "note":  "",
+                       "header":  [
+                                      "Group",
+                                      "Penn State Health (ng/dL)",
+                                      "ARUP Laboratories (ng/dL)"
+                                  ],
+                       "rows":  [
+                                    [
+                                        "18 to 39",
+                                        "8 to 50",
+                                        "9 to 55"
+                                    ],
+                                    [
+                                        "40 to 59",
+                                        "8 to 50",
+                                        "9 to 55"
+                                    ],
+                                    [
+                                        "60 and older",
+                                        "5 to 29",
+                                        "5 to 32"
+                                    ]
+                                ]
+                   }
+               ],
+    "extras":  [
+
+               ]
+}

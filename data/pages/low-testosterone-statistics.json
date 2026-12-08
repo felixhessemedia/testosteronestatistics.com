@@ -1,0 +1,96 @@
+{
+    "num":  15,
+    "slug":  "/low-testosterone-statistics",
+    "title":  "Low Testosterone Statistics: How Common Is Low T?",
+    "h1":  "Low Testosterone Statistics",
+    "metaDescription":  "Between 2% and 39% of men have low testosterone, depending on the definition. See the prevalence by study, age and criteria.",
+    "shortAnswer":  "It depends on the definition. Counting only a blood level below 300 ng/dL, 38.7% of men aged 45 and older in US primary care were low. Counting low levels plus symptoms, the figure is 5.6% of US men aged 30 to 79 and 2.1% of European men aged 40 to 79.",
+    "keyStats":  [
+                     "13.8 million US men aged 45 and older estimated below 300 ng/dL",
+                     "2.4 times higher odds with obesity",
+                     "2.1 times with diabetes",
+                     "1.8 times with high blood pressure"
+                 ],
+    "plainWords":  "Many men have a low number on a blood test. Far fewer have a low number and symptoms, which is what doctors call hypogonadism. The 38.7% figure comes from men who were already visiting a doctor, so it is higher than in the general population.",
+    "sources":  [
+                    {
+                        "label":  "Mulligan 2006 (HIM study)",
+                        "url":  "https://pmc.ncbi.nlm.nih.gov/articles/PMC1569444"
+                    },
+                    {
+                        "label":  "Araujo 2007",
+                        "url":  "https://pubmed.ncbi.nlm.nih.gov/17698901"
+                    },
+                    {
+                        "label":  "Wu 2010, NEJM",
+                        "url":  "https://pubmed.ncbi.nlm.nih.gov/20554979/"
+                    },
+                    {
+                        "label":  "EMAS follow-up analysis, 2012",
+                        "url":  "https://pubmed.ncbi.nlm.nih.gov/22419720/"
+                    },
+                    {
+                        "label":  "Lokeshwar 2020",
+                        "url":  "https://pubmed.ncbi.nlm.nih.gov/32081788/"
+                    }
+                ],
+    "tables":  [
+                   {
+                       "caption":  "prevalence by study",
+                       "note":  "",
+                       "header":  [
+                                      "Study",
+                                      "Who",
+                                      "Definition",
+                                      "Prevalence"
+                                  ],
+                       "rows":  [
+                                    [
+                                        "HIM study, 2006",
+                                        "2,162 US men 45 and older, primary care",
+                                        "Total testosterone below 300 ng/dL",
+                                        "38.7%"
+                                    ],
+                                    [
+                                        "Boston Area Community Health Survey, 2007",
+                                        "US men 30 to 79",
+                                        "Low total and free testosterone plus symptoms",
+                                        "5.6%"
+                                    ],
+                                    [
+                                        "European Male Ageing Study, 2010",
+                                        "3,369 men 40 to 79, eight centres",
+                                        "Below 11 nmol/L, low free testosterone and three sexual symptoms",
+                                        "2.1%"
+                                    ],
+                                    [
+                                        "Lokeshwar 2020",
+                                        "US men 15 to 39",
+                                        "Testosterone deficiency",
+                                        "20%"
+                                    ]
+                                ]
+                   }
+               ],
+    "extras":  [
+
+               ],
+    "pills":  [
+                  {
+                      "value":  "13.8 million",
+                      "label":  "US men aged 45 and older estimated below 300 ng/dL"
+                  },
+                  {
+                      "value":  "2.4 times",
+                      "label":  "higher odds with obesity"
+                  },
+                  {
+                      "value":  "2.1 times",
+                      "label":  "with diabetes"
+                  },
+                  {
+                      "value":  "1.8 times",
+                      "label":  "with high blood pressure"
+                  }
+              ]
+}

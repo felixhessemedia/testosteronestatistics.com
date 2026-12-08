@@ -1,0 +1,42 @@
+﻿{
+    "num":  21,
+    "slug":  "/does-alcohol-lower-testosterone",
+    "title":  "Does Alcohol Lower Testosterone? Meta-Analysis of 10,199 Men",
+    "h1":  "Does Alcohol Lower Testosterone?",
+    "metaDescription":  "Regular drinking is linked to lower testosterone in a meta-analysis of 21 studies and 10,199 men. A small amount can briefly raise it.",
+    "shortAnswer":  "Yes, regular drinking is linked to lower testosterone. A 2024 meta-analysis of 21 studies with 10,199 men found significantly lower total and free testosterone in men who drink than in men who do not.",
+    "keyStats":  [
+                     "21 studies",
+                     "30 trials",
+                     "10,199 men",
+                     "total testosterone lower by a mean difference of 4.02 and free testosterone by 0.17 [the abstract states no units; to be taken from the full text]",
+                     "estradiol higher by 7.65"
+                 ],
+    "plainWords":  "Dose matters. A low to moderate amount of alcohol can raise testosterone for a short time. A large amount lowers it, and heavy drinking over years is linked to lasting lower levels. In the meta-analysis the lower levels showed up in healthy men who drink regularly, not after a single occasion and not in men with a diagnosed alcohol use disorder. The exact way alcohol disturbs hormone production is not fully understood.",
+    "faq":  [
+                {
+                    "q":  "Does one drink lower testosterone?",
+                    "a":  "Not according to a 2023 review: low to moderate amounts raised it briefly."
+                },
+                {
+                    "q":  "Is the effect permanent?",
+                    "a":  "[To be answered only if a study on recovery after stopping is found]"
+                }
+            ],
+    "sources":  [
+                    {
+                        "label":  "Santi 2024, Andrology",
+                        "url":  "https://pubmed.ncbi.nlm.nih.gov/37705506/"
+                    },
+                    {
+                        "label":  "Smith 2023, review",
+                        "url":  "https://pubmed.ncbi.nlm.nih.gov/36880700/"
+                    }
+                ],
+    "tables":  [
+
+               ],
+    "extras":  [
+
+               ]
+}

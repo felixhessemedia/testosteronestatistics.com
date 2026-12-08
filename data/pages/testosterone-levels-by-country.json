@@ -1,0 +1,59 @@
+{
+    "num":  18,
+    "slug":  "/testosterone-levels-by-country",
+    "title":  "Testosterone Levels by Country: What Was Actually Measured",
+    "h1":  "Testosterone Levels by Country",
+    "metaDescription":  "Only one large study measured testosterone the same way in several countries. Men in Hong Kong and Japan scored about 20% higher.",
+    "shortAnswer":  "No measured ranking of all countries exists. The largest like-for-like comparison tested 5,003 men aged 65 and older in five countries with the same lab method. Men in Hong Kong and Japan had total testosterone about 20% higher than men in Sweden, Tobago and the United States.",
+    "keyStats":  [
+                     "5,003 men",
+                     "5 countries",
+                     "about 20% higher in Hong Kong and Japan",
+                     "body weight did not explain most of the difference"
+                 ],
+    "plainWords":  "Country lists found online usually mix studies that used different lab tests, ages and times of day. When four US and European cohorts were re-measured against one CDC standard, much of the apparent difference between them came from the lab method. Asian men living in the United States did not show the higher levels seen in Hong Kong and Japan.",
+    "faq":  [
+                {
+                    "q":  "Which country has the highest testosterone?",
+                    "a":  "Among the five countries measured the same way, Hong Kong and Japan."
+                }
+            ],
+    "sources":  [
+                    {
+                        "label":  "Orwoll 2010, JCEM",
+                        "url":  "https://pmc.ncbi.nlm.nih.gov/articles/PMC3050097"
+                    },
+                    {
+                        "label":  "Healio summary",
+                        "url":  "https://cm.healio.com/news/endocrinology/20120325/geography-race-influence-sex-steroid-levels-in-older-men"
+                    },
+                    {
+                        "label":  "Travison 2017",
+                        "url":  "https://pmc.ncbi.nlm.nih.gov/articles/PMC5460736"
+                    }
+                ],
+    "tables":  [
+
+               ],
+    "extras":  [
+
+               ],
+    "pills":  [
+                  {
+                      "value":  "5,003",
+                      "label":  "men"
+                  },
+                  {
+                      "value":  "5",
+                      "label":  "countries"
+                  },
+                  {
+                      "value":  "about 20%",
+                      "label":  "higher in Hong Kong and Japan"
+                  },
+                  {
+                      "value":  null,
+                      "label":  "body weight did not explain most of the difference"
+                  }
+              ]
+}

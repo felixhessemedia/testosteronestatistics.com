@@ -1,0 +1,34 @@
+{
+    "id":  "testosterone-time-of-day",
+    "page":  "/testosterone-levels-throughout-the-day",
+    "type":  "range",
+    "title":  "Mean testosterone by time of blood draw, men under 45",
+    "unit":  "ng/dL",
+    "tableCaption":  "mean level by time of blood draw, men under 45",
+    "sourceLine":  "Source: Brambilla 2009",
+    "series":  [
+                   {
+                       "name":  "Mean",
+                       "points":  [
+                                      {
+                                          "label":  "7 am",
+                                          "raw":  "about 600",
+                                          "low":  600,
+                                          "high":  600
+                                      },
+                                      {
+                                          "label":  "10 am",
+                                          "raw":  "about 500",
+                                          "low":  500,
+                                          "high":  500
+                                      },
+                                      {
+                                          "label":  "2 pm",
+                                          "raw":  "400 to 450",
+                                          "low":  400,
+                                          "high":  450
+                                      }
+                                  ]
+                   }
+               ]
+}
