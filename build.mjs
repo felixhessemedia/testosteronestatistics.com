@@ -479,7 +479,7 @@ for (const p of pages.filter((x) => x.num >= 2)) out(p.slug, statPage(p));
 out('/sources', sourcesPage());
 for (const l of LEGAL) out(l.slug, simplePage(l));
 // Booking page of the paid placements (owner rule 2026-12-15); noindex, so the page count of tools/check.mjs stays 36
-out('/advertise', simplePage({ slug: '/advertise', title: 'Advertise on Testosterone Statistics', desc: 'Book the top placement or a partner link in the footer by the month. Every placement is labelled as sponsored.', h1: 'Advertise', lead: 'Placements, rules and how to book.', body: advertiseHTML({ domain: 'testosteronestatistics.com' }), noindex: true }));
+out('/advertise', simplePage({ slug: '/advertise', title: 'Advertise on Testosterone Statistics', desc: 'Book the top placement or a partner link in the footer by the month. Every placement is labelled as sponsored.', h1: 'Advertise', lead: 'Placements, rules and how to book.', body: advertiseHTML({ brand: { name: 'Testosterone Statistics' } }), noindex: true }));
 for (const k of drafts) out(k.slug, draftPage(k));
 if (!PRODUCTION) out('/keyword-plan', planPage());
 
