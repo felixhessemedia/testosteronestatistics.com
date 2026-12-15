@@ -71,3 +71,31 @@
     if ((e.key === 'Enter' || e.key === ' ') && e.target.closest && e.target.closest('.chart-pill.is-zoom')) { var im = chartOf(e.target); if (im) { e.preventDefault(); openBox(im); } }
   });
 })();
+
+// placements:start (master _network/blocks/placements.js, 2026-12-15): booking dates, house links, share buttons
+(function () {
+  'use strict';
+  var d = document, today = new Date().toISOString().slice(0, 10), all = function (s, r) { return [].slice.call((r || d).querySelectorAll(s)); };
+  // A booking shows from its start date to its end date, also when the pages were built before.
+  all('[data-pl]').forEach(function (el) {
+    var f = el.getAttribute('data-from'), u = el.getAttribute('data-until');
+    el.hidden = !!((f && f > today) || (u && u < today));
+  });
+  // House link: in the top band only while no booking runs, in the footer while places are free.
+  all('.pl-top, .pl-foot').forEach(function (box) {
+    var live = all('[data-pl]', box).filter(function (x) { return !x.hidden; }).length, cap = +(box.getAttribute('data-cap') || 1);
+    var h = box.querySelector('[data-pl-house]');
+    if (h) h.hidden = box.classList.contains('pl-top') ? live > 0 : live >= cap;
+  });
+  // Share: the phone's share sheet where there is one, otherwise the share bar at the end of the page.
+  var coarse = !!(window.matchMedia && window.matchMedia('(pointer:coarse)').matches);
+  if (navigator.share) all('[data-share-native]').forEach(function (x) { x.hidden = false; });
+  d.addEventListener('click', function (e) {
+    var t = e.target.closest && e.target.closest('[data-share],[data-share-native]');
+    if (!t) return;
+    if (navigator.share && (coarse || t.hasAttribute('data-share-native'))) { navigator.share({ title: d.title, url: location.href.split('#')[0] }).catch(function () {}); return; }
+    var bar = d.getElementById('share');
+    if (bar) { bar.scrollIntoView({ behavior: 'smooth', block: 'center' }); bar.classList.add('pl-flash'); setTimeout(function () { bar.classList.remove('pl-flash'); }, 1400); }
+  });
+})();
+// placements:end

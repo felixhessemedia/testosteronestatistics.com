@@ -5,6 +5,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { renderChart } from './src/chart.mjs';
 import { chartSVG } from './src/net-chart.mjs'; // network master, copy of _network/blocks/chart.mjs
+import { shareBar, topBand, footerSponsors, advertiseHTML } from './build/lib/placements.mjs'; // network master _network/blocks/placements.mjs (owner rule 2026-12-15)
 
 const ROOT = path.dirname(new URL(import.meta.url).pathname.replace(/^\/([A-Za-z]:)/, '$1'));
 const DIST = path.join(ROOT, 'dist');
@@ -125,7 +126,7 @@ ${BRAND}
 <button type="submit" aria-label="Search">${icon('search')}</button>
 <div class="shell-results shell-scroll" id="shell-results" role="listbox" hidden></div>
 </form>
-<div class="header-actions"><button type="button" class="shell-icon shell-search-open" id="shell-search-open" aria-label="Search" aria-controls="shell-search">${icon('search')}</button><a class="shell-adv" href="/contact">Advertise</a></div>
+<div class="header-actions"><button type="button" class="shell-icon shell-search-open" id="shell-search-open" aria-label="Search" aria-controls="shell-search">${icon('search')}</button><a class="shell-adv" href="/advertise">Advertise</a></div>
 </header>`;
 }
 
@@ -160,6 +161,7 @@ function footer() {
 <div class="fv4-grid">${col('Levels', levels)}${col('Trends and groups', trends)}${col('Site', siteLinks)}</div>
 <div class="fv4-partners"><p class="fv4-title">Partner sites</p><ul class="fv4-plist">${PARTNERS.map((p) => `<li><a href="${p.url}" target="_blank" rel="noopener">${icon('ext')}<span><b>${esc(p.name)}</b><small>${esc(p.note)}</small></span></a></li>`).join('')}</ul></div>
 ${network.length ? `<div class="fv4-partners"><p class="fv4-title">Statistics network</p><ul class="fv4-plist">${network.map((n) => `<li><a href="${n.url}/" target="_blank" rel="noopener">${icon('ext')}<span><b>${esc(n.name)}</b><small>${esc(n.cluster)}</small></span></a></li>`).join('')}</ul></div>` : ''}
+${footerSponsors(site)}
 <p class="fv4-disclaimer"><strong>${ADVICE}</strong> Independent data hub. Published by Felix Hesse Media.</p>
 <div class="fv4-bottom"><div class="fv4-legal"><span>&copy; ${YEAR} testosteronestatistics.com · Published by Felix Hesse Media</span><a href="/about">About</a><a href="/contact">Contact</a><a href="/privacy">Privacy</a><a href="/terms">Terms</a><a href="/legal-notice">Legal notice</a></div><span class="fv4-updated">Last updated: ${UPDATED_ISO}</span></div>
 </div></footer>`;
@@ -171,7 +173,9 @@ ${header()}
 <div class="shell">
 ${sidebar(current)}
 <div class="shell-main">
+${topBand(site)}
 ${rail ? `<div class="watch"><div class="watch-col">${main}</div>${rail}</div>` : main}
+${shareBar(site, urlOf(current || '/'), bySlug[current]?.h1 || 'Testosterone Statistics', { copy: urlOf(current || '/') })}
 ${footer()}
 </div>
 </div>
@@ -262,7 +266,7 @@ function railHtml(slug) {
 ${calcTeaser}
 <p class="rail-h">Related statistics</p>
 ${items}
-<a class="rail-ad" href="/contact"><small>Partner space</small><b>Advertise on testosteronestatistics.com</b></a>
+<a class="rail-ad" href="/advertise"><small>Partner space</small><b>Advertise on testosteronestatistics.com</b></a>
 </aside>`;
 }
 
@@ -445,10 +449,10 @@ ${drafts.length ? `<section class="home-block" aria-labelledby="h-plan"><div cla
 }
 
 // ---------- simple pages ----------
-function simplePage({ slug, title, desc, h1, lead, body }) {
+function simplePage({ slug, title, desc, h1, lead, body, noindex = false }) {
   const main = `<section class="hero hero-v2"><div class="container"><div class="hero-meta-row"><span class="hero-meta-pill"><span class="meta-eyebrow" role="navigation" aria-label="Breadcrumb"><span class="crumb-back" aria-hidden="true">←</span><a href="/">Home</a></span><span class="meta-upd"><span class="meta-label">Last updated:</span><span class="meta-date">${UPDATED_LONG}</span></span></span></div><h1>${esc(h1)}</h1>${lead ? `<p class="hero-tagline">${lead}</p>` : ''}</div></section>
 <section class="section"><div class="container"><div class="article"><div class="article-body legal">${body}</div></div></div></section>`;
-  return head({ title, desc, canonical: urlOf(slug), schema: [crumbSchema([['Home', DOMAIN + '/'], [h1, urlOf(slug)]])] }) + '\n' + shell({ current: slug, main });
+  return head({ title, desc, canonical: urlOf(slug), noindex, schema: [crumbSchema([['Home', DOMAIN + '/'], [h1, urlOf(slug)]])] }) + '\n' + shell({ current: slug, main });
 }
 
 function sourcesPage() {
@@ -474,6 +478,8 @@ out('/', homePage());
 for (const p of pages.filter((x) => x.num >= 2)) out(p.slug, statPage(p));
 out('/sources', sourcesPage());
 for (const l of LEGAL) out(l.slug, simplePage(l));
+// Booking page of the paid placements (owner rule 2026-12-15); noindex, so the page count of tools/check.mjs stays 36
+out('/advertise', simplePage({ slug: '/advertise', title: 'Advertise on Testosterone Statistics', desc: 'Book the top placement or a partner link in the footer by the month. Every placement is labelled as sponsored.', h1: 'Advertise', lead: 'Placements, rules and how to book.', body: advertiseHTML({ domain: 'testosteronestatistics.com' }), noindex: true }));
 for (const k of drafts) out(k.slug, draftPage(k));
 if (!PRODUCTION) out('/keyword-plan', planPage());
 

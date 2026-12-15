@@ -1,0 +1,14 @@
+{
+  "_info": "Generated from _network/placements.json by _network/tools/placements-adopt.mjs (site key testosterone). Edit the network file, not this one.",
+  "currency": "€",
+  "prices": {
+    "top": null,
+    "footer": null
+  },
+  "slots": {
+    "top": 3,
+    "footer": 8
+  },
+  "bookingUrl": null,
+  "bookings": []
+}
