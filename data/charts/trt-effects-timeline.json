@@ -1,0 +1,102 @@
+{
+  "id": "trt-effects-timeline",
+  "page": "/trt-before-and-after",
+  "type": "timeline",
+  "title": "When the effects of TRT show up",
+  "unit": "",
+  "tableCaption": "timeline of effects in men treated for low testosterone (Saad 2011, review of studies from 1976 to 2011)",
+  "sourceLine": "Source: Saad 2011",
+  "series": [
+    {
+      "name": "Effect",
+      "points": [
+        {
+          "label": "Sexual interest",
+          "start": {
+            "text": "3 weeks"
+          },
+          "end": {
+            "text": "6 weeks"
+          },
+          "cite": "t0r0"
+        },
+        {
+          "label": "Quality of life",
+          "start": {
+            "text": "3 to 4 weeks"
+          },
+          "end": {
+            "text": "Later"
+          },
+          "cite": "t0r1"
+        },
+        {
+          "label": "Depressive mood",
+          "start": {
+            "text": "3 to 6 weeks"
+          },
+          "end": {
+            "text": "18 to 30 weeks"
+          },
+          "cite": "t0r2"
+        },
+        {
+          "label": "Blood fats",
+          "start": {
+            "text": "4 weeks"
+          },
+          "end": {
+            "text": "6 to 12 months"
+          },
+          "cite": "t0r3"
+        },
+        {
+          "label": "Erections and ejaculation",
+          "start": {
+            "text": "Up to 6 months"
+          },
+          "cite": "t0r4"
+        },
+        {
+          "label": "Fat mass, lean mass, muscle strength",
+          "start": {
+            "text": "12 to 16 weeks"
+          },
+          "end": {
+            "text": "6 to 12 months"
+          },
+          "cite": "t0r5"
+        },
+        {
+          "label": "Red blood cell count",
+          "start": {
+            "text": "3 months"
+          },
+          "end": {
+            "text": "9 to 12 months"
+          },
+          "cite": "t0r6"
+        },
+        {
+          "label": "Blood sugar control",
+          "start": {
+            "text": "3 to 12 months"
+          },
+          "cite": "t0r7"
+        },
+        {
+          "label": "Bone density",
+          "start": {
+            "text": "6 months"
+          },
+          "end": {
+            "text": "Continues for at least 3 years"
+          },
+          "cite": "t0r8"
+        }
+      ]
+    }
+  ],
+  "meta": "First change and maximum effect, review of studies from 1976 to 2011",
+  "note": "Time axis on a log scale. Rows without a maximum show only the first change."
+}

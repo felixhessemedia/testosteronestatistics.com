@@ -1,0 +1,33 @@
+{
+  "id": "masturbation-study-sizes",
+  "page": "/does-masturbation-decrease-testosterone",
+  "type": "column",
+  "title": "How many men the cited studies tested",
+  "unit": "men",
+  "tableCaption": "the three studies people cite",
+  "sourceLine": "Source: Exton 2001, Jiang 2003, Fox 1972",
+  "series": [
+    {
+      "name": "Men",
+      "points": [
+        {
+          "label": "Fox 1972",
+          "value": 7,
+          "cite": "t0r2c1"
+        },
+        {
+          "label": "Exton 2001",
+          "value": 10,
+          "cite": "t0r0c1"
+        },
+        {
+          "label": "Jiang 2003, retracted",
+          "value": 28,
+          "muted": true,
+          "cite": "t0r1c1"
+        }
+      ]
+    }
+  ],
+  "meta": "The three studies people cite on masturbation and testosterone"
+}

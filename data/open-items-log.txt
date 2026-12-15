@@ -11,3 +11,18 @@
 27 /does-testosterone-cause-hair-loss | FAQ dropped: Does TRT cause hair loss?
 28 /trt-statistics | extra dropped: Open
 29 /trt-cost | pricesRetrieved date missing (owner)
+--- 2026-12-15 data rule (CLAUDE.md §4): open points and justified exceptions ---
+21 /does-alcohol-lower-testosterone | no chart on purpose: the Santi 2024 abstract gives the mean differences without units; the new table shows them with that note. Chart once the units come from the full text (paywall, owner)
+20 /does-working-out-increase-testosterone | no chart on purpose: the pooled trials found no change in resting testosterone, so there is no measured value to plot; key figures and table cover the page
+12 /testosterone-levels-over-time + 14 /low-testosterone-in-young-men | means 605 to 451 and 665 to 529 ng/dL rest on the AUA press release 2020 (link 404); the Lokeshwar 2020 abstract states the 20% and the decline, not these means. Fix: owner OK to cite the archived copy on web.archive.org, or the Lokeshwar full text
+7 /testosterone-calculator | free testosterone tool stays off: Vermeulen constants not verified from the primary paper (paywall); ISSAM and Carruthers 2007 quote them second-hand. Owner: full text
+29 /trt-cost | price date still missing (owner); chart and table show the reported ranges, sources named, no retrieval date
+30 /trt-before-and-after | timeline chart uses a log time axis (3 weeks to 3 years on one axis), stated in the chart note: the only exception to the 1-2-5 axis rule
+--- 2026-12-15 key figures with sources (checklist item 1) ---
+all | every key figure now shows its source under the label; tools/check.mjs fails if a figure has no source or the source is not in the page's own list. Checked against abstracts or open full texts: Brambilla 2009 (20 to 25%), Diver 2003 (43%), Orwoll 2010 (BMI), Clemesha 2020 (8.3, 1,291%, 807.6% shown as 808%, 272%), Mulligan 2006 (38.7%, 13.8 million, odds ratios 2.38, 2.09, 1.84)
+15 /low-testosterone-statistics | card label corrected: the 13.8 million are men aged 45 and older who visit a primary care doctor (Mulligan 2006 extrapolation), not all US men 45 and older
+6 /free-testosterone-levels | key figure "about 2% of testosterone in blood is free" taken out of the cards: no source on the page states it (the short answer keeps it)
+5 /testosterone-levels-in-women | key figure "50 ng/dL, above this many experts look for a cause" taken out of the cards: no source on the page names this threshold
+28 /trt-statistics | key figure "up to 25% of men on testosterone were never tested first" taken out: no source found; re-add once a source is named
+28 /trt-statistics | 9,962,538 men (Baillargeon 2018) and Medicare spending 108 to 402 million dollars (JAMA Internal Medicine, Medicare analysis) are attributed by the page's own table and source list; full texts not machine-readable (PMC author manuscript without body, jamanetwork blocks fetches). Check by hand
+all | checklist item 2 (separate pill row under the H1 with short uppercase labels) not used on purpose: the key figures have full-phrase labels and a source line, so they form the card group (item 1); uppercase phrases would hurt readability

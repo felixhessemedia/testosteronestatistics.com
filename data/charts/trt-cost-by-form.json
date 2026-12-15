@@ -1,0 +1,59 @@
+{
+  "id": "trt-cost-by-form",
+  "page": "/trt-cost",
+  "type": "range",
+  "title": "Monthly cost of testosterone without insurance",
+  "unit": "dollars",
+  "tableCaption": "monthly cost without insurance, US price guides 2026",
+  "sourceLine": "Source: SingleCare, CoveredUSA, Haute Living, MedSwitcher",
+  "series": [
+    {
+      "name": "Reported price",
+      "points": [
+        {
+          "label": "Generic cypionate injection, with discount cards",
+          "low": 30,
+          "high": 50,
+          "marker": 105,
+          "markerLabel": "retail",
+          "markerApprox": true,
+          "cite": "t0r0c1"
+        },
+        {
+          "label": "Generic gel",
+          "low": 41,
+          "high": 150,
+          "cite": "t0r1c1"
+        },
+        {
+          "label": "Telehealth clinic, all-inclusive",
+          "low": 149,
+          "high": 250,
+          "cite": "t0r6c1"
+        },
+        {
+          "label": "Brand gel (AndroGel and similar)",
+          "low": 400,
+          "high": 700,
+          "cite": "t0r2c1"
+        },
+        {
+          "label": "Nasal gel (Natesto)",
+          "low": 1000,
+          "high": 1000,
+          "approx": true,
+          "cite": "t0r3c1"
+        },
+        {
+          "label": "Oral capsules",
+          "low": 1000,
+          "high": 2000,
+          "cite": "t0r4c1"
+        }
+      ]
+    }
+  ],
+  "meta": "Reported prices in US dollars, price guides 2026; pellets are priced per insertion and not shown",
+  "markerName": "Injection, retail price",
+  "orient": "h"
+}

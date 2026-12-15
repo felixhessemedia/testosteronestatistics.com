@@ -44,4 +44,30 @@
   var names = {}; chips.forEach(function (c) { names['c-' + c.getAttribute('data-k').toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '')] = c.getAttribute('data-k'); });
   function fromHash() { var h = location.hash.slice(1); if (names[h]) { filter(names[h]); var lib = document.getElementById('library'); if (lib) lib.scrollIntoView(); } }
   window.addEventListener('hashchange', fromHash); fromHash();
+  // charts: click a chart (or its zoom pill) for the lightbox, as on the reference; Escape or a click closes it
+  var back = null;
+  function closeBox() { var b = document.querySelector('.chart-lightbox'); if (b) b.remove(); document.removeEventListener('keydown', onKey); if (back) { back.focus(); back = null; } }
+  function onKey(e) { if (e.key === 'Escape') closeBox(); }
+  function openBox(img) {
+    back = document.activeElement;
+    var box = document.createElement('div'); box.className = 'chart-lightbox'; box.tabIndex = -1;
+    box.setAttribute('role', 'dialog'); box.setAttribute('aria-modal', 'true'); box.setAttribute('aria-label', img.getAttribute('alt') || 'Chart');
+    var big = document.createElement('img'); big.src = img.currentSrc || img.src; big.alt = img.getAttribute('alt') || ''; box.appendChild(big);
+    box.addEventListener('click', closeBox); document.body.appendChild(box); document.addEventListener('keydown', onKey); box.focus();
+  }
+  function chartOf(el) { var host = el.closest('.hero-chart-wrap, .chart-block'); return host && host.querySelector('img[src*="/assets/charts/"]'); }
+  document.addEventListener('click', function (e) {
+    var t = e.target; if (!t.closest) return;
+    var pill = t.closest('.chart-pill.is-zoom'); if (pill) { var im = chartOf(pill); if (im) { e.preventDefault(); openBox(im); } return; }
+    var img = t.closest('img');
+    if (img && (img.getAttribute('src') || '').indexOf('/assets/charts/') > -1 && !img.closest('a') && !img.closest('.chart-lightbox')) { e.preventDefault(); openBox(img); return; }
+    var cp = t.closest('[data-copy]'); if (!cp) return;
+    var txt = cp.getAttribute('data-copy'), lbl = cp.querySelector('span') || cp, old = lbl.textContent;
+    var done = function () { cp.classList.add('copied'); lbl.textContent = 'Copied'; setTimeout(function () { cp.classList.remove('copied'); lbl.textContent = old; }, 1600); };
+    if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(txt).then(done, function () { window.prompt('Copy the embed code:', txt); });
+    else window.prompt('Copy the embed code:', txt);
+  });
+  document.addEventListener('keydown', function (e) {
+    if ((e.key === 'Enter' || e.key === ' ') && e.target.closest && e.target.closest('.chart-pill.is-zoom')) { var im = chartOf(e.target); if (im) { e.preventDefault(); openBox(im); } }
+  });
 })();

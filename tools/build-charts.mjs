@@ -1,0 +1,105 @@
+// Chart data strictly from the pages' own tables and text (no new numbers) -> data/charts/<id>.json.
+// Node port of the former build-charts.ps1 (removed 2026-12-15), which wrote label dashes as mojibake.
+// Two kinds of spec in tools/chart-specs.json:
+//   table spec:  { table, label, series: [{ name, col }], marker? }  values are parsed from the table cells
+//   point spec:  { series: [{ name, points: [{ label, value | low+high | start+end, marker?, from }] }] }
+//                every number of a point must occur in the cell or text field named by `from`:
+//                "t<table>r<row>c<col>" or a page field (shortAnswer, plainWords, pills, faq, extras).
+// Optional: labels (display labels, same order as the rows), meta (chart sub line), note, alsoOn (more pages),
+//           source (names that must be listed on the page or in the table caption).
+// Usage: node tools/build-charts.mjs   (exit code 1 on any check failure; nothing is written then)
+import fs from 'node:fs';
+import path from 'node:path';
+
+const ROOT = path.resolve(path.dirname(new URL(import.meta.url).pathname.replace(/^\/([A-Za-z]:)/, '$1')), '..');
+const readJson = (p) => JSON.parse(fs.readFileSync(path.join(ROOT, p), 'utf8').replace(/^﻿/, ''));
+const specs = readJson('tools/chart-specs.json');
+const strip = (s) => String(s ?? '').replace(/<[^>]+>/g, '').replace(/&amp;/g, '&').replace(/&quot;/g, '"').replace(/&lt;/g, '<').replace(/&gt;/g, '>');
+const NUM = '(\\d{1,3}(?:,\\d{3})*(?:\\.\\d+)?)';
+const num = (s) => +String(s).replace(/,/g, '');
+
+function parseCell(raw) {
+  const s = strip(raw);
+  let m = s.match(new RegExp(`^\\D*?${NUM}\\s*(?:%|ng/dL|pg/mL)?\\s*to\\s*${NUM}`));
+  if (m) return { low: num(m[1]), high: num(m[2]), raw: s };
+  m = s.match(new RegExp(NUM));
+  if (m) { const v = num(m[1]); return { low: v, high: v, value: v, raw: s }; }
+  return null;
+}
+
+// Text a point cites: one table cell or one page field.
+function cited(page, from) {
+  const m = /^t(\d+)r(\d+)(?:c(\d+))?$/.exec(from || '');
+  if (m) {
+    const row = page.tables?.[+m[1]]?.rows?.[+m[2]];
+    if (!row) return '';
+    return strip(m[3] == null ? row.join(' | ') : row[+m[3]] ?? '');
+  }
+  const f = page[from];
+  if (f == null) return '';
+  return strip(typeof f === 'string' ? f : JSON.stringify(f));
+}
+// Numbers as they can be written in the text: 1,000 / 1000 / 13.0 / 13
+const numbersIn = (text) => (strip(text).match(/\d[\d,]*(?:\.\d+)?/g) || []).map(num);
+const has = (text, v) => numbersIn(text).some((x) => Math.abs(x - v) < 1e-9);
+
+const errors = [];
+const out = [];
+for (const c of specs) {
+  const page = readJson(`data/pages/${c.page}.json`);
+  const t = c.table != null ? page.tables?.[c.table] : null;
+  if (c.table != null && !t) { errors.push(`${c.id}: page ${c.page} has no table ${c.table}`); continue; }
+  let series;
+  if (c.series.every((s) => s.points)) {
+    // point spec: check each number against what it cites
+    series = c.series.map((s) => ({ name: s.name, ...(s.muted ? { muted: true } : {}), points: s.points.map((p) => {
+      const text = cited(page, p.from);
+      if (!text) errors.push(`${c.id}: "${p.label}" cites ${p.from}, which is empty`);
+      const nums = ['value', 'low', 'high', 'marker'].filter((k) => p[k] != null).map((k) => p[k]);
+      for (const v of nums) if (!has(text, v)) errors.push(`${c.id}: "${p.label}" ${v} not in ${p.from} ("${text.slice(0, 90)}")`);
+      for (const k of ['start', 'end']) if (p[k] && !text.includes(p[k].text)) errors.push(`${c.id}: "${p.label}" ${k} "${p[k].text}" not in ${p.from}`);
+      const { from, ...rest } = p;
+      return { ...rest, cite: from };
+    }) }));
+  } else {
+    // table spec, as in build-charts.ps1
+    const labels = t.rows.map((r) => (Array.isArray(c.label) ? c.label.map((i) => strip(r[i])).join(' – ') : strip(r[c.label])));
+    series = c.series.map((s) => {
+      const points = [];
+      t.rows.forEach((r, i) => {
+        const v = parseCell(r[s.col]);
+        if (!v) { errors.push(`${c.id}: cannot parse "${strip(r[s.col])}"`); return; }
+        const pt = { label: c.labels?.[i] ?? labels[i], raw: v.raw };
+        if (c.type === 'range') { pt.low = v.low; pt.high = v.high; } else pt.value = v.low;
+        if (/^(about|approximately|around|~)/i.test(v.raw)) pt.approx = true;
+        if (c.marker) pt.marker = parseCell(r[c.marker.col])?.low;
+        points.push(pt);
+      });
+      return { name: s.name, points };
+    });
+  }
+  // the source line may only name sources listed on the page (or in the table caption)
+  const pageSrc = (page.sources || []).map((s) => s.label).join(' | ');
+  const src = c.source?.length ? c.source : (page.sources || []).map((s) => s.label);
+  for (const s of src) if (!pageSrc.includes(s) && !(t?.caption || '').includes(s)) errors.push(`${c.id}: source "${s}" not on page ${c.page}`);
+  for (const p of c.alsoOn || []) {
+    const other = readJson(`data/pages/${p}.json`);
+    const otherSrc = (other.sources || []).map((s) => s.label).join(' | ');
+    for (const s of src) if (!otherSrc.includes(s)) errors.push(`${c.id}: source "${s}" not on page ${p} (alsoOn)`);
+  }
+  const o = { id: c.id, page: page.slug, type: c.type, title: c.title, unit: c.unit, tableCaption: t?.caption ?? null, sourceLine: 'Source: ' + src.join(', '), series };
+  for (const k of ['meta', 'note', 'markerName', 'orient', 'decimals']) if (c[k] != null) o[k] = c[k];
+  if (c.marker) o.markerName = c.marker.name;
+  if (c.alsoOn) o.alsoOn = c.alsoOn.map((p) => '/' + p);
+  out.push(o);
+}
+if (errors.length) { console.log('ERRORS:\n' + errors.join('\n')); process.exit(1); }
+fs.mkdirSync(path.join(ROOT, 'data/charts'), { recursive: true });
+const keep = new Set(out.map((o) => o.id + '.json'));
+for (const f of fs.readdirSync(path.join(ROOT, 'data/charts'))) if (!keep.has(f)) fs.unlinkSync(path.join(ROOT, 'data/charts', f));
+for (const o of out) {
+  fs.writeFileSync(path.join(ROOT, 'data/charts', o.id + '.json'), JSON.stringify(o, null, 2) + '\n');
+  const pts = o.series.map((s) => `${s.name}: ${s.points.map((p) => p.value ?? (p.low != null ? `${p.low}-${p.high}` : `${p.start?.text}..${p.end?.text ?? ''}`)).join(', ')}`).join(' ; ');
+  console.log(`${o.id.padEnd(34)} ${o.type.padEnd(10)} ${pts.slice(0, 110)}`);
+}
+console.log(`${out.length} charts`);

@@ -1,0 +1,52 @@
+{
+  "id": "testosterone-by-country",
+  "page": "/testosterone-levels-by-country",
+  "type": "hbar",
+  "title": "Testosterone in men 65 and older, by country and group",
+  "unit": "ng/dL",
+  "tableCaption": "total testosterone in men aged 65 and older, one mass-spectrometry method (Orwoll 2010, Table 1)",
+  "sourceLine": "Source: Orwoll 2010",
+  "series": [
+    {
+      "name": "Mean total testosterone",
+      "points": [
+        {
+          "label": "Hong Kong",
+          "value": 529,
+          "cite": "t0r0c1"
+        },
+        {
+          "label": "Japan",
+          "value": 520,
+          "cite": "t0r1c1"
+        },
+        {
+          "label": "US, Black men",
+          "value": 471,
+          "cite": "t0r2c1"
+        },
+        {
+          "label": "Sweden",
+          "value": 454,
+          "cite": "t0r3c1"
+        },
+        {
+          "label": "US, white men",
+          "value": 454,
+          "cite": "t0r4c1"
+        },
+        {
+          "label": "Tobago",
+          "value": 454,
+          "cite": "t0r5c1"
+        },
+        {
+          "label": "US, Asian men",
+          "value": 441,
+          "cite": "t0r6c1"
+        }
+      ]
+    }
+  ],
+  "meta": "Age-adjusted mean total testosterone, one mass-spectrometry method"
+}

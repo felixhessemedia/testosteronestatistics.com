@@ -1,41 +1,45 @@
 {
-    "id":  "testosterone-percentiles",
-    "page":  "/normal-testosterone-levels",
-    "type":  "bar",
-    "title":  "Testosterone percentiles, healthy non-obese men 19 to 39",
-    "unit":  "ng/dL",
-    "tableCaption":  "percentiles in healthy non-obese men, 19 to 39 (Travison 2017)",
-    "sourceLine":  "Source: Travison 2017",
-    "series":  [
-                   {
-                       "name":  "ng/dL",
-                       "points":  [
-                                      {
-                                          "label":  "2.5th",
-                                          "raw":  "264",
-                                          "value":  264
-                                      },
-                                      {
-                                          "label":  "5th",
-                                          "raw":  "303",
-                                          "value":  303
-                                      },
-                                      {
-                                          "label":  "50th",
-                                          "raw":  "531",
-                                          "value":  531
-                                      },
-                                      {
-                                          "label":  "95th",
-                                          "raw":  "852",
-                                          "value":  852
-                                      },
-                                      {
-                                          "label":  "97.5th",
-                                          "raw":  "916",
-                                          "value":  916
-                                      }
-                                  ]
-                   }
-               ]
+  "id": "testosterone-percentiles",
+  "page": "/normal-testosterone-levels",
+  "type": "column",
+  "title": "Testosterone percentiles, healthy non-obese men 19 to 39",
+  "unit": "ng/dL",
+  "tableCaption": "percentiles in healthy non-obese men, 19 to 39 (Travison 2017)",
+  "sourceLine": "Source: Travison 2017",
+  "series": [
+    {
+      "name": "ng/dL",
+      "points": [
+        {
+          "label": "2.5th percentile",
+          "raw": "264",
+          "value": 264
+        },
+        {
+          "label": "5th percentile",
+          "raw": "303",
+          "value": 303
+        },
+        {
+          "label": "50th percentile",
+          "raw": "531",
+          "value": 531
+        },
+        {
+          "label": "95th percentile",
+          "raw": "852",
+          "value": 852
+        },
+        {
+          "label": "97.5th percentile",
+          "raw": "916",
+          "value": 916
+        }
+      ]
+    }
+  ],
+  "meta": "Harmonized to a CDC reference, 9,054 men in four cohorts",
+  "alsoOn": [
+    "/what-is-a-good-testosterone-level"
+  ]
 }

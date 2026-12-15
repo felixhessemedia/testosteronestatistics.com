@@ -1,50 +1,92 @@
 {
-    "num":  21,
-    "slug":  "/does-alcohol-lower-testosterone",
-    "title":  "Does Alcohol Lower Testosterone? Meta-Analysis of 10,199 Men",
-    "h1":  "Does Alcohol Lower Testosterone?",
-    "metaDescription":  "Regular drinking is linked to lower testosterone in a meta-analysis of 21 studies and 10,199 men. A small amount can briefly raise it.",
-    "shortAnswer":  "Yes, regular drinking is linked to lower testosterone. A 2024 meta-analysis of 21 studies with 10,199 men found significantly lower total and free testosterone in men who drink than in men who do not.",
-    "keyStats":  [
-                     "21 studies",
-                     "30 trials",
-                     "10,199 men"
-                 ],
-    "plainWords":  "Dose matters. A low to moderate amount of alcohol can raise testosterone for a short time. A large amount lowers it, and heavy drinking over years is linked to lasting lower levels. In the meta-analysis the lower levels showed up in healthy men who drink regularly, not after a single occasion and not in men with a diagnosed alcohol use disorder. The exact way alcohol disturbs hormone production is not fully understood.",
-    "faq":  [
-                {
-                    "q":  "Does one drink lower testosterone?",
-                    "a":  "Not according to a 2023 review: low to moderate amounts raised it briefly."
-                }
-            ],
-    "sources":  [
-                    {
-                        "label":  "Santi 2024, Andrology",
-                        "url":  "https://pubmed.ncbi.nlm.nih.gov/37705506/"
-                    },
-                    {
-                        "label":  "Smith 2023, review",
-                        "url":  "https://pubmed.ncbi.nlm.nih.gov/36880700/"
-                    }
-                ],
-    "tables":  [
-
-               ],
-    "extras":  [
-
-               ],
-    "pills":  [
-                  {
-                      "value":  "21",
-                      "label":  "studies"
-                  },
-                  {
-                      "value":  "30",
-                      "label":  "trials"
-                  },
-                  {
-                      "value":  "10,199",
-                      "label":  "men"
-                  }
-              ]
+  "num": 21,
+  "slug": "/does-alcohol-lower-testosterone",
+  "title": "Does Alcohol Lower Testosterone? Meta-Analysis of 10,199 Men",
+  "h1": "Does Alcohol Lower Testosterone?",
+  "metaDescription": "Regular drinking is linked to lower testosterone in a meta-analysis of 21 studies and 10,199 men. A small amount can briefly raise it.",
+  "shortAnswer": "Yes, regular drinking is linked to lower testosterone. A 2024 meta-analysis of 21 studies with 10,199 men found significantly lower total and free testosterone in men who drink than in men who do not.",
+  "keyStats": [
+    "21 studies",
+    "30 trials",
+    "10,199 men"
+  ],
+  "plainWords": "Dose matters. A low to moderate amount of alcohol can raise testosterone for a short time. A large amount lowers it, and heavy drinking over years is linked to lasting lower levels. In the meta-analysis the lower levels showed up in healthy men who drink regularly, not after a single occasion and not in men with a diagnosed alcohol use disorder. The exact way alcohol disturbs hormone production is not fully understood.",
+  "faq": [
+    {
+      "q": "Does one drink lower testosterone?",
+      "a": "Not according to a 2023 review: low to moderate amounts raised it briefly."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Santi 2024, Andrology",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37705506/"
+    },
+    {
+      "label": "Smith 2023, review",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/36880700/"
+    }
+  ],
+  "tables": [
+    {
+      "caption": "pooled results of the 2024 meta-analysis, men who drink versus men who do not",
+      "note": "Mean differences as printed in the abstract, which gives no units. 21 studies with 30 trials and 10,199 subjects. The differences showed up in healthy men who drink regularly, not after a single occasion and not in men with a diagnosed alcohol use disorder.",
+      "header": [
+        "Measure",
+        "Mean difference",
+        "95% confidence interval",
+        "Direction"
+      ],
+      "rows": [
+        [
+          "Total testosterone",
+          "minus 4.02",
+          "minus 6.30 to minus 1.73",
+          "Lower"
+        ],
+        [
+          "Free testosterone",
+          "minus 0.17",
+          "minus 0.23 to minus 0.12",
+          "Lower"
+        ],
+        [
+          "SHBG (carrier protein)",
+          "minus 1.94",
+          "minus 3.37 to minus 0.48",
+          "Lower"
+        ],
+        [
+          "Estradiol",
+          "7.65",
+          "1.06 to 14.23",
+          "Higher"
+        ],
+        [
+          "LH (pituitary signal)",
+          "minus 0.15",
+          "minus 0.36 to 0.06",
+          "No clear change"
+        ]
+      ]
+    }
+  ],
+  "extras": [],
+  "pills": [
+    {
+      "value": "21",
+      "label": "studies",
+      "source": "Santi 2024"
+    },
+    {
+      "value": "30",
+      "label": "trials",
+      "source": "Santi 2024"
+    },
+    {
+      "value": "10,199",
+      "label": "men",
+      "source": "Santi 2024"
+    }
+  ]
 }

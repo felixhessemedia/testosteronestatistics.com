@@ -1,0 +1,39 @@
+{
+  "id": "hair-loss-by-age",
+  "page": "/does-testosterone-cause-hair-loss",
+  "type": "hbar",
+  "title": "Share of men with male pattern hair loss",
+  "unit": "%",
+  "tableCaption": "how common male pattern hair loss is",
+  "sourceLine": "Source: StatPearls, Severi 2003",
+  "series": [
+    {
+      "name": "Share of men",
+      "points": [
+        {
+          "label": "By age 50",
+          "value": 50,
+          "approx": true,
+          "cite": "t0r0c1"
+        },
+        {
+          "label": "By age 70",
+          "value": 80,
+          "approx": true,
+          "cite": "t0r1c1"
+        },
+        {
+          "label": "Age 40 to 55, crown or full baldness",
+          "value": 31,
+          "cite": "t0r2c1"
+        },
+        {
+          "label": "Age 65 to 69, crown or full baldness",
+          "value": 53,
+          "cite": "t0r3c1"
+        }
+      ]
+    }
+  ],
+  "meta": "StatPearls (approximate) and an Australian study of 1,390 men (crown or full baldness)"
+}

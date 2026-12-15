@@ -1,0 +1,63 @@
+{
+  "id": "testosterone-decline-over-time",
+  "page": "/testosterone-levels-over-time",
+  "type": "groupedBar",
+  "title": "Testosterone in US men, first and last measurement",
+  "unit": "ng/dL",
+  "tableCaption": "long-term studies",
+  "sourceLine": "Source: Lokeshwar 2020, AUA press release 2020, Travison 2007, Platz 2019",
+  "series": [
+    {
+      "name": "First measurement",
+      "muted": true,
+      "points": [
+        {
+          "label": "Men 15 to 39, mean, 1999 vs 2016",
+          "value": 605,
+          "cite": "t0r0c3"
+        },
+        {
+          "label": "Same, normal BMI only",
+          "value": 665,
+          "cite": "t0r1c3"
+        },
+        {
+          "label": "Boston-area men 45 to 79, median, 1987 vs 2004",
+          "value": 501,
+          "cite": "t0r2c3"
+        },
+        {
+          "label": "Men 20 to 39, median, 1988-91 vs 1999-2004",
+          "value": 599,
+          "cite": "t0r4c3"
+        }
+      ]
+    },
+    {
+      "name": "Last measurement",
+      "points": [
+        {
+          "label": "Men 15 to 39, mean, 1999 vs 2016",
+          "value": 451,
+          "cite": "t0r0c3"
+        },
+        {
+          "label": "Same, normal BMI only",
+          "value": 529,
+          "cite": "t0r1c3"
+        },
+        {
+          "label": "Boston-area men 45 to 79, median, 1987 vs 2004",
+          "value": 391,
+          "cite": "t0r2c3"
+        },
+        {
+          "label": "Men 20 to 39, median, 1988-91 vs 1999-2004",
+          "value": 542,
+          "cite": "t0r4c3"
+        }
+      ]
+    }
+  ],
+  "meta": "Mean or median total testosterone as each study reports it; Travison 2007: first and third of three waves"
+}

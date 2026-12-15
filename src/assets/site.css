@@ -101,3 +101,106 @@
 .shell-results a small{color:var(--ink-3)}
 .hero-topics .tt b{white-space:normal;overflow:visible;text-overflow:clip}
 .thumb-ph .thumb-ic svg{width:34px;height:34px}
+/* framework additions: visible table caption, update log, network list */
+.data-table caption.table-cap{caption-side:top;text-align:left;font-size:1rem;font-weight:700;color:var(--ink);padding:0 0 10px}
+.data-table-wrap{margin-top:28px}
+.hero-chart-caption a{color:var(--accent)}
+.upd-list{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+.upd-list li{display:grid;grid-template-columns:110px 1fr;gap:4px 14px;padding:14px 16px;border:1px solid var(--line,rgba(255,255,255,.08));border-radius:12px;background:var(--bg-2)}
+.upd-list time{font-family:ui-monospace,Menlo,Consolas,monospace;color:var(--ink-3);font-size:.85rem}
+.upd-list a{color:var(--ink);text-decoration:none}.upd-list a:hover{color:var(--accent)}
+.upd-list small{grid-column:2;color:var(--ink-3)}
+.net-list{margin:0 0 24px;padding:0}
+/* keyword plan: drafts */
+.draft-badge{font-size:.72rem;letter-spacing:.06em;text-transform:uppercase;color:#0a1424;background:var(--accent);border-radius:999px;padding:3px 10px;font-weight:700}
+.draft-ph{border:1px dashed rgba(255,138,61,.45);border-radius:12px;padding:18px;color:var(--ink-3);font-family:ui-monospace,Menlo,Consolas,monospace;font-size:.85rem;margin:10px 0 18px}
+.draft-card{outline:1px dashed rgba(255,138,61,.45);outline-offset:-1px}
+.article:has(.plan),.article-body.plan{max-width:none}
+.plan .data-table{font-size:.82rem}.plan .data-table td:last-child{min-width:260px;color:var(--ink-3)}
+/* === data polish 2026-12-14 (network block; master: _network/blocks/data-polish.css) === */
+/* Figures, tables and charts at the level of the reference site: mono figures in the accent,
+   accent rule on cards, sticky table heads, zebra rows, pill downloads. Uses the site's own
+   --accent, so it needs no change per site.
+   Pass 3 (2026-12-15, probiotics): flat like the reference: no glow, no gradient panels; flat cards and chart frame. */
+.stats-grid{gap:14px}
+.stat-card{background:var(--bg-2);padding:20px 20px 18px;overflow:hidden;transition:border-color .18s,transform .18s,box-shadow .18s}
+.stat-card::before{content:none}
+.stat-card:hover{border-color:color-mix(in srgb,var(--accent) 45%,var(--line));transform:translateY(-2px);box-shadow:0 10px 28px rgba(0,0,0,.28)}
+.stat-card .stat-num{font-family:var(--font-mono);font-weight:700;font-size:clamp(1.65rem,2.5vw,2.1rem);color:var(--accent);letter-spacing:-.02em;font-feature-settings:"tnum";overflow-wrap:anywhere}
+.stat-card .stat-label{color:var(--ink);font-weight:600;line-height:1.35}
+.stat-card .stat-source{font-size:.72rem;line-height:1.5}
+/* 2026-12-15 berberine: unit in stat cards at half size in the body font, next to the number or below it as a whole, so long units
+   ("randomized-trial records") no longer break the big number over 2-3 lines (berberine: 51 of 118 cards at 1440 px, now 0).
+   Needs template markup <span class="stat-num">54<span class="stat-unit"> records</span></span> (helper cardNum in
+   berberine-statistics/build/lib/templates.mjs). Without that markup nothing changes. */
+.stat-card .stat-num .stat-unit{display:inline-block;margin-left:.3em;font-family:var(--font-body,inherit);font-size:.5em;font-weight:600;line-height:1.25;letter-spacing:0;color:var(--ink-2,inherit);overflow-wrap:normal;vertical-align:baseline}
+.callout-card{border-inline-start:3px solid var(--warn);background:linear-gradient(90deg,rgba(251,191,36,.06),var(--bg-2) 55%)}
+.callout-card-num{font-feature-settings:"tnum";letter-spacing:-.01em}
+.ks-list strong{font-family:var(--font-mono);font-size:1.28rem;color:var(--accent);font-feature-settings:"tnum"}
+.ks-list li{transition:background .15s}
+.ks-list li:hover{background:color-mix(in srgb,var(--accent) 6%,var(--bg-2))}
+.data-table-wrap{background:var(--bg-2);box-shadow:0 12px 32px rgba(0,0,0,.18)}
+.data-table thead th{position:sticky;top:0;z-index:1;background:color-mix(in srgb,var(--accent) 7%,var(--bg-2));border-bottom:1px solid color-mix(in srgb,var(--accent) 30%,var(--line));font-size:.72rem;letter-spacing:.07em;padding:12px 14px}
+.data-table tbody tr:nth-child(even){background:rgba(255,255,255,.018)}
+.data-table tbody tr:hover{background:color-mix(in srgb,var(--accent) 7%,transparent)}
+.data-table th[scope=row]{box-shadow:inset 2px 0 0 transparent;transition:box-shadow .15s}
+.data-table tbody tr:hover th[scope=row]{box-shadow:inset 2px 0 0 var(--accent)}
+.data-table .num,.data-table td.num{font-feature-settings:"tnum";font-weight:600}
+.tbl-cap{font-size:.9rem;color:var(--ink);padding:13px 14px}
+.tbl-cap::before{content:"";display:inline-block;width:8px;height:8px;border-radius:2px;background:var(--accent);margin-inline-end:9px;vertical-align:1px}
+/* 2026-12-15 berberine (found by testosterone): visible table captions sit inside the scrolling .data-table-wrap and were cut on phones (75 of 123 at 375 px).
+   Cap the caption at the visible width of the wrapper and keep it in view while the table scrolls. CSS only, no template change; measured: no width change at 375 and 1440 px. */
+.data-table-wrap{container-type:inline-size}
+.data-table-wrap>.data-table>caption.tbl-cap{position:sticky;left:0;box-sizing:border-box;max-width:calc(100vw - 48px);max-width:100cqi}
+.chart-block{background:var(--bg-2);box-shadow:none}
+.chart-title{font-size:1.12rem;color:var(--accent)!important;letter-spacing:-.005em}
+.chart-svg{background:#0f1c30;border:1px solid var(--line);border-radius:14px}
+.chart-dl{gap:6px;align-items:center}
+.chart-foot .chart-dl a{display:inline-flex;align-items:center;height:26px;padding:0 10px;border:1px solid var(--line);border-radius:7px;background:var(--bg-3);font-family:var(--font-mono);font-size:.72rem;color:var(--ink-2);text-decoration:none;transition:border-color .15s,color .15s}
+.chart-foot .chart-dl a:hover{border-color:color-mix(in srgb,var(--accent) 55%,var(--line));color:var(--accent)}
+.chart-data summary{display:inline-flex;align-items:center;gap:6px;padding:5px 0}
+.chart-data[open] summary{color:var(--accent)}
+.kwp table{font-size:.86rem}.kwp td small{color:var(--ink-3)}
+.kwp .tag{display:inline-block;font-family:var(--font-mono);font-size:.68rem;padding:2px 7px;border-radius:6px;border:1px solid var(--line);color:var(--ink-3)}
+.kwp .tag.on{color:var(--good);border-color:rgba(74,222,128,.35);background:rgba(74,222,128,.08)}
+/* reference pass 2 (2026-12-14, berberine): figure lists on one line, mono table heads, calmer figure links in tables */
+.ks-list li{grid-template-columns:minmax(150px,290px) minmax(0,1fr) auto;align-items:center}
+.ks-list strong{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;letter-spacing:-.01em}
+@media (max-width:640px){.ks-list li{grid-template-columns:minmax(0,1fr)}.ks-list strong{white-space:normal}}
+.data-table thead th{font-family:var(--font-mono);text-transform:uppercase;color:var(--ink-2)}
+.data-table td a.stat-ref,.data-table td .stat-ref{text-decoration-thickness:1px;text-underline-offset:4px;text-decoration-color:color-mix(in srgb,var(--accent) 40%,transparent)}
+.stat-pill{transition:border-color .15s,transform .15s}.stat-pill:hover{border-color:color-mix(in srgb,var(--accent) 55%,transparent);transform:translateY(-1px)}
+.stat-pill-value{font-family:var(--font-mono);font-feature-settings:"tnum";color:var(--accent)}
+.chart-meta{font-family:var(--font-mono);font-size:.78rem;color:var(--ink-3)}
+/* 2026-12-15 omega-3: (1) research tables with 8+ columns scrolled sideways on desktop (omega-3: 7 of 95 tables at 1440 px, 9 to 109 px too wide;
+   network: 39 tables with 8+ columns in 6 sites). From 769 px they get a slightly smaller cell font and padding; measured: all 7 fit, phones unchanged.
+   (2) Pill values under the H1 get the small unit like the cards (26 of 145 pill values broke over 2-3 lines at 1440 px). Needs the cardNum
+   markup in the pill too: <span class="stat-pill-value">${cardNum(s)}</span>. Without that markup nothing changes. */
+@media (min-width:769px){.data-table:has(thead th:nth-child(8)) :is(th,td){padding:9px 10px}.data-table:has(thead th:nth-child(8)) td{font-size:.84rem}}
+.stat-pill-value .stat-unit{display:inline-block;margin-left:.25em;font-family:var(--font-body,inherit);font-size:.62em;font-weight:600;line-height:1.25;letter-spacing:0;color:var(--ink-2,inherit);vertical-align:baseline}
+/* 2026-12-15 omega-3: groups of exactly 4 stat cards stood as 3 + 1 (one card alone in the second row) at 1024 and 1440 px, because
+   4 x 220 px does not fit the ~900 px text column (omega-3: 14 of 14 four-card groups). Now 2 x 2; phones stay one column. */
+.stats-grid:has(> .stat-card:nth-child(4):last-child){grid-template-columns:repeat(2,minmax(0,1fr))}
+@media (max-width:560px){.stats-grid:has(> .stat-card:nth-child(4):last-child){grid-template-columns:minmax(0,1fr)}}
+/* === end data polish === */
+.data-table caption.table-cap{padding:13px 14px;font-size:.95rem;background:var(--bg-2);border-bottom:1px solid var(--line)}
+.data-table caption.table-cap::before{content:"";display:inline-block;width:8px;height:8px;border-radius:2px;background:var(--accent);margin-inline-end:9px;vertical-align:1px}
+.hero-chart-wrap img{border-radius:12px}
+/* chart blocks (2026-12-15): reference markup (data-chart-pills), meta under the title, data table, embed copy state */
+.article-body .chart-title{margin:0}
+.chart-head .chart-meta{display:block;margin-top:4px}
+.hero-chart-wrap img,.chart-svg{cursor:zoom-in}
+.chart-dl{display:inline-flex;flex-wrap:wrap}
+.chart-data summary{cursor:pointer;font-size:.78rem;color:var(--ink-3);margin-top:10px}
+.chart-data .data-table-wrap{margin-top:10px}
+[data-chart-pills] .ofs-embed.copied{border-color:var(--good);color:var(--good)}
+/* home topic tiles on phones: no arrow, so long topic names ("Comparisons") are not split mid-word (2026-12-15) */
+@media (max-width:420px){.hero-topics a>svg:last-child{display:none}}
+/* key figures with their source (2026-12-15): source line in mono under the label, as on the reference stat cards */
+.stat-pill-source{display:block;margin-top:auto;padding-top:7px;font-family:var(--font-mono);font-size:10.5px;line-height:1.35;color:var(--ink-3);letter-spacing:0}
+.stat-pill{justify-content:flex-start}
+/* home featured card (2026-12-15): key-figure values on one line (DESIGN-SYSTEM data checklist item 7): two columns on desktop, one on phones */
+.feat .stat-pills{grid-template-columns:repeat(auto-fit,minmax(min(100%,236px),1fr))}
+.feat .stat-pill-value{white-space:nowrap}
+/* key-figure label semibold, as on the reference stat cards (checklist item 1) */
+.stat-pills .stat-pill-label{font-weight:600}

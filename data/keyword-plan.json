@@ -1,0 +1,789 @@
+{
+  "_info": "Keyword and page plan for testosteronestatistics.com. Source: Ahrefs Keywords Explorer, US, 2026-12-14. Seeds (owner): testosterone data, testosterone statistics, testosterone stats (matching terms, 100 rows) plus an overview of 55 head keywords and one SERP check. volume = US searches per month, kd = Ahrefs keyword difficulty, cpc in USD. null = not measured or no data. status: live = built page, planned = draft (noindex, not in sitemap) until the owner approves the plan and sources are researched.",
+  "ahrefsUnits": {
+    "matchingTerms": 3300,
+    "overview": 1265,
+    "serp": 50,
+    "total": 4867,
+    "budget": 5000,
+    "researchSeed": 252
+  },
+  "seedFindings": {
+    "summary": "Only one of the 100 matching terms has real volume: testosterone statistics (150 per month, KD 64, parent topic average testosterone levels). testosterone data and testosterone stats have no measurable volume. The other 99 terms (0 to 20 searches each) show which topics people want statistics for.",
+    "serpTestosteroneStatistics": [
+      {
+        "position": 2,
+        "domain": "urologytimes.com",
+        "dr": 74,
+        "topic": "decline among young US men"
+      },
+      {
+        "position": 3,
+        "domain": "pmc.ncbi.nlm.nih.gov",
+        "dr": 95,
+        "topic": "secular trends in testosterone"
+      },
+      {
+        "position": 4,
+        "domain": "my.clevelandclinic.org",
+        "dr": 92,
+        "topic": "testosterone overview"
+      },
+      {
+        "position": 6,
+        "domain": "forthwithlife.co.uk",
+        "dr": 56,
+        "topic": "UK testosterone levels statistics",
+        "backlinks": 30
+      },
+      {
+        "position": 7,
+        "domain": "sciencedirect.com",
+        "dr": 94,
+        "topic": "decline among adolescent and young adult men"
+      },
+      {
+        "position": 8,
+        "domain": "medichecks.com",
+        "dr": 66,
+        "topic": "normal level for your age"
+      },
+      {
+        "position": 9,
+        "domain": "medlineplus.gov",
+        "dr": 92,
+        "topic": "testosterone test"
+      },
+      {
+        "position": 10,
+        "domain": "pmc.ncbi.nlm.nih.gov",
+        "dr": 95,
+        "topic": "nationally representative estimates (NHANES)"
+      }
+    ],
+    "clusters": [
+      {
+        "topic": "Decline over time and generations",
+        "terms": 27,
+        "page": "/testosterone-levels-over-time"
+      },
+      {
+        "topic": "Decline with age",
+        "terms": 11,
+        "page": "/testosterone-levels-by-age"
+      },
+      {
+        "topic": "TRT: use, prescriptions, risks",
+        "terms": 9,
+        "page": "/trt-statistics"
+      },
+      {
+        "topic": "Low testosterone: how common",
+        "terms": 8,
+        "page": "/low-testosterone-statistics"
+      },
+      {
+        "topic": "Women and the menstrual cycle",
+        "terms": 8,
+        "page": "/testosterone-during-menstrual-cycle"
+      },
+      {
+        "topic": "By country",
+        "terms": 5,
+        "page": "/testosterone-levels-by-country"
+      },
+      {
+        "topic": "By race, NHANES data",
+        "terms": 5,
+        "page": "/testosterone-levels-by-race"
+      },
+      {
+        "topic": "Prostate cancer and heart risk",
+        "terms": 4,
+        "page": "/testosterone-and-prostate-cancer"
+      },
+      {
+        "topic": "Aggression",
+        "terms": 3,
+        "page": "/does-testosterone-make-you-aggressive"
+      },
+      {
+        "topic": "Lifestyle: marijuana, smoking, fasting",
+        "terms": 4,
+        "page": "/does-weed-lower-testosterone"
+      }
+    ],
+    "researchSeed": {
+      "retrieved": "2026-12-14",
+      "seed": "testosterone research",
+      "rows": [
+        {
+          "keyword": "testosterone research news",
+          "volume": 40,
+          "kd": null
+        },
+        {
+          "keyword": "research testosterone",
+          "volume": 30,
+          "kd": null
+        }
+      ],
+      "noise": "9 of the top 12 rows are about buying testosterone \"for research purposes\" (testosterone cypionate, research chemicals) or the supplement brands Sports Research and Premier Research Labs. The site does not build pages for that intent.",
+      "action": "No page for \"testosterone research\". The dated update log and the RSS feed cover \"testosterone research news\"; the home page headings and the WebSite schema carry statistics, stats, research and data."
+    }
+  },
+  "pages": [
+    {
+      "slug": "/",
+      "status": "live",
+      "prio": 1,
+      "keyword": "testosterone statistics",
+      "volume": 150,
+      "kd": 64,
+      "cpc": null,
+      "parent": "average testosterone levels",
+      "secondary": [
+        "testosterone stats",
+        "testosterone data",
+        "stats about testosterone",
+        "male testosterone statistics",
+        "testosterone levels statistics"
+      ],
+      "note": "Hub. The SERP wants decline data and levels by age, so both lead the home page."
+    },
+    {
+      "slug": "/testosterone-levels-by-age",
+      "status": "live",
+      "prio": 1,
+      "keyword": "testosterone levels by age",
+      "volume": 9800,
+      "kd": 50,
+      "cpc": 0.03,
+      "parent": "testosterone levels by age chart",
+      "secondary": [
+        "testosterone levels chart",
+        "testosterone levels decline with age statistics",
+        "testosterone decline with age statistics",
+        "average testosterone levels by age men chart data"
+      ],
+      "dataHeading": "Testosterone levels by age: statistics and data"
+    },
+    {
+      "slug": "/average-testosterone-levels",
+      "status": "live",
+      "prio": 1,
+      "keyword": "average testosterone levels",
+      "volume": 3000,
+      "kd": 39,
+      "cpc": 0.02,
+      "parent": "testosterone",
+      "secondary": [
+        "testosterone levels in men statistics",
+        "normative testosterone data"
+      ],
+      "dataHeading": "Average testosterone levels: statistics and data"
+    },
+    {
+      "slug": "/normal-testosterone-levels",
+      "status": "live",
+      "prio": 1,
+      "keyword": "normal testosterone levels",
+      "volume": 5200,
+      "kd": 43,
+      "cpc": 0.03,
+      "parent": "testosterone",
+      "secondary": [
+        "normative testosterone data"
+      ],
+      "dataHeading": "Normal testosterone levels: reference data"
+    },
+    {
+      "slug": "/testosterone-levels-in-women",
+      "status": "live",
+      "prio": 1,
+      "keyword": "testosterone levels in women",
+      "volume": 3700,
+      "kd": 25,
+      "cpc": 0.4,
+      "parent": "normal testosterone levels in women",
+      "secondary": [],
+      "dataHeading": "Testosterone levels in women: statistics and data"
+    },
+    {
+      "slug": "/free-testosterone-levels",
+      "status": "live",
+      "prio": 1,
+      "keyword": "free testosterone levels",
+      "volume": 7700,
+      "kd": 31,
+      "cpc": 0.2,
+      "parent": "free testosterone range",
+      "secondary": [],
+      "dataHeading": "Free testosterone levels: statistics and data"
+    },
+    {
+      "slug": "/testosterone-calculator",
+      "status": "live",
+      "prio": 1,
+      "keyword": "free testosterone calculator",
+      "volume": 2000,
+      "kd": 9,
+      "cpc": 2.5,
+      "parent": "free testosterone calculator",
+      "secondary": [
+        "testosterone calculator",
+        "bioavailable testosterone",
+        "testosterone ng/dl to nmol/l"
+      ],
+      "note": "Best opening on the site: KD 9, CPC 2.50 USD, plus testosterone calculator (1,000) and bioavailable testosterone (1,600). Needs the free-testosterone tool, which is off until the Vermeulen constants are verified."
+    },
+    {
+      "slug": "/what-is-a-good-testosterone-level",
+      "status": "live",
+      "prio": 2,
+      "keyword": "what is a good testosterone level",
+      "volume": 900,
+      "kd": 42,
+      "cpc": 0.03,
+      "parent": "what does testosterone do for men",
+      "secondary": [],
+      "dataHeading": "What is a good testosterone level: percentile data"
+    },
+    {
+      "slug": "/low-testosterone-levels",
+      "status": "live",
+      "prio": 1,
+      "keyword": "low testosterone levels",
+      "volume": 1200,
+      "kd": 28,
+      "cpc": 2,
+      "parent": "signs of low testosterone",
+      "secondary": [
+        "statistics testosterone deficiency"
+      ],
+      "dataHeading": "Low testosterone levels: cutoff data"
+    },
+    {
+      "slug": "/high-testosterone-levels",
+      "status": "live",
+      "prio": 2,
+      "keyword": "high testosterone levels",
+      "volume": 300,
+      "kd": 33,
+      "cpc": 0.2,
+      "parent": "high testosterone in men",
+      "secondary": [],
+      "dataHeading": "High testosterone levels: statistics and data"
+    },
+    {
+      "slug": "/when-does-testosterone-peak",
+      "status": "live",
+      "prio": 2,
+      "keyword": "when does testosterone peak",
+      "volume": 1100,
+      "kd": 23,
+      "cpc": 0.04,
+      "parent": "testosterone levels by age chart",
+      "secondary": [],
+      "dataHeading": "When testosterone peaks: statistics and data",
+      "note": "Same parent topic as /testosterone-levels-by-age. Keep both, the peak page links to the age page in its first paragraph."
+    },
+    {
+      "slug": "/testosterone-levels-over-time",
+      "status": "live",
+      "prio": 1,
+      "keyword": "testosterone levels over time",
+      "volume": 80,
+      "kd": 61,
+      "cpc": null,
+      "parent": "testosterone levels in men over time",
+      "secondary": [
+        "declining testosterone levels in men statistics",
+        "declining testosterone levels in men data",
+        "declining testosterone levels",
+        "are testosterone levels dropping",
+        "testosterone decline statistics",
+        "testosterone statistics in men in the past 50 years",
+        "declining testosterone levels population data"
+      ],
+      "dataHeading": "Declining testosterone levels in men: statistics and data",
+      "note": "Low volume but 27 of the 100 seed terms and most of the testosterone statistics SERP are about the decline. This is the page journalists will cite."
+    },
+    {
+      "slug": "/testosterone-levels-throughout-the-day",
+      "status": "live",
+      "prio": 2,
+      "keyword": "testosterone levels throughout the day",
+      "volume": 200,
+      "kd": 25,
+      "cpc": 0.25,
+      "parent": "testosterone levels during the day graph male",
+      "secondary": [
+        "testosterone in the morning"
+      ],
+      "dataHeading": "Testosterone levels throughout the day: statistics and data"
+    },
+    {
+      "slug": "/low-testosterone-in-young-men",
+      "status": "live",
+      "prio": 2,
+      "keyword": "low testosterone in young men",
+      "volume": 250,
+      "kd": 31,
+      "cpc": 0.15,
+      "parent": "what causes low testosterone in young males",
+      "secondary": [
+        "testosterone decline in young men statistics"
+      ],
+      "dataHeading": "Low testosterone in young men: statistics and data"
+    },
+    {
+      "slug": "/low-testosterone-statistics",
+      "status": "live",
+      "prio": 1,
+      "keyword": "low testosterone statistics",
+      "volume": 0,
+      "kd": null,
+      "cpc": null,
+      "parent": null,
+      "secondary": [
+        "how common is low testosterone",
+        "statistics on low testosterone",
+        "statistics for low testosterone",
+        "statistics testosterone deficiency"
+      ],
+      "dataHeading": "Low testosterone statistics: how common it is",
+      "note": "how common is low testosterone: 50 per month, KD 46."
+    },
+    {
+      "slug": "/low-testosterone-in-women",
+      "status": "live",
+      "prio": 1,
+      "keyword": "low testosterone in women",
+      "volume": 14000,
+      "kd": 28,
+      "cpc": 0.15,
+      "parent": "low testosterone in women",
+      "secondary": [],
+      "dataHeading": "Low testosterone in women: statistics and data"
+    },
+    {
+      "slug": "/high-testosterone-in-women",
+      "status": "live",
+      "prio": 1,
+      "keyword": "high testosterone in women",
+      "volume": 13000,
+      "kd": 23,
+      "cpc": 0.1,
+      "parent": "high testosterone in women",
+      "secondary": [],
+      "dataHeading": "High testosterone in women: statistics and data"
+    },
+    {
+      "slug": "/testosterone-levels-by-country",
+      "status": "live",
+      "prio": 1,
+      "keyword": "testosterone levels by country",
+      "volume": 150,
+      "kd": 12,
+      "cpc": null,
+      "parent": "which country has the highest testosterone levels",
+      "secondary": [
+        "average testosterone levels by country data",
+        "testosterone statistics by country",
+        "testosterone levels by country statistics",
+        "highest testosterone countries scientific data"
+      ],
+      "dataHeading": "Testosterone levels by country: statistics and data"
+    },
+    {
+      "slug": "/testosterone-levels-by-race",
+      "status": "live",
+      "prio": 2,
+      "keyword": "testosterone levels by race",
+      "volume": 20,
+      "kd": 10,
+      "cpc": null,
+      "parent": "what race has the highest testosterone",
+      "secondary": [
+        "testosterone levels by race nhanes data",
+        "testosterone levels by race scientific data",
+        "nhanes testosterone data"
+      ],
+      "dataHeading": "Testosterone levels by race: NHANES data"
+    },
+    {
+      "slug": "/does-working-out-increase-testosterone",
+      "status": "live",
+      "prio": 1,
+      "keyword": "does working out increase testosterone",
+      "volume": 4300,
+      "kd": 28,
+      "cpc": 0.04,
+      "parent": "does working out increase testosterone",
+      "secondary": [],
+      "dataHeading": "Exercise and testosterone: the trial data"
+    },
+    {
+      "slug": "/does-alcohol-lower-testosterone",
+      "status": "live",
+      "prio": 1,
+      "keyword": "does alcohol lower testosterone",
+      "volume": 1500,
+      "kd": 30,
+      "cpc": 0.15,
+      "parent": "does alcohol lower testosterone",
+      "secondary": [],
+      "dataHeading": "Alcohol and testosterone: the data"
+    },
+    {
+      "slug": "/does-masturbation-decrease-testosterone",
+      "status": "live",
+      "prio": 1,
+      "keyword": "does masturbation decrease testosterone",
+      "volume": 6300,
+      "kd": 40,
+      "cpc": null,
+      "parent": "does masturbation decrease testosterone",
+      "secondary": [],
+      "dataHeading": "Masturbation and testosterone: the study data"
+    },
+    {
+      "slug": "/does-nicotine-lower-testosterone",
+      "status": "live",
+      "prio": 1,
+      "keyword": "does nicotine lower testosterone",
+      "volume": 1400,
+      "kd": 18,
+      "cpc": 1.1,
+      "parent": "nicotine and testosterone",
+      "secondary": [
+        "effect of smoking on testosterone levels"
+      ],
+      "dataHeading": "Nicotine, smoking and testosterone: the data"
+    },
+    {
+      "slug": "/do-testosterone-boosters-work",
+      "status": "live",
+      "prio": 2,
+      "keyword": "do testosterone boosters work",
+      "volume": 2600,
+      "kd": 34,
+      "cpc": 0.8,
+      "parent": "supplements to increase testosterone",
+      "secondary": [],
+      "dataHeading": "Testosterone boosters: the data",
+      "overlap": "testosterone-boosters site plans the same keyword. Owner decides which site keeps it."
+    },
+    {
+      "slug": "/does-ashwagandha-increase-testosterone",
+      "status": "live",
+      "prio": 2,
+      "keyword": "does ashwagandha increase testosterone",
+      "volume": 3500,
+      "kd": 34,
+      "cpc": 0.04,
+      "parent": "ashwagandha testosterone",
+      "secondary": [],
+      "dataHeading": "Ashwagandha and testosterone: the trial data",
+      "overlap": "ashwagandha and testosterone-boosters sites plan the same keyword."
+    },
+    {
+      "slug": "/does-creatine-increase-testosterone",
+      "status": "live",
+      "prio": 2,
+      "keyword": "does creatine increase testosterone",
+      "volume": 1900,
+      "kd": 11,
+      "cpc": 0.05,
+      "parent": "does creatine increase testosterone",
+      "secondary": [],
+      "dataHeading": "Creatine and testosterone: the study data",
+      "overlap": "creatine site (creatinestats.com) plans the same keyword."
+    },
+    {
+      "slug": "/does-testosterone-cause-hair-loss",
+      "status": "live",
+      "prio": 2,
+      "keyword": "does testosterone cause hair loss",
+      "volume": 2800,
+      "kd": 22,
+      "cpc": 0.2,
+      "parent": "does testosterone cause hair loss",
+      "secondary": [],
+      "dataHeading": "Testosterone and hair loss: the data",
+      "overlap": "hair-growth site plans the same keyword."
+    },
+    {
+      "slug": "/trt-statistics",
+      "status": "live",
+      "prio": 1,
+      "keyword": "testosterone replacement therapy statistics",
+      "volume": 20,
+      "kd": null,
+      "cpc": null,
+      "parent": null,
+      "secondary": [
+        "how many men are on trt",
+        "testosterone prescription statistics",
+        "testosterone prescriptions data",
+        "data on testosterone replacement therapy",
+        "testosterone replacement therapy stats and charts"
+      ],
+      "dataHeading": "TRT statistics: prescriptions and use",
+      "note": "how many men are on trt: 30 per month, KD 7."
+    },
+    {
+      "slug": "/trt-cost",
+      "status": "live",
+      "prio": 1,
+      "keyword": "trt cost",
+      "volume": 1600,
+      "kd": 18,
+      "cpc": 2,
+      "parent": "is trt covered by insurance",
+      "secondary": [],
+      "dataHeading": "TRT cost: price data"
+    },
+    {
+      "slug": "/trt-before-and-after",
+      "status": "live",
+      "prio": 1,
+      "keyword": "trt before and after",
+      "volume": 8300,
+      "kd": 8,
+      "cpc": 0.9,
+      "parent": "trt before and after",
+      "secondary": [],
+      "dataHeading": "TRT before and after: the trial data"
+    },
+    {
+      "slug": "/shbg-levels",
+      "status": "planned",
+      "prio": 1,
+      "category": "Levels and ranges",
+      "keyword": "shbg levels",
+      "volume": 2200,
+      "kd": 22,
+      "cpc": 0.03,
+      "parent": "sex hormone binding globulin high female",
+      "secondary": [],
+      "h1": "SHBG Levels",
+      "title": "SHBG Levels: Normal Range by Age and Sex",
+      "why": "High volume at low difficulty, and SHBG is needed to explain free testosterone."
+    },
+    {
+      "slug": "/total-testosterone",
+      "status": "planned",
+      "prio": 1,
+      "category": "Levels and ranges",
+      "keyword": "total testosterone",
+      "volume": 2000,
+      "kd": 23,
+      "cpc": 2,
+      "parent": "testosterone blood test",
+      "secondary": [
+        "nhanes serum testosterone data"
+      ],
+      "h1": "Total Testosterone",
+      "title": "Total Testosterone: What the Test Measures, in Numbers",
+      "why": "CPC 2.00 USD and low difficulty; the page explains the number every other page uses."
+    },
+    {
+      "slug": "/does-fasting-increase-testosterone",
+      "status": "planned",
+      "prio": 1,
+      "category": "Lifestyle and supplements",
+      "keyword": "does fasting increase testosterone",
+      "volume": 800,
+      "kd": 20,
+      "cpc": 0.03,
+      "parent": "does fasting increase testosterone",
+      "secondary": [
+        "fasting growth hormone and testosterone stats"
+      ],
+      "h1": "Does Fasting Increase Testosterone?",
+      "title": "Does Fasting Increase Testosterone? What Studies Measured",
+      "why": "Own parent topic, low difficulty, fits the lifestyle cluster."
+    },
+    {
+      "slug": "/testosterone-and-prostate-cancer",
+      "status": "planned",
+      "prio": 1,
+      "category": "TRT",
+      "keyword": "testosterone and prostate cancer",
+      "volume": 350,
+      "kd": 28,
+      "cpc": 1.9,
+      "parent": "does testosterone cause cancer to grow",
+      "secondary": [
+        "testosterone and prostate cancer challenging dogma with data",
+        "testosterone suppression for prostate cancer statistics"
+      ],
+      "h1": "Testosterone and Prostate Cancer",
+      "title": "Testosterone and Prostate Cancer: What the Data Show",
+      "why": "Appears in the seed terms, CPC 1.90 USD, strong journalistic interest."
+    },
+    {
+      "slug": "/does-weed-lower-testosterone",
+      "status": "planned",
+      "prio": 1,
+      "category": "Lifestyle and supplements",
+      "keyword": "does weed lower testosterone",
+      "volume": 300,
+      "kd": 31,
+      "cpc": null,
+      "parent": "does thc lower testosterone levels",
+      "secondary": [
+        "marijuana low testosterone statistics"
+      ],
+      "h1": "Does Weed Lower Testosterone?",
+      "title": "Does Weed Lower Testosterone? Data From Large Studies",
+      "why": "Appears in the seed terms; completes alcohol and nicotine."
+    },
+    {
+      "slug": "/does-sugar-lower-testosterone",
+      "status": "planned",
+      "prio": 2,
+      "category": "Lifestyle and supplements",
+      "keyword": "does sugar lower testosterone",
+      "volume": 250,
+      "kd": 26,
+      "cpc": null,
+      "parent": "sugar and testosterone",
+      "secondary": [],
+      "h1": "Does Sugar Lower Testosterone?",
+      "title": "Does Sugar Lower Testosterone? What Was Measured",
+      "why": "Low difficulty, own parent topic."
+    },
+    {
+      "slug": "/does-trt-cause-infertility",
+      "status": "planned",
+      "prio": 1,
+      "category": "TRT",
+      "keyword": "does trt cause infertility",
+      "volume": 200,
+      "kd": 14,
+      "cpc": null,
+      "parent": "does trt make you infertile",
+      "secondary": [
+        "testosterone and fertility"
+      ],
+      "h1": "Does TRT Cause Infertility?",
+      "title": "Does TRT Cause Infertility? Sperm Counts in Trials",
+      "why": "KD 14, together with testosterone and fertility 350 searches."
+    },
+    {
+      "slug": "/does-testosterone-make-you-aggressive",
+      "status": "planned",
+      "prio": 2,
+      "category": "Comparisons",
+      "keyword": "does testosterone make you aggressive",
+      "volume": 150,
+      "kd": 25,
+      "cpc": null,
+      "parent": "does testosterone make you angry",
+      "secondary": [
+        "correlation of aggressiveness and testosterone data",
+        "testosterone and aggression statistics"
+      ],
+      "h1": "Does Testosterone Make You Aggressive?",
+      "title": "Does Testosterone Make You Aggressive? The Correlation Data",
+      "why": "Three seed terms ask for the correlation data; a classic press question."
+    },
+    {
+      "slug": "/testosterone-during-menstrual-cycle",
+      "status": "planned",
+      "prio": 2,
+      "category": "Age and time",
+      "keyword": "testosterone during menstrual cycle",
+      "volume": 70,
+      "kd": 21,
+      "cpc": null,
+      "parent": "when is testosterone highest in females during menstrual cycle",
+      "secondary": [
+        "menstrual effect on testosterone data chart",
+        "menses hormone graph and data table testosterone women"
+      ],
+      "h1": "Testosterone During the Menstrual Cycle",
+      "title": "Testosterone During the Menstrual Cycle: Chart by Day",
+      "why": "Eight seed terms ask for this chart and data table."
+    },
+    {
+      "slug": "/testosterone-men-vs-women",
+      "status": "planned",
+      "prio": 3,
+      "category": "Comparisons",
+      "keyword": "testosterone men vs women",
+      "volume": 10,
+      "kd": 47,
+      "cpc": null,
+      "parent": "how much more testosterone do men have than women",
+      "secondary": [
+        "statistics on testosterone/estrogen with men and women"
+      ],
+      "h1": "Testosterone in Men vs Women",
+      "title": "Testosterone in Men vs Women: The Gap in Numbers",
+      "why": "Almost no volume, but a figure journalists quote; built from data already on the site."
+    },
+    {
+      "slug": "/trt-side-effects",
+      "status": "planned",
+      "prio": 3,
+      "category": "TRT",
+      "keyword": "trt side effects",
+      "volume": 9600,
+      "kd": 48,
+      "cpc": 0.06,
+      "parent": "testosterone replacement therapy",
+      "secondary": [
+        "statistics men who have heart attacks after taking testosterone",
+        "testosterone and cardiovascular risk statistics"
+      ],
+      "h1": "TRT Side Effects",
+      "title": "TRT Side Effects: How Often Each One Occurs",
+      "why": "Large volume but KD 48: a hub for later, once the domain has links."
+    },
+    {
+      "slug": "/low-testosterone-symptoms",
+      "status": "planned",
+      "prio": 3,
+      "category": "Prevalence",
+      "keyword": "low testosterone symptoms",
+      "volume": 30000,
+      "kd": 57,
+      "cpc": 0.06,
+      "parent": "signs of low testosterone in men",
+      "secondary": [],
+      "h1": "Low Testosterone Symptoms",
+      "title": "Low Testosterone Symptoms: How Common Each One Is",
+      "why": "Biggest keyword in the niche, KD 57: a hub for later."
+    }
+  ],
+  "neighbourSites": [
+    {
+      "keyword": "does zinc increase testosterone",
+      "volume": 2800,
+      "kd": 50,
+      "site": "zinc"
+    },
+    {
+      "keyword": "does vitamin d increase testosterone",
+      "volume": 400,
+      "kd": 21,
+      "site": "vitamind"
+    },
+    {
+      "keyword": "does sleep affect testosterone",
+      "volume": 80,
+      "kd": 50,
+      "site": "sleep"
+    },
+    {
+      "keyword": "does obesity lower testosterone",
+      "volume": 30,
+      "kd": 30,
+      "site": "weight-loss"
+    }
+  ]
+}

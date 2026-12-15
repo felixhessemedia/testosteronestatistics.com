@@ -1,0 +1,6 @@
+{
+  "_schema": "Dated log of real changes (new page, new data, correction). Newest entries appear on the homepage and in /feed.xml. Only log what actually changed.",
+  "updates": [
+    { "date": "2026-12-08", "title": "Site published with 29 statistics pages and a testosterone calculator", "href": "/", "text": "Levels by age, reference ranges, prevalence of low testosterone, lifestyle effects and TRT, each figure with its source." }
+  ]
+}

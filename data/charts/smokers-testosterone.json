@@ -1,0 +1,28 @@
+{
+  "id": "smokers-testosterone",
+  "page": "/does-nicotine-lower-testosterone",
+  "type": "column",
+  "title": "Total testosterone in current and never smokers",
+  "unit": "nmol/L",
+  "tableCaption": "smokers versus non-smokers",
+  "sourceLine": "Source: Chinese multi-centre study",
+  "series": [
+    {
+      "name": "Total testosterone",
+      "points": [
+        {
+          "label": "Current smokers",
+          "value": 15.74,
+          "cite": "t0r1c2"
+        },
+        {
+          "label": "Never smokers",
+          "value": 14.73,
+          "muted": true,
+          "cite": "t0r1c2"
+        }
+      ]
+    }
+  ],
+  "meta": "Chinese multi-centre study, 5,965 men aged 40 to 79"
+}

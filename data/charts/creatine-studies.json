@@ -1,0 +1,27 @@
+{
+  "id": "creatine-studies",
+  "page": "/does-creatine-increase-testosterone",
+  "type": "donut",
+  "title": "What 12 studies found on creatine and testosterone",
+  "unit": "studies",
+  "tableCaption": "the key studies",
+  "sourceLine": "Source: Antonio 2021",
+  "series": [
+    {
+      "name": "Studies",
+      "points": [
+        {
+          "label": "No change",
+          "value": 10,
+          "cite": "t0r1c2"
+        },
+        {
+          "label": "Small increase",
+          "value": 2,
+          "cite": "t0r1c2"
+        }
+      ]
+    }
+  ],
+  "meta": "Studies counted in a 2021 review"
+}

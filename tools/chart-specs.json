@@ -1,17 +1,954 @@
 [
-  { "id": "testosterone-by-age-zhu", "page": "testosterone-levels-by-age", "table": 0, "type": "range", "label": 0, "series": [{ "name": "Typical range", "col": 1 }], "unit": "ng/dL", "title": "Typical testosterone range by age, men 20 to 44", "source": ["Zhu 2022"] },
-  { "id": "testosterone-by-age-mmas", "page": "testosterone-levels-by-age", "table": 1, "type": "range", "label": 0, "series": [{ "name": "Normal range", "col": 1 }], "unit": "ng/dL", "title": "Normal testosterone range by age, healthy men 40 to 79", "source": ["MMAS"] },
-  { "id": "testosterone-median-by-age", "page": "testosterone-levels-by-age", "table": 2, "type": "bar", "label": 0, "series": [{ "name": "Median", "col": 1 }], "unit": "ng/dL", "title": "Median testosterone by age, all US men", "source": ["Platz 2019"] },
-  { "id": "average-testosterone-studies", "page": "average-testosterone-levels", "table": 0, "type": "bar", "label": [0, 1], "series": [{ "name": "Average", "col": 2 }], "unit": "ng/dL", "title": "Average testosterone in five large studies", "source": ["Zhu 2022", "Travison 2017", "Platz 2019", "Bhasin 2011"] },
-  { "id": "testosterone-percentiles", "page": "normal-testosterone-levels", "table": 0, "type": "bar", "label": 0, "series": [{ "name": "ng/dL", "col": 1 }], "unit": "ng/dL", "title": "Testosterone percentiles, healthy non-obese men 19 to 39", "source": ["Travison 2017"] },
-  { "id": "women-reference-ranges", "page": "testosterone-levels-in-women", "table": 0, "type": "range", "label": 0, "series": [{ "name": "Penn State Health", "col": 1 }, { "name": "ARUP Laboratories", "col": 2 }], "unit": "ng/dL", "title": "Lab reference ranges for testosterone in women", "source": ["Penn State Health", "ARUP"] },
-  { "id": "free-testosterone-by-age", "page": "free-testosterone-levels", "table": 0, "type": "range", "label": 0, "series": [{ "name": "Middle half of men", "col": 2 }], "marker": { "name": "Median", "col": 1 }, "unit": "pg/mL", "title": "Estimated free testosterone by age, all US men", "source": ["Platz 2019"] },
-  { "id": "top-of-normal-range", "page": "high-testosterone-levels", "table": 0, "type": "bar", "label": 0, "series": [{ "name": "97.5th percentile", "col": 1 }], "unit": "ng/dL", "title": "Top of the normal testosterone range (97.5th percentile)", "source": ["Travison 2017", "Kelsey 2014", "MMAS"] },
-  { "id": "testosterone-time-of-day", "page": "testosterone-levels-throughout-the-day", "table": 0, "type": "range", "label": 0, "series": [{ "name": "Mean", "col": 1 }], "unit": "ng/dL", "title": "Mean testosterone by time of blood draw, men under 45", "source": ["Brambilla 2009"] },
-  { "id": "low-testosterone-prevalence", "page": "low-testosterone-statistics", "table": 0, "type": "bar", "label": 0, "series": [{ "name": "Prevalence", "col": 3 }], "unit": "%", "title": "Prevalence of low testosterone by study and definition", "source": ["Mulligan 2006", "Araujo 2007", "Wu 2010", "Lokeshwar 2020"] },
-  { "id": "testosterone-women-symptoms", "page": "high-testosterone-in-women", "table": 0, "type": "bar", "label": 0, "series": [{ "name": "Mean testosterone", "col": 1 }], "unit": "ng/dL", "title": "Mean testosterone by symptoms in 271 women", "source": ["Braunstein 1999"] },
-  { "id": "testosterone-by-race-all", "page": "testosterone-levels-by-race", "table": 0, "type": "groupedBar", "label": 0, "series": [{ "name": "20 to 39", "col": 1 }, { "name": "40 to 59", "col": 2 }, { "name": "60 and older", "col": 3 }], "unit": "ng/dL", "title": "Median total testosterone by race and age, all US men", "source": ["Platz 2019"] },
-  { "id": "testosterone-by-race-lean", "page": "testosterone-levels-by-race", "table": 1, "type": "groupedBar", "label": 0, "series": [{ "name": "20 to 39", "col": 1 }, { "name": "40 to 59", "col": 2 }, { "name": "60 and older", "col": 3 }], "unit": "ng/dL", "title": "Median total testosterone by race and age, lean healthy US men", "source": ["Platz 2019"] },
-  { "id": "booster-ingredient-evidence", "page": "do-testosterone-boosters-work", "table": 0, "type": "bar", "label": 0, "series": [{ "name": "Share of ingredients", "col": 1 }], "unit": "%", "title": "Published evidence for 109 testosterone booster ingredients", "source": [] },
-  { "id": "trt-use-by-year", "page": "trt-statistics", "table": 0, "type": "line", "label": 0, "series": [{ "name": "All users", "col": 1 }, { "name": "New users", "col": 2 }], "unit": "%", "title": "Testosterone use among insured US men 30 and older", "source": ["Baillargeon 2018"] }
+ {
+  "id": "testosterone-by-age-zhu",
+  "page": "testosterone-levels-by-age",
+  "table": 0,
+  "type": "range",
+  "label": 0,
+  "series": [
+   {
+    "name": "Typical range",
+    "col": 1
+   }
+  ],
+  "unit": "ng/dL",
+  "title": "Typical testosterone range by age, men 20 to 44",
+  "meta": "Middle third of US men in each age group",
+  "source": [
+   "Zhu 2022"
+  ]
+ },
+ {
+  "id": "testosterone-by-age-mmas",
+  "page": "testosterone-levels-by-age",
+  "table": 1,
+  "type": "range",
+  "label": 0,
+  "series": [
+   {
+    "name": "Normal range",
+    "col": 1
+   }
+  ],
+  "unit": "ng/dL",
+  "title": "Normal testosterone range by age, healthy men 40 to 79",
+  "meta": "Massachusetts Male Aging Study",
+  "source": [
+   "MMAS"
+  ]
+ },
+ {
+  "id": "testosterone-median-by-age",
+  "page": "testosterone-levels-by-age",
+  "table": 2,
+  "type": "column",
+  "label": 0,
+  "series": [
+   {
+    "name": "Median",
+    "col": 1
+   }
+  ],
+  "unit": "ng/dL",
+  "title": "Median testosterone by age, all US men",
+  "meta": "Median total testosterone, NHANES 1999 to 2004",
+  "source": [
+   "Platz 2019"
+  ]
+ },
+ {
+  "id": "average-testosterone-studies",
+  "page": "average-testosterone-levels",
+  "table": 0,
+  "type": "hbar",
+  "label": [
+   0,
+   1
+  ],
+  "labels": [
+   "Zhu 2022, US men 20 to 44 (mean)",
+   "Travison 2017, healthy men 19 to 39",
+   "Platz 2019, all US men 20 to 39",
+   "Platz 2019, lean, never-smoking, healthy men 20 to 39",
+   "Bhasin 2011, Framingham men 19 to 40"
+  ],
+  "series": [
+   {
+    "name": "Average",
+    "col": 2
+   }
+  ],
+  "unit": "ng/dL",
+  "title": "Average testosterone in five large studies",
+  "meta": "Median total testosterone unless marked as mean",
+  "source": [
+   "Zhu 2022",
+   "Travison 2017",
+   "Platz 2019",
+   "Bhasin 2011"
+  ]
+ },
+ {
+  "id": "testosterone-percentiles",
+  "page": "normal-testosterone-levels",
+  "table": 0,
+  "type": "column",
+  "label": 0,
+  "labels": [
+   "2.5th percentile",
+   "5th percentile",
+   "50th percentile",
+   "95th percentile",
+   "97.5th percentile"
+  ],
+  "series": [
+   {
+    "name": "ng/dL",
+    "col": 1
+   }
+  ],
+  "unit": "ng/dL",
+  "title": "Testosterone percentiles, healthy non-obese men 19 to 39",
+  "meta": "Harmonized to a CDC reference, 9,054 men in four cohorts",
+  "source": [
+   "Travison 2017"
+  ],
+  "alsoOn": [
+   "what-is-a-good-testosterone-level"
+  ]
+ },
+ {
+  "id": "women-reference-ranges",
+  "page": "testosterone-levels-in-women",
+  "table": 0,
+  "type": "range",
+  "label": 0,
+  "series": [
+   {
+    "name": "Penn State Health",
+    "col": 1
+   },
+   {
+    "name": "ARUP Laboratories",
+    "col": 2
+   }
+  ],
+  "unit": "ng/dL",
+  "title": "Lab reference ranges for testosterone in women",
+  "meta": "Total testosterone by mass spectrometry, by age group",
+  "source": [
+   "Penn State Health",
+   "ARUP"
+  ],
+  "alsoOn": [
+   "low-testosterone-in-women"
+  ]
+ },
+ {
+  "id": "free-testosterone-by-age",
+  "page": "free-testosterone-levels",
+  "table": 0,
+  "type": "range",
+  "label": 0,
+  "series": [
+   {
+    "name": "Middle half of men",
+    "col": 2
+   }
+  ],
+  "marker": {
+   "name": "Median",
+   "col": 1
+  },
+  "unit": "pg/mL",
+  "title": "Estimated free testosterone by age, all US men",
+  "meta": "NHANES 1999 to 2004",
+  "source": [
+   "Platz 2019"
+  ]
+ },
+ {
+  "id": "top-of-normal-range",
+  "page": "high-testosterone-levels",
+  "table": 0,
+  "type": "hbar",
+  "label": 0,
+  "series": [
+   {
+    "name": "97.5th percentile",
+    "col": 1
+   }
+  ],
+  "unit": "ng/dL",
+  "title": "Top of the normal testosterone range",
+  "meta": "97.5th percentile by study and age",
+  "source": [
+   "Travison 2017",
+   "Kelsey 2014",
+   "MMAS"
+  ]
+ },
+ {
+  "id": "testosterone-time-of-day",
+  "page": "testosterone-levels-throughout-the-day",
+  "table": 0,
+  "type": "range",
+  "label": 0,
+  "series": [
+   {
+    "name": "Mean",
+    "col": 1
+   }
+  ],
+  "unit": "ng/dL",
+  "title": "Mean testosterone by time of blood draw, men under 45",
+  "meta": "Single values are approximate means; 2 pm is a range",
+  "source": [
+   "Brambilla 2009"
+  ]
+ },
+ {
+  "id": "low-testosterone-prevalence",
+  "page": "low-testosterone-statistics",
+  "table": 0,
+  "type": "hbar",
+  "label": 0,
+  "series": [
+   {
+    "name": "Prevalence",
+    "col": 3
+   }
+  ],
+  "unit": "%",
+  "title": "Prevalence of low testosterone by study",
+  "meta": "Share of men below each study's definition; definitions differ",
+  "source": [
+   "Mulligan 2006",
+   "Araujo 2007",
+   "Wu 2010",
+   "Lokeshwar 2020"
+  ]
+ },
+ {
+  "id": "testosterone-women-symptoms",
+  "page": "high-testosterone-in-women",
+  "table": 0,
+  "type": "hbar",
+  "label": 0,
+  "series": [
+   {
+    "name": "Mean testosterone",
+    "col": 1
+   }
+  ],
+  "unit": "ng/dL",
+  "title": "Mean testosterone by symptoms in 271 women",
+  "meta": "Total testosterone by symptom group",
+  "source": [
+   "Braunstein 1999"
+  ]
+ },
+ {
+  "id": "testosterone-by-race-all",
+  "page": "testosterone-levels-by-race",
+  "table": 0,
+  "type": "groupedBar",
+  "label": 0,
+  "series": [
+   {
+    "name": "20 to 39",
+    "col": 1
+   },
+   {
+    "name": "40 to 59",
+    "col": 2
+   },
+   {
+    "name": "60 and older",
+    "col": 3
+   }
+  ],
+  "unit": "ng/dL",
+  "title": "Median total testosterone by race and age, all US men",
+  "meta": "NHANES 1999 to 2004",
+  "source": [
+   "Platz 2019"
+  ]
+ },
+ {
+  "id": "testosterone-by-race-lean",
+  "page": "testosterone-levels-by-race",
+  "table": 1,
+  "type": "groupedBar",
+  "label": 0,
+  "series": [
+   {
+    "name": "20 to 39",
+    "col": 1
+   },
+   {
+    "name": "40 to 59",
+    "col": 2
+   },
+   {
+    "name": "60 and older",
+    "col": 3
+   }
+  ],
+  "unit": "ng/dL",
+  "title": "Median total testosterone by race and age, lean healthy US men",
+  "meta": "Same survey, lean, healthy men",
+  "source": [
+   "Platz 2019"
+  ]
+ },
+ {
+  "id": "booster-ingredient-evidence",
+  "page": "do-testosterone-boosters-work",
+  "table": 0,
+  "type": "hbar",
+  "label": 0,
+  "series": [
+   {
+    "name": "Share of ingredients",
+    "col": 1
+   }
+  ],
+  "unit": "%",
+  "title": "Published evidence for 109 testosterone booster ingredients",
+  "meta": "Share of ingredients by what the published data show",
+  "source": []
+ },
+ {
+  "id": "trt-use-by-year",
+  "page": "trt-statistics",
+  "table": 0,
+  "type": "line",
+  "label": 0,
+  "series": [
+   {
+    "name": "All users",
+    "col": 1
+   },
+   {
+    "name": "New users",
+    "col": 2
+   }
+  ],
+  "unit": "%",
+  "title": "Testosterone use among insured US men 30 and older",
+  "meta": "Share of insured US men aged 30 and older using testosterone",
+  "source": [
+   "Baillargeon 2018"
+  ]
+ },
+ {
+  "id": "testosterone-decline-over-time",
+  "page": "testosterone-levels-over-time",
+  "table": 0,
+  "type": "groupedBar",
+  "unit": "ng/dL",
+  "title": "Testosterone in US men, first and last measurement",
+  "meta": "Mean or median total testosterone as each study reports it; Travison 2007: first and third of three waves",
+  "source": [
+   "Lokeshwar 2020",
+   "AUA press release 2020",
+   "Travison 2007",
+   "Platz 2019"
+  ],
+  "series": [
+   {
+    "name": "First measurement",
+    "muted": true,
+    "points": [
+     {
+      "label": "Men 15 to 39, mean, 1999 vs 2016",
+      "value": 605,
+      "from": "t0r0c3"
+     },
+     {
+      "label": "Same, normal BMI only",
+      "value": 665,
+      "from": "t0r1c3"
+     },
+     {
+      "label": "Boston-area men 45 to 79, median, 1987 vs 2004",
+      "value": 501,
+      "from": "t0r2c3"
+     },
+     {
+      "label": "Men 20 to 39, median, 1988-91 vs 1999-2004",
+      "value": 599,
+      "from": "t0r4c3"
+     }
+    ]
+   },
+   {
+    "name": "Last measurement",
+    "points": [
+     {
+      "label": "Men 15 to 39, mean, 1999 vs 2016",
+      "value": 451,
+      "from": "t0r0c3"
+     },
+     {
+      "label": "Same, normal BMI only",
+      "value": 529,
+      "from": "t0r1c3"
+     },
+     {
+      "label": "Boston-area men 45 to 79, median, 1987 vs 2004",
+      "value": 391,
+      "from": "t0r2c3"
+     },
+     {
+      "label": "Men 20 to 39, median, 1988-91 vs 1999-2004",
+      "value": 542,
+      "from": "t0r4c3"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "testosterone-peak-age",
+  "page": "when-does-testosterone-peak",
+  "table": 0,
+  "type": "range",
+  "unit": "nmol/L",
+  "title": "Testosterone at the peak and at age 40",
+  "meta": "Model built on 13 studies of healthy males",
+  "markerName": "Average",
+  "source": [
+   "Kelsey 2014"
+  ],
+  "series": [
+   {
+    "name": "Range",
+    "points": [
+     {
+      "label": "Age 19 (peak)",
+      "low": 7.2,
+      "high": 31.1,
+      "marker": 15.4,
+      "from": "t0r0c1"
+     },
+     {
+      "label": "Age 40",
+      "low": 6.6,
+      "high": 25.3,
+      "marker": 13,
+      "from": "t0r1c1"
+     }
+    ]
+   }
+  ],
+  "decimals": 1
+ },
+ {
+  "id": "low-testosterone-cutoffs",
+  "page": "low-testosterone-levels",
+  "table": 0,
+  "type": "hbar",
+  "unit": "ng/dL",
+  "title": "Cutoffs for low testosterone in use",
+  "meta": "Guideline cutoffs and the age-specific cutoffs proposed in 2022",
+  "source": [
+   "AUA guideline 2018",
+   "Endocrine Society guideline 2018",
+   "Wu 2010",
+   "Zhu 2022"
+  ],
+  "series": [
+   {
+    "name": "Cutoff",
+    "points": [
+     {
+      "label": "American Urological Association, 2018",
+      "value": 300,
+      "from": "t0r0c1"
+     },
+     {
+      "label": "Endocrine Society, 2018",
+      "value": 264,
+      "from": "t0r1c1"
+     },
+     {
+      "label": "European Male Ageing Study, 2010, plus three symptoms",
+      "value": 320,
+      "from": "t0r2c1"
+     },
+     {
+      "label": "Zhu 2022 proposal, age 20 to 24",
+      "value": 409,
+      "from": "t0r3c1"
+     },
+     {
+      "label": "Zhu 2022 proposal, age 25 to 29",
+      "value": 413,
+      "from": "t0r3c1"
+     },
+     {
+      "label": "Zhu 2022 proposal, age 30 to 34",
+      "value": 359,
+      "from": "t0r3c1"
+     },
+     {
+      "label": "Zhu 2022 proposal, age 35 to 39",
+      "value": 352,
+      "from": "t0r3c1"
+     },
+     {
+      "label": "Zhu 2022 proposal, age 40 to 44",
+      "value": 350,
+      "from": "t0r3c1"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "trt-effects-timeline",
+  "page": "trt-before-and-after",
+  "table": 0,
+  "type": "timeline",
+  "unit": "",
+  "title": "When the effects of TRT show up",
+  "meta": "First change and maximum effect, review of studies from 1976 to 2011",
+  "source": [
+   "Saad 2011"
+  ],
+  "series": [
+   {
+    "name": "Effect",
+    "points": [
+     {
+      "label": "Sexual interest",
+      "start": {
+       "text": "3 weeks"
+      },
+      "end": {
+       "text": "6 weeks"
+      },
+      "from": "t0r0"
+     },
+     {
+      "label": "Quality of life",
+      "start": {
+       "text": "3 to 4 weeks"
+      },
+      "end": {
+       "text": "Later"
+      },
+      "from": "t0r1"
+     },
+     {
+      "label": "Depressive mood",
+      "start": {
+       "text": "3 to 6 weeks"
+      },
+      "end": {
+       "text": "18 to 30 weeks"
+      },
+      "from": "t0r2"
+     },
+     {
+      "label": "Blood fats",
+      "start": {
+       "text": "4 weeks"
+      },
+      "end": {
+       "text": "6 to 12 months"
+      },
+      "from": "t0r3"
+     },
+     {
+      "label": "Erections and ejaculation",
+      "start": {
+       "text": "Up to 6 months"
+      },
+      "from": "t0r4"
+     },
+     {
+      "label": "Fat mass, lean mass, muscle strength",
+      "start": {
+       "text": "12 to 16 weeks"
+      },
+      "end": {
+       "text": "6 to 12 months"
+      },
+      "from": "t0r5"
+     },
+     {
+      "label": "Red blood cell count",
+      "start": {
+       "text": "3 months"
+      },
+      "end": {
+       "text": "9 to 12 months"
+      },
+      "from": "t0r6"
+     },
+     {
+      "label": "Blood sugar control",
+      "start": {
+       "text": "3 to 12 months"
+      },
+      "from": "t0r7"
+     },
+     {
+      "label": "Bone density",
+      "start": {
+       "text": "6 months"
+      },
+      "end": {
+       "text": "Continues for at least 3 years"
+      },
+      "from": "t0r8"
+     }
+    ]
+   }
+  ],
+  "note": "Time axis on a log scale. Rows without a maximum show only the first change."
+ },
+ {
+  "id": "trt-cost-by-form",
+  "page": "trt-cost",
+  "table": 0,
+  "type": "range",
+  "unit": "dollars",
+  "title": "Monthly cost of testosterone without insurance",
+  "meta": "Reported prices in US dollars, price guides 2026; pellets are priced per insertion and not shown",
+  "markerName": "Injection, retail price",
+  "source": [
+   "SingleCare",
+   "CoveredUSA",
+   "Haute Living",
+   "MedSwitcher"
+  ],
+  "series": [
+   {
+    "name": "Reported price",
+    "points": [
+     {
+      "label": "Generic cypionate injection, with discount cards",
+      "low": 30,
+      "high": 50,
+      "marker": 105,
+      "from": "t0r0c1",
+      "markerLabel": "retail",
+      "markerApprox": true
+     },
+     {
+      "label": "Generic gel",
+      "low": 41,
+      "high": 150,
+      "from": "t0r1c1"
+     },
+     {
+      "label": "Telehealth clinic, all-inclusive",
+      "low": 149,
+      "high": 250,
+      "from": "t0r6c1"
+     },
+     {
+      "label": "Brand gel (AndroGel and similar)",
+      "low": 400,
+      "high": 700,
+      "from": "t0r2c1"
+     },
+     {
+      "label": "Nasal gel (Natesto)",
+      "low": 1000,
+      "high": 1000,
+      "from": "t0r3c1",
+      "approx": true
+     },
+     {
+      "label": "Oral capsules",
+      "low": 1000,
+      "high": 2000,
+      "from": "t0r4c1"
+     }
+    ]
+   }
+  ],
+  "orient": "h"
+ },
+ {
+  "id": "ashwagandha-trial-2022",
+  "page": "does-ashwagandha-increase-testosterone",
+  "table": 0,
+  "type": "groupedBar",
+  "unit": "ng/dL",
+  "title": "Testosterone before and after 8 weeks of ashwagandha or placebo",
+  "meta": "2022 trial, 50 men with low sexual desire",
+  "source": [
+   "Health Science Reports trial, 2022"
+  ],
+  "series": [
+   {
+    "name": "Before",
+    "muted": true,
+    "points": [
+     {
+      "label": "Ashwagandha, 300 mg twice a day",
+      "value": 403,
+      "from": "t0r1c3"
+     },
+     {
+      "label": "Placebo",
+      "value": 416,
+      "from": "t0r1c3"
+     }
+    ]
+   },
+   {
+    "name": "After 8 weeks",
+    "points": [
+     {
+      "label": "Ashwagandha, 300 mg twice a day",
+      "value": 475,
+      "from": "t0r1c3"
+     },
+     {
+      "label": "Placebo",
+      "value": 421,
+      "from": "t0r1c3"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "creatine-studies",
+  "page": "does-creatine-increase-testosterone",
+  "table": 0,
+  "type": "donut",
+  "unit": "studies",
+  "title": "What 12 studies found on creatine and testosterone",
+  "meta": "Studies counted in a 2021 review",
+  "source": [
+   "Antonio 2021"
+  ],
+  "series": [
+   {
+    "name": "Studies",
+    "points": [
+     {
+      "label": "No change",
+      "value": 10,
+      "from": "t0r1c2"
+     },
+     {
+      "label": "Small increase",
+      "value": 2,
+      "from": "t0r1c2"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "masturbation-study-sizes",
+  "page": "does-masturbation-decrease-testosterone",
+  "table": 0,
+  "type": "column",
+  "unit": "men",
+  "title": "How many men the cited studies tested",
+  "meta": "The three studies people cite on masturbation and testosterone",
+  "source": [
+   "Exton 2001",
+   "Jiang 2003",
+   "Fox 1972"
+  ],
+  "series": [
+   {
+    "name": "Men",
+    "points": [
+     {
+      "label": "Fox 1972",
+      "value": 7,
+      "from": "t0r2c1"
+     },
+     {
+      "label": "Exton 2001",
+      "value": 10,
+      "from": "t0r0c1"
+     },
+     {
+      "label": "Jiang 2003, retracted",
+      "value": 28,
+      "from": "t0r1c1",
+      "muted": true
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "smokers-testosterone",
+  "page": "does-nicotine-lower-testosterone",
+  "table": 0,
+  "type": "column",
+  "unit": "nmol/L",
+  "title": "Total testosterone in current and never smokers",
+  "meta": "Chinese multi-centre study, 5,965 men aged 40 to 79",
+  "source": [
+   "Chinese multi-centre study"
+  ],
+  "series": [
+   {
+    "name": "Total testosterone",
+    "points": [
+     {
+      "label": "Current smokers",
+      "value": 15.74,
+      "from": "t0r1c2"
+     },
+     {
+      "label": "Never smokers",
+      "value": 14.73,
+      "from": "t0r1c2",
+      "muted": true
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "hair-loss-by-age",
+  "page": "does-testosterone-cause-hair-loss",
+  "table": 0,
+  "type": "hbar",
+  "unit": "%",
+  "title": "Share of men with male pattern hair loss",
+  "meta": "StatPearls (approximate) and an Australian study of 1,390 men (crown or full baldness)",
+  "source": [
+   "StatPearls",
+   "Severi 2003"
+  ],
+  "series": [
+   {
+    "name": "Share of men",
+    "points": [
+     {
+      "label": "By age 50",
+      "value": 50,
+      "from": "t0r0c1",
+      "approx": true
+     },
+     {
+      "label": "By age 70",
+      "value": 80,
+      "from": "t0r1c1",
+      "approx": true
+     },
+     {
+      "label": "Age 40 to 55, crown or full baldness",
+      "value": 31,
+      "from": "t0r2c1"
+     },
+     {
+      "label": "Age 65 to 69, crown or full baldness",
+      "value": 53,
+      "from": "t0r3c1"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "young-men-cutoffs",
+  "page": "low-testosterone-in-young-men",
+  "table": 0,
+  "type": "column",
+  "unit": "ng/dL",
+  "title": "Proposed cutoff for low testosterone by age",
+  "meta": "Age-specific cutoffs for US men proposed in Zhu 2022",
+  "source": [
+   "Zhu 2022"
+  ],
+  "series": [
+   {
+    "name": "Cutoff",
+    "points": [
+     {
+      "label": "20 to 24",
+      "value": 409,
+      "from": "t0r4c1"
+     },
+     {
+      "label": "25 to 29",
+      "value": 413,
+      "from": "t0r5c1"
+     },
+     {
+      "label": "30 to 34",
+      "value": 359,
+      "from": "t0r6c1"
+     },
+     {
+      "label": "35 to 39",
+      "value": 352,
+      "from": "t0r7c1"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "testosterone-by-country",
+  "page": "testosterone-levels-by-country",
+  "table": 0,
+  "type": "hbar",
+  "unit": "ng/dL",
+  "title": "Testosterone in men 65 and older, by country and group",
+  "meta": "Age-adjusted mean total testosterone, one mass-spectrometry method",
+  "source": [
+   "Orwoll 2010"
+  ],
+  "series": [
+   {
+    "name": "Mean total testosterone",
+    "points": [
+     {
+      "label": "Hong Kong",
+      "value": 529,
+      "from": "t0r0c1"
+     },
+     {
+      "label": "Japan",
+      "value": 520,
+      "from": "t0r1c1"
+     },
+     {
+      "label": "US, Black men",
+      "value": 471,
+      "from": "t0r2c1"
+     },
+     {
+      "label": "Sweden",
+      "value": 454,
+      "from": "t0r3c1"
+     },
+     {
+      "label": "US, white men",
+      "value": 454,
+      "from": "t0r4c1"
+     },
+     {
+      "label": "Tobago",
+      "value": 454,
+      "from": "t0r5c1"
+     },
+     {
+      "label": "US, Asian men",
+      "value": 441,
+      "from": "t0r6c1"
+     }
+    ]
+   }
+  ]
+ }
 ]

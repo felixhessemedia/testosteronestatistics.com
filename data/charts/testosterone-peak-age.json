@@ -1,0 +1,33 @@
+{
+  "id": "testosterone-peak-age",
+  "page": "/when-does-testosterone-peak",
+  "type": "range",
+  "title": "Testosterone at the peak and at age 40",
+  "unit": "nmol/L",
+  "tableCaption": "how fast testosterone falls, by type of study",
+  "sourceLine": "Source: Kelsey 2014",
+  "series": [
+    {
+      "name": "Range",
+      "points": [
+        {
+          "label": "Age 19 (peak)",
+          "low": 7.2,
+          "high": 31.1,
+          "marker": 15.4,
+          "cite": "t0r0c1"
+        },
+        {
+          "label": "Age 40",
+          "low": 6.6,
+          "high": 25.3,
+          "marker": 13,
+          "cite": "t0r1c1"
+        }
+      ]
+    }
+  ],
+  "meta": "Model built on 13 studies of healthy males",
+  "markerName": "Average",
+  "decimals": 1
+}

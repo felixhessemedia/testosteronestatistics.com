@@ -1,0 +1,43 @@
+{
+  "id": "ashwagandha-trial-2022",
+  "page": "/does-ashwagandha-increase-testosterone",
+  "type": "groupedBar",
+  "title": "Testosterone before and after 8 weeks of ashwagandha or placebo",
+  "unit": "ng/dL",
+  "tableCaption": "placebo-controlled trials",
+  "sourceLine": "Source: Health Science Reports trial, 2022",
+  "series": [
+    {
+      "name": "Before",
+      "muted": true,
+      "points": [
+        {
+          "label": "Ashwagandha, 300 mg twice a day",
+          "value": 403,
+          "cite": "t0r1c3"
+        },
+        {
+          "label": "Placebo",
+          "value": 416,
+          "cite": "t0r1c3"
+        }
+      ]
+    },
+    {
+      "name": "After 8 weeks",
+      "points": [
+        {
+          "label": "Ashwagandha, 300 mg twice a day",
+          "value": 475,
+          "cite": "t0r1c3"
+        },
+        {
+          "label": "Placebo",
+          "value": 421,
+          "cite": "t0r1c3"
+        }
+      ]
+    }
+  ],
+  "meta": "2022 trial, 50 men with low sexual desire"
+}
