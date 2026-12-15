@@ -9,6 +9,9 @@ import { chartSVG } from './src/net-chart.mjs'; // network master, copy of _netw
 const ROOT = path.dirname(new URL(import.meta.url).pathname.replace(/^\/([A-Za-z]:)/, '$1'));
 const DIST = path.join(ROOT, 'dist');
 const DOMAIN = 'https://testosteronestatistics.com';
+// Owner 2026-12-15 (sauna chat): every page carries noindex until testosteronestatistics.com points to this Vercel
+// project, and robots.txt names no sitemap. Set to true once the domain is connected, then build and deploy again.
+const DOMAIN_LIVE = false;
 const UPDATED_ISO = '2026-12-08';
 const UPDATED_LONG = '8 December 2026';
 const YEAR = '2026';
@@ -95,7 +98,7 @@ function head({ title, desc, canonical, schema = [], noindex = false }) {
 <title>${esc(title)}</title>
 <meta name="description" content="${esc(desc)}">
 <link rel="canonical" href="${canonical}">
-${noindex ? '<meta name="robots" content="noindex">\n' : ''}<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+${noindex ? '<meta name="robots" content="noindex">\n' : DOMAIN_LIVE ? '' : '<meta name="robots" content="noindex, follow">\n'}<link rel="icon" type="image/svg+xml" href="/favicon.svg">
 <meta name="theme-color" content="#0a1424">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Testosterone Statistics">
@@ -498,5 +501,6 @@ fs.writeFileSync(path.join(DIST, 'llms.txt'), `# Testosterone Statistics (testos
 // sitemap + robots
 const urls = ['/', ...pages.filter((x) => x.num >= 2).map((x) => x.slug), '/sources', ...LEGAL.map((l) => l.slug)];
 fs.writeFileSync(path.join(DIST, 'sitemap.xml'), `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls.map((u) => `  <url><loc>${urlOf(u)}</loc><lastmod>${UPDATED_ISO}</lastmod></url>`).join('\n')}\n</urlset>\n`);
-fs.writeFileSync(path.join(DIST, 'robots.txt'), `User-agent: *\nAllow: /\n\nSitemap: ${DOMAIN}/sitemap.xml\n`);
+fs.writeFileSync(path.join(DIST, 'robots.txt'), DOMAIN_LIVE ? `User-agent: *\nAllow: /\n\nSitemap: ${DOMAIN}/sitemap.xml\n` : `User-agent: *\nAllow: /\n\n# Domain not connected yet: every page carries noindex until it is (DOMAIN_LIVE in build.mjs).\n`);
+if (!DOMAIN_LIVE) console.log('Domain not connected yet: every page noindex, no sitemap line in robots.txt.');
 console.log(`built ${urls.length} pages, ${charts.length} charts -> dist/`);
