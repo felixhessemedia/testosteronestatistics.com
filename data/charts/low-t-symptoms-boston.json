@@ -1,0 +1,37 @@
+{
+  "id": "low-t-symptoms-boston",
+  "page": "/low-testosterone-symptoms",
+  "type": "hbar",
+  "title": "Symptoms reported by men aged 30 to 79 in Boston",
+  "unit": "%",
+  "tableCaption": "symptoms reported by a random sample of 1,475 men aged 30 to 79 in Boston (Araujo 2007, Boston Area Community Health Survey)",
+  "sourceLine": "Source: Araujo 2007",
+  "series": [
+    {
+      "name": "Share of men",
+      "points": [
+        {
+          "label": "Two or more nonspecific symptoms",
+          "raw": "20%",
+          "value": 20
+        },
+        {
+          "label": "Erectile dysfunction",
+          "raw": "16%",
+          "value": 16
+        },
+        {
+          "label": "Low libido",
+          "raw": "12%",
+          "value": 12
+        },
+        {
+          "label": "Osteoporosis or fracture",
+          "raw": "1%",
+          "value": 1
+        }
+      ]
+    }
+  ],
+  "meta": "Share of a random sample of 1,475 men, whatever their testosterone level"
+}

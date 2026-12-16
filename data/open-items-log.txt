@@ -73,3 +73,17 @@ Offen (für die Site-Session oder den Owner):
 - low-testosterone-in-young-men: Anzeigename "Frontiers in Endocrinology review, 2020", Zitat nennt 2019 (online Januar 2020).
 - Startseite: Pill 38,7 % (Mulligan 2006, im Auftrag von Solvay) ohne Finanzierungshinweis an der Pill; der Prüfvermerk nennt ihn.
 - trt-statistics: FDA-Seite zur Kennzeichnung 2025 war für automatische Abrufe gesperrt; die Aussage zum entfernten Warnhinweis ist über Epic Research bestätigt.
+
+== 2026-12-17, wave 1 of the 12 planned pages (build subagent) ==
+Built (status live in keyword-plan, noindex like the whole site): /low-testosterone-symptoms, /trt-side-effects, /shbg-levels, /total-testosterone, /does-trt-cause-infertility, /testosterone-and-prostate-cancer. 30 new source entries (metadata from NCBI esummary); 5 existing entries got an appended "Checked again 2026-12-17" note, earlier text unchanged: Araujo 2007, Wu 2010, Endocrine Society 2018, Feldman 2002, Brambilla 2009. Build 42 pages, 41 charts; check no errors; source audit 0 ERROR.
+Open:
+- abstract only (full text paywalled or blocked): Araujo 2007, Wu 2010, Zitzmann 2006, Lincoff 2023, Snyder 2024, Caronia 2013, Brambilla 2007, Goldman 2017 (used qualitatively), WHO Task Force 1990 and 1996, Liu 2006, Ko 2012, Roddam 2008, Oefelein 2000, van Rossum 2023, Morgentaler 1996. Read the full texts when reachable.
+- WHO 1990: the original abstract gives a cumulative 65% at 6 months; Patel 2019 cites "within 4 months". The page follows the original and names the difference.
+- single-source figures, named as such on the page: Ko 2012 (25% of urologists, 5% response rate), Morgentaler 1996 (cancer in 11 of 77 men, no comparison group).
+- TRAVERSE prostate counts (Bhasin 2023) checked in the full text only; no independent second source for the counts yet (the Lincoff 2023 abstract confirms design, size and funder).
+- SHBG lab ranges: Labcorp test page read through a fetch summary; resolved 2026-12-17: all four reference intervals, the method (ECLIA, Roche cobas) and the biotin note confirmed in a browser on the live page; ARUP SHBG PDF not readable; Mayo Clinic Labs blocked automated reads.
+- tools/check.mjs: expected page count is now computed (page files + /sources + 5 legal pages) instead of the fixed 36.
+- .gitignore: tools/fulltext/ added (PMC and Europe PMC texts used for checks stay local).
+- total-testosterone shows the existing AUA 2018 verified note, whose quote contains an elision mark; existing value left unchanged.
+- about page (not part of this wave): its body links penisstatistics.com, sexstatisticshub.com and onlyfansstatistics.com; the owner rule of 2026-12-16 says erotic sites appear on no health site. For the owner or the site session.
+- wave 2 not started: /does-fasting-increase-testosterone, /does-weed-lower-testosterone, /does-sugar-lower-testosterone, /does-testosterone-make-you-aggressive, /testosterone-during-menstrual-cycle, /testosterone-men-vs-women.

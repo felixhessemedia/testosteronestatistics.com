@@ -948,5 +948,496 @@
     ]
    }
   ]
+ },
+ {
+  "id": "low-t-symptoms-boston",
+  "page": "low-testosterone-symptoms",
+  "table": 0,
+  "type": "hbar",
+  "label": 0,
+  "labels": [
+   "Two or more nonspecific symptoms",
+   "Erectile dysfunction",
+   "Low libido",
+   "Osteoporosis or fracture"
+  ],
+  "series": [
+   {
+    "name": "Share of men",
+    "col": 1
+   }
+  ],
+  "unit": "%",
+  "title": "Symptoms reported by men aged 30 to 79 in Boston",
+  "meta": "Share of a random sample of 1,475 men, whatever their testosterone level",
+  "source": [
+   "Araujo 2007"
+  ]
+ },
+ {
+  "id": "low-t-symptom-thresholds",
+  "page": "low-testosterone-symptoms",
+  "table": 1,
+  "type": "hbar",
+  "label": 0,
+  "series": [
+   {
+    "name": "Testosterone below",
+    "col": 2
+   }
+  ],
+  "unit": "ng/dL",
+  "title": "Testosterone level below which each symptom grew more common",
+  "meta": "434 andrology patients aged 50 to 86; converted from nmol/L (1 nmol/L = 28.84 ng/dL)",
+  "source": [
+   "Zitzmann 2006"
+  ]
+ },
+ {
+  "id": "late-onset-hypogonadism-by-bmi",
+  "page": "low-testosterone-symptoms",
+  "table": 2,
+  "type": "column",
+  "series": [
+   {
+    "name": "Share of men",
+    "points": [
+     {
+      "label": "Normal weight",
+      "value": 0.4,
+      "from": "t2r0c1"
+     },
+     {
+      "label": "BMI 25 to 30",
+      "value": 1.6,
+      "from": "t2r1c1"
+     },
+     {
+      "label": "BMI over 30",
+      "value": 5.2,
+      "from": "t2r2c1"
+     }
+    ]
+   }
+  ],
+  "unit": "%",
+  "decimals": 1,
+  "title": "Late-onset hypogonadism by body weight, men 40 to 79",
+  "meta": "European Male Ageing Study; three sexual symptoms plus low testosterone",
+  "source": [
+   "Huhtaniemi 2014"
+  ]
+ },
+ {
+  "id": "trt-side-effects-traverse",
+  "page": "trt-side-effects",
+  "table": 0,
+  "type": "groupedBar",
+  "series": [
+   {
+    "name": "Testosterone gel",
+    "points": [
+     {
+      "label": "Major heart events",
+      "value": 7,
+      "from": "t0r0c1"
+     },
+     {
+      "label": "Rhythm problems needing treatment",
+      "value": 5.2,
+      "from": "t0r1c1"
+     },
+     {
+      "label": "Atrial fibrillation",
+      "value": 3.5,
+      "from": "t0r2c1"
+     },
+     {
+      "label": "Bone fracture",
+      "value": 3.5,
+      "from": "t0r3c1"
+     },
+     {
+      "label": "Acute kidney injury",
+      "value": 2.3,
+      "from": "t0r4c1"
+     },
+     {
+      "label": "Pulmonary embolism",
+      "value": 0.9,
+      "from": "t0r6c1"
+     }
+    ]
+   },
+   {
+    "name": "Placebo",
+    "points": [
+     {
+      "label": "Major heart events",
+      "value": 7.3,
+      "from": "t0r0c2"
+     },
+     {
+      "label": "Rhythm problems needing treatment",
+      "value": 3.3,
+      "from": "t0r1c2"
+     },
+     {
+      "label": "Atrial fibrillation",
+      "value": 2.4,
+      "from": "t0r2c2"
+     },
+     {
+      "label": "Bone fracture",
+      "value": 2.5,
+      "from": "t0r3c2"
+     },
+     {
+      "label": "Acute kidney injury",
+      "value": 1.5,
+      "from": "t0r4c2"
+     },
+     {
+      "label": "Pulmonary embolism",
+      "value": 0.5,
+      "from": "t0r6c2"
+     }
+    ]
+   }
+  ],
+  "unit": "%",
+  "decimals": 1,
+  "title": "TRAVERSE side effects: testosterone gel vs placebo",
+  "meta": "Share of men with each event; 5,198 men aged 45 to 80 with heart disease or high risk, about 33 months",
+  "source": [
+   "AndroGel 1.62% label"
+  ]
+ },
+ {
+  "id": "trt-blood-pressure-by-product",
+  "page": "trt-side-effects",
+  "table": 2,
+  "type": "groupedBar",
+  "label": 0,
+  "series": [
+   {
+    "name": "Systolic",
+    "col": 2
+   },
+   {
+    "name": "Diastolic",
+    "col": 3
+   }
+  ],
+  "unit": "mm Hg",
+  "decimals": 1,
+  "title": "24-hour blood pressure rise on testosterone, by product",
+  "meta": "Average change from baseline in single-arm studies cited in FDA labels; not a head-to-head comparison",
+  "source": [
+   "Jatenzo label",
+   "Tlando label",
+   "Xyosted label",
+   "AndroGel 1.62% label",
+   "Kyzatrex label"
+  ],
+  "labels": [
+   "Jatenzo (oral)",
+   "Tlando (oral)",
+   "Xyosted (injection)",
+   "AndroGel 1.62% (gel)",
+   "Kyzatrex (oral)"
+  ]
+ },
+ {
+  "id": "shbg-range-men-by-age",
+  "page": "shbg-levels",
+  "table": 0,
+  "type": "range",
+  "series": [
+   {
+    "name": "Reference interval",
+    "points": [
+     {
+      "label": "20 to 29",
+      "low": 12.2,
+      "high": 74.6,
+      "from": "t0r0c1"
+     },
+     {
+      "label": "30 to 39",
+      "low": 11.3,
+      "high": 83.3,
+      "from": "t0r1c1"
+     },
+     {
+      "label": "40 to 49",
+      "low": 14.4,
+      "high": 81.2,
+      "from": "t0r2c1"
+     },
+     {
+      "label": "50 to 59",
+      "low": 21.8,
+      "high": 113.3,
+      "from": "t0r3c1"
+     },
+     {
+      "label": "60 to 80",
+      "low": 27.4,
+      "high": 114.1,
+      "from": "t0r4c1"
+     }
+    ]
+   }
+  ],
+  "unit": "nmol/L",
+  "decimals": 1,
+  "title": "Normal SHBG range by age, healthy US men",
+  "meta": "Reference intervals (about 2.5th to 97.5th percentile), NHANES 2013 to 2016",
+  "source": [
+   "Wang 2021"
+  ]
+ },
+ {
+  "id": "shbg-range-women-by-age",
+  "page": "shbg-levels",
+  "table": 1,
+  "type": "range",
+  "series": [
+   {
+    "name": "Reference interval",
+    "points": [
+     {
+      "label": "20 to 29",
+      "low": 14.5,
+      "high": 249.8,
+      "from": "t1r0c1"
+     },
+     {
+      "label": "30 to 39",
+      "low": 21.4,
+      "high": 191.5,
+      "from": "t1r1c1"
+     },
+     {
+      "label": "40 to 49",
+      "low": 23.8,
+      "high": 195.5,
+      "from": "t1r2c1"
+     },
+     {
+      "label": "50 to 59",
+      "low": 20.8,
+      "high": 144.9,
+      "from": "t1r3c1"
+     },
+     {
+      "label": "60 to 80",
+      "low": 22.6,
+      "high": 173.5,
+      "from": "t1r4c1"
+     }
+    ]
+   }
+  ],
+  "unit": "nmol/L",
+  "decimals": 1,
+  "title": "Normal SHBG range by age, healthy US women",
+  "meta": "Reference intervals, NHANES 2013 to 2016; women on sex hormones not included",
+  "source": [
+   "Wang 2021"
+  ]
+ },
+ {
+  "id": "shbg-rise-on-the-pill",
+  "page": "shbg-levels",
+  "table": 4,
+  "type": "hbar",
+  "label": 0,
+  "labels": [
+   "All combined pills",
+   "4th generation or unclassified",
+   "3rd generation",
+   "1st generation",
+   "2nd generation"
+  ],
+  "series": [
+   {
+    "name": "Change in SHBG",
+    "col": 1
+   }
+  ],
+  "unit": "nmol/L",
+  "decimals": 1,
+  "title": "Rise in SHBG on the contraceptive pill, by progestin type",
+  "meta": "Mean change from before treatment; 39 studies, 1,430 healthy women on the pill",
+  "source": [
+   "Zimmerman 2014"
+  ]
+ },
+ {
+  "id": "total-testosterone-cutoffs",
+  "page": "total-testosterone",
+  "table": 0,
+  "type": "hbar",
+  "label": 0,
+  "labels": [
+   "EMAS definition (Wu 2010)",
+   "AUA guideline 2018",
+   "TRAVERSE trial entry",
+   "Testosterone Trials entry",
+   "Endocrine Society guideline 2018"
+  ],
+  "series": [
+   {
+    "name": "Low if below",
+    "col": 1
+   }
+  ],
+  "unit": "ng/dL",
+  "title": "Cutoffs for low total testosterone in guidelines and trials",
+  "meta": "Total testosterone below which a level counts as low; EMAS also requires three sexual symptoms",
+  "source": [
+   "Wu 2010",
+   "AUA guideline 2018",
+   "Lincoff 2023",
+   "Snyder 2016",
+   "Endocrine Society guideline 2018"
+  ]
+ },
+ {
+  "id": "testosterone-after-glucose",
+  "page": "total-testosterone",
+  "table": 1,
+  "type": "column",
+  "series": [
+   {
+    "name": "Mean total testosterone",
+    "points": [
+     {
+      "label": "Before the drink (fasting)",
+      "value": 16.5,
+      "from": "t1r3c1"
+     },
+     {
+      "label": "120 minutes after",
+      "value": 13.7,
+      "from": "t1r4c1"
+     }
+    ]
+   }
+  ],
+  "unit": "nmol/L",
+  "decimals": 1,
+  "title": "Total testosterone before and after a 75 g glucose drink",
+  "meta": "Mean of 74 men aged 19 to 74; SHBG and LH did not change",
+  "source": [
+   "Caronia 2013"
+  ]
+ },
+ {
+  "id": "sperm-recovery-after-testosterone",
+  "page": "does-trt-cause-infertility",
+  "table": 0,
+  "type": "column",
+  "label": 0,
+  "series": [
+   {
+    "name": "Share recovered",
+    "col": 1
+   }
+  ],
+  "unit": "%",
+  "title": "Share of men whose sperm recovered after stopping testosterone",
+  "meta": "Recovery to 20 million/mL; 1,549 healthy men in 30 male contraception studies, 1990 to 2005",
+  "source": [
+   "Liu 2006"
+  ]
+ },
+ {
+  "id": "traverse-prostate-events",
+  "page": "testosterone-and-prostate-cancer",
+  "table": 0,
+  "type": "groupedBar",
+  "label": 0,
+  "labels": [
+   "High-grade prostate cancer",
+   "Any prostate cancer",
+   "Acute urinary retention",
+   "Invasive prostate procedure",
+   "New drug for urinary symptoms"
+  ],
+  "series": [
+   {
+    "name": "Testosterone gel",
+    "col": 1
+   },
+   {
+    "name": "Placebo",
+    "col": 2
+   }
+  ],
+  "unit": "%",
+  "decimals": 2,
+  "title": "Prostate events in TRAVERSE: testosterone gel vs placebo",
+  "meta": "Share of 5,204 men aged 45 to 80 with low testosterone; no difference was statistically significant",
+  "source": [
+   "Bhasin 2023"
+  ]
+ },
+ {
+  "id": "traverse-psa-difference",
+  "page": "testosterone-and-prostate-cancer",
+  "table": 1,
+  "type": "column",
+  "label": 0,
+  "series": [
+   {
+    "name": "PSA difference",
+    "col": 1
+   }
+  ],
+  "unit": "ng/mL",
+  "decimals": 2,
+  "title": "Extra PSA rise on testosterone vs placebo, by months",
+  "meta": "TRAVERSE; estimated difference between the groups, significant only at 3 and 12 months",
+  "source": [
+   "Bhasin 2023"
+  ]
+ },
+ {
+  "id": "prostate-cancer-low-free-testosterone",
+  "page": "testosterone-and-prostate-cancer",
+  "table": 2,
+  "type": "hbar",
+  "series": [
+   {
+    "name": "Odds ratio",
+    "points": [
+     {
+      "label": "Any prostate cancer",
+      "value": 0.77,
+      "from": "t2r1c1"
+     },
+     {
+      "label": "Low-grade cancer",
+      "value": 0.76,
+      "from": "t2r2c1"
+     },
+     {
+      "label": "High-grade cancer (not significant)",
+      "value": 1.56,
+      "from": "t2r3c1"
+     }
+    ]
+   }
+  ],
+  "unit": "",
+  "decimals": 2,
+  "title": "Prostate cancer odds in men with the lowest free testosterone",
+  "meta": "Odds ratio vs men with higher levels (1 = no difference); 20 cohort studies, 6,933 cases",
+  "source": [
+   "Watts 2018"
+  ]
  }
 ]

@@ -1,0 +1,42 @@
+{
+  "id": "total-testosterone-cutoffs",
+  "page": "/total-testosterone",
+  "type": "hbar",
+  "title": "Cutoffs for low total testosterone in guidelines and trials",
+  "unit": "ng/dL",
+  "tableCaption": "cutoffs for low total testosterone in guidelines and large trials",
+  "sourceLine": "Source: Wu 2010, AUA guideline 2018, Lincoff 2023, Snyder 2016, Endocrine Society guideline 2018",
+  "series": [
+    {
+      "name": "Low if below",
+      "points": [
+        {
+          "label": "EMAS definition (Wu 2010)",
+          "raw": "320 ng/dL (11 nmol/L)",
+          "value": 320
+        },
+        {
+          "label": "AUA guideline 2018",
+          "raw": "300 ng/dL",
+          "value": 300
+        },
+        {
+          "label": "TRAVERSE trial entry",
+          "raw": "300 ng/dL",
+          "value": 300
+        },
+        {
+          "label": "Testosterone Trials entry",
+          "raw": "275 ng/dL",
+          "value": 275
+        },
+        {
+          "label": "Endocrine Society guideline 2018",
+          "raw": "264 ng/dL",
+          "value": 264
+        }
+      ]
+    }
+  ],
+  "meta": "Total testosterone below which a level counts as low; EMAS also requires three sexual symptoms"
+}

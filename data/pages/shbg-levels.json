@@ -1,0 +1,260 @@
+{
+  "num": 33,
+  "slug": "/shbg-levels",
+  "title": "SHBG Levels: Normal Range by Age and Sex",
+  "h1": "SHBG Levels",
+  "metaDescription": "SHBG levels by age and sex: 12.6 to 92.4 nmol/L in healthy US men and 18.4 to 211.5 nmol/L in women (NHANES). SHBG rises with age and on the pill.",
+  "shortAnswer": "SHBG levels in healthy US adults ranged from 12.6 to 92.4 nmol/L in men and from 18.4 to 211.5 nmol/L in women (NHANES 2013 to 2016). In men the level rises with age: the mean was 30.2 nmol/L at 20 to 29 and 55.9 nmol/L at 60 to 80. By the limits of the same study, 3.3% of US men and 2.7% of US women aged 20 and older have low SHBG.",
+  "plainWords": "SHBG (sex hormone-binding globulin) is a protein made by the liver that binds sex hormones such as testosterone in the blood. Testosterone bound to SHBG is held tightly, so the SHBG level shapes how much free testosterone a given total level means. Women have higher SHBG than men (median 62.2 vs 38.9 nmol/L in NHANES), the contraceptive pill raises it strongly, and in men it rises with age, while excess weight and diabetes go with low values. That is why the Endocrine Society guideline of 2018 adds a free testosterone measurement or calculation when a condition alters SHBG.",
+  "faq": [
+    {
+      "q": "What is a normal SHBG level for a man?",
+      "a": "In healthy US men in NHANES 2013 to 2016 the reference interval was 12.6 to 92.4 nmol/L. It shifts with age, from 12.2 to 74.6 nmol/L at 20 to 29 to 27.4 to 114.1 nmol/L at 60 to 80. Labcorp uses 16.5 to 55.9 nmol/L for men aged 20 to 49 and 19.3 to 76.4 nmol/L for men older than 49."
+    },
+    {
+      "q": "What is a normal SHBG level for a woman?",
+      "a": "18.4 to 211.5 nmol/L in healthy US women not taking sex hormones (NHANES 2013 to 2016). Labcorp uses 24.6 to 122.0 nmol/L for women aged 20 to 49 and 17.3 to 125.0 nmol/L for women older than 49."
+    },
+    {
+      "q": "What does high SHBG mean?",
+      "a": "More testosterone is bound, so free testosterone can be low even when total testosterone looks normal. Labcorp lists hyperthyroidism, cirrhosis, pregnancy, oral contraceptives, older age in men and antiepileptic drugs among the causes of high SHBG."
+    },
+    {
+      "q": "What does low SHBG mean?",
+      "a": "Low SHBG goes with higher body weight, diabetes and low testosterone. In NHANES 7.1% of adults with diabetes had low SHBG, compared with 2.3% of adults without diabetes; low testosterone was strongly linked to low SHBG (adjusted odds ratio 5.28, men and women analysed together)."
+    },
+    {
+      "q": "Does SHBG go up with age?",
+      "a": "In men, yes. In the Massachusetts Male Aging Study SHBG was 1.6% higher per year of age among middle-aged and older men. In healthy US men the mean rose from 30.2 nmol/L at 20 to 29 to 55.9 nmol/L at 60 to 80."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Wang 2021, JCEM (NHANES)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8571812/"
+    },
+    {
+      "label": "Labcorp SHBG test",
+      "url": "https://labcorp.com/tests/082016/sex-hormone-binding-globulin"
+    },
+    {
+      "label": "Zimmerman 2014, Human Reproduction Update",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3845679/"
+    },
+    {
+      "label": "Feldman 2002, JCEM (MMAS)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/11836290/"
+    },
+    {
+      "label": "Endocrine Society guideline 2018",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/29562364/"
+    }
+  ],
+  "tables": [
+    {
+      "caption": "SHBG reference intervals by age, healthy US men (NHANES 2013 to 2016; Wang 2021)",
+      "note": "Reference interval: mean plus or minus two standard deviations of log SHBG (about the 2.5th to 97.5th percentile) in a healthy sub-cohort that excluded people on sex hormones, women with polycystic ovary syndrome, a hysterectomy or removed ovaries, pregnant or breastfeeding women and people with major chronic diseases. Fasting serum, chemiluminescence immunoassay at the US National Center for Environmental Health. The study proposes simplified limits for men: 12.3 to 79.6 nmol/L at 20 to 49 and 23.5 to 114.7 nmol/L at 50 to 80.",
+      "header": [
+        "Age",
+        "Reference interval",
+        "Mean",
+        "Men"
+      ],
+      "rows": [
+        [
+          "20 to 29",
+          "12.2 to 74.6 nmol/L",
+          "30.2 nmol/L",
+          "257"
+        ],
+        [
+          "30 to 39",
+          "11.3 to 83.3 nmol/L",
+          "30.7 nmol/L",
+          "223"
+        ],
+        [
+          "40 to 49",
+          "14.4 to 81.2 nmol/L",
+          "34.1 nmol/L",
+          "164"
+        ],
+        [
+          "50 to 59",
+          "21.8 to 113.3 nmol/L",
+          "49.7 nmol/L",
+          "95"
+        ],
+        [
+          "60 to 80",
+          "27.4 to 114.1 nmol/L",
+          "55.9 nmol/L",
+          "74"
+        ],
+        [
+          "All men 20 to 80",
+          "12.6 to 92.4 nmol/L",
+          "34.1 nmol/L",
+          "814"
+        ]
+      ]
+    },
+    {
+      "caption": "SHBG reference intervals by age, healthy US women (NHANES 2013 to 2016; Wang 2021)",
+      "note": "Same method and exclusions as for men; women on sex hormones, including the contraceptive pill, were not in the reference group. The groups aged 50 to 59 and 60 to 80 are small (62 and 38 women). Simplified limits from the study: 14.5 to 249.8 nmol/L at 20 to 29 and 21.9 to 186.0 nmol/L at 30 to 80.",
+      "header": [
+        "Age",
+        "Reference interval",
+        "Mean",
+        "Women"
+      ],
+      "rows": [
+        [
+          "20 to 29",
+          "14.5 to 249.8 nmol/L",
+          "60.2 nmol/L",
+          "229"
+        ],
+        [
+          "30 to 39",
+          "21.4 to 191.5 nmol/L",
+          "64.0 nmol/L",
+          "192"
+        ],
+        [
+          "40 to 49",
+          "23.8 to 195.5 nmol/L",
+          "68.2 nmol/L",
+          "139"
+        ],
+        [
+          "50 to 59",
+          "20.8 to 144.9 nmol/L",
+          "54.9 nmol/L",
+          "62"
+        ],
+        [
+          "60 to 80",
+          "22.6 to 173.5 nmol/L",
+          "62.6 nmol/L",
+          "38"
+        ],
+        [
+          "All women 20 to 80",
+          "18.4 to 211.5 nmol/L",
+          "62.4 nmol/L",
+          "661"
+        ]
+      ]
+    },
+    {
+      "caption": "low SHBG in US adults aged 20 and older (NHANES 2013 to 2016, 4,093 adults; Wang 2021)",
+      "note": "Low SHBG as defined by the study: below 12.3 nmol/L in men under 50, 23.5 nmol/L in men 50 and older, 14.5 nmol/L in women under 30 and 21.9 nmol/L in women 30 and older. Weighted to the US population. Risk factors in both sexes: higher body mass index, diabetes, smoking, chronic obstructive pulmonary disease and coronary heart disease. Median SHBG in the whole sample: 38.9 nmol/L in men and 62.2 nmol/L in women.",
+      "header": [
+        "Group",
+        "Share with low SHBG"
+      ],
+      "rows": [
+        [
+          "Men",
+          "3.3%"
+        ],
+        [
+          "Women",
+          "2.7%"
+        ],
+        [
+          "All adults",
+          "3.0%"
+        ],
+        [
+          "Adults with diabetes",
+          "7.1%"
+        ],
+        [
+          "Adults without diabetes",
+          "2.3%"
+        ]
+      ]
+    },
+    {
+      "caption": "SHBG reference intervals at one commercial laboratory (Labcorp, electrochemiluminescence immunoassay on Roche cobas)",
+      "note": "Each laboratory sets ranges for its own method, so the same blood sample can fall inside one range and outside another. The Labcorp upper limit for men aged 20 to 49 (55.9 nmol/L) is well below the NHANES-based upper limit for men of the same age (79.6 nmol/L). High-dose biotin can interfere with the test.",
+      "header": [
+        "Group",
+        "Reference interval"
+      ],
+      "rows": [
+        [
+          "Men 20 to 49",
+          "16.5 to 55.9 nmol/L"
+        ],
+        [
+          "Men older than 49",
+          "19.3 to 76.4 nmol/L"
+        ],
+        [
+          "Women 20 to 49",
+          "24.6 to 122.0 nmol/L"
+        ],
+        [
+          "Women older than 49",
+          "17.3 to 125.0 nmol/L"
+        ]
+      ]
+    },
+    {
+      "caption": "change in SHBG on combined oral contraceptives, by progestin type (meta-analysis of 39 studies in healthy women aged 18 to 40; Zimmerman 2014)",
+      "note": "Mean difference between the end of treatment and before treatment; 1,430 women on the pill. The estrogen in the pill raises SHBG production in the liver; free testosterone fell by 61% on average and total testosterone by 0.49 nmol/L. Pills with a second-generation progestin and the lower estrogen dose raised SHBG least. The review was funded by Pantarhei Bioscience, which employed the first author.",
+      "header": [
+        "Pill type",
+        "Change in SHBG"
+      ],
+      "rows": [
+        [
+          "All combined pills",
+          "+99.1 nmol/L"
+        ],
+        [
+          "Fourth-generation or unclassified progestin",
+          "+157.4 nmol/L"
+        ],
+        [
+          "Third-generation progestin",
+          "+136.8 nmol/L"
+        ],
+        [
+          "First-generation progestin",
+          "+89.1 nmol/L"
+        ],
+        [
+          "Second-generation progestin",
+          "+35.8 nmol/L"
+        ]
+      ]
+    }
+  ],
+  "extras": [],
+  "pills": [
+    {
+      "value": "12.6 to 92.4 nmol/L",
+      "label": "range, healthy US men",
+      "source": "Wang 2021"
+    },
+    {
+      "value": "18.4 to 211.5 nmol/L",
+      "label": "range, healthy US women",
+      "source": "Wang 2021"
+    },
+    {
+      "value": "3.3%",
+      "label": "of US men have low SHBG",
+      "source": "Wang 2021"
+    },
+    {
+      "value": "+99.1 nmol/L",
+      "label": "SHBG rise on the pill",
+      "source": "Zimmerman 2014"
+    }
+  ]
+}

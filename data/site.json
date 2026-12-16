@@ -35,7 +35,9 @@
                                          "/average-testosterone-levels",
                                          "/normal-testosterone-levels",
                                          "/testosterone-levels-in-women",
-                                         "/free-testosterone-levels"
+                                         "/free-testosterone-levels",
+                                         "/shbg-levels",
+                                         "/total-testosterone"
                                      ]
                        },
                        {
@@ -61,7 +63,8 @@
                            "pages":  [
                                          "/low-testosterone-statistics",
                                          "/low-testosterone-in-women",
-                                         "/high-testosterone-in-women"
+                                         "/high-testosterone-in-women",
+                                         "/low-testosterone-symptoms"
                                      ]
                        },
                        {
@@ -89,7 +92,10 @@
                            "pages":  [
                                          "/trt-statistics",
                                          "/trt-cost",
-                                         "/trt-before-and-after"
+                                         "/trt-before-and-after",
+                                         "/trt-side-effects",
+                                         "/does-trt-cause-infertility",
+                                         "/testosterone-and-prostate-cancer"
                                      ]
                        }
                    ],
@@ -279,6 +285,42 @@
                         "h1":  "TRT Before and After: What Changes and When",
                         "category":  "TRT",
                         "teaser":  "Sex drive improves after 3 weeks of TRT, mood after 3 to 6 weeks, muscle and fat after 12 to 16 weeks. See the full timeline."
+                    },
+                    {
+                        "slug":  "/low-testosterone-symptoms",
+                        "h1":  "Low Testosterone Symptoms",
+                        "category":  "Prevalence",
+                        "teaser":  "Low testosterone symptoms: only 9 of 32 symptoms tracked testosterone in a European study; 5.6% of men in a Boston survey had symptoms and low levels."
+                    },
+                    {
+                        "slug":  "/trt-side-effects",
+                        "h1":  "TRT Side Effects",
+                        "category":  "TRT",
+                        "teaser":  "TRT side effects in trial data: atrial fibrillation in 3.5% vs 2.4% on placebo, fractures 3.5% vs 2.5%; major heart events 7.0% vs 7.3% in TRAVERSE."
+                    },
+                    {
+                        "slug":  "/shbg-levels",
+                        "h1":  "SHBG Levels",
+                        "category":  "Levels and ranges",
+                        "teaser":  "SHBG levels by age and sex: 12.6 to 92.4 nmol/L in healthy US men and 18.4 to 211.5 nmol/L in women (NHANES). SHBG rises with age and on the pill."
+                    },
+                    {
+                        "slug":  "/total-testosterone",
+                        "h1":  "Total Testosterone",
+                        "category":  "Levels and ranges",
+                        "teaser":  "Total testosterone: 264 to 916 ng/dL is the normal range of healthy men aged 19 to 39; results read 20% to 25% lower at 4 pm and 25% lower after sugar."
+                    },
+                    {
+                        "slug":  "/does-trt-cause-infertility",
+                        "h1":  "Does TRT Cause Infertility?",
+                        "category":  "TRT",
+                        "teaser":  "Does TRT cause infertility? In a WHO trial 65% of healthy men on testosterone had no sperm within 6 months; in pooled data 90% recovered within a year."
+                    },
+                    {
+                        "slug":  "/testosterone-and-prostate-cancer",
+                        "h1":  "Testosterone and Prostate Cancer",
+                        "category":  "TRT",
+                        "teaser":  "Testosterone and prostate cancer: in TRAVERSE, 0.19% of men on testosterone and 0.12% on placebo had high-grade cancer, not a significant difference."
                     }
                 ],
     "pages":  {
@@ -316,7 +358,8 @@
                                                                       "/testosterone-levels-by-age",
                                                                       "/average-testosterone-levels",
                                                                       "/testosterone-levels-in-women",
-                                                                      "/free-testosterone-levels"
+                                                                      "/free-testosterone-levels",
+                                                                      "/total-testosterone"
                                                                   ],
                                                       "calculator":  "/testosterone-calculator",
                                                       "clusterLinks":  {
@@ -344,7 +387,8 @@
                                                                     "/testosterone-levels-by-age",
                                                                     "/average-testosterone-levels",
                                                                     "/normal-testosterone-levels",
-                                                                    "/testosterone-levels-in-women"
+                                                                    "/testosterone-levels-in-women",
+                                                                    "/shbg-levels"
                                                                 ],
                                                     "calculator":  "/testosterone-calculator",
                                                     "clusterLinks":  {
@@ -470,7 +514,8 @@
                                                                        "/low-testosterone-in-women",
                                                                        "/high-testosterone-in-women",
                                                                        "/testosterone-levels-by-age",
-                                                                       "/average-testosterone-levels"
+                                                                       "/average-testosterone-levels",
+                                                                       "/low-testosterone-symptoms"
                                                                    ],
                                                        "calculator":  "/testosterone-calculator",
                                                        "clusterLinks":  {
@@ -713,7 +758,10 @@
                                           "calculator":  "/testosterone-calculator",
                                           "clusterLinks":  [
                                                                "/trt-cost",
-                                                               "/trt-before-and-after"
+                                                               "/trt-before-and-after",
+                                                               "/trt-side-effects",
+                                                               "/does-trt-cause-infertility",
+                                                               "/testosterone-and-prostate-cancer"
                                                            ],
                                           "firstParagraphLink":  null
                                       },
@@ -728,7 +776,10 @@
                                     "calculator":  "/testosterone-calculator",
                                     "clusterLinks":  [
                                                          "/trt-statistics",
-                                                         "/trt-before-and-after"
+                                                         "/trt-before-and-after",
+                                                         "/trt-side-effects",
+                                                         "/does-trt-cause-infertility",
+                                                         "/testosterone-and-prostate-cancer"
                                                      ],
                                     "firstParagraphLink":  null
                                 },
@@ -743,9 +794,108 @@
                                                 "calculator":  "/testosterone-calculator",
                                                 "clusterLinks":  [
                                                                      "/trt-statistics",
-                                                                     "/trt-cost"
+                                                                     "/trt-cost",
+                                                                     "/trt-side-effects",
+                                                                     "/does-trt-cause-infertility",
+                                                                     "/testosterone-and-prostate-cancer"
                                                                  ],
                                                 "firstParagraphLink":  null
-                                            }
+                                            },
+                  "/low-testosterone-symptoms":  {
+                                                     "category":  "Prevalence",
+                                                     "related":  [
+                                                                     "/low-testosterone-statistics",
+                                                                     "/low-testosterone-levels",
+                                                                     "/total-testosterone",
+                                                                     "/trt-side-effects"
+                                                                 ],
+                                                     "calculator":  "/testosterone-calculator",
+                                                     "clusterLinks":  {
+
+                                                                      },
+                                                     "firstParagraphLink":  null
+                                                 },
+                  "/trt-side-effects":  {
+                                            "category":  "TRT",
+                                            "related":  [
+                                                            "/trt-statistics",
+                                                            "/does-trt-cause-infertility",
+                                                            "/testosterone-and-prostate-cancer",
+                                                            "/trt-before-and-after"
+                                                        ],
+                                            "calculator":  "/testosterone-calculator",
+                                            "clusterLinks":  [
+                                                                 "/trt-statistics",
+                                                                 "/trt-cost",
+                                                                 "/trt-before-and-after",
+                                                                 "/does-trt-cause-infertility",
+                                                                 "/testosterone-and-prostate-cancer"
+                                                             ],
+                                            "firstParagraphLink":  null
+                                        },
+                  "/shbg-levels":  {
+                                       "category":  "Levels and ranges",
+                                       "related":  [
+                                                       "/free-testosterone-levels",
+                                                       "/total-testosterone",
+                                                       "/normal-testosterone-levels",
+                                                       "/testosterone-levels-in-women"
+                                                   ],
+                                       "calculator":  "/testosterone-calculator",
+                                       "clusterLinks":  {
+
+                                                        },
+                                       "firstParagraphLink":  null
+                                   },
+                  "/total-testosterone":  {
+                                              "category":  "Levels and ranges",
+                                              "related":  [
+                                                              "/normal-testosterone-levels",
+                                                              "/free-testosterone-levels",
+                                                              "/shbg-levels",
+                                                              "/testosterone-levels-throughout-the-day"
+                                                          ],
+                                              "calculator":  "/testosterone-calculator",
+                                              "clusterLinks":  {
+
+                                                               },
+                                              "firstParagraphLink":  null
+                                          },
+                  "/does-trt-cause-infertility":  {
+                                                      "category":  "TRT",
+                                                      "related":  [
+                                                                      "/trt-side-effects",
+                                                                      "/trt-statistics",
+                                                                      "/testosterone-and-prostate-cancer",
+                                                                      "/low-testosterone-in-young-men"
+                                                                  ],
+                                                      "calculator":  "/testosterone-calculator",
+                                                      "clusterLinks":  [
+                                                                           "/trt-statistics",
+                                                                           "/trt-cost",
+                                                                           "/trt-before-and-after",
+                                                                           "/trt-side-effects",
+                                                                           "/testosterone-and-prostate-cancer"
+                                                                       ],
+                                                      "firstParagraphLink":  null
+                                                  },
+                  "/testosterone-and-prostate-cancer":  {
+                                                            "category":  "TRT",
+                                                            "related":  [
+                                                                            "/trt-side-effects",
+                                                                            "/trt-statistics",
+                                                                            "/does-trt-cause-infertility",
+                                                                            "/testosterone-levels-by-age"
+                                                                        ],
+                                                            "calculator":  "/testosterone-calculator",
+                                                            "clusterLinks":  [
+                                                                                 "/trt-statistics",
+                                                                                 "/trt-cost",
+                                                                                 "/trt-before-and-after",
+                                                                                 "/trt-side-effects",
+                                                                                 "/does-trt-cause-infertility"
+                                                                             ],
+                                                            "firstParagraphLink":  null
+                                                        }
               }
 }

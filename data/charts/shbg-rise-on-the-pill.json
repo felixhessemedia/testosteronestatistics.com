@@ -1,0 +1,43 @@
+{
+  "id": "shbg-rise-on-the-pill",
+  "page": "/shbg-levels",
+  "type": "hbar",
+  "title": "Rise in SHBG on the contraceptive pill, by progestin type",
+  "unit": "nmol/L",
+  "tableCaption": "change in SHBG on combined oral contraceptives, by progestin type (meta-analysis of 39 studies in healthy women aged 18 to 40; Zimmerman 2014)",
+  "sourceLine": "Source: Zimmerman 2014",
+  "series": [
+    {
+      "name": "Change in SHBG",
+      "points": [
+        {
+          "label": "All combined pills",
+          "raw": "+99.1 nmol/L",
+          "value": 99.1
+        },
+        {
+          "label": "4th generation or unclassified",
+          "raw": "+157.4 nmol/L",
+          "value": 157.4
+        },
+        {
+          "label": "3rd generation",
+          "raw": "+136.8 nmol/L",
+          "value": 136.8
+        },
+        {
+          "label": "1st generation",
+          "raw": "+89.1 nmol/L",
+          "value": 89.1
+        },
+        {
+          "label": "2nd generation",
+          "raw": "+35.8 nmol/L",
+          "value": 35.8
+        }
+      ]
+    }
+  ],
+  "meta": "Mean change from before treatment; 39 studies, 1,430 healthy women on the pill",
+  "decimals": 1
+}

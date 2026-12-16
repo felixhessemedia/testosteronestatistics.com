@@ -1,0 +1,173 @@
+{
+  "num": 31,
+  "slug": "/low-testosterone-symptoms",
+  "title": "Low Testosterone Symptoms: How Common Each One Is",
+  "h1": "Low Testosterone Symptoms",
+  "metaDescription": "Low testosterone symptoms: only 9 of 32 symptoms tracked testosterone in a European study; 5.6% of men in a Boston survey had symptoms and low levels.",
+  "shortAnswer": "Low testosterone symptoms are common, but few of them are specific. In the European Male Ageing Study only 9 of 32 symptoms were linked to testosterone, and only the three sexual symptoms (poor morning erections, low sexual desire and erectile dysfunction) formed a syndrome with low levels. In a Boston survey of men aged 30 to 79, 5.6% had both low testosterone and symptoms.",
+  "plainWords": "Most complaints blamed on low testosterone, such as tiredness, poor sleep or low mood, are just as common in many men with normal levels. The sexual symptoms are the most telling and become more frequent as testosterone falls, yet 28% to 40% of the men in the European study reported them whatever their level. Many men with low levels report no symptoms at all. That is why the Endocrine Society guideline of 2018 asks for symptoms and signs together with unequivocally and consistently low testosterone, measured in fasting morning blood and confirmed by a repeat test. Excess weight is the most frequent companion: 73% of the European men who met the criteria were overweight or obese.",
+  "faq": [
+    {
+      "q": "What are the most common symptoms of low testosterone?",
+      "a": "In the European Male Ageing Study (3,369 men aged 40 to 79), poor morning erections, low sexual desire, erectile dysfunction, inability to do vigorous activity, depression and fatigue were related to the testosterone level. Only the three sexual symptoms formed a syndrome with low testosterone."
+    },
+    {
+      "q": "Can you have low testosterone without symptoms?",
+      "a": "Yes. In the Boston survey many men with low testosterone had none of the symptoms studied; for men aged 50 and older the study abstract gives 47.6%."
+    },
+    {
+      "q": "At what testosterone level do symptoms start?",
+      "a": "There is no single threshold. In the European study the sexual symptoms became more likely at total testosterone of 8.0 to 13.0 nmol/L (2.3 to 3.7 ng/mL). In 434 andrology patients aged 50 to 86, loss of libido or vigor rose below 15 nmol/L, while erectile dysfunction was tied to testosterone only below 8 nmol/L."
+    },
+    {
+      "q": "How many men have low testosterone with symptoms?",
+      "a": "2.1% of European men aged 40 to 79 met the strict definition of the European study. The Boston survey used a broader definition and found 5.6% of men aged 30 to 79, rising to 18.4% among 70-year-olds."
+    },
+    {
+      "q": "Does body weight matter?",
+      "a": "Yes. In the European study late-onset hypogonadism was found in 0.4% of normal-weight men, 1.6% of men with a BMI of 25 to 30 and 5.2% of men with a BMI over 30."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Araujo 2007",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/17698901"
+    },
+    {
+      "label": "Wu 2010, NEJM",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/20554979/"
+    },
+    {
+      "label": "Huhtaniemi 2014, Asian Journal of Andrology",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3955328/"
+    },
+    {
+      "label": "Zitzmann 2006, JCEM",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/16926258/"
+    },
+    {
+      "label": "EMAS follow-up analysis, 2012",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/22419720/"
+    },
+    {
+      "label": "Endocrine Society guideline 2018",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/29562364/"
+    }
+  ],
+  "tables": [
+    {
+      "caption": "symptoms reported by a random sample of 1,475 men aged 30 to 79 in Boston (Araujo 2007, Boston Area Community Health Survey)",
+      "note": "Shares of the whole sample, whatever the testosterone level. In the same sample about 24% had total testosterone below 300 ng/dL and 11% had free testosterone below 5 ng/dL. Symptomatic androgen deficiency (low total and free testosterone plus low libido, erectile dysfunction, osteoporosis or fracture, or two or more of the other symptoms) was found in 5.6% (95% confidence interval 3.6% to 8.6%): 3.1% to 7.0% in age groups under 70 and 18.4% among 70-year-olds.",
+      "header": [
+        "Symptom",
+        "Share of all men in the sample"
+      ],
+      "rows": [
+        [
+          "Two or more of: sleep problems, depressed mood, lethargy, reduced physical performance",
+          "20%"
+        ],
+        [
+          "Erectile dysfunction",
+          "16%"
+        ],
+        [
+          "Low libido",
+          "12%"
+        ],
+        [
+          "Osteoporosis or fracture",
+          "1%"
+        ]
+      ]
+    },
+    {
+      "caption": "testosterone levels below which symptoms became more frequent in 434 andrology patients aged 50 to 86 (Zitzmann 2006)",
+      "note": "Converted with 1 nmol/L = 28.84 ng/dL. Consecutive patients of an andrology outpatient clinic, not a population sample. The study found no clear-cut threshold: symptoms accumulated as testosterone fell. Erectile dysfunction was mainly linked to metabolic risk factors, smoking and depressive symptoms; testosterone contributed only below 8 nmol/L. Depression and type 2 diabetes were more frequent below 10 nmol/L, diabetes also in men without obesity.",
+      "header": [
+        "Symptom or condition",
+        "Below (nmol/L)",
+        "In ng/dL"
+      ],
+      "rows": [
+        [
+          "Loss of libido or vigor",
+          "15 nmol/L",
+          "about 433 ng/dL"
+        ],
+        [
+          "Depression",
+          "10 nmol/L",
+          "about 288 ng/dL"
+        ],
+        [
+          "Type 2 diabetes",
+          "10 nmol/L",
+          "about 288 ng/dL"
+        ],
+        [
+          "Erectile dysfunction",
+          "8 nmol/L",
+          "about 231 ng/dL"
+        ]
+      ]
+    },
+    {
+      "caption": "late-onset hypogonadism by body weight and age in the European Male Ageing Study (men aged 40 to 79 in eight European centres)",
+      "note": "Late-onset hypogonadism as defined by Wu 2010: at least three sexual symptoms plus total testosterone below 11 nmol/L (3.2 ng/mL) and free testosterone below 220 pmol/L (64 pg/mL). Shares as reported in the review by Huhtaniemi 2014 (full text); the overall 2.1% is also in the EMAS follow-up analysis of 2012. All men aged 40 to 49 with the diagnosis were overweight.",
+      "header": [
+        "Group",
+        "Share with late-onset hypogonadism"
+      ],
+      "rows": [
+        [
+          "Normal weight",
+          "0.4%"
+        ],
+        [
+          "BMI 25 to 30",
+          "1.6%"
+        ],
+        [
+          "BMI over 30",
+          "5.2%"
+        ],
+        [
+          "Age 40 to 49",
+          "0.1%"
+        ],
+        [
+          "Age 70 to 79",
+          "5.1%"
+        ],
+        [
+          "All men aged 40 to 79",
+          "2.1%"
+        ]
+      ]
+    }
+  ],
+  "extras": [],
+  "pills": [
+    {
+      "value": "9 of 32",
+      "label": "symptoms tracked testosterone",
+      "source": "Huhtaniemi 2014"
+    },
+    {
+      "value": "16%",
+      "label": "erectile dysfunction, men 30 to 79",
+      "source": "Araujo 2007"
+    },
+    {
+      "value": "28% to 40%",
+      "label": "sexual symptoms at any level",
+      "source": "Huhtaniemi 2014"
+    },
+    {
+      "value": "5.6%",
+      "label": "symptoms plus low levels",
+      "source": "Araujo 2007"
+    }
+  ]
+}

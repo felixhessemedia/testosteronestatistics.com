@@ -1,0 +1,246 @@
+{
+  "num": 34,
+  "slug": "/total-testosterone",
+  "title": "Total Testosterone: What the Test Measures, in Numbers",
+  "h1": "Total Testosterone",
+  "metaDescription": "Total testosterone: 264 to 916 ng/dL is the normal range of healthy men aged 19 to 39; results read 20% to 25% lower at 4 pm and 25% lower after sugar.",
+  "shortAnswer": "Total testosterone is all the testosterone in a blood sample, the part bound to proteins and the free part together. In healthy non-obese men aged 19 to 39 the normal range is 264 to 916 ng/dL (median 531 ng/dL), harmonized to the CDC standard. A single result depends on timing and food: in men aged 30 to 40 it was 20% to 25% lower at 4 pm than at 8 am, and a glucose drink lowered it by 25% on average.",
+  "plainWords": "A total testosterone test counts both the testosterone bound to the carrier proteins SHBG and albumin and the unbound, free testosterone. The number moves with the time of day, with food and from one day to the next, so one reading says little on its own; a study of Boston men concluded that one sample is generally not enough to describe a man's level. That is why the Endocrine Society guideline of 2018 asks for fasting morning samples, an accurate assay and a repeat test. US laboratories report ng/dL, European ones nmol/L (1 nmol/L = 28.84 ng/dL), and the cutoff for low differs between guidelines and trials, from 264 to 320 ng/dL.",
+  "faq": [
+    {
+      "q": "What is a normal total testosterone level?",
+      "a": "For healthy non-obese men aged 19 to 39, 264 to 916 ng/dL (9.2 to 31.8 nmol/L), harmonized to the CDC standard. Laboratories print their own ranges; ARUP, for example, uses 300 to 1,080 ng/dL for men aged 18 to 39."
+    },
+    {
+      "q": "What total testosterone level is low?",
+      "a": "Below 300 ng/dL in the AUA guideline of 2018 and below 264 ng/dL in the Endocrine Society guideline of 2018, which asks for symptoms and a repeat fasting morning test before the diagnosis. The European Male Ageing Study used 11 nmol/L (320 ng/dL) together with three sexual symptoms."
+    },
+    {
+      "q": "What is the difference between total and free testosterone?",
+      "a": "Total testosterone counts all testosterone in the sample; free testosterone is the part not bound to proteins. The Endocrine Society guideline adds a free testosterone measurement or calculation when total testosterone is near the lower limit or a condition alters SHBG."
+    },
+    {
+      "q": "Why are testosterone tests done in the morning?",
+      "a": "Levels are higher in the morning. In Boston men aged 30 to 40, testosterone at 4 pm was 20% to 25% lower than at 8 am; at age 70 the gap was about 10%."
+    },
+    {
+      "q": "Does eating affect a testosterone test?",
+      "a": "Yes. In 74 men a 75 g glucose drink lowered mean total testosterone by 25%, and 10 of 66 men with a normal fasting level (15%) dipped below 9.7 nmol/L at least once within two hours."
+    },
+    {
+      "q": "How do you convert ng/dL to nmol/L?",
+      "a": "Divide by 28.84: 300 ng/dL is 10.4 nmol/L and 264 ng/dL is 9.2 nmol/L. A value in ng/mL times 100 gives ng/dL."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Travison 2017",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5460736"
+    },
+    {
+      "label": "Platz 2019, J Endocr Soc",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6735742/"
+    },
+    {
+      "label": "AUA guideline 2018",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/29601923/"
+    },
+    {
+      "label": "Endocrine Society guideline 2018",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/29562364/"
+    },
+    {
+      "label": "Wu 2010, NEJM",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/20554979/"
+    },
+    {
+      "label": "Lincoff 2023, NEJM (TRAVERSE)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37326322/"
+    },
+    {
+      "label": "Bhasin 2023, JAMA Network Open (TRAVERSE prostate)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10753401/"
+    },
+    {
+      "label": "Snyder 2016, NEJM (Testosterone Trials)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5209754/"
+    },
+    {
+      "label": "Brambilla 2009",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/19088162/"
+    },
+    {
+      "label": "Caronia 2013, Clinical Endocrinology",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/22804876/"
+    },
+    {
+      "label": "Brambilla 2007, Clinical Endocrinology",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/18052942/"
+    },
+    {
+      "label": "Goldman 2017, Endocrine Reviews",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/28673039/"
+    },
+    {
+      "label": "ARUP reference intervals",
+      "url": "https://ltd.aruplab.com/api/ltd/hotline/0081057/1"
+    }
+  ],
+  "tables": [
+    {
+      "caption": "cutoffs for low total testosterone in guidelines and large trials",
+      "note": "The European Male Ageing Study cutoff applies together with at least three sexual symptoms and free testosterone below 220 pmol/L (Wu 2010; 11 nmol/L given there as 3.2 ng/mL). The trial values are entry criteria: TRAVERSE required two fasting levels below 300 ng/dL (Lincoff 2023), the Testosterone Trials an average below 275 ng/dL (Snyder 2016). The Endocrine Society value is the lower limit of the harmonized range of Travison 2017. TRAVERSE was funded by a group of testosterone manufacturers led by AbbVie (Bhasin 2023). The Testosterone Trials were funded by the US National Institute on Aging and other National Institutes of Health institutes; AbbVie provided funding and donated the AndroGel and placebo gel.",
+      "header": [
+        "Guideline or study",
+        "Low if below",
+        "Population"
+      ],
+      "rows": [
+        [
+          "European Male Ageing Study definition (Wu 2010)",
+          "320 ng/dL (11 nmol/L)",
+          "Men 40 to 79 in eight European centres"
+        ],
+        [
+          "AUA guideline 2018",
+          "300 ng/dL",
+          "Adult men"
+        ],
+        [
+          "TRAVERSE trial entry (Lincoff 2023)",
+          "300 ng/dL",
+          "Men 45 to 80 with heart disease or a high risk of it"
+        ],
+        [
+          "Testosterone Trials entry (Snyder 2016)",
+          "275 ng/dL",
+          "Men 65 and older"
+        ],
+        [
+          "Endocrine Society guideline 2018",
+          "264 ng/dL",
+          "Adult men"
+        ]
+      ]
+    },
+    {
+      "caption": "how the time of day and a glucose drink change total testosterone (Brambilla 2009; Caronia 2013)",
+      "note": "Brambilla 2009: 66 men aged 30 to 80 from the Boston Area Community Health Survey, three morning and three afternoon visits. Caronia 2013: 74 men aged 19 to 74 who drank 75 g of glucose after fasting, blood taken over 120 minutes; SHBG and LH did not change.",
+      "header": [
+        "Situation",
+        "Result"
+      ],
+      "rows": [
+        [
+          "4 pm instead of 8 am, men aged 30 to 40",
+          "20% to 25% lower"
+        ],
+        [
+          "4 pm instead of 8 am, men aged 70",
+          "about 10% lower"
+        ],
+        [
+          "After a 75 g glucose drink (mean change)",
+          "25% lower"
+        ],
+        [
+          "Mean level before the glucose drink",
+          "16.5 nmol/L"
+        ],
+        [
+          "Mean level 120 minutes after the drink",
+          "13.7 nmol/L"
+        ],
+        [
+          "Men with a normal fasting level who dipped below 9.7 nmol/L after the drink",
+          "15% (10 of 66)"
+        ]
+      ]
+    },
+    {
+      "caption": "total testosterone percentiles in healthy non-obese men aged 19 to 39 (Travison 2017, harmonized to the CDC standard)",
+      "note": "1,185 men from two of the four cohorts of the study (Framingham and SIBLOS); converted with 1 nmol/L = 28.84 ng/dL.",
+      "header": [
+        "Percentile",
+        "ng/dL",
+        "nmol/L"
+      ],
+      "rows": [
+        [
+          "2.5th",
+          "264",
+          "9.2"
+        ],
+        [
+          "5th",
+          "303",
+          "10.5"
+        ],
+        [
+          "50th (median)",
+          "531",
+          "18.4"
+        ],
+        [
+          "95th",
+          "852",
+          "29.5"
+        ],
+        [
+          "97.5th",
+          "916",
+          "31.8"
+        ]
+      ]
+    },
+    {
+      "caption": "median total testosterone of US men by age (NHANES 1999 to 2004, immunoassay; Platz 2019)",
+      "note": "Medians of all men in the survey, healthy or not; converted with 1 nmol/L = 28.84 ng/dL.",
+      "header": [
+        "Age",
+        "Median",
+        "In nmol/L"
+      ],
+      "rows": [
+        [
+          "20 to 39",
+          "542 ng/dL",
+          "18.8 nmol/L"
+        ],
+        [
+          "40 to 59",
+          "445 ng/dL",
+          "15.4 nmol/L"
+        ],
+        [
+          "60 and older",
+          "392 ng/dL",
+          "13.6 nmol/L"
+        ]
+      ]
+    }
+  ],
+  "extras": [],
+  "pills": [
+    {
+      "value": "264 to 916 ng/dL",
+      "label": "normal range, men 19 to 39",
+      "source": "Travison 2017"
+    },
+    {
+      "value": "20% to 25%",
+      "label": "lower at 4 pm than at 8 am",
+      "source": "Brambilla 2009"
+    },
+    {
+      "value": "25%",
+      "label": "lower after a glucose drink",
+      "source": "Caronia 2013"
+    },
+    {
+      "value": "542 ng/dL",
+      "label": "median, US men 20 to 39",
+      "source": "Platz 2019"
+    }
+  ]
+}

@@ -1,0 +1,73 @@
+{
+  "id": "traverse-prostate-events",
+  "page": "/testosterone-and-prostate-cancer",
+  "type": "groupedBar",
+  "title": "Prostate events in TRAVERSE: testosterone gel vs placebo",
+  "unit": "%",
+  "tableCaption": "prostate events in TRAVERSE, testosterone gel vs placebo (5,204 men aged 45 to 80 with low testosterone, 14,304 person-years; Bhasin 2023)",
+  "sourceLine": "Source: Bhasin 2023",
+  "series": [
+    {
+      "name": "Testosterone gel",
+      "points": [
+        {
+          "label": "High-grade prostate cancer",
+          "raw": "0.19% (5 men)",
+          "value": 0.19
+        },
+        {
+          "label": "Any prostate cancer",
+          "raw": "0.46% (12 men)",
+          "value": 0.46
+        },
+        {
+          "label": "Acute urinary retention",
+          "raw": "0.77% (20 men)",
+          "value": 0.77
+        },
+        {
+          "label": "Invasive prostate procedure",
+          "raw": "0.89% (23 men)",
+          "value": 0.89
+        },
+        {
+          "label": "New drug for urinary symptoms",
+          "raw": "3.89% (101 men)",
+          "value": 3.89
+        }
+      ]
+    },
+    {
+      "name": "Placebo",
+      "points": [
+        {
+          "label": "High-grade prostate cancer",
+          "raw": "0.12% (3 men)",
+          "value": 0.12
+        },
+        {
+          "label": "Any prostate cancer",
+          "raw": "0.42% (11 men)",
+          "value": 0.42
+        },
+        {
+          "label": "Acute urinary retention",
+          "raw": "0.61% (16 men)",
+          "value": 0.61
+        },
+        {
+          "label": "Invasive prostate procedure",
+          "raw": "0.46% (12 men)",
+          "value": 0.46
+        },
+        {
+          "label": "New drug for urinary symptoms",
+          "raw": "3.34% (87 men)",
+          "value": 3.34
+        }
+      ]
+    }
+  ],
+  "meta": "Share of 5,204 men aged 45 to 80 with low testosterone; no difference was statistically significant",
+  "decimals": 2
+}

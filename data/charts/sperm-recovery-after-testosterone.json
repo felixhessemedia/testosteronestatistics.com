@@ -1,0 +1,37 @@
+{
+  "id": "sperm-recovery-after-testosterone",
+  "page": "/does-trt-cause-infertility",
+  "type": "column",
+  "title": "Share of men whose sperm recovered after stopping testosterone",
+  "unit": "%",
+  "tableCaption": "recovery of sperm production after stopping hormonal male contraception (Liu 2006, individual data of 1,549 healthy men aged 18 to 51 in 30 studies, 1990 to 2005)",
+  "sourceLine": "Source: Liu 2006",
+  "series": [
+    {
+      "name": "Share recovered",
+      "points": [
+        {
+          "label": "6 months",
+          "raw": "67%",
+          "value": 67
+        },
+        {
+          "label": "12 months",
+          "raw": "90%",
+          "value": 90
+        },
+        {
+          "label": "16 months",
+          "raw": "96%",
+          "value": 96
+        },
+        {
+          "label": "24 months",
+          "raw": "100%",
+          "value": 100
+        }
+      ]
+    }
+  ],
+  "meta": "Recovery to 20 million/mL; 1,549 healthy men in 30 male contraception studies, 1990 to 2005"
+}

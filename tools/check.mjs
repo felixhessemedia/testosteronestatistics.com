@@ -66,10 +66,12 @@ for (const [t, l] of Object.entries(titles)) if (l.length > 1) errs.push(`duplic
 for (const [m, l] of Object.entries(metas)) if (l.length > 1) errs.push(`duplicate meta: ${l}`);
 // linking rules
 const home = fs.readFileSync(path.join(D, 'index.html'), 'utf8');
-const indexable = files.length - noindex.size; if (indexable !== 36) errs.push(`expected 36 indexable pages, got ${indexable}`);
+// expected: every page file in data/pages (home included) plus /sources and the five legal pages
+const EXPECTED = pageData.length + 6;
+const indexable = files.length - noindex.size; if (indexable !== EXPECTED) errs.push(`expected ${EXPECTED} indexable pages, got ${indexable}`);
 for (const u of noindex) if (fs.readFileSync(path.join(D, 'sitemap.xml'), 'utf8').includes(`<loc>https://testosteronestatistics.com${u}</loc>`)) errs.push(`draft in sitemap: ${u}`);
 for (const u of urls) if (!noindex.has(u) && !['/', '/sources', '/about', '/contact', '/privacy', '/terms', '/legal-notice'].includes(u) && !home.includes(`href="${u}"`)) errs.push(`home does not link ${u}`);
-const sm = fs.readFileSync(path.join(D, 'sitemap.xml'), 'utf8'); const smCount = (sm.match(/<loc>/g) || []).length; if (smCount !== 36) errs.push(`sitemap has ${smCount} urls`);
+const sm = fs.readFileSync(path.join(D, 'sitemap.xml'), 'utf8'); const smCount = (sm.match(/<loc>/g) || []).length; if (smCount !== EXPECTED) errs.push(`sitemap has ${smCount} urls, expected ${EXPECTED}`);
 console.log(`${indexable} indexable pages + ${noindex.size} drafts checked, sitemap ${smCount} urls`);
 for (const x of ['feed.xml', 'llms.txt', 'robots.txt']) if (!fs.existsSync(path.join(D, x))) errs.push(`${x} missing`);
 if (warn.length) console.log('WARNINGS:\n' + warn.join('\n'));

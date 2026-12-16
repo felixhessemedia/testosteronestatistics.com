@@ -559,7 +559,7 @@
     },
     {
       "slug": "/shbg-levels",
-      "status": "planned",
+      "status": "live",
       "prio": 1,
       "category": "Levels and ranges",
       "keyword": "shbg levels",
@@ -570,11 +570,12 @@
       "secondary": [],
       "h1": "SHBG Levels",
       "title": "SHBG Levels: Normal Range by Age and Sex",
-      "why": "High volume at low difficulty, and SHBG is needed to explain free testosterone."
+      "why": "High volume at low difficulty, and SHBG is needed to explain free testosterone.",
+      "dataHeading": "SHBG levels: reference ranges and data"
     },
     {
       "slug": "/total-testosterone",
-      "status": "planned",
+      "status": "live",
       "prio": 1,
       "category": "Levels and ranges",
       "keyword": "total testosterone",
@@ -587,7 +588,8 @@
       ],
       "h1": "Total Testosterone",
       "title": "Total Testosterone: What the Test Measures, in Numbers",
-      "why": "CPC 2.00 USD and low difficulty; the page explains the number every other page uses."
+      "why": "CPC 2.00 USD and low difficulty; the page explains the number every other page uses.",
+      "dataHeading": "Total testosterone: statistics and data"
     },
     {
       "slug": "/does-fasting-increase-testosterone",
@@ -608,7 +610,7 @@
     },
     {
       "slug": "/testosterone-and-prostate-cancer",
-      "status": "planned",
+      "status": "live",
       "prio": 1,
       "category": "TRT",
       "keyword": "testosterone and prostate cancer",
@@ -622,7 +624,8 @@
       ],
       "h1": "Testosterone and Prostate Cancer",
       "title": "Testosterone and Prostate Cancer: What the Data Show",
-      "why": "Appears in the seed terms, CPC 1.90 USD, strong journalistic interest."
+      "why": "Appears in the seed terms, CPC 1.90 USD, strong journalistic interest.",
+      "dataHeading": "Testosterone and prostate cancer: trial and cohort data"
     },
     {
       "slug": "/does-weed-lower-testosterone",
@@ -658,7 +661,7 @@
     },
     {
       "slug": "/does-trt-cause-infertility",
-      "status": "planned",
+      "status": "live",
       "prio": 1,
       "category": "TRT",
       "keyword": "does trt cause infertility",
@@ -671,7 +674,8 @@
       ],
       "h1": "Does TRT Cause Infertility?",
       "title": "Does TRT Cause Infertility? Sperm Counts in Trials",
-      "why": "KD 14, together with testosterone and fertility 350 searches."
+      "why": "KD 14, together with testosterone and fertility 350 searches.",
+      "dataHeading": "TRT and fertility: sperm data from trials"
     },
     {
       "slug": "/does-testosterone-make-you-aggressive",
@@ -728,7 +732,7 @@
     },
     {
       "slug": "/trt-side-effects",
-      "status": "planned",
+      "status": "live",
       "prio": 3,
       "category": "TRT",
       "keyword": "trt side effects",
@@ -742,11 +746,12 @@
       ],
       "h1": "TRT Side Effects",
       "title": "TRT Side Effects: How Often Each One Occurs",
-      "why": "Large volume but KD 48: a hub for later, once the domain has links."
+      "why": "Large volume but KD 48: a hub for later, once the domain has links.",
+      "dataHeading": "TRT side effects: trial and label data"
     },
     {
       "slug": "/low-testosterone-symptoms",
-      "status": "planned",
+      "status": "live",
       "prio": 3,
       "category": "Prevalence",
       "keyword": "low testosterone symptoms",
@@ -757,7 +762,8 @@
       "secondary": [],
       "h1": "Low Testosterone Symptoms",
       "title": "Low Testosterone Symptoms: How Common Each One Is",
-      "why": "Biggest keyword in the niche, KD 57: a hub for later."
+      "why": "Biggest keyword in the niche, KD 57: a hub for later.",
+      "dataHeading": "Low testosterone symptoms: statistics and data"
     }
   ],
   "neighbourSites": [

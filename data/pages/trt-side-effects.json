@@ -1,0 +1,287 @@
+{
+  "num": 32,
+  "slug": "/trt-side-effects",
+  "title": "TRT Side Effects: How Often Each One Occurs",
+  "h1": "TRT Side Effects",
+  "metaDescription": "TRT side effects in trial data: atrial fibrillation in 3.5% vs 2.4% on placebo, fractures 3.5% vs 2.5%; major heart events 7.0% vs 7.3% in TRAVERSE.",
+  "shortAnswer": "TRT side effects are best measured against a placebo group. In TRAVERSE (5,246 men aged 45 to 80 with heart disease or a high risk of it, followed for 33 months on average), major heart events were about as frequent with testosterone gel as with placebo (7.0% vs 7.3%), while atrial fibrillation (3.5% vs 2.4%), acute kidney injury (2.3% vs 1.5%), pulmonary embolism (0.9% vs 0.5%) and fractures (3.5% vs 2.5%) were more common. TRAVERSE was funded by a group of testosterone manufacturers led by AbbVie.",
+  "plainWords": "Testosterone therapy has known, measurable side effects, and many of them also occur in untreated older men, which is why trials with a placebo group give the most reliable rates. In TRAVERSE, testosterone gel did not raise the rate of heart attacks, strokes and heart deaths over about three years in men with heart disease or a high risk of it, but heart rhythm problems, kidney injury, blood clots in the lung and fractures were somewhat more common. Rises in PSA and in red blood cells are the most frequent laboratory findings, which is why the Endocrine Society guideline of 2018 calls for checks of testosterone, hematocrit and prostate cancer risk in the first year. Blood pressure rises slightly on average. The figures come from men treated for diagnosed low testosterone; they say nothing about men who take high doses without a diagnosis.",
+  "faq": [
+    {
+      "q": "Does TRT cause heart attacks?",
+      "a": "In TRAVERSE, the largest placebo-controlled trial, major heart events (heart death, nonfatal heart attack or nonfatal stroke) occurred in 7.0% of men on testosterone gel and 7.3% on placebo, hazard ratio 0.96 (95% CI 0.78 to 1.17), which met the trial's noninferiority goal. The men were 45 to 80 years old with heart disease or a high risk of it. A pooled analysis of 17 trials with individual data found cardiovascular events in 7.5% vs 7.2% (odds ratio 1.07, 0.81 to 1.42)."
+    },
+    {
+      "q": "What is the most common side effect of TRT?",
+      "a": "In the 182-day placebo-controlled trial of AndroGel 1.62%, a rise in PSA was the most frequent (11.1% of 234 men vs none of 40 on placebo), followed by mood swings (2.6%) and high blood pressure, raised hematocrit or hemoglobin and skin reactions (2.1% each)."
+    },
+    {
+      "q": "Does TRT raise blood pressure?",
+      "a": "Slightly, on average. In 24-hour monitoring studies cited in FDA labels, systolic pressure rose by 1.7 to 4.9 mm Hg depending on the product. In TRAVERSE systolic pressure was 1.5 mm Hg higher than with placebo after 36 months."
+    },
+    {
+      "q": "Does TRT cause blood clots?",
+      "a": "In TRAVERSE venous blood clots occurred in 1.7% of men on testosterone and 1.2% on placebo, including pulmonary embolism in 0.9% vs 0.5% and deep vein thrombosis in 0.6% vs 0.5%."
+    },
+    {
+      "q": "Does TRT thicken the blood?",
+      "a": "It raises red blood cells. In the Testosterone Trials, 7 of 394 men on testosterone and none of 394 on placebo reached a hemoglobin of 17.5 g/dL or more within a year. The AndroGel 1.62% label lists raised hematocrit or hemoglobin in 2.1% of men in its 182-day trial."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Lincoff 2023, NEJM (TRAVERSE)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37326322/"
+    },
+    {
+      "label": "AndroGel 1.62% label (DailyMed)",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=f4e8d29b-8707-4d47-e053-2a95a90aecee"
+    },
+    {
+      "label": "Snyder 2024, NEJM (TRAVERSE fractures)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38231621/"
+    },
+    {
+      "label": "Bhasin 2023, JAMA Network Open (TRAVERSE prostate)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10753401/"
+    },
+    {
+      "label": "Snyder 2016, NEJM (Testosterone Trials)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5209754/"
+    },
+    {
+      "label": "Hudson 2022, Lancet Healthy Longevity",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9184259/"
+    },
+    {
+      "label": "Jatenzo label (DailyMed)",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=ed7b5d41-7475-4c10-99b9-b62b3434ae60"
+    },
+    {
+      "label": "Tlando label (DailyMed)",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=4b0b92e9-6d3c-a0e5-e1c7-342999f72580"
+    },
+    {
+      "label": "Xyosted label (DailyMed)",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=8a3d204c-be26-49e0-8599-0ac12a272e81"
+    },
+    {
+      "label": "Kyzatrex label (DailyMed)",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=7f7167a7-2a25-47e2-acf5-33f499fce971"
+    },
+    {
+      "label": "FDA 2025, class-wide labeling change",
+      "url": "https://www.fda.gov/drugs/drug-alerts-and-statements/fda-issues-class-wide-labeling-changes-testosterone-products"
+    },
+    {
+      "label": "Endocrine Society guideline 2018",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/29562364/"
+    }
+  ],
+  "tables": [
+    {
+      "caption": "events in TRAVERSE, testosterone gel vs placebo (men aged 45 to 80 with heart disease or a high risk of it, mean follow-up 33 months; AndroGel 1.62% label)",
+      "note": "Share of men with each event, as listed in the FDA label (5,198 men). Major heart events: heart death, nonfatal heart attack or nonfatal stroke; hazard ratio 0.96 (95% CI 0.78 to 1.17), which met the noninferiority margin of 1.5 (Lincoff 2023). Mean treatment about 22 months; about 61% of men stopped the gel or placebo early. Fractures were checked one by one by reviewers; the fracture analysis counted 91 vs 64 men (3.50% vs 2.46%), hazard ratio 1.43 (1.04 to 1.97) (Snyder 2024). TRAVERSE was funded by a group of testosterone manufacturers led by AbbVie (Bhasin 2023).",
+      "header": [
+        "Event",
+        "Testosterone gel",
+        "Placebo"
+      ],
+      "rows": [
+        [
+          "Major heart events (heart death, heart attack, stroke)",
+          "7.0%",
+          "7.3%"
+        ],
+        [
+          "Nonfatal heart rhythm problems needing treatment",
+          "5.2%",
+          "3.3%"
+        ],
+        [
+          "Atrial fibrillation",
+          "3.5%",
+          "2.4%"
+        ],
+        [
+          "Bone fracture",
+          "3.5%",
+          "2.5%"
+        ],
+        [
+          "Acute kidney injury",
+          "2.3%",
+          "1.5%"
+        ],
+        [
+          "Venous blood clots (all)",
+          "1.7%",
+          "1.2%"
+        ],
+        [
+          "Pulmonary embolism",
+          "0.9%",
+          "0.5%"
+        ],
+        [
+          "Deep vein thrombosis",
+          "0.6%",
+          "0.5%"
+        ]
+      ]
+    },
+    {
+      "caption": "side effects in the 182-day placebo-controlled trial of AndroGel 1.62% (234 men on testosterone, 40 on placebo; FDA label)",
+      "note": "Reactions reported in more than 2% of men on testosterone and more often than on placebo. PSA increase: an average rise of more than 0.75 ng/mL or an average PSA above 4.0 ng/mL, or reported as an adverse event. 25 men on testosterone (10.7%) stopped because of side effects, 17 of them because of a PSA rise. Skin reactions at the application site: 2 of 234 men (0.9%).",
+      "header": [
+        "Side effect",
+        "Testosterone gel",
+        "Placebo"
+      ],
+      "rows": [
+        [
+          "PSA increased",
+          "11.1%",
+          "0%"
+        ],
+        [
+          "Mood swings (emotional lability)",
+          "2.6%",
+          "0%"
+        ],
+        [
+          "High blood pressure",
+          "2.1%",
+          "0%"
+        ],
+        [
+          "Hematocrit or hemoglobin increased",
+          "2.1%",
+          "0%"
+        ],
+        [
+          "Contact dermatitis",
+          "2.1%",
+          "0%"
+        ]
+      ]
+    },
+    {
+      "caption": "rise in 24-hour blood pressure on testosterone, by product (single-arm monitoring studies cited in the FDA labels)",
+      "note": "Average change from the start of treatment, without a placebo group. Products, doses, durations and men differ, so the rows are not a head-to-head comparison. In men already treated for high blood pressure the rise was larger, for example 5.4/3.2 mm Hg with Jatenzo and 3.0/2.2 mm Hg with AndroGel 1.62%. In TRAVERSE, systolic pressure rose 1.0 mm Hg on testosterone and fell 0.5 mm Hg on placebo after 36 months. In February 2025 the FDA added a blood pressure warning to the labels of all testosterone products that did not yet have one.",
+      "header": [
+        "Product (form)",
+        "Measured after",
+        "Systolic",
+        "Diastolic"
+      ],
+      "rows": [
+        [
+          "Jatenzo (oral capsule)",
+          "4 months",
+          "+4.9 mm Hg",
+          "+2.5 mm Hg"
+        ],
+        [
+          "Tlando (oral capsule)",
+          "4 months",
+          "+4.3 mm Hg",
+          "+1.4 mm Hg"
+        ],
+        [
+          "Xyosted (weekly injection)",
+          "12 weeks",
+          "+3.9 mm Hg",
+          "+1.5 mm Hg"
+        ],
+        [
+          "AndroGel 1.62% (gel)",
+          "16 weeks",
+          "+1.9 mm Hg",
+          "+1.3 mm Hg"
+        ],
+        [
+          "Kyzatrex (oral capsule)",
+          "4 months",
+          "+1.7 mm Hg",
+          "+0.6 mm Hg"
+        ]
+      ]
+    },
+    {
+      "caption": "events in the first year of the Testosterone Trials (790 men aged 65 and older with low testosterone; number of men, 394 per group)",
+      "note": "The authors saw no pattern of increased risk but wrote that the trials were too small to exclude anything other than a large increase. The Testosterone Trials were funded by the US National Institute on Aging and other National Institutes of Health institutes; AbbVie provided funding and donated the AndroGel and placebo gel.",
+      "header": [
+        "Event in the first year",
+        "Testosterone",
+        "Placebo"
+      ],
+      "rows": [
+        [
+          "PSA rise of 1.0 ng/mL or more",
+          "23",
+          "8"
+        ],
+        [
+          "Hemoglobin of 17.5 g/dL or more",
+          "7",
+          "0"
+        ],
+        [
+          "Prostate cancer diagnosed",
+          "1",
+          "0"
+        ],
+        [
+          "Severe urinary symptoms (IPSS above 19)",
+          "27",
+          "26"
+        ],
+        [
+          "Heart attack, stroke or heart death",
+          "7",
+          "7"
+        ],
+        [
+          "Deaths",
+          "3",
+          "7"
+        ]
+      ]
+    }
+  ],
+  "extras": [
+    {
+      "label": "What the FDA labels say since 2025",
+      "html": "",
+      "items": [
+        "The FDA added the TRAVERSE results to all testosterone labels, removed the language on increased heart risk from the boxed warning and kept the limitation of use for low testosterone caused by ageing alone (FDA, 28 February 2025).",
+        "The boxed warning of AndroGel 1.62% now covers only secondary exposure: children and women who touch skin where the gel was applied.",
+        "The boxed blood pressure warnings of Xyosted, Jatenzo, Tlando and Kyzatrex were removed in 2025; the blood pressure warning stays in the warnings section of each label.",
+        "The AndroGel 1.62% label states that reduced fertility is observed in some men on testosterone therapy and that testicular atrophy and low sperm counts have been identified during use."
+      ]
+    }
+  ],
+  "pills": [
+    {
+      "value": "7.0% vs 7.3%",
+      "label": "major heart events vs placebo",
+      "source": "Lincoff 2023"
+    },
+    {
+      "value": "3.5% vs 2.4%",
+      "label": "atrial fibrillation vs placebo",
+      "source": "AndroGel 1.62% label"
+    },
+    {
+      "value": "11.1%",
+      "label": "PSA rise in a 182-day trial",
+      "source": "AndroGel 1.62% label"
+    },
+    {
+      "value": "up to 4.9 mm Hg",
+      "label": "systolic rise in label studies",
+      "source": "Jatenzo label"
+    }
+  ]
+}

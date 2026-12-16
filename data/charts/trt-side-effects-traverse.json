@@ -1,0 +1,83 @@
+{
+  "id": "trt-side-effects-traverse",
+  "page": "/trt-side-effects",
+  "type": "groupedBar",
+  "title": "TRAVERSE side effects: testosterone gel vs placebo",
+  "unit": "%",
+  "tableCaption": "events in TRAVERSE, testosterone gel vs placebo (men aged 45 to 80 with heart disease or a high risk of it, mean follow-up 33 months; AndroGel 1.62% label)",
+  "sourceLine": "Source: AndroGel 1.62% label",
+  "series": [
+    {
+      "name": "Testosterone gel",
+      "points": [
+        {
+          "label": "Major heart events",
+          "value": 7,
+          "cite": "t0r0c1"
+        },
+        {
+          "label": "Rhythm problems needing treatment",
+          "value": 5.2,
+          "cite": "t0r1c1"
+        },
+        {
+          "label": "Atrial fibrillation",
+          "value": 3.5,
+          "cite": "t0r2c1"
+        },
+        {
+          "label": "Bone fracture",
+          "value": 3.5,
+          "cite": "t0r3c1"
+        },
+        {
+          "label": "Acute kidney injury",
+          "value": 2.3,
+          "cite": "t0r4c1"
+        },
+        {
+          "label": "Pulmonary embolism",
+          "value": 0.9,
+          "cite": "t0r6c1"
+        }
+      ]
+    },
+    {
+      "name": "Placebo",
+      "points": [
+        {
+          "label": "Major heart events",
+          "value": 7.3,
+          "cite": "t0r0c2"
+        },
+        {
+          "label": "Rhythm problems needing treatment",
+          "value": 3.3,
+          "cite": "t0r1c2"
+        },
+        {
+          "label": "Atrial fibrillation",
+          "value": 2.4,
+          "cite": "t0r2c2"
+        },
+        {
+          "label": "Bone fracture",
+          "value": 2.5,
+          "cite": "t0r3c2"
+        },
+        {
+          "label": "Acute kidney injury",
+          "value": 1.5,
+          "cite": "t0r4c2"
+        },
+        {
+          "label": "Pulmonary embolism",
+          "value": 0.5,
+          "cite": "t0r6c2"
+        }
+      ]
+    }
+  ],
+  "meta": "Share of men with each event; 5,198 men aged 45 to 80 with heart disease or high risk, about 33 months",
+  "decimals": 1
+}

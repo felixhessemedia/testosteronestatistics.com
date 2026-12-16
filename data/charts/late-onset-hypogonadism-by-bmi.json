@@ -1,0 +1,33 @@
+{
+  "id": "late-onset-hypogonadism-by-bmi",
+  "page": "/low-testosterone-symptoms",
+  "type": "column",
+  "title": "Late-onset hypogonadism by body weight, men 40 to 79",
+  "unit": "%",
+  "tableCaption": "late-onset hypogonadism by body weight and age in the European Male Ageing Study (men aged 40 to 79 in eight European centres)",
+  "sourceLine": "Source: Huhtaniemi 2014",
+  "series": [
+    {
+      "name": "Share of men",
+      "points": [
+        {
+          "label": "Normal weight",
+          "value": 0.4,
+          "cite": "t2r0c1"
+        },
+        {
+          "label": "BMI 25 to 30",
+          "value": 1.6,
+          "cite": "t2r1c1"
+        },
+        {
+          "label": "BMI over 30",
+          "value": 5.2,
+          "cite": "t2r2c1"
+        }
+      ]
+    }
+  ],
+  "meta": "European Male Ageing Study; three sexual symptoms plus low testosterone",
+  "decimals": 1
+}

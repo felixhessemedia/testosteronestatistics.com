@@ -1,0 +1,73 @@
+{
+  "id": "trt-blood-pressure-by-product",
+  "page": "/trt-side-effects",
+  "type": "groupedBar",
+  "title": "24-hour blood pressure rise on testosterone, by product",
+  "unit": "mm Hg",
+  "tableCaption": "rise in 24-hour blood pressure on testosterone, by product (single-arm monitoring studies cited in the FDA labels)",
+  "sourceLine": "Source: Jatenzo label, Tlando label, Xyosted label, AndroGel 1.62% label, Kyzatrex label",
+  "series": [
+    {
+      "name": "Systolic",
+      "points": [
+        {
+          "label": "Jatenzo (oral)",
+          "raw": "+4.9 mm Hg",
+          "value": 4.9
+        },
+        {
+          "label": "Tlando (oral)",
+          "raw": "+4.3 mm Hg",
+          "value": 4.3
+        },
+        {
+          "label": "Xyosted (injection)",
+          "raw": "+3.9 mm Hg",
+          "value": 3.9
+        },
+        {
+          "label": "AndroGel 1.62% (gel)",
+          "raw": "+1.9 mm Hg",
+          "value": 1.9
+        },
+        {
+          "label": "Kyzatrex (oral)",
+          "raw": "+1.7 mm Hg",
+          "value": 1.7
+        }
+      ]
+    },
+    {
+      "name": "Diastolic",
+      "points": [
+        {
+          "label": "Jatenzo (oral)",
+          "raw": "+2.5 mm Hg",
+          "value": 2.5
+        },
+        {
+          "label": "Tlando (oral)",
+          "raw": "+1.4 mm Hg",
+          "value": 1.4
+        },
+        {
+          "label": "Xyosted (injection)",
+          "raw": "+1.5 mm Hg",
+          "value": 1.5
+        },
+        {
+          "label": "AndroGel 1.62% (gel)",
+          "raw": "+1.3 mm Hg",
+          "value": 1.3
+        },
+        {
+          "label": "Kyzatrex (oral)",
+          "raw": "+0.6 mm Hg",
+          "value": 0.6
+        }
+      ]
+    }
+  ],
+  "meta": "Average change from baseline in single-arm studies cited in FDA labels; not a head-to-head comparison",
+  "decimals": 1
+}

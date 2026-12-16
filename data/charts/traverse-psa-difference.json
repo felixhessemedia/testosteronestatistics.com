@@ -1,0 +1,43 @@
+{
+  "id": "traverse-psa-difference",
+  "page": "/testosterone-and-prostate-cancer",
+  "type": "column",
+  "title": "Extra PSA rise on testosterone vs placebo, by months",
+  "unit": "ng/mL",
+  "tableCaption": "extra rise in PSA on testosterone compared with placebo in TRAVERSE, by time on treatment (Bhasin 2023)",
+  "sourceLine": "Source: Bhasin 2023",
+  "series": [
+    {
+      "name": "PSA difference",
+      "points": [
+        {
+          "label": "3 months",
+          "raw": "0.11 ng/mL (0.07 to 0.15)",
+          "value": 0.11
+        },
+        {
+          "label": "12 months",
+          "raw": "0.15 ng/mL (0.08 to 0.21)",
+          "value": 0.15
+        },
+        {
+          "label": "24 months",
+          "raw": "0.11 ng/mL (−0.01 to 0.21)",
+          "value": 0.11
+        },
+        {
+          "label": "36 months",
+          "raw": "0.01 ng/mL (−0.09 to 0.10)",
+          "value": 0.01
+        },
+        {
+          "label": "48 months",
+          "raw": "0.09 ng/mL (−0.04 to 0.22)",
+          "value": 0.09
+        }
+      ]
+    }
+  ],
+  "meta": "TRAVERSE; estimated difference between the groups, significant only at 3 and 12 months",
+  "decimals": 2
+}

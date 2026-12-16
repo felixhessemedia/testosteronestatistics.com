@@ -1,0 +1,214 @@
+{
+  "num": 36,
+  "slug": "/testosterone-and-prostate-cancer",
+  "title": "Testosterone and Prostate Cancer: What the Data Show",
+  "h1": "Testosterone and Prostate Cancer",
+  "metaDescription": "Testosterone and prostate cancer: in TRAVERSE, 0.19% of men on testosterone and 0.12% on placebo had high-grade cancer, not a significant difference.",
+  "shortAnswer": "Testosterone and prostate cancer have an unusual relationship: advanced prostate cancer is treated by lowering testosterone to castration levels, yet raising low testosterone has not shown a clear rise in prostate cancer in trials. In TRAVERSE (5,204 men aged 45 to 80 with low testosterone, heart disease or a high risk of it, and a PSA of 3.0 ng/mL or less), high-grade prostate cancer was diagnosed in 0.19% of men on testosterone gel and 0.12% on placebo, a difference that was not statistically significant. TRAVERSE was funded by a group of testosterone manufacturers led by AbbVie.",
+  "plainWords": "Advanced prostate cancer is treated by cutting testosterone to castration levels, and the TRAVERSE authors write that concern about prostate risk heavily influences decisions about testosterone therapy. Treating men who have low testosterone is a different situation: a placebo-controlled trial in 5,204 such men (TRAVERSE) found few prostate cancers in either group, with no significant difference. The numbers are small, though, and the confidence interval for high-grade cancer is wide (0.39 to 6.77), so a modest increase cannot be ruled out; men with a raised PSA or a prostate nodule were not included. Pooled cohort studies of natural levels give a mixed picture: 18 studies found no association with testosterone, while a larger pooling of 20 studies found a lower risk in men in the lowest tenth of free testosterone than in men with higher levels, possibly partly because their PSA is lower and fewer cancers are detected. The Endocrine Society guideline of 2018 recommends against starting testosterone in men with prostate cancer, or with a PSA above 4 ng/mL (above 3 ng/mL in men at increased risk) without further urological evaluation, and calls for a check of prostate cancer risk in the first year of treatment.",
+  "faq": [
+    {
+      "q": "Does testosterone therapy cause prostate cancer?",
+      "a": "TRAVERSE, a placebo-controlled trial in 5,204 men, did not show it. Any prostate cancer was diagnosed in 12 of 2,596 men on testosterone (0.46%) and 11 of 2,602 on placebo (0.42%), hazard ratio 1.07 (0.47 to 2.42); high-grade cancer in 0.19% vs 0.12%. The trial excluded men with a PSA above 3.0 ng/mL and was funded by a group of testosterone manufacturers led by AbbVie."
+    },
+    {
+      "q": "Does testosterone therapy raise PSA?",
+      "a": "Slightly. In TRAVERSE PSA was 0.15 ng/mL higher on testosterone than on placebo after 12 months, with no significant difference after month 12. In the Testosterone Trials 23 of 394 men on testosterone and 8 of 394 on placebo had a PSA rise of 1.0 ng/mL or more in the first year. The Testosterone Trials were funded by the US National Institute on Aging and other National Institutes of Health institutes; AbbVie provided funding and donated the AndroGel and placebo gel."
+    },
+    {
+      "q": "Does high natural testosterone cause prostate cancer?",
+      "a": "Pooled cohort data do not show a clear link. In 18 prospective studies (3,886 men with prostate cancer, 6,438 controls) blood testosterone was not associated with later prostate cancer. In 20 studies, men in the lowest tenth of free testosterone had a lower risk than men with higher levels (odds ratio 0.77) but a nonsignificantly higher risk of high-grade cancer (1.56); the authors name detection bias as a possible explanation."
+    },
+    {
+      "q": "What testosterone level counts as castration?",
+      "a": "Traditionally 50 ng/dL or less, a value from measurement methods of the late 1960s. A study of 35 men after surgical removal of the testes found a median of 15 ng/dL and proposed below 20 ng/dL; in a 2023 study of 120 castrated patients, four routine immunoassays read falsely above 20 ng/dL in 4.2% to 29.2%, depending on the assay."
+    },
+    {
+      "q": "Can low testosterone hide prostate cancer?",
+      "a": "A small 1996 study biopsied 77 men with low testosterone, normal PSA (4.0 ng/mL or less) and a normal rectal exam and found cancer in 11 (14%), all Gleason 6 or 7. It had no comparison group, so it shows that cancer occurs in such men, not that it is more common."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Bhasin 2023, JAMA Network Open (TRAVERSE prostate)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10753401/"
+    },
+    {
+      "label": "Snyder 2016, NEJM (Testosterone Trials)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5209754/"
+    },
+    {
+      "label": "Watts 2018, European Urology",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6195673/"
+    },
+    {
+      "label": "Roddam 2008, JNCI",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/18230794/"
+    },
+    {
+      "label": "Oefelein 2000, Urology",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/11113751/"
+    },
+    {
+      "label": "van Rossum 2023, European Urology Open Science",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9841339/"
+    },
+    {
+      "label": "Morgentaler 1996, JAMA",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/8968017/"
+    },
+    {
+      "label": "Endocrine Society guideline 2018",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/29562364/"
+    }
+  ],
+  "tables": [
+    {
+      "caption": "prostate events in TRAVERSE, testosterone gel vs placebo (5,204 men aged 45 to 80 with low testosterone, 14,304 person-years; Bhasin 2023)",
+      "note": "Hazard ratios with 95% confidence intervals; none of the differences was statistically significant (high-grade cancer P = .51, invasive procedures P = .07). Men with prostate or breast cancer, a PSA above 3.0 ng/mL (above 1.5 ng/mL on a 5-alpha-reductase inhibitor), a prostate nodule or severe urinary symptoms (IPSS above 19) were not enrolled; invasive procedures were operations for benign prostate enlargement; mean PSA at the start 0.92 ng/mL. Mean treatment about 22 months in both groups. Funded by a group of testosterone manufacturers led by AbbVie, with support from Endo, Acerus and Upsher-Smith.",
+      "header": [
+        "Event",
+        "Testosterone gel",
+        "Placebo",
+        "Hazard ratio"
+      ],
+      "rows": [
+        [
+          "High-grade prostate cancer (Gleason 4+3 or higher)",
+          "0.19% (5 men)",
+          "0.12% (3 men)",
+          "1.62 (0.39 to 6.77)"
+        ],
+        [
+          "Any prostate cancer",
+          "0.46% (12 men)",
+          "0.42% (11 men)",
+          "1.07 (0.47 to 2.42)"
+        ],
+        [
+          "Acute urinary retention",
+          "0.77% (20 men)",
+          "0.61% (16 men)",
+          "1.25 (0.65 to 2.41)"
+        ],
+        [
+          "Invasive prostate procedure",
+          "0.89% (23 men)",
+          "0.46% (12 men)",
+          "1.91 (0.95 to 3.84)"
+        ],
+        [
+          "New medicine for urinary symptoms",
+          "3.89% (101 men)",
+          "3.34% (87 men)",
+          "1.16 (0.87 to 1.54)"
+        ]
+      ]
+    },
+    {
+      "caption": "extra rise in PSA on testosterone compared with placebo in TRAVERSE, by time on treatment (Bhasin 2023)",
+      "note": "Estimated difference between the groups with 95% confidence interval. The difference was significant at 3 and 12 months, not after month 12. Mean PSA at the start was 0.92 ng/mL.",
+      "header": [
+        "Time on treatment",
+        "PSA difference vs placebo"
+      ],
+      "rows": [
+        [
+          "3 months",
+          "0.11 ng/mL (0.07 to 0.15)"
+        ],
+        [
+          "12 months",
+          "0.15 ng/mL (0.08 to 0.21)"
+        ],
+        [
+          "24 months",
+          "0.11 ng/mL (−0.01 to 0.21)"
+        ],
+        [
+          "36 months",
+          "0.01 ng/mL (−0.09 to 0.10)"
+        ],
+        [
+          "48 months",
+          "0.09 ng/mL (−0.04 to 0.22)"
+        ]
+      ]
+    },
+    {
+      "caption": "natural testosterone levels and later prostate cancer in pooled cohort studies (Roddam 2008: 18 studies, 3,886 cases; Watts 2018: 20 studies, 6,933 cases)",
+      "note": "Blood was taken years before diagnosis (on average 6.8 years in Watts 2018). Watts 2018 compares the lowest tenth of free testosterone with the 2nd to 10th tenths; the authors name the observational design as a limitation, and lower PSA in men with low testosterone may mean that fewer cancers are detected. Roddam 2008 also found SHBG modestly inversely associated with risk (relative risk 0.86, 0.75 to 0.98, highest vs lowest fifth).",
+      "header": [
+        "Comparison",
+        "Result"
+      ],
+      "rows": [
+        [
+          "Testosterone, highest vs lowest fifth (Roddam 2008)",
+          "No association"
+        ],
+        [
+          "Lowest tenth of free testosterone, any prostate cancer (Watts 2018)",
+          "Odds ratio 0.77 (0.69 to 0.86)"
+        ],
+        [
+          "Lowest tenth of free testosterone, low-grade cancer (Watts 2018)",
+          "Odds ratio 0.76 (0.67 to 0.88)"
+        ],
+        [
+          "Lowest tenth of free testosterone, high-grade cancer (Watts 2018)",
+          "Odds ratio 1.56 (0.95 to 2.57), not significant"
+        ]
+      ]
+    },
+    {
+      "caption": "testosterone levels used to define castration in prostate cancer treatment (Oefelein 2000; van Rossum 2023)",
+      "note": "Oefelein 2000 measured 35 men after surgical removal of the testes with a chemiluminescent assay (95% confidence interval of the median 12 to 17 ng/dL). van Rossum 2023 compared four routine immunoassays in 120 castrated patients and concluded that they do not support lowering the general cutoff to 20 ng/dL (0.7 nmol/L).",
+      "header": [
+        "Value",
+        "Level"
+      ],
+      "rows": [
+        [
+          "Traditional castration level, from methods of the late 1960s",
+          "50 ng/dL or less"
+        ],
+        [
+          "Median after surgical castration, 35 men",
+          "15 ng/dL"
+        ],
+        [
+          "Castration level proposed in 2000",
+          "Below 20 ng/dL"
+        ],
+        [
+          "Castrated patients read above 20 ng/dL by routine immunoassays",
+          "4.2% to 29.2%"
+        ]
+      ]
+    }
+  ],
+  "extras": [],
+  "pills": [
+    {
+      "value": "0.19% vs 0.12%",
+      "label": "high-grade cancer vs placebo",
+      "source": "Bhasin 2023"
+    },
+    {
+      "value": "0.15 ng/mL",
+      "label": "extra PSA rise at 12 months",
+      "source": "Bhasin 2023"
+    },
+    {
+      "value": "0.77",
+      "label": "odds ratio in the lowest tenth",
+      "source": "Watts 2018"
+    },
+    {
+      "value": "below 20 ng/dL",
+      "label": "castration level proposed in 2000",
+      "source": "Oefelein 2000"
+    }
+  ]
+}

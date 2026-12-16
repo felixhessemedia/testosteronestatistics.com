@@ -1,0 +1,41 @@
+{
+  "id": "low-t-symptom-thresholds",
+  "page": "/low-testosterone-symptoms",
+  "type": "hbar",
+  "title": "Testosterone level below which each symptom grew more common",
+  "unit": "ng/dL",
+  "tableCaption": "testosterone levels below which symptoms became more frequent in 434 andrology patients aged 50 to 86 (Zitzmann 2006)",
+  "sourceLine": "Source: Zitzmann 2006",
+  "series": [
+    {
+      "name": "Testosterone below",
+      "points": [
+        {
+          "label": "Loss of libido or vigor",
+          "raw": "about 433 ng/dL",
+          "value": 433,
+          "approx": true
+        },
+        {
+          "label": "Depression",
+          "raw": "about 288 ng/dL",
+          "value": 288,
+          "approx": true
+        },
+        {
+          "label": "Type 2 diabetes",
+          "raw": "about 288 ng/dL",
+          "value": 288,
+          "approx": true
+        },
+        {
+          "label": "Erectile dysfunction",
+          "raw": "about 231 ng/dL",
+          "value": 231,
+          "approx": true
+        }
+      ]
+    }
+  ],
+  "meta": "434 andrology patients aged 50 to 86; converted from nmol/L (1 nmol/L = 28.84 ng/dL)"
+}

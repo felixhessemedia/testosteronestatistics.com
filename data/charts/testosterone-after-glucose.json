@@ -1,0 +1,28 @@
+{
+  "id": "testosterone-after-glucose",
+  "page": "/total-testosterone",
+  "type": "column",
+  "title": "Total testosterone before and after a 75 g glucose drink",
+  "unit": "nmol/L",
+  "tableCaption": "how the time of day and a glucose drink change total testosterone (Brambilla 2009; Caronia 2013)",
+  "sourceLine": "Source: Caronia 2013",
+  "series": [
+    {
+      "name": "Mean total testosterone",
+      "points": [
+        {
+          "label": "Before the drink (fasting)",
+          "value": 16.5,
+          "cite": "t1r3c1"
+        },
+        {
+          "label": "120 minutes after",
+          "value": 13.7,
+          "cite": "t1r4c1"
+        }
+      ]
+    }
+  ],
+  "meta": "Mean of 74 men aged 19 to 74; SHBG and LH did not change",
+  "decimals": 1
+}

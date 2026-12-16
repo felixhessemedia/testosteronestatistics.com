@@ -1,0 +1,48 @@
+{
+  "id": "shbg-range-women-by-age",
+  "page": "/shbg-levels",
+  "type": "range",
+  "title": "Normal SHBG range by age, healthy US women",
+  "unit": "nmol/L",
+  "tableCaption": "SHBG reference intervals by age, healthy US women (NHANES 2013 to 2016; Wang 2021)",
+  "sourceLine": "Source: Wang 2021",
+  "series": [
+    {
+      "name": "Reference interval",
+      "points": [
+        {
+          "label": "20 to 29",
+          "low": 14.5,
+          "high": 249.8,
+          "cite": "t1r0c1"
+        },
+        {
+          "label": "30 to 39",
+          "low": 21.4,
+          "high": 191.5,
+          "cite": "t1r1c1"
+        },
+        {
+          "label": "40 to 49",
+          "low": 23.8,
+          "high": 195.5,
+          "cite": "t1r2c1"
+        },
+        {
+          "label": "50 to 59",
+          "low": 20.8,
+          "high": 144.9,
+          "cite": "t1r3c1"
+        },
+        {
+          "label": "60 to 80",
+          "low": 22.6,
+          "high": 173.5,
+          "cite": "t1r4c1"
+        }
+      ]
+    }
+  ],
+  "meta": "Reference intervals, NHANES 2013 to 2016; women on sex hormones not included",
+  "decimals": 1
+}
