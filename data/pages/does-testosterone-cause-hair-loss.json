@@ -3,8 +3,8 @@
   "slug": "/does-testosterone-cause-hair-loss",
   "title": "Does Testosterone Cause Hair Loss? What the Data Show",
   "h1": "Does Testosterone Cause Hair Loss?",
-  "metaDescription": "About 50% of men have pattern hair loss by 50 and 80% by 70. Blood testosterone levels do not predict who goes bald.",
-  "shortAnswer": "Not by its level in the blood. A German population study found no link between measured sex hormones and hair loss. Balding depends on how sensitive hair follicles are to androgens, and about 80% of that is inherited.",
+  "metaDescription": "About 50% of white men have pattern hair loss by 50 and 80% by 70. Blood testosterone levels do not predict who goes bald.",
+  "shortAnswer": "Not by its level in the blood. A German population study of 373 men found no significant link between measured sex hormones and hair loss. Balding depends on how sensitive hair follicles are to androgens, and about 80% of the tendency to bald is inherited.",
   "plainWords": "Testosterone is turned into DHT in the body, and DHT shrinks hair follicles in men who carry the genes for it. Men with more testosterone are not more likely to go bald. The medicine finasteride works by blocking the enzyme that makes DHT.",
   "faq": [],
   "sources": [
@@ -28,7 +28,7 @@
   "tables": [
     {
       "caption": "how common male pattern hair loss is",
-      "note": "StatPearls gives the shares by age 50 and 70 for white men. The Australian study drew 1,390 men aged 40 to 69 at random from the electoral rolls and counted crown or full baldness.",
+      "note": "StatPearls gives the shares by age 50 and 70 for white men; Endotext gives 30% to 50% of men by age 50. The Australian study drew 1,390 men aged 40 to 69 at random from the electoral rolls and counted crown or full baldness; another 31% to 33% of the men in each age group had hair loss at the front only.",
       "header": [
         "Age",
         "Share of men affected",

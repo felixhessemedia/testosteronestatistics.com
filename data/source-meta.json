@@ -91,7 +91,7 @@
     "pmcid": "PMC6438434",
     "type": "Randomized placebo-controlled crossover trial",
     "accessed": "2026-12-16",
-    "verified": "Checked 2026-12-16: abstract (PubMed): 57 men enrolled, 43 completed all 16 weeks; testosterone rose 14.7% more with ashwagandha than with placebo."
+    "verified": "Checked 2026-12-16: abstract (PubMed): 57 men enrolled, 43 completed all 16 weeks; testosterone rose 14.7% more with ashwagandha than with placebo. Full text (PMC6438434): salivary testosterone; funded by Arjuna Natural Ltd., the maker of the extract (Shoden)."
   },
   "https://pubmed.ncbi.nlm.nih.gov/35873404/": {
     "authors": "Chauhan S, Srivastava MK, Pathak AK",
@@ -103,7 +103,7 @@
     "pmcid": "PMC9297375",
     "type": "Randomized placebo-controlled trial",
     "accessed": "2026-12-15",
-    "verified": "Checked 2026-12-15: full text read (PMC9297375, Table 3): testosterone 402.76 to 474.76 ng/dL with ashwagandha and 415.64 to 421.12 ng/dL with placebo after 8 weeks; 50 participants; 300 mg root extract twice daily (abstract)."
+    "verified": "Checked 2026-12-15: full text read (PMC9297375, Table 3): testosterone 402.76 to 474.76 ng/dL with ashwagandha and 415.64 to 421.12 ng/dL with placebo after 8 weeks; 50 participants; 300 mg root extract twice daily (abstract). Extract (KSM-66) and placebo supplied by Ixoreal BioMed; two authors received a consultation fee from Shri Kartikeya Pharma to recruit volunteers."
   },
   "https://pubmed.ncbi.nlm.nih.gov/26609282/": {
     "authors": "Wankhede S, Langade D, Joshi K, Sinha SR, Bhattacharyya S",
@@ -115,7 +115,7 @@
     "pmcid": "PMC4658772",
     "type": "Randomized placebo-controlled trial",
     "accessed": "2026-12-15",
-    "verified": "Checked 2026-12-15: abstract (PubMed): 57 men, 8 weeks of resistance training with ashwagandha or placebo; testosterone rose more with ashwagandha. Full text not read."
+    "verified": "Checked 2026-12-15: abstract (PubMed): 57 men, 8 weeks of resistance training with ashwagandha or placebo; testosterone rose more with ashwagandha (96.2 versus 18.0 ng/dL). Checked 2026-12-16: full text (PMC4658772): extract (KSM-66) supplied by Shri Kartikeya Pharma and Ixoreal BioMed."
   },
   "https://pmc.ncbi.nlm.nih.gov/articles/PMC12020143/": {
     "authors": "Lak M, Forbes SC, Ashtary-Larky D, et al.",
@@ -237,7 +237,7 @@
     "pmcid": "PMC5817427",
     "type": "Cross-sectional analysis of a population cohort (SHIP-TREND), research letter",
     "accessed": "2026-12-15",
-    "verified": "Checked 2026-12-15: full text read (PMC5817427): LC-MS/MS-measured sex hormones showed no significant association with hair loss or the Norwood-Hamilton stage."
+    "verified": "Checked 2026-12-15: full text read (PMC5817427): LC-MS/MS-measured sex hormones showed no significant association with hair loss or the Norwood-Hamilton stage in 373 men (cross-sectional; total testosterone and Norwood-Hamilton scale: odds ratio 1.24, 95% CI 0.93-1.65)."
   },
   "https://www.ncbi.nlm.nih.gov/books/NBK430924/": {
     "authors": "Ho CH, Sood T, Zito PM",
@@ -369,7 +369,7 @@
     "pmcid": "PMC3005029",
     "type": "Clinical study (LC-MS/MS, 31 premenopausal and 19 postmenopausal women)",
     "accessed": "2026-12-15",
-    "verified": "Checked 2026-12-15: abstract (PubMed): in 31 premenopausal women, testosterone and free testosterone peaked at midcycle and remained higher in the mid-luteal phase (LC-MS/MS)."
+    "verified": "Checked 2026-12-15: abstract (PubMed): in 31 premenopausal women, testosterone and free testosterone peaked at midcycle and remained higher in the mid-luteal phase (LC-MS/MS). Checked 2026-12-16: full text (PMC3005029), introduction: many commercial assays list a normal range in women of up to 90 ng/dL; “most experts have argued that a testosterone above 50ng/dl is often associated with clinical hyperandrogenism, such as acne and/or hirsutism” (the paper cites Guay 2004 for this)."
   },
   "https://pubmed.ncbi.nlm.nih.gov/15638872/": {
     "authors": "Mohr BA, Guay AT, O'Donnell AB, McKinlay JB",
@@ -626,9 +626,9 @@
     "doi": "10.1530/EJE-11-0221",
     "pmid": "21753068",
     "pmcid": "PMC3188848",
-    "type": "Review",
+    "type": "Review (two of the six authors were employees of Bayer Pharma)",
     "accessed": "2026-12-15",
-    "verified": "Checked 2026-12-15: abstract (PubMed): onset times of testosterone effects (from 3 weeks to 12 months and longer) as cited on the site. Full text available (PMC3188848)."
+    "verified": "Checked 2026-12-15: abstract (PubMed): onset times of testosterone effects (from 3 weeks to 12 months and longer) as cited on the site. Checked 2026-12-16: full text (PMC3188848), funding statement: F Saad and L Zafalon are employees of Bayer Pharma; A Aversa received grants from Bayer Pharma and Lilly; L Gooren received compensation for lecturing from Bayer Pharma."
   },
   "https://coveredusa.org/en/drug/testosterone-replacement-cost": {
     "authors": "Posner J",
@@ -729,5 +729,16 @@
     "type": "Cohort study (Baltimore Longitudinal Study of Aging)",
     "accessed": "2026-12-15",
     "verified": "Checked 2026-12-15: abstract (PubMed): hypogonadal total testosterone in about 20% of men over 60, 30% over 70 and 50% over 80."
+  },
+  "https://pubmed.ncbi.nlm.nih.gov/14764747/": {
+    "authors": "Azziz R, Sanchez LA, Knochenhauer ES, Moran C, Lazenby J, Stephens KC, Taylor K, Boots LR",
+    "year": "2004",
+    "title": "Androgen excess in women: experience with over 1000 consecutive patients",
+    "container": "J Clin Endocrinol Metab 89(2):453-62",
+    "doi": "10.1210/jc.2003-031122",
+    "pmid": "14764747",
+    "type": "Clinical case series (873 women with androgen excess, one US clinic)",
+    "accessed": "2026-12-16",
+    "verified": "Checked 2026-12-16: abstract (PubMed): of 873 women with clinically evident androgen excess seen consecutively at one clinic, 82.0% had polycystic ovary syndrome; idiopathic hirsutism 4.7%, androgen-secreting tumours 0.2%. Source for the statement that PCOS is the condition most often behind high testosterone in women."
   }
 }

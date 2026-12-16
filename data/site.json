@@ -142,7 +142,7 @@
                         "slug":  "/testosterone-calculator",
                         "h1":  "Testosterone Calculator",
                         "category":  "Check your level",
-                        "teaser":  "Calculate free testosterone from total testosterone and SHBG, see your percentile for your age, and convert ng/dL to nmol/L."
+                        "teaser":  "See where a total testosterone result falls among healthy men aged 19 to 39, compare it with the middle third for your age, and convert ng/dL to nmol/L."
                     },
                     {
                         "slug":  "/what-is-a-good-testosterone-level",
@@ -220,7 +220,7 @@
                         "slug":  "/does-working-out-increase-testosterone",
                         "h1":  "Does Working Out Increase Testosterone?",
                         "category":  "Lifestyle and supplements",
-                        "teaser":  "Exercise raises testosterone for a short time after a session, but 11 controlled trials found no lasting rise in resting levels."
+                        "teaser":  "Exercise raises testosterone for a short time after a session, but 11 controlled trials in inactive men found no lasting rise in resting levels."
                     },
                     {
                         "slug":  "/does-alcohol-lower-testosterone",
@@ -232,7 +232,7 @@
                         "slug":  "/does-masturbation-decrease-testosterone",
                         "h1":  "Does Masturbation Decrease Testosterone?",
                         "category":  "Lifestyle and supplements",
-                        "teaser":  "No. Orgasm did not change testosterone in a controlled study. The famous claim of a 45% rise after 7 days of abstinence comes from a retracted paper."
+                        "teaser":  "No study shows it. Orgasm did not change testosterone in a lab study of ten men. The viral 45% abstinence claim comes from a retracted 2003 study."
                     },
                     {
                         "slug":  "/does-nicotine-lower-testosterone",
@@ -262,7 +262,7 @@
                         "slug":  "/does-testosterone-cause-hair-loss",
                         "h1":  "Does Testosterone Cause Hair Loss?",
                         "category":  "Lifestyle and supplements",
-                        "teaser":  "About 50% of men have pattern hair loss by 50 and 80% by 70. Blood testosterone levels do not predict who goes bald."
+                        "teaser":  "About 50% of white men have pattern hair loss by 50 and 80% by 70. Blood testosterone levels do not predict who goes bald."
                     },
                     {
                         "slug":  "/trt-statistics",

@@ -409,7 +409,7 @@ function calculatorHtml() {
   return `<div class="calc-grid" id="calc">
 <section class="calc-card" aria-labelledby="calc-pct-h">
 <h2 id="calc-pct-h">Percentile for your result</h2>
-<p class="calc-intro">Compares a total testosterone result with the Travison 2017 percentiles for healthy, non-obese men aged 19 to 39 and, for ages 20 to 44, with the Zhu 2022 typical range for your age group.</p>
+<p class="calc-intro">Compares a total testosterone result with the Travison 2017 percentiles for healthy, non-obese men aged 19 to 39 and, for ages 20 to 44, with the middle third of US men in your age group (Zhu 2022, morning samples).</p>
 <div class="calc-row"><label for="pct-age">Age</label><input id="pct-age" type="number" inputmode="numeric" min="18" max="100" placeholder="e.g. 32"></div>
 <div class="calc-row"><label for="pct-t">Total testosterone</label><div class="calc-unit"><input id="pct-t" type="number" inputmode="decimal" min="0" step="any" placeholder="e.g. 450"><select id="pct-unit" aria-label="Unit"><option>ng/dL</option><option>ng/mL</option><option>nmol/L</option></select></div></div>
 <div class="calc-out" id="pct-out" aria-live="polite"><p class="calc-empty">Enter your age and result.</p></div>
@@ -421,7 +421,7 @@ function calculatorHtml() {
 <div class="calc-out" id="conv-out" aria-live="polite"><p class="calc-empty">Enter a value.</p></div>
 </section>
 </div>
-<p class="med-note"><strong>${ADVICE}</strong> A single test is not a diagnosis; guidelines ask for two morning measurements.</p>
+<p class="med-note"><strong>${ADVICE}</strong> A single test is not a diagnosis; guidelines ask for two morning measurements. The percentiles apply to lab methods calibrated to the CDC reference method; results from other methods can differ.</p>
 <script type="module" src="/assets/calc-ui.js?v=${UPDATED_ISO}"></script>`;
 }
 

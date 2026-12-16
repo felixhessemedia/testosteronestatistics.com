@@ -1,9 +1,9 @@
 {
     "num":  7,
     "slug":  "/testosterone-calculator",
-    "title":  "Free Testosterone Calculator and Percentile Checker",
+    "title":  "Testosterone Calculator: Percentile Check and Unit Converter",
     "h1":  "Testosterone Calculator",
-    "metaDescription":  "Calculate free testosterone from total testosterone and SHBG, see your percentile for your age, and convert ng/dL to nmol/L.",
+    "metaDescription":  "See where a total testosterone result falls among healthy men aged 19 to 39, compare it with the middle third for your age, and convert ng/dL to nmol/L.",
     "sources":  [
                     {
                         "label":  "Travison 2017",
@@ -29,7 +29,7 @@
                    },
                    {
                        "label":  "Note under the tool",
-                       "html":  "Information only, not medical advice. A single test is not a diagnosis; guidelines ask for two morning measurements."
+                       "html":  "Information only, not medical advice. A single test is not a diagnosis; guidelines ask for two morning measurements. The percentiles apply to lab methods calibrated to the CDC reference method; results from other methods can differ."
                    }
                ],
     "freeTEnabled":  false

@@ -58,7 +58,7 @@ export function ageGroupPosition(age, totalNgdl) {
   if (!Number.isFinite(a) || !Number.isFinite(t)) return null;
   const g = ZHU_2022.groups.find((x) => a >= x.from && a <= x.to);
   if (!g) return null; // Zhu 2022 covers ages 20 to 44 only
-  const position = t < g.low ? 'below the typical range' : t > g.high ? 'above the typical range' : 'within the typical range';
+  const position = t < g.low ? 'below that middle third' : t > g.high ? 'above that middle third' : 'within that middle third';
   return { group: `${g.from} to ${g.to}`, low: g.low, high: g.high, position };
 }
 

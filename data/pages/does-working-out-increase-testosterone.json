@@ -3,9 +3,9 @@
   "slug": "/does-working-out-increase-testosterone",
   "title": "Does Working Out Increase Testosterone? What Trials Show",
   "h1": "Does Working Out Increase Testosterone?",
-  "metaDescription": "Exercise raises testosterone for a short time after a session, but 11 controlled trials found no lasting rise in resting levels.",
-  "shortAnswer": "Only briefly. Testosterone rises right after a workout, but a 2021 meta-analysis of 11 randomized trials with 421 men found that exercise training does not change resting testosterone in previously inactive men with normal levels.",
-  "plainWords": "The short spike after lifting weights is real, but it fades within hours and depends on the type and intensity of training. Regular exercise has many proven benefits. A lasting higher testosterone level is not one of them for men who start out in the normal range.",
+  "metaDescription": "Exercise raises testosterone for a short time after a session, but 11 controlled trials in inactive men found no lasting rise in resting levels.",
+  "shortAnswer": "Mostly only briefly. Testosterone rises right after a workout, but a 2021 meta-analysis of 11 randomized trials with 421 men found that exercise training does not change resting testosterone in previously inactive men with normal levels.",
+  "plainWords": "The short spike after lifting weights is real, but it fades within hours and depends on the type and intensity of training. Regular exercise has many proven benefits. A lasting higher testosterone level is not one of them for men who start out in the normal range. In men aged 60 and older, pooled studies found small rises in resting levels with endurance and interval training, but not with weights.",
   "faq": [
     {
       "q": "Does lifting weights increase testosterone?",
@@ -46,9 +46,9 @@
           "No effect on resting total testosterone, whatever the training type, age or weight"
         ],
         [
-          "Hayes and Elliott 2019, 22 studies",
+          "Hayes and Elliott 2019, 22 studies (9 randomized, 13 uncontrolled)",
           "Men aged 60 and older",
-          "Resistance training did not significantly change basal testosterone; results differed by which testosterone fraction was measured"
+          "Resistance training did not significantly change basal testosterone; endurance and interval training gave small, significant increases; results differed by which testosterone fraction was measured"
         ]
       ]
     }

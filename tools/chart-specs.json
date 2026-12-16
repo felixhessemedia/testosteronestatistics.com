@@ -244,7 +244,7 @@
   ],
   "unit": "ng/dL",
   "title": "Mean testosterone by symptoms in 271 women",
-  "meta": "Total testosterone by symptom group",
+  "meta": "Total testosterone by symptom group, reproductive-age women seen at one endocrinology clinic",
   "source": [
    "Ayala 1999"
   ]
@@ -566,6 +566,9 @@
      {
       "label": "Erections and ejaculation",
       "start": {
+       "text": "2 to 3 weeks"
+      },
+      "end": {
        "text": "Up to 6 months"
       },
       "from": "t0r4"
@@ -819,7 +822,7 @@
   "type": "hbar",
   "unit": "%",
   "title": "Share of men with male pattern hair loss",
-  "meta": "StatPearls (approximate, white men) and an Australian population sample of 1,390 men (crown or full baldness)",
+  "meta": "StatPearls (approximate, white men) and an Australian population sample of 1,390 men (crown or full baldness only; another 31% to 33% had hair loss at the front only)",
   "source": [
    "StatPearls",
    "Severi 2003"

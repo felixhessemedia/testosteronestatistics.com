@@ -8,7 +8,7 @@ function pct() {
   const t = c['ng/dL']; const b = percentileBand(t);
   let h = `<p class="calc-big">${f(t, 0)} ng/dL</p><p>Your result is <strong>${b.band}</strong> of healthy, non-obese men aged 19 to 39.</p>`;
   const g = age ? ageGroupPosition(age, t) : null;
-  if (g) h += `<p>For men aged ${g.group}, the typical range is ${g.low} to ${g.high} ng/dL. Your result is <strong>${g.position}</strong>.</p>`;
+  if (g) h += `<p>For men aged ${g.group}, the middle third of US men lies between ${g.low} and ${g.high} ng/dL (morning samples). Your result is <strong>${g.position}</strong>.</p>`;
   else if (age) h += `<p class="calc-empty">The age-group comparison (Zhu 2022) covers ages 20 to 44 only.</p>`;
   h += `<p class="calc-src">Sources: <a href="${TRAVISON_2017.source.url}" target="_blank" rel="noopener">${TRAVISON_2017.source.label}</a>, <a href="${ZHU_2022.source.url}" target="_blank" rel="noopener">${ZHU_2022.source.label}</a></p>`;
   out.innerHTML = h;

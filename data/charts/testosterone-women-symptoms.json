@@ -4,7 +4,7 @@
   "type": "hbar",
   "title": "Mean testosterone by symptoms in 271 women",
   "unit": "ng/dL",
-  "tableCaption": "testosterone by symptoms in 271 women (Ayala 1999)",
+  "tableCaption": "testosterone by symptoms in 271 reproductive-age women seen at one endocrinology clinic (Ayala 1999)",
   "sourceLine": "Source: Ayala 1999",
   "series": [
     {
@@ -33,5 +33,5 @@
       ]
     }
   ],
-  "meta": "Total testosterone by symptom group"
+  "meta": "Total testosterone by symptom group, reproductive-age women seen at one endocrinology clinic"
 }

@@ -5,7 +5,7 @@
   "h1": "High Testosterone in Women",
   "metaDescription": "PCOS, the main cause of high testosterone in women, affects about 12% of adult women worldwide. Up to 70% of cases are undiagnosed.",
   "shortAnswer": "Polycystic ovary syndrome (PCOS) is the condition most often behind high testosterone in women. A 2026 meta-analysis put its global prevalence in adult women at 12.1% with the Rotterdam criteria and 7.9% with the stricter NIH criteria. The WHO estimates that up to 70% of affected women are undiagnosed.",
-  "plainWords": "High androgen levels, shown by a blood test or by signs such as excess hair growth, are one of the three features used to diagnose PCOS. Many experts treat a total testosterone above 50 ng/dL as a reason to look for a cause, even though some lab ranges go higher.",
+  "plainWords": "High androgen levels, shown by a blood test or by signs such as excess hair growth, are one of the three features used to diagnose PCOS. Most experts hold that a total testosterone above 50 ng/dL often goes with signs such as acne or excess hair growth, even though many commercial lab ranges go up to 90 ng/dL.",
   "sources": [
     {
       "label": "Neven 2026, Human Reproduction Update",
@@ -14,6 +14,10 @@
     {
       "label": "WHO fact sheet on PCOS",
       "url": "https://www.who.int/news-room/fact-sheets/detail/polycystic-ovary-syndrome"
+    },
+    {
+      "label": "Azziz 2004",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/14764747/"
     },
     {
       "label": "Ayala 1999",
@@ -26,7 +30,7 @@
   ],
   "tables": [
     {
-      "caption": "testosterone by symptoms in 271 women (Ayala 1999)",
+      "caption": "testosterone by symptoms in 271 reproductive-age women seen at one endocrinology clinic (Ayala 1999)",
       "note": "",
       "header": [
         "Group",
