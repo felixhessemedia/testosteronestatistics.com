@@ -186,6 +186,17 @@
    4 x 220 px does not fit the ~900 px text column (omega-3: 14 of 14 four-card groups). Now 2 x 2; phones stay one column. */
 .stats-grid:has(> .stat-card:nth-child(4):last-child){grid-template-columns:repeat(2,minmax(0,1fr))}
 @media (max-width:560px){.stats-grid:has(> .stat-card:nth-child(4):last-child){grid-template-columns:minmax(0,1fr)}}
+/* 2026-12-16 sauna (owner order: figures and charts at the level of the reference). Measured on all sites: pill labels have a
+   median of 55 to 90 characters (reference: 10 to 16), so five narrow pills stood as columns of up to six uppercase lines, and
+   the caption under the first chart ran over three lines. Pills are now tiles in the type of the reference's stat cards
+   (sentence case, three lines at most; 4 pills stand 2 x 2, 5 pills 3 + 2); the caption is balanced over at most two lines
+   (its short source comes from captionSource in the template, written by apply-data-polish.mjs). */
+.stat-pill{padding:11px 14px 12px}
+.stat-pill-value{font-size:clamp(18px,1.8vw,22px)}
+.stat-pill-label{text-transform:none;letter-spacing:0;font-size:12px;font-weight:500;line-height:1.4;color:var(--ink-2);margin-top:5px;display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:4;overflow:hidden}
+@media (min-width:641px){.stat-pills{grid-template-columns:repeat(6,minmax(0,1fr))}.stat-pills>.stat-pill{grid-column:span 2}.stat-pills:has(>.stat-pill:nth-child(4):last-child)>.stat-pill,.stat-pills:has(>.stat-pill:nth-child(2):last-child)>.stat-pill,.stat-pills>.stat-pill:nth-child(4):nth-last-child(2),.stat-pills>.stat-pill:nth-child(5):last-child{grid-column:span 3}.stat-pills>.stat-pill:only-child{grid-column:1/-1}.stat-pill-label{-webkit-line-clamp:3}}
+@media (max-width:480px){.stat-pills>.stat-pill:last-child:nth-child(odd){grid-column:1/-1}}
+.hero-chart-caption{max-width:76ch;margin-inline:auto;text-wrap:balance;line-height:1.5}
 /* === end data polish === */
 .data-table caption.table-cap{padding:13px 14px;font-size:.95rem;background:var(--bg-2);border-bottom:1px solid var(--line)}
 .data-table caption.table-cap::before{content:"";display:inline-block;width:8px;height:8px;border-radius:2px;background:var(--accent);margin-inline-end:9px;vertical-align:1px}

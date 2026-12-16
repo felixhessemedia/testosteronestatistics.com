@@ -20,6 +20,19 @@
 //     source line is cut before the domain, axis ticks drop word units and use k/M/B, donut centre shows the share.
 //   - Value labels carry a halo in the panel colour so a reference line never cuts through them (multivitamin).
 //   - Slightly larger type than the reference for phones (the SVG is shown about 0.3× at 375 px).
+// 2026-12-16 sauna (owner order: every chart at the level of the reference; measured on all 564 charts of the network,
+//   32 had a visible flaw, 22 of them a title or subtitle that ended in "…"):
+//   - Header as a flow: a title that does not fit shrinks to 22 or 21 px, then wraps to two balanced lines; the subtitle
+//     wraps to two lines. Each extra line moves the plot down. A title is no longer cut.
+//   - Note: up to three lines (was two, then "…"); the third line takes its height from the plot.
+//   - Horizontal bars like the reference: no scale under the bars (every bar carries its value), the longest bar spans
+//     the full width, a zero line only when a value is negative. The reference line and its label stay.
+//   - Word units follow the number: "1 study", "1 record" (13 charts read "1 studies", "1 records").
+//   - A single source whose journal name carries a subtitle after " : " is shown with its main title when the full
+//     name does not fit (2 charts ended in "…").
+//   - Bar labels: the label column grows from 330 up to 400 px when a label would otherwise be cut, or would wrap in a
+//     dense chart (9 or more bars), so labels of up to about 46 characters stay on one line. Donut legend: a long
+//     label wraps to two lines while the rows are high enough.
 import { esc } from './util.mjs';
 
 const SANS = 'Inter,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif';
@@ -63,7 +76,7 @@ function fitSources(s, px, max, site) {
   }
   if (cur.trim()) items.push(cur.trim());
   const names = [...new Set(items)], more = /^de/i.test((site && site.lang) || '') ? ' und weitere' : ' and others';
-  if (names.length < 2) return cut(s, px, max);
+  if (names.length < 2) { const main = m[1] + m[2].split(' : ')[0].trim(); return tw(main, px) <= max ? main : cut(s, px, max); }
   const all = m[1] + names.join(', ');
   if (tw(all, px) <= max) return all;
   // Keep the order, skip a name that no longer fits and try the next ones, so a single long name does not end the list.
@@ -106,8 +119,11 @@ const money = (s, c) => {
   const neg = s.startsWith('-'), body = (neg ? s.slice(1) : s).replace(/^\d+\.\d$/, (x) => x + '0');
   return `${neg ? '-' : ''}${c.sym}${body}${c.rest ? ' ' + c.rest : ''}`;
 };
+// "1 study", "1 record": a plural word unit after exactly one (units of letters, spaces and hyphens, no rate such as "per day").
+const one = (u) => (/^[A-Za-z][A-Za-z -]*[a-z]s$/.test(u) && !/\bper\b/.test(u) && !/(ss|us|is)$/.test(u) ? (/ies$/.test(u) ? u.slice(0, -3) + 'y' : u.slice(0, -1)) : u);
 const fmt = (v, unit) => {
   if (v == null) return '[ ]';
+  if (Math.abs(v) === 1 && typeof unit === 'string') unit = one(unit);
   const s = Math.abs(v) >= 1000 ? Math.round(v).toLocaleString('en-US') : String(+(+v).toFixed(2));
   const c = currency(unit);
   return c ? money(s, c) : unit === '%' ? `${s}%` : unit ? `${s} ${unit}` : s;
@@ -129,6 +145,20 @@ const range = (vals) => { const mn = Math.min(0, ...vals), mx = Math.max(0, ...v
 // Darker shade of the accent (second donut colour, like the reference's deep cyan).
 const deep = (hex) => { const h = hex.replace('#', ''); const c = (i) => Math.round(parseInt(h.slice(i, i + 2), 16) * 0.68).toString(16).padStart(2, '0'); return h.length === 6 ? `#${c(0)}${c(2)}${c(4)}` : hex; };
 
+// Header flow (2026-12-16): title lines, title size, subtitle lines and the height they add beyond the standard header.
+// Bold text runs wider than tw() estimates, hence the factor.
+function header(chart, max) {
+  const t = String(chart.title ?? ''), bold = 1.05;
+  let tpx = PX.title, tl = [t];
+  if (tw(t, tpx) * bold > max) {
+    if (tw(t, 21) * bold <= max) tpx = tw(t, 22) * bold <= max ? 22 : 21;
+    else { tpx = 22; tl = wrap2(t, tpx * bold, max); }
+  }
+  const sl = chart.subtitle ? wrap(chart.subtitle, PX.subtitle, max, 2) : [''];
+  const gap = tpx + 6;
+  return { tl, tpx, sl, gap, shift: (tl.length - 1) * gap + (sl.length - 1) * 19 };
+}
+
 function metadata(chart, site) {
   const page = `https://${site.domain}${chart.page || '/charts'}`, lic = site.brand.license || {}, year = new Date().getFullYear();
   return `<metadata><rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:xmpRights="http://ns.adobe.com/xap/1.0/rights/" xmlns:Iptc4xmpExt="http://iptc.org/std/Iptc4xmpExt/2008-02-29/"><rdf:Description rdf:about="${esc(page)}" xmpRights:Marked="True" xmpRights:WebStatement="${esc(lic.url || '')}" Iptc4xmpExt:DigitalSourceType="http://cv.iptc.org/newscodes/digitalsourcetype/dataDrivenMedia"><dc:title>${esc(chart.title)}</dc:title><dc:description>${esc([chart.title, chart.subtitle].filter(Boolean).join(': '))}</dc:description><dc:creator>${esc(site.domain)}</dc:creator><dc:rights>© ${year} ${esc(site.domain)} · ${esc(lic.name || '')}</dc:rights><dc:source>${esc(page)}</dc:source><xmpRights:UsageTerms>Free to reuse under ${esc(lic.name || 'the site licence')}: credit ${esc(site.domain)} and link to the source page.</xmpRights:UsageTerms><cc:license rdf:resource="${esc(lic.url || '')}"/><cc:attributionName>${esc(site.domain)}</cc:attributionName><cc:attributionURL>${esc(page)}</cc:attributionURL></rdf:Description></rdf:RDF></metadata>`;
@@ -144,9 +174,11 @@ export function chartSVG(chart, site, sourceLine) {
   const refVal = typeof chart.ref === 'number' ? chart.ref : null;
   const refLabel = chart.refLabel || (refVal === 1 ? '1 = no difference' : `${fmt(refVal, chart.unit)}`);
   let body = '', defs = '';
+  const head = header(chart, R - L), S = head.shift;
+  const noteLines = chart.note ? wrap(chart.note, PX.note, R - L, 3) : [], lift = Math.max(0, noteLines.length - 2) * 15;
 
   if (chart.type === 'column' || chart.type === 'line') {
-    const top = 140, bottom = 474, x0 = 124, x1 = 1124;
+    const top = 140 + S, bottom = 474 - lift, x0 = 124, x1 = 1124;
     const [lo, hi, ticks] = range([...values, refVal ?? 0]);
     for (let i = 0; i <= ticks; i++) {
       const y = bottom - (bottom - top) * (i / ticks), tv = lo + ((hi - lo) * i) / ticks;
@@ -192,7 +224,7 @@ export function chartSVG(chart, site, sourceLine) {
     if (refVal != null) { const y = yOf(refVal); body += `<line x1="${x0}" y1="${y.toFixed(1)}" x2="${x1}" y2="${y.toFixed(1)}" class="refl"/><text x="${x1}" y="${(y - 8).toFixed(1)}" text-anchor="end" class="ink2 axislabel">${esc(refLabel)}</text>`; }
   } else if (chart.type === 'donut') {
     // Shares of a whole, annular sectors like the reference (outer 180, inner 104), legend on the right.
-    const cx = 330, cy = 330, ro = 180, ri = 104;
+    const cx = 330, cy = 330 + (S - lift) / 2, ro = 180 - (S + lift) / 2, ri = Math.round((ro * 104) / 180);
     const total = values.reduce((a, b) => a + b, 0) || 1;
     const pal = [acc, deep(acc), GREY, '#fbbf24', '#4ade80', '#f87171', '#b18cff', '#ffb59e'];
     const col = (d, i) => d.color || pal[i % pal.length];
@@ -210,26 +242,28 @@ export function chartSVG(chart, site, sourceLine) {
     });
     const p = data[peak], pShare = ((p.value ?? 0) / total) * 100;
     body += `<text x="${cx}" y="${cy + 6}" text-anchor="middle" class="num ink" style="font-size:40px;font-weight:700">${esc(chart.unit === '%' ? fmt(p.value, '%') : `${pShare.toFixed(pShare < 10 ? 1 : 0)}%`)}</text><text x="${cx}" y="${cy + 34}" text-anchor="middle" class="ink3 subtitle">${esc(cut(p.label, PX.subtitle, ri * 2 - 16))}</text>`;
-    const rowH = Math.min(44, 380 / data.length), ly = 140;
+    const rowH = Math.min(44, (380 - S - lift) / data.length), ly = 140 + S;
     data.forEach((d, i) => {
       const y = ly + rowH * i, share = ((d.value ?? 0) / total) * 100;
       const val = chart.unit === '%' ? fmt(d.value, '%') : `${fmt(d.value, '')}  ${share.toFixed(share < 10 ? 1 : 0)}%`;
-      body += `<rect x="640" y="${y.toFixed(1)}" width="20" height="20" rx="4" fill="${col(d, i)}"/><text x="672" y="${(y + 16).toFixed(1)}" class="ink legend">${esc(cut(d.label, PX.legend, 1160 - 672 - tw(val, PX.legend, true) - 24))}</text>`;
+      const lmax = 1160 - 672 - tw(val, PX.legend, true) - 24, ll = rowH >= 40 ? wrap(d.label, PX.legend, lmax, 2) : [cut(d.label, PX.legend, lmax)];
+      body += `<rect x="640" y="${y.toFixed(1)}" width="20" height="20" rx="4" fill="${col(d, i)}"/><text x="672" y="${(y + (ll[1] ? 6 : 16)).toFixed(1)}" class="ink legend">${esc(ll[0])}${ll[1] ? `<tspan x="672" dy="19">${esc(ll[1])}</tspan>` : ''}</text>`;
       body += `<text x="${R}" y="${(y + 16).toFixed(1)}" text-anchor="end" class="num ink2 legend">${esc(val)}</text>`;
     });
   } else {
     // Horizontal bars (rankings): solid bars, labels left, values at the bar end, scale at the bottom.
-    const top = 128, bottom = 496, xl = 330, xr = 1040;
-    const [lo, hi, ticks] = range([...values, refVal ?? 0]), xOf = (v) => xl + (((v ?? 0) - lo) / (hi - lo)) * (xr - xl), xz = xOf(0);
+    const top = 128 + S, bottom = 516 - lift, xr = 1040;
+    const slot = (bottom - top) / data.length, bh = Math.min(42, slot * 0.66), two = slot >= 30, dense = slot < 46, dy = +Math.min(17, Math.max(13.5, slot - 22)).toFixed(1);
+    // Label column: 330 px; wider (up to 400 px) when the longest label would be cut, or would wrap in a dense chart.
+    const longest = Math.max(...data.map((d) => tw(d.label, PX.axis))), room = dense || !two ? 1 : 1.84;
+    const xl = longest <= (330 - 42) * room ? 330 : Math.min(400, Math.ceil(longest / room) + 42);
+    // No scale (reference): the bars run from the smallest to the largest value, so the longest bar spans the full width.
+    const lo = Math.min(0, ...values, refVal ?? 0), mx = Math.max(0, ...values, refVal ?? 0), hi = mx > lo ? mx : lo + 1;
+    const xOf = (v) => xl + (((v ?? 0) - lo) / (hi - lo)) * (xr - xl), xz = xOf(0);
     // Two-line labels while two lines fit the row (up to 12 bars). In rows under 46 px (9 to 12 bars) the two lines are
     // balanced and their gap shrinks from 17 to 13.5 px, so a label stays visibly one block apart from its neighbours
     // (omega-3 2026-12-15: with 9 to 12 bars long labels ended in "…", and two different labels could read the same).
-    const slot = (bottom - top) / data.length, bh = Math.min(42, slot * 0.66), two = slot >= 30, dense = slot < 46, dy = +Math.min(17, Math.max(13.5, slot - 22)).toFixed(1);
-    for (let i = 0; i <= ticks; i++) {
-      const x = xl + (xr - xl) * (i / ticks);
-      body += `<text x="${x.toFixed(1)}" y="${bottom + 24}" text-anchor="middle" class="num ink3 axislabel">${esc(fmtTick(lo + ((hi - lo) * i) / ticks, chart.unit))}</text>`;
-    }
-    body += `<line x1="${xz.toFixed(1)}" y1="${top - 8}" x2="${xz.toFixed(1)}" y2="${bottom}" class="axis"/>`;
+    if (lo < 0) body += `<line x1="${xz.toFixed(1)}" y1="${top - 8}" x2="${xz.toFixed(1)}" y2="${bottom}" class="axis"/>`;
     const lw = xl - 18 - 24, rows = data.map((d) => (two && dense ? wrap2(d.label, PX.axis, lw) : wrap(d.label, PX.axis, lw, two ? 2 : 1)));
     // Rows under 33 px (12 bars): two neighbouring two-line labels would touch, so the later one is cut to one line.
     if (slot < 33) for (let i = 1; i < rows.length; i++) if (rows[i].length > 1 && rows[i - 1].length > 1) rows[i] = [cut(data[i].label, PX.axis, lw)];
@@ -250,14 +284,13 @@ export function chartSVG(chart, site, sourceLine) {
   }
 
   const wm = chart.demo ? `<text x="600" y="330" text-anchor="middle" class="wm" transform="rotate(-12 600 330)">PLACEHOLDER DATA</text>` : '';
-  const noteLines = chart.note ? wrap(chart.note, PX.note, R - L, 2) : [];
   const note = noteLines.map((t, i) => `<text x="${L}" y="${552 - (noteLines.length - 1 - i) * 15}" class="ink3 note">${esc(t)}</text>`).join('');
   const domW = tw(site.domain, PX.footer);
   const src = fitSources(sourceLine, PX.footer, R - L - domW - 32, site);
   return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${W} ${H}" width="${W}" height="${H}" role="img" aria-label="${esc(chart.title)}">${metadata(chart, site)}<title>${esc(chart.title)}</title><desc>${esc(chart.subtitle || '')}</desc>${STYLE}${defs ? `<defs>${defs}</defs>` : ''}
 <rect width="100%" height="100%" class="bg" rx="14"/>
-<text x="${L}" y="62" class="ink title">${esc(cut(chart.title, PX.title, R - L))}</text>
-<text x="${L}" y="90" class="ink3 subtitle">${esc(cut(chart.subtitle || '', PX.subtitle, R - L))}</text>
+<text x="${L}" y="62" class="ink title"${head.tpx === PX.title ? '' : ` style="font-size:${head.tpx}px"`}>${esc(head.tl[0])}${head.tl[1] ? `<tspan x="${L}" dy="${head.gap}">${esc(head.tl[1])}</tspan>` : ''}</text>
+<text x="${L}" y="${90 + (head.tl.length - 1) * head.gap}" class="ink3 subtitle">${esc(head.sl[0])}${head.sl[1] ? `<tspan x="${L}" dy="19">${esc(head.sl[1])}</tspan>` : ''}</text>
 ${body}${wm}
 ${note}
 <text x="${L}" y="580" class="ink3 footer">${esc(src)}</text>
