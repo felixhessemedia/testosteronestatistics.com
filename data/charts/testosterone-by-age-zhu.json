@@ -4,7 +4,7 @@
   "type": "range",
   "title": "Typical testosterone range by age, men 20 to 44",
   "unit": "ng/dL",
-  "tableCaption": "typical range by age group, men 20 to 44 (Zhu 2022, middle third of men)",
+  "tableCaption": "typical range by age group, men 20 to 44 (NHANES 2011 to 2016, Zhu 2022, middle third of men)",
   "sourceLine": "Source: Zhu 2022",
   "series": [
     {

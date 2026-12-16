@@ -118,13 +118,13 @@
                         "slug":  "/average-testosterone-levels",
                         "h1":  "Average Testosterone Levels in Men",
                         "category":  "Levels and ranges",
-                        "teaser":  "The average testosterone level for a man is between 450 and 530 ng/dL in recent studies. See how the number changes by study, age and health."
+                        "teaser":  "The average testosterone level for a man under 45 is around 450 to 550 ng/dL in large studies. See how the number changes by study, age and health."
                     },
                     {
                         "slug":  "/normal-testosterone-levels",
                         "h1":  "Normal Testosterone Levels",
                         "category":  "Levels and ranges",
-                        "teaser":  "The normal testosterone range for men is 264 to 916 ng/dL (9.2 to 31.8 nmol/L). See the percentiles, the units and how labs differ."
+                        "teaser":  "The normal testosterone range for healthy young men is 264 to 916 ng/dL (9.2 to 31.8 nmol/L). See the percentiles, the units and how labs differ."
                     },
                     {
                         "slug":  "/testosterone-levels-in-women",
@@ -136,7 +136,7 @@
                         "slug":  "/free-testosterone-levels",
                         "h1":  "Free Testosterone Levels",
                         "category":  "Levels and ranges",
-                        "teaser":  "About 2% of testosterone circulates free. In healthy young men the median is 134 pg/mL; below 70 pg/mL counts as low. See ranges by age."
+                        "teaser":  "About 2% of testosterone circulates free. In healthy young men the median is 134 pg/mL; below 70 pg/mL counted as low in that study. See ranges by age."
                     },
                     {
                         "slug":  "/testosterone-calculator",
@@ -148,7 +148,7 @@
                         "slug":  "/what-is-a-good-testosterone-level",
                         "h1":  "What Is a Good Testosterone Level?",
                         "category":  "Check your level",
-                        "teaser":  "Is 400, 500 or 600 ng/dL good? See where each testosterone level sits among healthy men, based on 9,054 men in four studies."
+                        "teaser":  "Is 400, 500 or 600 ng/dL good? See where each testosterone level sits among healthy young men, based on 1,185 men from a study of four cohorts."
                     },
                     {
                         "slug":  "/low-testosterone-levels",
@@ -184,7 +184,7 @@
                         "slug":  "/low-testosterone-in-young-men",
                         "h1":  "Low Testosterone in Young Men",
                         "category":  "Age and time",
-                        "teaser":  "About 20% of adolescent and young adult men have testosterone deficiency. See the numbers, the age-specific cutoffs and the measured causes."
+                        "teaser":  "Low testosterone in young men: the US average at ages 15 to 39 fell from 605 to 451 ng/dL between 1999 and 2016. See cutoffs by age and linked conditions."
                     },
                     {
                         "slug":  "/low-testosterone-statistics",
@@ -268,7 +268,7 @@
                         "slug":  "/trt-statistics",
                         "h1":  "TRT Statistics",
                         "category":  "TRT",
-                        "teaser":  "Testosterone use in US men rose from 0.52% in 2002 to 3.20% in 2013, then fell to 1.67% in 2016. It is rising again."
+                        "teaser":  "Testosterone use among insured US men 30 and older rose from 0.52% in 2002 to 3.20% in 2013, then fell to 1.67% in 2016. It is rising again."
                     },
                     {
                         "slug":  "/trt-cost",

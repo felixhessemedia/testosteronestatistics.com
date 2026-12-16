@@ -10,13 +10,14 @@
         "pmid":  "28324103",
         "pmcid":  "PMC5460736",
         "type":  "Pooled cross-sectional analysis of four cohorts, testosterone harmonized to the CDC standard",
-        "accessed":  "2026-12-15",
-        "verified":  "Checked 2026-12-15: abstract (PubMed): 2.5th, 5th, 50th, 95th and 97.5th percentiles 264, 303, 531, 852 and 916 ng/dL in non-obese men aged 19–39; 9,054 men. Second source: the 264 ng/dL lower limit is cited as the Endocrine Society cutoff in Dobs 2022 (full text).",
+        "accessed":  "2026-12-16",
+        "verified":  "Checked 2026-12-16: full text read (PMC5460736): 2.5th, 5th, 50th, 95th and 97.5th percentiles 264, 303, 531, 852 and 916 ng/dL in 1,185 healthy non-obese men aged 19–39 from two of the four cohorts (Framingham and SIBLOS; Table 2); mean 550 ng/dL; 9,054 men in the whole study. The 456 Framingham men are the reference sample of Bhasin 2011 (median 533 ng/dL after harmonization). Second source: the 264 ng/dL lower limit is cited as the Endocrine Society cutoff in Dobs 2022 (full text).",
         "usedOn":  [
                        "/",
                        "/testosterone-levels-by-age",
                        "/average-testosterone-levels",
                        "/normal-testosterone-levels",
+                       "/testosterone-levels-in-women",
                        "/testosterone-calculator",
                        "/what-is-a-good-testosterone-level",
                        "/high-testosterone-levels",
@@ -34,8 +35,8 @@
         "pmid":  "36282060",
         "fullText":  "https://escholarship.org/content/qt6rz9p5bx/qt6rz9p5bx.pdf",
         "type":  "Cross-sectional analysis of NHANES 2011–2016 (1,486 men aged 20–44)",
-        "accessed":  "2026-12-15",
-        "verified":  "Checked 2026-12-15: full text read (open copy in the University of California eScholarship repository): mean 466 ng/dL in men 20–44, minus 4.3 ng/dL per year of age, middle-tertile ranges and low cutoffs 409, 413, 359, 352 and 350 ng/dL (Table 3). The abstract confirms n = 1,486 and the cutoffs; the 4.3 ng/dL figure is also in the publisher’s press release (Wolters Kluwer via EurekAlert, 2022).",
+        "accessed":  "2026-12-16",
+        "verified":  "Checked 2026-12-15 and 2026-12-16: full text read (open copy in the University of California eScholarship repository): mean 466 ng/dL in men 20–44, minus 4.3 ng/dL per year of age, middle-tertile ranges and low cutoffs 409, 413, 359, 352 and 350 ng/dL (Table 3). The abstract confirms n = 1,486 and the cutoffs; the 4.3 ng/dL figure is also in the publisher’s press release (Wolters Kluwer via EurekAlert, 2022). The cutoffs are the 33rd percentile of each age group (lower edge of the middle tertile); highest mean at 25–29 years (514 ng/dL), lowest at 40–44 (430 ng/dL); the authors name as limits that the 33rd percentile was not chosen from trial data and that NHANES has no data on symptoms.",
         "usedOn":  [
                        "/",
                        "/testosterone-levels-by-age",
@@ -58,12 +59,11 @@
         "pmid":  "32081788",
         "type":  "Cross-sectional analysis of NHANES 1999–2016 (4,045 adolescent and young adult men)",
         "accessed":  "2026-12-16",
-        "verified":  "Checked 2026-12-16: abstract (PubMed): 4,045 men; mean testosterone lower in 2011–2016 than in 1999–2000; cites a 20% prevalence of testosterone deficiency in adolescent and young adult men. The age range 15–39 and the means 605 to 451 ng/dL (and 665 to 529 ng/dL at normal BMI) were read in the AUA press release (archived copy); 605 to 451 ng/dL is also cited in a 2026 review (Fraile-Martínez et al., Int J Mol Sci, PMC12841019).",
+        "verified":  "Checked 2026-12-16: abstract (PubMed): 4,045 men; mean testosterone lower in 2011–2016 than in 1999–2000; the 20% prevalence of testosterone deficiency in adolescent and young adult men is the opening background sentence of the abstract, without definition, data or reference (it is not a result of the study). The age range 15–39 and the means 605 to 451 ng/dL (and 665 to 529 ng/dL at normal BMI) were read in the AUA press release (archived copy); 605 to 451 ng/dL is also cited in a 2026 review (Fraile-Martínez et al., Int J Mol Sci, PMC12841019).",
         "usedOn":  [
                        "/",
                        "/testosterone-levels-over-time",
-                       "/low-testosterone-in-young-men",
-                       "/low-testosterone-statistics"
+                       "/low-testosterone-in-young-men"
                    ]
     },
     {
@@ -92,9 +92,9 @@
         "doi":  "10.1111/j.1742-1241.2006.00992.x",
         "pmid":  "16846397",
         "pmcid":  "PMC1569444",
-        "type":  "Cross-sectional study in US primary care (HIM study)",
-        "accessed":  "2026-12-15",
-        "verified":  "Checked 2026-12-15: abstract and full text (PMC1569444) compared: 2,162 men aged 45 and older; 38.7% below 300 ng/dL; odds ratios for obesity, diabetes and other conditions as cited.",
+        "type":  "Cross-sectional study in US primary care (HIM study), conducted on behalf of Solvay Pharmaceuticals",
+        "accessed":  "2026-12-16",
+        "verified":  "Checked 2026-12-16: abstract and full text (PMC1569444): 2,162 men aged 45 and older; 836 (38.7%) hypogonadal as defined in the study (total testosterone below 300 ng/dL or current testosterone treatment; 80 men were on treatment); 36.3% among the men not on treatment; extrapolated to 13.8 million US men aged 45 and older who visit a primary care doctor; odds ratios for obesity (2.38), diabetes (2.09) and hypertension (1.84). The full text states that the study was conducted on behalf of Solvay Pharmaceuticals.",
         "usedOn":  [
                        "/",
                        "/low-testosterone-statistics"
@@ -129,7 +129,7 @@
         "pmid":  "15638872",
         "type":  "Cohort study (Massachusetts Male Aging Study), reference ranges",
         "accessed":  "2026-12-16",
-        "verified":  "Checked 2026-12-16: abstract (PubMed): 2.5th–97.5th percentile ranges of total testosterone in apparently healthy men in their 40s, 50s, 60s and 70s of 251–914, 216–876, 196–859 and 156–818 ng/dL. Full text not read.",
+        "verified":  "Checked 2026-12-16: abstract (PubMed): 2.5th–97.5th percentile ranges of total testosterone in apparently healthy men in their 40s, 50s, 60s and 70s of 251–914, 216–876, 196–859 and 156–818 ng/dL. Three waves, 1987–1989, 1995–1997 and 2002–2004; blood samples not fasting, taken within 4 hours of waking. Full text not read.",
         "usedOn":  [
                        "/testosterone-levels-by-age",
                        "/high-testosterone-levels"
@@ -154,6 +154,26 @@
                        "/free-testosterone-levels",
                        "/testosterone-levels-over-time",
                        "/testosterone-levels-by-race"
+                   ]
+    },
+    {
+        "label":  "Kelsey 2014, PLOS ONE",
+        "url":  "https://pmc.ncbi.nlm.nih.gov/articles/PMC4190174",
+        "authors":  "Kelsey TW, Li LQ, Mitchell RT, Whelan A, Anderson RA, Wallace WH",
+        "year":  "2014",
+        "title":  "A validated age-related normative model for male total testosterone shows increasing variance but no decline after age 40 years",
+        "container":  "PLoS One 9(10):e109346",
+        "doi":  "10.1371/journal.pone.0109346",
+        "pmid":  "25295520",
+        "pmcid":  "PMC4190174",
+        "type":  "Model of 13 studies of healthy males (normative curve)",
+        "accessed":  "2026-12-16",
+        "verified":  "Checked 2026-12-16: abstract (PubMed): peak at an average age of 19 of 15.4 nmol/L (95% range 7.2–31.1), 13.0 nmol/L (6.6–25.3) at age 40, no evidence of a further fall in the mean after 40 but a growing spread. Full text (PMC4190174): about 98% of circulating testosterone is bound to plasma proteins and 2% circulates freely (introduction, citing a textbook source); further figures cited on the site checked there on 2026-12-15.",
+        "usedOn":  [
+                       "/testosterone-levels-by-age",
+                       "/free-testosterone-levels",
+                       "/high-testosterone-levels",
+                       "/when-does-testosterone-peak"
                    ]
     },
     {
@@ -211,23 +231,6 @@
                    ]
     },
     {
-        "label":  "Skiba 2019, JCEM",
-        "url":  "https://research.monash.edu/en/publications/androgens-during-the-reproductive-years-whats-normal-for-women/",
-        "authors":  "Skiba MA, Bell RJ, Islam RM, Handelsman DJ, Desai R, Davis SR",
-        "year":  "2019",
-        "title":  "Androgens During the Reproductive Years: What Is Normal for Women?",
-        "container":  "J Clin Endocrinol Metab 104(11):5382-5392",
-        "doi":  "10.1210/jc.2019-01357",
-        "pmid":  "31390028",
-        "type":  "Cross-sectional community study (588 women aged 18–39, LC-MS/MS)",
-        "accessed":  "2026-12-15",
-        "verified":  "Checked 2026-12-15: abstract (PubMed 31390028): median testosterone 0.34 nmol/L in 588 healthy women aged 18–39. Full text not read.",
-        "usedOn":  [
-                       "/testosterone-levels-in-women",
-                       "/low-testosterone-in-women"
-                   ]
-    },
-    {
         "label":  "Penn State Health test catalogue",
         "url":  "https://pennstatehealth.org/pathology-test/testosterone-total-lc-msms",
         "authors":  "Penn State Health",
@@ -235,9 +238,10 @@
         "title":  "Testosterone, Total by LC-MS/MS",
         "container":  "Penn State Health pathology test catalogue (no date given; accessed 15 December 2026)",
         "type":  "Laboratory reference intervals",
-        "accessed":  "2026-12-15",
-        "verified":  "Checked 2026-12-15: page read: female reference intervals 8–50 ng/dL at 18–39 and 40–59 years, 5–29 ng/dL from 60 years.",
+        "accessed":  "2026-12-16",
+        "verified":  "Checked 2026-12-16: page read: female reference intervals 8–50 ng/dL at 18–39 and 40–59 years, 5–29 ng/dL from 60 years; male 270–972 ng/dL at 18–39, 270–801 at 40–59 and 270–648 from 60 years.",
         "usedOn":  [
+                       "/normal-testosterone-levels",
                        "/testosterone-levels-in-women",
                        "/low-testosterone-in-women"
                    ]
@@ -250,8 +254,26 @@
         "title":  "Test change: Testosterone, bioavailable and total, includes sex hormone-binding globulin (adult females, children)",
         "container":  "ARUP Laboratories, effective 13 November 2023",
         "type":  "Laboratory reference intervals",
+        "accessed":  "2026-12-16",
+        "verified":  "Checked 2026-12-16: document read (effective 13 November 2023): total testosterone, female 9–55 ng/dL at 18–59 years and 5–32 ng/dL from 60 years; male 300–1,080 ng/dL at 18–39, 300–890 at 40–59 and 300–720 from 60 years; free testosterone, men 18 and older 47–244 pg/mL.",
+        "usedOn":  [
+                       "/normal-testosterone-levels",
+                       "/testosterone-levels-in-women",
+                       "/low-testosterone-in-women"
+                   ]
+    },
+    {
+        "label":  "Skiba 2019, JCEM",
+        "url":  "https://research.monash.edu/en/publications/androgens-during-the-reproductive-years-whats-normal-for-women/",
+        "authors":  "Skiba MA, Bell RJ, Islam RM, Handelsman DJ, Desai R, Davis SR",
+        "year":  "2019",
+        "title":  "Androgens During the Reproductive Years: What Is Normal for Women?",
+        "container":  "J Clin Endocrinol Metab 104(11):5382-5392",
+        "doi":  "10.1210/jc.2019-01357",
+        "pmid":  "31390028",
+        "type":  "Cross-sectional community study (588 women aged 18–39, LC-MS/MS)",
         "accessed":  "2026-12-15",
-        "verified":  "Checked 2026-12-15: document read: female reference intervals 9–55 ng/dL at 18–59 years and 5–32 ng/dL from 60 years.",
+        "verified":  "Checked 2026-12-15: abstract (PubMed 31390028): median testosterone 0.34 nmol/L in 588 healthy women aged 18–39. Full text not read.",
         "usedOn":  [
                        "/testosterone-levels-in-women",
                        "/low-testosterone-in-women"
@@ -276,21 +298,19 @@
                    ]
     },
     {
-        "label":  "Kelsey 2014",
-        "url":  "https://pmc.ncbi.nlm.nih.gov/articles/PMC4190174",
-        "authors":  "Kelsey TW, Li LQ, Mitchell RT, Whelan A, Anderson RA, Wallace WH",
-        "year":  "2014",
-        "title":  "A validated age-related normative model for male total testosterone shows increasing variance but no decline after age 40 years",
-        "container":  "PLoS One 9(10):e109346",
-        "doi":  "10.1371/journal.pone.0109346",
-        "pmid":  "25295520",
-        "pmcid":  "PMC4190174",
-        "type":  "Model of 13 studies of healthy males (normative curve)",
+        "label":  "Feldman 2002, JCEM (MMAS)",
+        "url":  "https://pubmed.ncbi.nlm.nih.gov/11836290/",
+        "authors":  "Feldman HA, Longcope C, Derby CA, et al.",
+        "year":  "2002",
+        "title":  "Age trends in the level of serum testosterone and other hormones in middle-aged men: longitudinal results from the Massachusetts male aging study",
+        "container":  "J Clin Endocrinol Metab 87(2):589-98",
+        "doi":  "10.1210/jcem.87.2.8201",
+        "pmid":  "11836290",
+        "type":  "Cohort study (Massachusetts Male Aging Study)",
         "accessed":  "2026-12-15",
-        "verified":  "Checked 2026-12-15: abstract (PubMed): peak at age 19 of 15.4 nmol/L (95% range 7.2–31.1), 13.0 nmol/L (6.6–25.3) at age 40; full text (PMC4190174) checked for the further figures cited.",
+        "verified":  "Checked 2026-12-15: abstract (PubMed): 1,156 men followed 7–10 years; total testosterone fell 1.6% per year within men (longitudinal) and 0.8% per year cross-sectionally.",
         "usedOn":  [
                        "/free-testosterone-levels",
-                       "/high-testosterone-levels",
                        "/when-does-testosterone-peak"
                    ]
     },
@@ -339,38 +359,22 @@
         "pmid":  "17062768",
         "type":  "Cohort study (Massachusetts Male Aging Study, three waves 1987–2004)",
         "accessed":  "2026-12-15",
-        "verified":  "Checked 2026-12-15: abstract (PubMed): 1,532 men aged 45–79; age-independent decline at population level. The rates (0.4% cross-sectional, 1.6% longitudinal, 1.2% per year age-matched) and medians 501, 435 and 391 ng/dL come from the full text as reported by Healio; full text not read (publisher blocks automated access). 1.6% per year within men also in Feldman 2002 (abstract, same cohort).",
+        "verified":  "Checked 2026-12-15: abstract (PubMed): 1,532 men aged 45–79; age-independent decline at population level; prospective cohort with a baseline and two follow-ups (1,374, 906 and 489 men), so the medians of the three waves come from the same men as they aged. The rates (0.4% cross-sectional, 1.6% longitudinal, 1.2% per year age-matched) and medians 501, 435 and 391 ng/dL come from the full text as reported by Healio; full text not read (publisher blocks automated access). 1.6% per year within men also in Feldman 2002 (abstract, same cohort).",
         "usedOn":  [
                        "/when-does-testosterone-peak",
                        "/testosterone-levels-over-time"
                    ]
     },
     {
-        "label":  "Feldman 2002, JCEM (MMAS)",
-        "url":  "https://pubmed.ncbi.nlm.nih.gov/11836290/",
-        "authors":  "Feldman HA, Longcope C, Derby CA, et al.",
-        "year":  "2002",
-        "title":  "Age trends in the level of serum testosterone and other hormones in middle-aged men: longitudinal results from the Massachusetts male aging study",
-        "container":  "J Clin Endocrinol Metab 87(2):589-98",
-        "doi":  "10.1210/jcem.87.2.8201",
-        "pmid":  "11836290",
-        "type":  "Cohort study (Massachusetts Male Aging Study)",
-        "accessed":  "2026-12-15",
-        "verified":  "Checked 2026-12-15: abstract (PubMed): 1,156 men followed 7–10 years; total testosterone fell 1.6% per year within men (longitudinal) and 0.8% per year cross-sectionally.",
-        "usedOn":  [
-                       "/when-does-testosterone-peak"
-                   ]
-    },
-    {
         "label":  "Healio summary of Travison 2007",
         "url":  "https://www.healio.com/news/endocrinology/20120325/generational-decline-in-testosterone-levels-observed",
         "authors":  "Kalvaitis K",
-        "year":  "2012",
+        "year":  "2007",
         "title":  "Generational decline in testosterone levels observed",
-        "container":  "Healio, Endocrine Today (dated by the page address, 25 March 2012)",
+        "container":  "Healio, Endocrine Today (first published 1 February 2007; republished, page address dated 25 March 2012)",
         "type":  "News report",
-        "accessed":  "2026-12-15",
-        "verified":  "Checked 2026-12-15: page read: medians 501, 435 and 391 ng/dL across the three waves and declines of 0.4% (cross-sectional), 1.6% (same men over time) and 1.2% per year (age-matched) in Travison 2007.",
+        "accessed":  "2026-12-16",
+        "verified":  "Checked 2026-12-15 and 2026-12-16: page read: medians 501, 435 and 391 ng/dL across the three waves and declines of 0.4% (cross-sectional), 1.6% (same men over time) and 1.2% per year (age-matched) in Travison 2007.",
         "usedOn":  [
                        "/when-does-testosterone-peak",
                        "/testosterone-levels-over-time"
@@ -390,6 +394,23 @@
         "verified":  "Checked 2026-12-15: abstract (PubMed): hypogonadal total testosterone in about 20% of men over 60, 30% over 70 and 50% over 80.",
         "usedOn":  [
                        "/when-does-testosterone-peak"
+                   ]
+    },
+    {
+        "label":  "Nyante 2012",
+        "url":  "https://pubmed.ncbi.nlm.nih.gov/22150314/",
+        "authors":  "Nyante SJ, Graubard BI, Li Y, McQuillan GM, Platz EA, Rohrmann S, et al.",
+        "year":  "2012",
+        "title":  "Trends in sex hormone concentrations in US males: 1988-1991 to 1999-2004",
+        "container":  "Int J Androl 35(3):456-66",
+        "doi":  "10.1111/j.1365-2605.2011.01230.x",
+        "pmid":  "22150314",
+        "pmcid":  "PMC4137971",
+        "type":  "Cross-sectional comparison of two national surveys (NHANES 1988–1991 and 1999–2004; 2,315 men aged 20 and older)",
+        "accessed":  "2026-12-16",
+        "verified":  "Checked 2026-12-16: abstract (PubMed): 1,413 men (1988–1991) and 902 men (1999–2004) aged 20 and older with morning samples; adjusted mean testosterone differed by −0.03 ng/mL (p = 0.75) after adjustment for age, race/ethnicity, body mass index, waist circumference, alcohol use and smoking; conclusion: no evidence for a testosterone decline between the two surveys in the US general population. Same surveys as Platz 2019 (immunoassay). Full text not read.",
+        "usedOn":  [
+                       "/testosterone-levels-over-time"
                    ]
     },
     {
@@ -816,8 +837,8 @@
         "pmid":  "31385468",
         "pmcid":  "PMC6920068",
         "type":  "Structured review of 50 testosterone booster supplements",
-        "accessed":  "2026-12-15",
-        "verified":  "Checked 2026-12-15: full text read (PMC6920068): 50 products, 90% claimed to boost testosterone, 24.8% of the ingredients had data showing an increase. Abstract: 8.3 ingredients per product, median 1,291% of the RDA for vitamin B12, 807.6% for B6, 272% for zinc; evidence shares 24.8, 18.3, 10.1 and 61.5%.",
+        "accessed":  "2026-12-16",
+        "verified":  "Checked 2026-12-16: full text read (PMC6920068): the first 50 products of a Google search, 90% claimed to boost testosterone, 24.8% of the ingredients had data showing an increase, no data for 61.5%; 8.3 ingredients per product. Table 2 counts components in 45 supplements (zinc in 29, vitamin B6 in 20, vitamin B12 in 7). The percentages of the RDA (1,291% for vitamin B12, 807.6% for B6, 272% for zinc) are the median dose among the products that contain the nutrient (Table 4), not the median of all products.",
         "usedOn":  [
                        "/do-testosterone-boosters-work"
                    ]
@@ -1043,8 +1064,8 @@
         "title":  "FDA issues class-wide labeling changes for testosterone products",
         "container":  "FDA, Drug Safety and Availability, 28 February 2025",
         "type":  "Regulatory announcement",
-        "accessed":  "2026-12-15",
-        "verified":  "Checked 2026-12-15: page read (content current as of 28 February 2025): TRAVERSE results added to all labels; language on increased cardiovascular risk removed from the boxed warning; limitation of use for age-related hypogonadism kept.",
+        "accessed":  "2026-12-16",
+        "verified":  "Checked 2026-12-16: page read in the browser (dated 28 February 2025, content current as of that day): TRAVERSE results added to all labels; “Limitation of Use” language for age-related hypogonadism retained; language on increased cardiovascular risk removed from the boxed warning; new warning about increased blood pressure for products that had none (the blood pressure studies showed an increase with all testosterone products).",
         "usedOn":  [
                        "/trt-statistics"
                    ]

@@ -1,11 +1,11 @@
 {
   "num": 6,
   "slug": "/free-testosterone-levels",
-  "title": "Free Testosterone Levels: Normal Range by Age",
+  "title": "Free Testosterone Levels: Typical Values by Age",
   "h1": "Free Testosterone Levels",
-  "metaDescription": "About 2% of testosterone circulates free. In healthy young men the median is 134 pg/mL; below 70 pg/mL counts as low. See ranges by age.",
-  "shortAnswer": "Around 98% of testosterone in blood is bound to proteins and about 2% is free. In 456 healthy, non-obese men aged 19 to 40, median free testosterone was 134 pg/mL, and values below 70 pg/mL (the 2.5th percentile) were classed as low.",
-  "plainWords": "Total testosterone counts everything in the blood. Free testosterone counts only the small part that is not attached to a carrier protein. Free testosterone falls faster with age than total, because the carrier protein SHBG rises as men get older. Doctors look at free testosterone when the total is near the lower limit.",
+  "metaDescription": "About 2% of testosterone circulates free. In healthy young men the median is 134 pg/mL; below 70 pg/mL counted as low in that study. See ranges by age.",
+  "shortAnswer": "Around 98% of testosterone in blood is bound to proteins and about 2% is free. In 456 healthy, non-obese men aged 19 to 40, median calculated free testosterone was 134 pg/mL, and values below 70 pg/mL (the 2.5th percentile) were classed as low.",
+  "plainWords": "Total testosterone counts everything in the blood. Free testosterone counts only the small part that is not attached to a carrier protein. Free testosterone falls faster with age than total, while the carrier protein SHBG rises as men get older. Doctors look at free testosterone when the total is near the lower limit.",
   "faq": [
     {
       "q": "Total vs free testosterone: which matters?",
@@ -32,6 +32,10 @@
     {
       "label": "Endocrine Society guideline 2018",
       "url": "https://pubmed.ncbi.nlm.nih.gov/29562364/"
+    },
+    {
+      "label": "Feldman 2002, JCEM (MMAS)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/11836290/"
     }
   ],
   "tables": [
@@ -66,12 +70,12 @@
   "pills": [
     {
       "value": "134 pg/mL",
-      "label": "median, 456 healthy non-obese men 19 to 40",
+      "label": "median (calculated), 456 healthy non-obese men 19 to 40",
       "source": "Bhasin 2011"
     },
     {
       "value": "70 pg/mL",
-      "label": "below this counts as low (2.5th percentile)",
+      "label": "below this counted as low in this study (2.5th percentile, calculated)",
       "source": "Bhasin 2011"
     },
     {

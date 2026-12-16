@@ -4,8 +4,8 @@
   "title": "Normal Testosterone Levels in Women by Age",
   "h1": "Testosterone Levels in Women",
   "metaDescription": "Women have a small fraction of the testosterone men have. Typical lab ranges are 8 to 55 ng/dL before menopause. See levels by age.",
-  "shortAnswer": "In a study of 588 healthy women aged 18 to 39, the median testosterone level was 0.34 nmol/L, about 10 ng/dL. Lab reference ranges for premenopausal women run from roughly 8 to 55 ng/dL, and 5 to 32 ng/dL after age 60.",
-  "plainWords": "Women make testosterone too, in much smaller amounts. Levels fall during the reproductive years: women aged 35 to 39 had lower levels than women aged 18 to 25. Overweight women had lower median levels than normal-weight women. Many experts treat values above 50 ng/dL as a sign to look for a cause.",
+  "shortAnswer": "In an Australian study of 588 women aged 18 to 39 with regular cycles who were not using systemic hormone therapy, the median testosterone level was 0.34 nmol/L, about 10 ng/dL. Lab reference ranges for premenopausal women run from roughly 8 to 55 ng/dL, and 5 to 32 ng/dL after age 60.",
+  "plainWords": "Women make testosterone too, in much smaller amounts. Levels fall during the reproductive years: women aged 35 to 39 had lower levels than women aged 18 to 25. Overweight women had lower median levels than normal-weight women. Most experts have argued that values above 50 ng/dL often go with signs of excess androgens such as acne or excess hair growth.",
   "faq": [
     {
       "q": "How much testosterone does a woman have?",
@@ -32,6 +32,10 @@
     {
       "label": "Rothman 2011",
       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3005029"
+    },
+    {
+      "label": "Travison 2017",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5460736"
     }
   ],
   "tables": [
@@ -66,7 +70,7 @@
   "pills": [
     {
       "value": "0.34 nmol/L",
-      "label": "median, 588 healthy women aged 18 to 39 (about 10 ng/dL)",
+      "label": "median, 588 women aged 18 to 39 with regular cycles and no systemic hormone therapy (about 10 ng/dL)",
       "source": "Skiba 2019"
     },
     {

@@ -32,9 +32,9 @@
   ],
   "unit": "ng/dL",
   "title": "Normal testosterone range by age, healthy men 40 to 79",
-  "meta": "Massachusetts Male Aging Study",
+  "meta": "Massachusetts Male Aging Study, 1987 to 2004, 2.5th to 97.5th percentile",
   "source": [
-   "MMAS"
+   "Mohr 2005"
   ]
  },
  {
@@ -51,7 +51,7 @@
   ],
   "unit": "ng/dL",
   "title": "Median testosterone by age, all US men",
-  "meta": "Median total testosterone, NHANES 1999 to 2004",
+  "meta": "Median total testosterone by immunoassay, NHANES 1999 to 2004",
   "source": [
    "Platz 2019"
   ]
@@ -67,10 +67,10 @@
   ],
   "labels": [
    "Zhu 2022, US men 20 to 44 (mean)",
-   "Travison 2017, healthy men 19 to 39",
+   "Travison 2017, healthy non-obese men 19 to 39",
    "Platz 2019, all US men 20 to 39",
    "Platz 2019, lean, never-smoking, healthy men 20 to 39",
-   "Bhasin 2011, Framingham men 19 to 40"
+   "Bhasin 2011, Framingham men 19 to 40, before CDC calibration"
   ],
   "series": [
    {
@@ -79,7 +79,7 @@
    }
   ],
   "unit": "ng/dL",
-  "title": "Average testosterone in five large studies",
+  "title": "Average testosterone in four large studies",
   "meta": "Median total testosterone unless marked as mean",
   "source": [
    "Zhu 2022",
@@ -109,7 +109,7 @@
   ],
   "unit": "ng/dL",
   "title": "Testosterone percentiles, healthy non-obese men 19 to 39",
-  "meta": "Harmonized to a CDC reference, 9,054 men in four cohorts",
+  "meta": "Harmonized to a CDC reference; 1,185 men in two of the four cohorts",
   "source": [
    "Travison 2017"
   ],
@@ -226,8 +226,7 @@
   "source": [
    "Mulligan 2006",
    "Araujo 2007",
-   "Wu 2010",
-   "Lokeshwar 2020"
+   "Wu 2010"
   ]
  },
  {
@@ -373,12 +372,12 @@
       "from": "t0r1c3"
      },
      {
-      "label": "Boston-area men 45 to 79, median, 1987 vs 2004",
+      "label": "Boston-area cohort 45 to 79 as it aged, median, 1987 vs 2004",
       "value": 501,
       "from": "t0r2c3"
      },
      {
-      "label": "Men 20 to 39, median, 1988-91 vs 1999-2004",
+      "label": "All men 20 to 39, unadjusted median, 1988-91 vs 1999-2004",
       "value": 599,
       "from": "t0r4c3"
      }
@@ -398,12 +397,12 @@
       "from": "t0r1c3"
      },
      {
-      "label": "Boston-area men 45 to 79, median, 1987 vs 2004",
+      "label": "Boston-area cohort 45 to 79 as it aged, median, 1987 vs 2004",
       "value": 391,
       "from": "t0r2c3"
      },
      {
-      "label": "Men 20 to 39, median, 1988-91 vs 1999-2004",
+      "label": "All men 20 to 39, unadjusted median, 1988-91 vs 1999-2004",
       "value": 542,
       "from": "t0r4c3"
      }
@@ -475,7 +474,7 @@
       "from": "t0r1c1"
      },
      {
-      "label": "European Male Ageing Study, 2010, plus three symptoms",
+      "label": "European Male Ageing Study, 2010, plus low free testosterone and three symptoms",
       "value": 320,
       "from": "t0r2c1"
      },
@@ -864,7 +863,7 @@
   "type": "column",
   "unit": "ng/dL",
   "title": "Proposed cutoff for low testosterone by age",
-  "meta": "Age-specific cutoffs for US men proposed in Zhu 2022",
+  "meta": "Age-specific cutoffs for US men proposed in Zhu 2022 (33rd percentile of each age group)",
   "source": [
    "Zhu 2022"
   ],

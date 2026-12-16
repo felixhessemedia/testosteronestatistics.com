@@ -5,7 +5,7 @@
   "title": "Prevalence of low testosterone by study",
   "unit": "%",
   "tableCaption": "prevalence by study",
-  "sourceLine": "Source: Mulligan 2006, Araujo 2007, Wu 2010, Lokeshwar 2020",
+  "sourceLine": "Source: Mulligan 2006, Araujo 2007, Wu 2010",
   "series": [
     {
       "name": "Prevalence",
@@ -24,11 +24,6 @@
           "label": "European Male Ageing Study, 2010",
           "raw": "2.1%",
           "value": 2.1
-        },
-        {
-          "label": "Lokeshwar 2020",
-          "raw": "20%",
-          "value": 20
         }
       ]
     }

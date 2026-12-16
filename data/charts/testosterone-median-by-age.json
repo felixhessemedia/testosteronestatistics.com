@@ -4,7 +4,7 @@
   "type": "column",
   "title": "Median testosterone by age, all US men",
   "unit": "ng/dL",
-  "tableCaption": "median for all US men (NHANES 1999 to 2004, Platz 2019)",
+  "tableCaption": "median for all US men (NHANES 1999 to 2004, immunoassay, Platz 2019)",
   "sourceLine": "Source: Platz 2019",
   "series": [
     {
@@ -28,5 +28,5 @@
       ]
     }
   ],
-  "meta": "Median total testosterone, NHANES 1999 to 2004"
+  "meta": "Median total testosterone by immunoassay, NHANES 1999 to 2004"
 }

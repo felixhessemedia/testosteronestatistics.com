@@ -2,9 +2,9 @@
   "id": "average-testosterone-studies",
   "page": "/average-testosterone-levels",
   "type": "hbar",
-  "title": "Average testosterone in five large studies",
+  "title": "Average testosterone in four large studies",
   "unit": "ng/dL",
-  "tableCaption": "the average in five large studies",
+  "tableCaption": "the average in four large studies",
   "sourceLine": "Source: Zhu 2022, Travison 2017, Platz 2019, Bhasin 2011",
   "series": [
     {
@@ -16,7 +16,7 @@
           "value": 466
         },
         {
-          "label": "Travison 2017, healthy men 19 to 39",
+          "label": "Travison 2017, healthy non-obese men 19 to 39",
           "raw": "531 (median)",
           "value": 531
         },
@@ -31,7 +31,7 @@
           "value": 626
         },
         {
-          "label": "Bhasin 2011, Framingham men 19 to 40",
+          "label": "Bhasin 2011, Framingham men 19 to 40, before CDC calibration",
           "raw": "699 (median), 724 (mean)",
           "value": 699
         }

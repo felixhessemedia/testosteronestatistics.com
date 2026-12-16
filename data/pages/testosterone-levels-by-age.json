@@ -4,14 +4,8 @@
   "title": "Testosterone Levels by Age: Chart and Averages (2026)",
   "h1": "Testosterone Levels by Age: Chart and Averages",
   "metaDescription": "Typical testosterone levels for men at every age, from 20 to 79, in one chart and table. Based on NHANES and large cohort studies.",
-  "shortAnswer": "US men aged 20 to 44 average 466 ng/dL of total testosterone. The typical middle range falls from 409 to 558 ng/dL at ages 20 to 24 to 350 to 473 ng/dL at ages 40 to 44. In healthy men, the wider normal range narrows only slowly with age: 251 to 914 ng/dL in the 40s and 156 to 818 ng/dL in the 70s.",
-  "keyStats": [
-    "466 ng/dL mean (men 20 to 44)",
-    "minus 4.3 ng/dL per year of age",
-    "264 to 916 ng/dL normal range (healthy men 19 to 39)",
-    "1,486 men in the age-specific analysis"
-  ],
-  "plainWords": "Testosterone is highest around age 19 to 20 and falls slowly after that. A result that is normal for a 60-year-old can be low for a 25-year-old. That is why researchers proposed age-specific cutoffs instead of the single 300 ng/dL line. The two tables use different yardsticks: Table 1 shows the middle third of men, Tables 2 and 3 show wider ranges.",
+  "shortAnswer": "US men aged 20 to 44 averaged 466 ng/dL of total testosterone in survey data from 2011 to 2016. The typical middle range falls from 409 to 558 ng/dL at ages 20 to 24 to 350 to 473 ng/dL at ages 40 to 44. In healthy men, the wider normal range moves down with age: 251 to 914 ng/dL in the 40s and 156 to 818 ng/dL in the 70s.",
+  "plainWords": "In a model built on 13 studies of healthy males, average testosterone peaks at about age 19 and falls slowly until about age 40. In the US survey behind Table 1, men aged 25 to 29 had the highest average. After 40 the studies disagree: the model found no further fall in the average for healthy men, while the Massachusetts study in Table 2 found lower ranges in each later decade. A result that is normal for a 60-year-old can be low for a 25-year-old. That is why researchers proposed age-specific cutoffs instead of the single 300 ng/dL line. The three tables use different yardsticks: Table 1 shows the middle third of men, Tables 2 and 3 show wider ranges. Table 1 rests on 1,486 US men. For comparison, the harmonized normal range for healthy, non-obese men aged 19 to 39 is 264 to 916 ng/dL.",
   "faq": [
     {
       "q": "What is a good testosterone level by age?",
@@ -42,16 +36,20 @@
     {
       "label": "Travison 2017, JCEM",
       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5460736"
+    },
+    {
+      "label": "Kelsey 2014, PLOS ONE",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4190174"
     }
   ],
   "tables": [
     {
-      "caption": "typical range by age group, men 20 to 44 (Zhu 2022, middle third of men)",
+      "caption": "typical range by age group, men 20 to 44 (NHANES 2011 to 2016, Zhu 2022, middle third of men)",
       "note": "",
       "header": [
         "Age group",
         "Typical range (ng/dL)",
-        "Low below (ng/dL)"
+        "Proposed low cutoff, 33rd percentile (ng/dL)"
       ],
       "rows": [
         [
@@ -113,7 +111,7 @@
       ]
     },
     {
-      "caption": "median for all US men (NHANES 1999 to 2004, Platz 2019)",
+      "caption": "median for all US men (NHANES 1999 to 2004, immunoassay, Platz 2019)",
       "note": "",
       "header": [
         "Age",
@@ -153,7 +151,7 @@
     },
     {
       "value": "264 to 916 ng/dL",
-      "label": "normal range (healthy men 19 to 39)",
+      "label": "normal range (healthy non-obese men 19 to 39)",
       "source": "Travison 2017"
     },
     {

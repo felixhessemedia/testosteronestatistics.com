@@ -3,23 +3,17 @@
   "slug": "/low-testosterone-in-young-men",
   "title": "Low Testosterone in Young Men: How Common and Why",
   "h1": "Low Testosterone in Young Men",
-  "metaDescription": "About 20% of adolescent and young adult men have testosterone deficiency. See the numbers, the age-specific cutoffs and the measured causes.",
-  "shortAnswer": "Testosterone deficiency affects an estimated 20% of adolescent and young adult men aged 15 to 39. Average levels in this age group fell from 605 to 451 ng/dL between 1999 and 2016.",
-  "keyStats": [
-    "20% prevalence in men 15 to 39",
-    "minus 25% in mean level since 1999",
-    "409 ng/dL proposed low cutoff at ages 20 to 24",
-    "665 to 529 ng/dL decline even in men with normal BMI"
-  ],
-  "plainWords": "Higher body weight goes with lower testosterone, and it is the best documented cause. Reviews also name diabetes and the use of anabolic steroids or illicit drugs. Young men with low testosterone more often report low energy than the sexual symptoms typical in older men. Because the standard 300 ng/dL cutoff was developed in older men, a young man can be low for his age while still above 300.",
+  "metaDescription": "Low testosterone in young men: the US average at ages 15 to 39 fell from 605 to 451 ng/dL between 1999 and 2016. See cutoffs by age and linked conditions.",
+  "shortAnswer": "Average testosterone in US men aged 15 to 39 fell from 605 to 451 ng/dL between 1999 and 2016. The study behind these figures cites a prevalence of testosterone deficiency of 20% in this age group, without giving the definition or the data behind it.",
+  "plainWords": "Higher body weight goes with lower testosterone. A review also links diabetes and the use of anabolic steroids or illicit drugs to low levels, and says a congenital cause should always be considered in young men. Young men with low testosterone more often report low energy than the sexual symptoms typical in older men. Because the standard 300 ng/dL cutoff was developed in older men, a young man can be low for his age while still above 300.",
   "faq": [
     {
       "q": "What is low for a man in his 20s?",
-      "a": "Researchers propose below 409 ng/dL (ages 20 to 24) and below 413 ng/dL (ages 25 to 29)."
+      "a": "Researchers propose below 409 ng/dL (ages 20 to 24) and below 413 ng/dL (ages 25 to 29). These cutoffs are the 33rd percentile of each age group."
     },
     {
       "q": "What causes it?",
-      "a": "Measured links are strongest for obesity; diabetes, anabolic steroids and drug use are also named."
+      "a": "A review links obesity, diabetes, anabolic steroids and illicit drug use to low testosterone and says a congenital cause should always be considered."
     }
   ],
   "sources": [
@@ -51,7 +45,7 @@
       ],
       "rows": [
         [
-          "Men 15 to 39 with testosterone deficiency",
+          "Men 15 to 39 with testosterone deficiency (cited in the study's introduction, not measured by it)",
           "20%",
           "Lokeshwar 2020"
         ],
@@ -96,13 +90,8 @@
   "extras": [],
   "pills": [
     {
-      "value": "20%",
-      "label": "prevalence in men 15 to 39",
-      "source": "Lokeshwar 2020; AUA press release 2020"
-    },
-    {
       "value": "minus 25%",
-      "label": "in mean level since 1999",
+      "label": "in mean level, 1999 to 2016",
       "source": "Lokeshwar 2020; AUA press release 2020"
     },
     {
@@ -113,6 +102,11 @@
     {
       "value": "665 to 529 ng/dL",
       "label": "decline even in men with normal BMI",
+      "source": "Lokeshwar 2020; AUA press release 2020"
+    },
+    {
+      "value": "20%",
+      "label": "prevalence in men 15 to 39, as cited (not measured) in the study",
       "source": "Lokeshwar 2020; AUA press release 2020"
     }
   ]

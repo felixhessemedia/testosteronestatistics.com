@@ -4,14 +4,8 @@
   "title": "Low Testosterone Statistics: How Common Is Low T?",
   "h1": "Low Testosterone Statistics",
   "metaDescription": "Between 2% and 39% of men have low testosterone, depending on the definition. See the prevalence by study, age and criteria.",
-  "shortAnswer": "It depends on the definition. Counting only a blood level below 300 ng/dL, 38.7% of men aged 45 and older in US primary care were low. Counting low levels plus symptoms, the figure is 5.6% of US men aged 30 to 79 and 2.1% of European men aged 40 to 79.",
-  "keyStats": [
-    "13.8 million US men aged 45 and older estimated below 300 ng/dL",
-    "2.4 times higher odds with obesity",
-    "2.1 times with diabetes",
-    "1.8 times with high blood pressure"
-  ],
-  "plainWords": "Many men have a low number on a blood test. Far fewer have a low number and symptoms, which is what doctors call hypogonadism. The 38.7% figure comes from men who were already visiting a doctor, so it is higher than in the general population.",
+  "shortAnswer": "It depends on the definition. Counting a blood level below 300 ng/dL or current testosterone treatment, 38.7% of men aged 45 and older in US primary care were classed as hypogonadal; among the men not on treatment it was 36.3%. Counting low levels plus symptoms, the figure is 5.6% of US men aged 30 to 79 and 2.1% of European men aged 40 to 79.",
+  "plainWords": "Many men have a low number on a blood test. Far fewer have a low number and symptoms, which is what doctors call hypogonadism. The 38.7% figure comes from men who were already visiting a doctor, so it is higher than in the general population. It also counts men already on testosterone treatment, and the study was run on behalf of the drug company Solvay Pharmaceuticals. Among the men not on treatment, the odds of a low level were 2.4 times higher with obesity, 2.1 times with diabetes and 1.8 times with high blood pressure. The authors extrapolated their rate to 13.8 million US men aged 45 and older who visit a primary care doctor.",
   "sources": [
     {
       "label": "Mulligan 2006 (HIM study)",
@@ -28,10 +22,6 @@
     {
       "label": "EMAS follow-up analysis, 2012",
       "url": "https://pubmed.ncbi.nlm.nih.gov/22419720/"
-    },
-    {
-      "label": "Lokeshwar 2020",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/32081788/"
     }
   ],
   "tables": [
@@ -48,7 +38,7 @@
         [
           "HIM study, 2006",
           "2,162 US men 45 and older, primary care",
-          "Total testosterone below 300 ng/dL",
+          "Total testosterone below 300 ng/dL or current testosterone treatment",
           "38.7%"
         ],
         [
@@ -62,12 +52,6 @@
           "3,369 men 40 to 79, eight centres",
           "Below 11 nmol/L, low free testosterone and three sexual symptoms",
           "2.1%"
-        ],
-        [
-          "Lokeshwar 2020",
-          "US men 15 to 39",
-          "Testosterone deficiency",
-          "20%"
         ]
       ]
     }
@@ -76,7 +60,7 @@
   "pills": [
     {
       "value": "13.8 million",
-      "label": "US men aged 45 and older who visit a primary care doctor, estimated below 300 ng/dL",
+      "label": "US men aged 45 and older who visit a primary care doctor, estimated to be hypogonadal by the study's definition",
       "source": "Mulligan 2006"
     },
     {

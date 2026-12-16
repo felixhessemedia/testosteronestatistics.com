@@ -3,8 +3,8 @@
   "slug": "/normal-testosterone-levels",
   "title": "Normal Testosterone Levels: Ranges in ng/dL and nmol/L",
   "h1": "Normal Testosterone Levels",
-  "metaDescription": "The normal testosterone range for men is 264 to 916 ng/dL (9.2 to 31.8 nmol/L). See the percentiles, the units and how labs differ.",
-  "shortAnswer": "The harmonized normal range for healthy, non-obese men aged 19 to 39 is 264 to 916 ng/dL, or 9.2 to 31.8 nmol/L. It comes from 9,054 men in four US and European cohorts, with all lab methods calibrated to a CDC reference.",
+  "metaDescription": "The normal testosterone range for healthy young men is 264 to 916 ng/dL (9.2 to 31.8 nmol/L). See the percentiles, the units and how labs differ.",
+  "shortAnswer": "The harmonized normal range for healthy, non-obese men aged 19 to 39 is 264 to 916 ng/dL, or 9.2 to 31.8 nmol/L. It comes from 1,185 such men in two of the four US and European cohorts of the study (9,054 men in all), with all lab methods calibrated to a CDC reference.",
   "plainWords": "Normal means where 95 out of 100 healthy young men land. Your lab report may show a different range, such as 270 to 972 or 300 to 1,080 ng/dL, because each lab sets its own. The Endocrine Society uses 264 ng/dL as the lower limit for labs that are CDC certified. The American Urological Association uses 300 ng/dL. Both ask for two morning tests before a diagnosis.",
   "faq": [
     {
@@ -32,6 +32,14 @@
     {
       "label": "Brambilla 2009",
       "url": "https://pubmed.ncbi.nlm.nih.gov/19088162/"
+    },
+    {
+      "label": "Penn State Health test catalogue",
+      "url": "https://pennstatehealth.org/pathology-test/testosterone-total-lc-msms"
+    },
+    {
+      "label": "ARUP reference intervals",
+      "url": "https://ltd.aruplab.com/api/ltd/hotline/0081057/1"
     }
   ],
   "tables": [
@@ -91,7 +99,7 @@
     },
     {
       "value": "9,054",
-      "label": "men in four US and European cohorts",
+      "label": "men in the whole study; the range itself comes from 1,185 of them",
       "source": "Travison 2017"
     }
   ]

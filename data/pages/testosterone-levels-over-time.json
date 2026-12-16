@@ -4,7 +4,7 @@
   "title": "Testosterone Levels Over Time: Are They Declining?",
   "h1": "Testosterone Levels in Men Over Time",
   "metaDescription": "Average testosterone in young US men fell from 605 to 451 ng/dL between 1999 and 2016. See every long-term study in one table.",
-  "shortAnswer": "Yes, measured testosterone has fallen. In US men aged 15 to 39, the mean dropped from 605 ng/dL in 1999 to 2000 to 451 ng/dL in 2015 to 2016, about 25%. In Boston-area men aged 45 to 79, age-matched levels fell 1.2% per year between 1987 and 2004.",
+  "shortAnswer": "Two large studies measured a fall, a third did not. In US men aged 15 to 39, the mean dropped from 605 ng/dL in 1999 to 2000 to 451 ng/dL in 2015 to 2016, about 25%. In Boston-area men aged 45 to 79, age-matched levels fell 1.2% per year between 1987 and 2004. A comparison of US surveys from 1988 to 1991 and 1999 to 2004 found no decline after adjustment for age, weight and other factors.",
   "plainWords": "A 60-year-old measured in the 2000s had less testosterone than a 60-year-old measured in the 1980s. Rising body weight explains part of it, but the drop also shows up in men with normal BMI. Lab methods changed over these years, which adds uncertainty. Claims of a 50% drop are not supported by these studies.",
   "faq": [
     {
@@ -36,6 +36,10 @@
     {
       "label": "Platz 2019",
       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6735742/"
+    },
+    {
+      "label": "Nyante 2012",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/22150314/"
     }
   ],
   "tables": [
@@ -65,7 +69,7 @@
           "Travison 2007",
           "1,532 Boston-area men, 45 to 79",
           "1987 to 2004",
-          "Median 501 to 435 to 391 ng/dL across three waves"
+          "Median 501 to 435 to 391 ng/dL across three waves of the same ageing cohort (not age-matched)"
         ],
         [
           "Travison 2007",
@@ -77,7 +81,13 @@
           "Platz 2019",
           "US men 20 to 39",
           "1988 to 1991 vs 1999 to 2004",
-          "Median 599 to 542 ng/dL"
+          "Median 599 to 542 ng/dL, all men, unadjusted; in lean healthy men the two surveys were within 5%"
+        ],
+        [
+          "Nyante 2012",
+          "2,315 US men, 20 and older",
+          "1988 to 1991 vs 1999 to 2004",
+          "No significant change after adjustment for age, weight and other factors (minus 3 ng/dL, p = 0.75)"
         ]
       ]
     }
@@ -101,7 +111,7 @@
     },
     {
       "value": "599 to 542 ng/dL",
-      "label": "median, US men 20 to 39, 1988 to 1991 vs 1999 to 2004",
+      "label": "median, all US men 20 to 39, 1988 to 1991 vs 1999 to 2004, not adjusted for weight or health",
       "source": "Platz 2019"
     }
   ]

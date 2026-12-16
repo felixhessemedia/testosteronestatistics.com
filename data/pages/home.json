@@ -6,12 +6,6 @@
   "metaDescription": "Testosterone levels by age, normal ranges, low testosterone prevalence and long-term trends. Every figure sourced from peer-reviewed studies.",
   "tagline": "What the studies say about testosterone levels, in plain numbers. Every figure is sourced and free to cite.",
   "featured": "531 ng/dL is the median total testosterone of healthy, non-obese men aged 19 to 39. The normal range runs from 264 to 916 ng/dL (2.5th to 97.5th percentile).",
-  "keyStats": [
-    "466 ng/dL: mean for US men aged 20 to 44 (NHANES 2011 to 2016)",
-    "300 ng/dL: cutoff for low testosterone in the AUA guideline",
-    "605 to 451 ng/dL: mean in US men aged 15 to 39, 1999 to 2000 versus 2015 to 2016",
-    "38.7%: share of men aged 45 and older in US primary care with total testosterone below 300 ng/dL"
-  ],
   "sources": [
     {
       "label": "Travison 2017",
@@ -58,7 +52,7 @@
     },
     {
       "value": "38.7%",
-      "label": "share of men aged 45 and older in US primary care with total testosterone below 300 ng/dL",
+      "label": "share of men aged 45 and older in US primary care with total testosterone below 300 ng/dL or on testosterone treatment",
       "source": "Mulligan 2006"
     }
   ]

@@ -5,7 +5,7 @@
   "title": "Normal testosterone range by age, healthy men 40 to 79",
   "unit": "ng/dL",
   "tableCaption": "normal range in healthy men 40 to 79 (Massachusetts Male Aging Study, 2.5th to 97.5th percentile)",
-  "sourceLine": "Source: MMAS",
+  "sourceLine": "Source: Mohr 2005",
   "series": [
     {
       "name": "Normal range",
@@ -37,5 +37,5 @@
       ]
     }
   ],
-  "meta": "Massachusetts Male Aging Study"
+  "meta": "Massachusetts Male Aging Study, 1987 to 2004, 2.5th to 97.5th percentile"
 }

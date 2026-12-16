@@ -5,7 +5,7 @@
   "h1": "What Is Considered Low Testosterone?",
   "metaDescription": "Low testosterone starts below 300 ng/dL (AUA) or 264 ng/dL (Endocrine Society). For men under 45, researchers propose higher cutoffs.",
   "shortAnswer": "The American Urological Association defines low testosterone as below 300 ng/dL. The Endocrine Society uses 264 ng/dL for certified labs. Both require symptoms and two morning tests.",
-  "plainWords": "A low number alone is not a diagnosis. Guidelines ask for symptoms as well. Very low values, below 150 ng/dL, lead doctors to check the pituitary gland with a scan.",
+  "plainWords": "A low number alone is not a diagnosis. Guidelines ask for symptoms as well. In severe secondary hypogonadism, for example a level below 150 ng/dL, the diagnostic algorithm calls for a scan of the pituitary gland.",
   "faq": [
     {
       "q": "Is 300 ng/dL low?",
@@ -13,7 +13,7 @@
     },
     {
       "q": "What is a dangerously low level?",
-      "a": "Guidelines single out values below 150 ng/dL for further tests of the pituitary."
+      "a": "A diagnostic algorithm names levels below 150 ng/dL in secondary hypogonadism as a reason for a scan of the pituitary."
     }
   ],
   "sources": [
@@ -60,7 +60,7 @@
         ],
         [
           "European Male Ageing Study, 2010",
-          "320 (11 nmol/L) plus three sexual symptoms",
+          "320 (11 nmol/L) plus free testosterone below 64 pg/mL and at least three sexual symptoms",
           "Men 40 to 79"
         ],
         [
@@ -85,7 +85,7 @@
     },
     {
       "value": "320 ng/dL",
-      "label": "European Male Ageing Study, plus three sexual symptoms",
+      "label": "European Male Ageing Study, plus low free testosterone and at least three sexual symptoms",
       "source": "Wu 2010"
     },
     {

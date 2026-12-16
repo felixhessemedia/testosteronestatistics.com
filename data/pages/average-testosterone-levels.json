@@ -3,9 +3,9 @@
   "slug": "/average-testosterone-levels",
   "title": "Average Testosterone Levels in Men: What Studies Found",
   "h1": "Average Testosterone Levels in Men",
-  "metaDescription": "The average testosterone level for a man is between 450 and 530 ng/dL in recent studies. See how the number changes by study, age and health.",
-  "shortAnswer": "Recent US data put the average for men aged 20 to 44 at 466 ng/dL. In healthy, non-obese men aged 19 to 39 the median is 531 ng/dL. The number depends on who is measured: lean, healthy men score higher than the general population.",
-  "plainWords": "There is no single average. Studies that only include lean, healthy young men report higher numbers. Lab methods also differ; one study found that much of the gap between cohorts came from the assay, not the men. For a typical adult man today, a value around 450 to 550 ng/dL is average.",
+  "metaDescription": "The average testosterone level for a man under 45 is around 450 to 550 ng/dL in large studies. See how the number changes by study, age and health.",
+  "shortAnswer": "US survey data from 2011 to 2016 put the average for men aged 20 to 44 at 466 ng/dL. In healthy, non-obese men aged 19 to 39 the median is 531 ng/dL. The number depends on who is measured: lean, healthy men score higher than the general population.",
+  "plainWords": "There is no single average. Studies that only include lean, healthy young men report higher numbers. Lab methods also differ; one study found that much of the gap between cohorts came from the assay, not the men. For a typical man under 45, a value around 450 to 550 ng/dL is average.",
   "faq": [
     {
       "q": "How much testosterone does a man have?",
@@ -36,7 +36,7 @@
   ],
   "tables": [
     {
-      "caption": "the average in five large studies",
+      "caption": "the average in four large studies",
       "note": "",
       "header": [
         "Study",
@@ -46,12 +46,12 @@
       "rows": [
         [
           "Zhu 2022",
-          "1,486 US men, 20 to 44",
+          "1,486 US men, 20 to 44, 2011 to 2016",
           "466 (mean)"
         ],
         [
           "Travison 2017",
-          "Healthy non-obese men, 19 to 39, four cohorts",
+          "1,185 healthy non-obese men, 19 to 39, two cohorts",
           "531 (median)"
         ],
         [
@@ -66,7 +66,7 @@
         ],
         [
           "Bhasin 2011",
-          "456 healthy non-obese men, 19 to 40, Framingham",
+          "456 healthy non-obese men, 19 to 40, Framingham; the same men have a median of 533 after calibration to the CDC standard (Travison 2017)",
           "699 (median), 724 (mean)"
         ]
       ]
