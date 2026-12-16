@@ -10,5 +10,37 @@
     "footer": 8
   },
   "bookingUrl": null,
-  "bookings": []
+  "bookings": [],
+  "network": [
+    {
+      "name": "Vitamin D Statistics",
+      "note": "Vitamin D",
+      "domain": "vitamindstats.com",
+      "mark": "<svg aria-hidden=\"true\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 32 32\" width=\"32\" height=\"32\"><rect width=\"32\" height=\"32\" rx=\"7\" fill=\"#0a1424\"/><rect x=\"1\" y=\"1\" width=\"30\" height=\"30\" rx=\"6.5\" fill=\"none\" stroke=\"#ffe033\" stroke-width=\"1.5\"/><path d=\"M9.8 23A6.2 6.2 0 0 1 22.2 23Z\" fill=\"#ffe033\"/><path d=\"M5 23H27\" fill=\"none\" stroke=\"#ffe033\" stroke-width=\"2\" stroke-linecap=\"round\"/><path d=\"M16 13.4V7.2M10.2 15.8L7.2 12M21.8 15.8L24.8 12M7 19.8L4.8 18.8M25 19.8L27.2 18.8\" fill=\"none\" stroke=\"#ffe033\" stroke-width=\"2\" stroke-linecap=\"round\"/><path d=\"M11 26.6H21\" fill=\"none\" stroke=\"#ffe033\" stroke-width=\"2\" stroke-linecap=\"round\" opacity=\".5\"/></svg>"
+    },
+    {
+      "name": "Sleep Statistics Hub",
+      "note": "Sleep",
+      "domain": "sleepstatisticshub.com",
+      "mark": "<svg aria-hidden=\"true\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 32 32\" width=\"32\" height=\"32\"><rect width=\"32\" height=\"32\" rx=\"7\" fill=\"#0a1424\"/><rect x=\"1\" y=\"1\" width=\"30\" height=\"30\" rx=\"6.5\" fill=\"none\" stroke=\"#6f8fff\" stroke-width=\"1.5\"/><path d=\"M17.2 18.3A7.4 7.4 0 0 1 10.2 8.1A7.8 7.8 0 1 0 20.3 19.2A7.4 7.4 0 0 1 17.2 18.3Z\" fill=\"#6f8fff\"/><rect x=\"18.6\" y=\"9.6\" width=\"2.4\" height=\"3.4\" rx=\"1\" fill=\"#6f8fff\" opacity=\".5\"/><rect x=\"21.9\" y=\"7.8\" width=\"2.4\" height=\"6.8\" rx=\"1\" fill=\"#6f8fff\" opacity=\".75\"/><rect x=\"25.2\" y=\"6.2\" width=\"2.4\" height=\"10.2\" rx=\"1\" fill=\"#6f8fff\" opacity=\".5\"/></svg>"
+    },
+    {
+      "name": "Zinc Statistics",
+      "note": "Zinc",
+      "domain": null,
+      "mark": "<svg aria-hidden=\"true\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 32 32\" width=\"32\" height=\"32\"><rect width=\"32\" height=\"32\" rx=\"7\" fill=\"#0a1424\"/><rect x=\"1\" y=\"1\" width=\"30\" height=\"30\" rx=\"6.5\" fill=\"none\" stroke=\"#8aa0c8\" stroke-width=\"1.5\"/><circle cx=\"16\" cy=\"16\" r=\"9.4\" fill=\"none\" stroke=\"#8aa0c8\" stroke-width=\"2\"/><path d=\"M8.8 20.2A9.4 9.4 0 0 0 23.2 11.8Z\" fill=\"#8aa0c8\" opacity=\".25\"/><path d=\"M8.8 20.2L23.2 11.8\" fill=\"none\" stroke=\"#8aa0c8\" stroke-width=\"2\" stroke-linecap=\"round\"/><circle cx=\"12.6\" cy=\"12\" r=\"1.2\" fill=\"#8aa0c8\"/><circle cx=\"19.2\" cy=\"20.4\" r=\"1.2\" fill=\"#8aa0c8\" opacity=\".7\"/></svg>"
+    },
+    {
+      "name": "Creatine Stats",
+      "note": "Creatine",
+      "domain": "creatinestats.com",
+      "mark": "<svg aria-hidden=\"true\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 32 32\" width=\"32\" height=\"32\"><rect width=\"32\" height=\"32\" rx=\"7\" fill=\"#0a1424\"/><rect x=\"1\" y=\"1\" width=\"30\" height=\"30\" rx=\"6.5\" fill=\"none\" stroke=\"#c8f03c\" stroke-width=\"1.5\"/><rect x=\"4.6\" y=\"9.6\" width=\"20.4\" height=\"12.8\" rx=\"3.2\" fill=\"none\" stroke=\"#c8f03c\" stroke-width=\"2\"/><rect x=\"26.4\" y=\"13.4\" width=\"2\" height=\"5.2\" rx=\"1\" fill=\"#c8f03c\"/><rect x=\"7.9\" y=\"16.3\" width=\"3\" height=\"3.2\" rx=\"1\" fill=\"#c8f03c\" opacity=\".55\"/><rect x=\"12\" y=\"14.5\" width=\"3\" height=\"5\" rx=\"1\" fill=\"#c8f03c\" opacity=\".8\"/><rect x=\"16.1\" y=\"12.5\" width=\"3\" height=\"7\" rx=\"1\" fill=\"#c8f03c\"/></svg>"
+    },
+    {
+      "name": "Red Light Therapy Statistics",
+      "note": "Red light therapy",
+      "domain": null,
+      "mark": "<svg aria-hidden=\"true\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 32 32\" width=\"32\" height=\"32\"><rect width=\"32\" height=\"32\" rx=\"7\" fill=\"#0a1424\"/><rect x=\"1\" y=\"1\" width=\"30\" height=\"30\" rx=\"6.5\" fill=\"none\" stroke=\"#ff4778\" stroke-width=\"1.5\"/><rect x=\"9\" y=\"5.5\" width=\"14\" height=\"17\" rx=\"2.6\" fill=\"none\" stroke=\"#ff4778\" stroke-width=\"2\"/><circle cx=\"13\" cy=\"10\" r=\"1.3\" fill=\"#ff4778\"/><circle cx=\"16\" cy=\"10\" r=\"1.3\" fill=\"#ff4778\" opacity=\".55\"/><circle cx=\"19\" cy=\"10\" r=\"1.3\" fill=\"#ff4778\"/><circle cx=\"13\" cy=\"14\" r=\"1.3\" fill=\"#ff4778\" opacity=\".55\"/><circle cx=\"16\" cy=\"14\" r=\"1.3\" fill=\"#ff4778\"/><circle cx=\"19\" cy=\"14\" r=\"1.3\" fill=\"#ff4778\" opacity=\".55\"/><circle cx=\"13\" cy=\"18\" r=\"1.3\" fill=\"#ff4778\"/><circle cx=\"16\" cy=\"18\" r=\"1.3\" fill=\"#ff4778\" opacity=\".55\"/><circle cx=\"19\" cy=\"18\" r=\"1.3\" fill=\"#ff4778\"/><path d=\"M11 26.4H21\" fill=\"none\" stroke=\"#ff4778\" stroke-width=\"2\" stroke-linecap=\"round\" opacity=\".6\"/></svg>"
+    }
+  ]
 }

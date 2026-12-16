@@ -209,7 +209,7 @@
 /* key-figure label semibold, as on the reference stat cards (checklist item 1) */
 .stat-pills .stat-pill-label{font-weight:600}
 
-/* placements:start (master _network/blocks/placements.css, 2026-12-15): share buttons and paid placements; uses only the network tokens */
+/* placements:start (master _network/blocks/placements.css, 2026-12-16): share buttons and paid placements; uses only the network tokens */
 .pl-top{background:var(--bg-2);border-bottom:1px solid var(--line)}
 .pl-list{list-style:none;margin:0;padding:9px var(--pad);display:flex;flex-wrap:wrap;align-items:center;gap:8px 28px}
 .pl-list li{min-width:0}
@@ -224,6 +224,20 @@
 .pl-foot .fv4-plist li[hidden]{display:none}
 .pl-foot .fv4-plist .pl-tag{align-self:flex-start;margin-bottom:5px}
 .pl-foot .pl-house a{border-style:dashed}
+.pl-foot .fv4-plist li:not(.pl-net) a{flex-direction:column;align-items:stretch;gap:0}
+.pl-foot .pl-net a,.pl-foot .pl-soon-in{flex:1;min-width:0;display:flex;flex-direction:row;align-items:center;gap:12px;min-height:60px;padding:10px 14px;box-sizing:border-box;border-radius:12px;background:var(--bg-2);border:1px solid var(--line);color:var(--ink);text-decoration:none;transition:border-color .15s ease}
+.pl-foot .pl-net a:hover{border-color:var(--accent);text-decoration:none}
+.pl-foot .pl-net svg{flex:0 0 32px;width:32px;height:32px}
+.pl-foot .pl-net b{display:block;font-size:15px;line-height:1.25}
+.pl-foot .pl-net small{display:block;margin-top:2px;font-size:12.5px;color:var(--ink-3);line-height:1.35}
+.pl-foot .pl-soon-in{background:transparent;cursor:default}
+.pl-foot .pl-soon svg{opacity:.55}
+.pl-foot .pl-soon b{color:var(--ink-2)}
+.share-bar{display:flex;flex-wrap:wrap;align-items:center;gap:8px}
+.share-bar-btn{display:inline-flex;align-items:center;gap:6px;text-decoration:none;cursor:pointer}
+.share-bar-btn svg{flex:none;width:14px;height:14px}
+.share-bar .share-bar-btn.copied{background:rgba(74,222,128,.15);color:#d3ffe6}
+@media (prefers-reduced-motion:reduce){.pl-foot .pl-net a{transition:none}}
 .share-bar [hidden]{display:none}
 .share-bar.pl-flash{box-shadow:inset 0 0 0 2px var(--accent);border-radius:var(--radius)}
 @media (max-width:640px){.pl-list{padding:8px 16px;gap:6px 18px}.pl-list a{font-size:13px}}

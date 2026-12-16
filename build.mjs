@@ -153,12 +153,6 @@ ${a('/sources', 'sources', 'Sources', 'Sources')}`;
   return s;
 }
 
-const PARTNERS = [
-  { url: 'https://penisstatistics.com/', name: 'Penis Statistics', note: 'Penis size and male anatomy' },
-  { url: 'https://sexstatisticshub.com/', name: 'Sex Statistics Hub', note: 'Sex and relationships' },
-  { url: 'https://onlyfansstatistics.com/', name: 'OnlyFans Statistics', note: 'OnlyFans data hub' },
-];
-
 function footer() {
   const col = (title, links) => `<details class="fv4-col" open><summary><p class="fv4-title">${esc(title)}</p></summary><ul class="fv4-list">${links.map(([h, t]) => `<li><a href="${h}">${esc(t)}</a></li>`).join('')}</ul></details>`;
   const levels = ['/testosterone-levels-by-age', '/average-testosterone-levels', '/normal-testosterone-levels', '/free-testosterone-levels'].map((s) => [s, bySlug[s].h1]);
@@ -167,7 +161,6 @@ function footer() {
   return `<footer class="site-footer" data-footer="v4"><div class="container">
 <div class="fv4-head"><div class="fv4-id">${BRAND}<p class="fv4-tag">Independent data hub · Every figure sourced</p></div></div>
 <div class="fv4-grid">${col('Levels', levels)}${col('Trends and groups', trends)}${col('Site', siteLinks)}</div>
-<div class="fv4-partners"><p class="fv4-title">Partner sites</p><ul class="fv4-plist">${PARTNERS.map((p) => `<li><a href="${p.url}" target="_blank" rel="noopener">${icon('ext')}<span><b>${esc(p.name)}</b><small>${esc(p.note)}</small></span></a></li>`).join('')}</ul></div>
 ${network.length ? `<div class="fv4-partners"><p class="fv4-title">Statistics network</p><ul class="fv4-plist">${network.map((n) => `<li><a href="${n.url}/" target="_blank" rel="noopener">${icon('ext')}<span><b>${esc(n.name)}</b><small>${esc(n.cluster)}</small></span></a></li>`).join('')}</ul></div>` : ''}
 ${footerSponsors(site)}
 <p class="fv4-disclaimer"><strong>${ADVICE}</strong> Independent data hub. Published by Felix Hesse Media.</p>
