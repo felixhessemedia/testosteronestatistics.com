@@ -196,6 +196,9 @@
 .stat-pill-label{text-transform:none;letter-spacing:0;font-size:12px;font-weight:500;line-height:1.4;color:var(--ink-2);margin-top:5px;display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:4;overflow:hidden}
 @media (min-width:641px){.stat-pills{grid-template-columns:repeat(6,minmax(0,1fr))}.stat-pills>.stat-pill{grid-column:span 2}.stat-pills:has(>.stat-pill:nth-child(4):last-child)>.stat-pill,.stat-pills:has(>.stat-pill:nth-child(2):last-child)>.stat-pill,.stat-pills>.stat-pill:nth-child(4):nth-last-child(2),.stat-pills>.stat-pill:nth-child(5):last-child{grid-column:span 3}.stat-pills>.stat-pill:only-child{grid-column:1/-1}.stat-pill-label{-webkit-line-clamp:3}}
 @media (max-width:480px){.stat-pills>.stat-pill:last-child:nth-child(odd){grid-column:1/-1}}
+/* 2026-12-16 sauna: at 375 px the 4-line clamp cut 22 pill labels (ashwagandha 19, red-light 2, collagen 1; 1 to 3 lines hidden).
+   Up to 480 px labels show their full text; pills of a row keep equal height (grid stretch), the value stays on top. Wider: unchanged. */
+@media (max-width:480px){.stat-pill-label{display:block;-webkit-line-clamp:none;overflow:visible;height:auto;max-height:none}}
 .hero-chart-caption{max-width:76ch;margin-inline:auto;text-wrap:balance;line-height:1.5}
 /* === end data polish === */
 .data-table caption.table-cap{padding:13px 14px;font-size:.95rem;background:var(--bg-2);border-bottom:1px solid var(--line)}
