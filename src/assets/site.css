@@ -41,6 +41,10 @@
 .med-note{margin:24px 0 8px;padding:12px 16px;border-radius:10px;background:rgba(251,191,36,0.07);border:1px solid rgba(251,191,36,0.25);color:var(--ink-2);font-size:.92rem}
 .med-note strong{color:var(--warn)}
 .sources-list a{color:var(--ink)}
+.sources-list .src-label{font-weight:600;color:var(--ink)}
+.sources-list .src-cite{display:block;margin-top:4px;line-height:1.5}
+.sources-list .src-cite i{font-style:italic}
+.sources-list .src-meta,.sources-list .src-check{display:block;margin-top:3px;font-size:.82rem;line-height:1.45;color:var(--ink-3)}
 
 /* right rail */
 .rail-h{font-family:var(--font-mono);font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--ink-3);margin:18px 4px 8px}

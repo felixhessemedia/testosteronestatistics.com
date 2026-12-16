@@ -4,17 +4,9 @@
   "title": "TRT Cost in 2026: Monthly Price by Treatment Type",
   "h1": "How Much Does TRT Cost?",
   "metaDescription": "TRT costs from about 30 dollars a month for generic injections to over 1,000 dollars for brand products. See prices with and without insurance.",
-  "shortAnswer": "Generic testosterone injections are the cheapest form, at roughly 30 to 110 dollars a month without insurance. Brand gels, nasal gel, capsules and pellets cost several hundred to more than 1,000 dollars a month.",
-  "plainWords": "The medicine itself can be cheap; doctor visits and blood tests add to the bill. With insurance, copays for generic injections are typically 15 to 50 dollars a month. Insurers often want proof of low testosterone first: in Medicare, 49% of testosterone prescriptions needed prior authorization in 2016, up from 21% in 2012.",
+  "shortAnswer": "Generic testosterone injections are the cheapest form, at roughly 30 to 80 dollars a month at pharmacy cash prices. Brand gels, nasal gel, capsules and pellets cost several hundred to more than 1,000 dollars a month.",
+  "plainWords": "The medicine itself can be cheap; doctor visits and blood tests add to the bill. With insurance, copays for generic injections are typically 15 to 50 dollars a month. Insurers often want proof of low testosterone first: in Medicare Part D, 49% of men filling testosterone prescriptions were subject to prior authorization in 2016, up from 21% in 2012.",
   "sources": [
-    {
-      "label": "SingleCare: testosterone cypionate",
-      "url": "https://www.singlecare.com/blog/testosterone-cypionate-without-insurance/"
-    },
-    {
-      "label": "SingleCare: testosterone cost",
-      "url": "https://www.singlecare.com/blog/how-much-does-testosterone-cost/"
-    },
     {
       "label": "CoveredUSA",
       "url": "https://coveredusa.org/en/drug/testosterone-replacement-cost"
@@ -32,14 +24,14 @@
       "url": "https://policylab.us/testosterone-replacement-therapy/cost/"
     },
     {
-      "label": "JAMA Internal Medicine, Medicare analysis",
-      "url": "https://jamanetwork.com/journals/jamainternalmedicine/fullarticle/2719423"
+      "label": "Morden 2019, JAMA Internal Medicine",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6440228/"
     }
   ],
   "tables": [
     {
       "caption": "monthly cost without insurance, US price guides 2026",
-      "note": "",
+      "note": "Prices checked on 15 December 2026 at the price guides listed under Sources. Where the guides differ, the range covers all of them.",
       "header": [
         "Form",
         "Reported price",
@@ -48,8 +40,8 @@
       "rows": [
         [
           "Generic cypionate injection",
-          "about 105 dollars retail; 30 to 50 dollars with discount cards",
-          "SingleCare; CoveredUSA"
+          "30 to 80 dollars",
+          "CoveredUSA; MedSwitcher"
         ],
         [
           "Generic gel",
@@ -63,22 +55,22 @@
         ],
         [
           "Nasal gel (Natesto)",
-          "about 1,000 dollars",
-          "SingleCare"
+          "300 to 700 dollars",
+          "PolicyLab; MedSwitcher"
         ],
         [
-          "Oral capsules",
-          "1,000 to 2,000 dollars",
-          "SingleCare"
+          "Oral capsules (Jatenzo)",
+          "400 to over 1,000 dollars",
+          "PolicyLab; MedSwitcher"
         ],
         [
           "Pellets",
-          "1,200 to 1,800 dollars per insertion every 3 to 5 months",
-          "Haute Living cost guide"
+          "800 to 1,800 dollars per insertion, every 3 to 6 months",
+          "PolicyLab; Haute Living cost guide"
         ],
         [
           "Telehealth clinic, all-inclusive",
-          "149 to 250 dollars",
+          "149 to 289 dollars",
           "MedSwitcher"
         ]
       ]
@@ -87,15 +79,15 @@
   "extras": [
     {
       "label": "Note",
-      "html": "Prices come from commercial price guides, not from studies, and they disagree with each other. Each figure should be re-checked at publication and dated on the page."
+      "html": "Prices come from commercial price guides, not from studies, and they disagree with each other. All figures were checked on 15 December 2026; where guides differ, the table gives the range across them."
     }
   ],
-  "pricesRetrieved": null,
+  "pricesRetrieved": "2026-12-15",
   "pills": [
     {
-      "value": "30 to 50 dollars",
-      "label": "a month for generic injections with discount cards",
-      "source": "SingleCare; CoveredUSA"
+      "value": "30 to 80 dollars",
+      "label": "a month for generic injections at pharmacy cash prices",
+      "source": "CoveredUSA; MedSwitcher"
     },
     {
       "value": "400 to 700 dollars",
@@ -103,12 +95,12 @@
       "source": "Haute Living"
     },
     {
-      "value": "1,000 to 2,000 dollars",
-      "label": "a month for oral capsules",
-      "source": "SingleCare"
+      "value": "400 to over 1,000 dollars",
+      "label": "a month for oral capsules (Jatenzo)",
+      "source": "PolicyLab; MedSwitcher"
     },
     {
-      "value": "149 to 250 dollars",
+      "value": "149 to 289 dollars",
       "label": "a month at all-inclusive telehealth clinics",
       "source": "MedSwitcher"
     }

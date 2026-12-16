@@ -4,8 +4,8 @@
   "type": "hbar",
   "title": "Mean testosterone by symptoms in 271 women",
   "unit": "ng/dL",
-  "tableCaption": "testosterone by symptoms in 271 women (Braunstein 1999)",
-  "sourceLine": "Source: Braunstein 1999",
+  "tableCaption": "testosterone by symptoms in 271 women (Ayala 1999)",
+  "sourceLine": "Source: Ayala 1999",
   "series": [
     {
       "name": "Mean testosterone",

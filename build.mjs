@@ -13,8 +13,8 @@ const DOMAIN = 'https://testosteronestatistics.com';
 // Owner 2026-12-15 (sauna chat): every page carries noindex until testosteronestatistics.com points to this Vercel
 // project, and robots.txt names no sitemap. Set to true once the domain is connected, then build and deploy again.
 const DOMAIN_LIVE = false;
-const UPDATED_ISO = '2026-12-08';
-const UPDATED_LONG = '8 December 2026';
+const UPDATED_ISO = '2026-12-16';
+const UPDATED_LONG = '16 December 2026';
 const YEAR = '2026';
 const ADVICE = 'Information only, not medical advice.';
 
@@ -28,13 +28,21 @@ for (const c of readJson('tools/chart-specs.json')) {
   const ch = charts.find((x) => x.id === c.id);
   for (const pg of [c.page, ...(c.alsoOn || [])]) (chartsByPage['/' + pg] ||= []).push(ch); // alsoOn: same chart on a sister page
 }
-const allSources = readJson('data/sources.json');
+// Full citation per source URL: authors, year, title, journal or publisher, DOI/PMID/PMCID, study type, access date and
+// a note on how the figures were checked (owner rule 2026-12-15). Written by hand-checked tooling into data/source-meta.json.
+const SRC_META = readJson('data/source-meta.json');
+const allSources = [...new Map(pages.flatMap((p) => (p.sources || []).filter((s) => s.url).map((s) => [s.url, s]))).values()];
 const network = readJson('data/network.json').sites.filter((n) => n.url); // related network sites, live only
 const updates = readJson('data/updates.json').updates;
 // keyword plan: live pages get their data heading from it; planned pages are drafts (never in a production build)
 const plan = readJson('data/keyword-plan.json');
 const planBySlug = Object.fromEntries(plan.pages.map((k) => [k.slug, k]));
 const PRODUCTION = process.argv.includes('--production');
+const noMeta = allSources.filter((s) => !SRC_META[s.url]);
+if (noMeta.length) { // a production build (Vercel) fails rather than publish a source without its full citation
+  console.error(`source-meta.json has no citation for ${noMeta.length} source(s): ${noMeta.map((s) => s.label).join('; ')}`);
+  if (PRODUCTION) process.exitCode = 1;
+}
 const drafts = PRODUCTION ? [] : plan.pages.filter((k) => k.status === 'planned');
 const LICENSE ='https://creativecommons.org/licenses/by-sa/4.0/';
 // charts: column, horizontal bar (hbar) and donut from the network master; range, groupedBar, line, timeline from src/chart.mjs
@@ -206,8 +214,28 @@ function tableHtml(t, num) {
 <tbody>${t.rows.map((r) => `<tr>${r.map((c, i) => `<td${numCols[i] ? ' class="num"' : ''}>${c || '—'}</td>`).join('')}</tr>`).join('')}</tbody></table></div>${t.note ? `<p class="table-note">${t.note}</p>` : ''}`;
 }
 
+const MONTHS = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'];
+const longDate = (iso) => { const [y, m, d] = String(iso).split('-').map(Number); return d ? `${d} ${MONTHS[m - 1]} ${y}` : esc(iso); };
+const extLink = (u, t) => `<a href="${esc(u)}" target="_blank" rel="noopener">${t}</a>`;
+// one source as a full citation: short label (as the key figures cite it), then authors (year). title. journal. identifiers,
+// then study type and access date, then the check note
+function citeHtml(s) {
+  const m = SRC_META[s.url];
+  if (!m) return s.url ? extLink(s.url, esc(s.label)) : esc(s.label);
+  const ids = [
+    m.doi ? `DOI ${extLink('https://doi.org/' + m.doi, esc(m.doi))}` : '',
+    m.pmid ? `PMID ${extLink('https://pubmed.ncbi.nlm.nih.gov/' + m.pmid + '/', esc(m.pmid))}` : '',
+    m.pmcid ? extLink('https://pmc.ncbi.nlm.nih.gov/articles/' + m.pmcid + '/', esc(m.pmcid)) : '',
+    m.fullText ? extLink(m.fullText, 'open full text') : '',
+  ].filter(Boolean).join(' · ');
+  const stop = (t) => (/[.?!]$/.test(t) ? '' : '.');
+  return `<span class="src-label">${esc(s.label)}</span>`
+    + `<span class="src-cite">${esc(m.authors)} (${esc(m.year)}). ${extLink(s.url, esc(m.title))}${stop(m.title)}${m.container ? ` <i>${esc(m.container)}</i>${stop(m.container)}` : ''}${ids ? ' ' + ids : ''}</span>`
+    + `<span class="src-meta">${esc(m.type)} · accessed ${longDate(m.accessed)}</span>`
+    + `<span class="src-check">${esc(m.verified)}</span>`;
+}
 function sourcesHtml(sources) {
-  return `<ul class="sources-list">${sources.map((s, i) => `<li><span class="src-id">[${i + 1}]</span> ${s.url ? `<a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.label)}</a>` : esc(s.label)}</li>`).join('')}</ul>`;
+  return `<ul class="sources-list">${sources.map((s, i) => `<li><span class="src-id">[${i + 1}]</span> ${citeHtml(s)}</li>`).join('')}</ul>`;
 }
 
 function faqHtml(faq) {
@@ -327,7 +355,7 @@ ${body}
 
   const schema = [
     { '@context': 'https://schema.org', '@type': 'Article', headline: p.h1, description: p.metaDescription, dateModified: UPDATED_ISO, datePublished: UPDATED_ISO, mainEntityOfPage: urlOf(p.slug), publisher: ORG, author: ORG,
-      ...(p.sources?.length ? { citation: p.sources.filter((x) => x.url).map((x) => ({ '@type': 'CreativeWork', name: x.label, url: x.url })) } : {}),
+      ...(p.sources?.length ? { citation: p.sources.filter((x) => x.url).map((x) => { const m = SRC_META[x.url] || {}; return { '@type': 'CreativeWork', name: m.title || x.label, url: x.url, ...(m.year ? { datePublished: m.year } : {}), ...(m.doi ? { identifier: 'https://doi.org/' + m.doi } : m.pmid ? { identifier: 'https://pubmed.ncbi.nlm.nih.gov/' + m.pmid + '/' } : {}) }; }) } : {}),
       ...(pageCharts.length ? { image: pageCharts.map((c) => DOMAIN + '/assets/charts/' + c.id + '.svg') } : {}) },
     ...pageCharts.map((c) => ({ '@context': 'https://schema.org', '@type': 'ImageObject', contentUrl: DOMAIN + '/assets/charts/' + c.id + '.svg', name: c.title, description: c.title + '. ' + c.sourceLine, license: LICENSE, acquireLicensePage: DOMAIN + '/sources', creditText: 'testosteronestatistics.com', creator: ORG, copyrightNotice: 'Felix Hesse Media' })),
     ...(p.faq?.length ? [{ '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: p.faq.map((q) => ({ '@type': 'Question', name: stripTags(q.q), acceptedAnswer: { '@type': 'Answer', text: stripTags(q.a) } })) }] : []),
@@ -414,8 +442,8 @@ function homePage() {
   const cards = libPages.map((x) => `<a class="lib-card" href="${x.slug}" data-k="${esc(catOf(x.slug))}"><span class="lib-thumb">${thumbFor(x.slug)}<span class="lib-kind">${esc(catOf(x.slug))}</span></span><span class="lib-info"><h3 class="card-h">${esc(x.h1)}</h3><small>${esc(x.metaDescription)}</small></span></a>`).join('');
   const catSections = site.categories.map((c) => `<div class="cat-anchor" id="c-${slugId(c.name)}"></div>`).join('');
   const how = [
-    ['Measured, not guessed', 'Figures come from blood tests in peer-reviewed studies and national health surveys, not from online polls.'],
-    ['Every figure is cited', 'Each statistic links to its study with a DOI. Sample size, age group and year are stated next to the number.'],
+    ['Measured, not guessed', 'Figures come from blood tests in peer-reviewed studies, national health surveys, health records and insurance claims, not from online polls. Prices come from dated price guides.'],
+    ['Every figure is cited', 'Each statistic names its source, listed with authors, year, journal, DOI or PubMed number and a note on how it was checked. Sample size, age group and year are stated next to the number.'],
     ['Free to reuse', 'Charts and tables can be quoted with a link back.'],
   ];
   const main = `<section class="brand-hero"><div class="brand-hero-in"><div class="hero-copy">
@@ -461,8 +489,8 @@ function sourcesPage() {
     for (const s of c.pages) for (const src of bySlug[s].sources || []) if (src.url && !urls.has(src.url)) { urls.add(src.url); list.push(src); }
     return `<h2 id="s-${slugId(c.name)}">${esc(c.name)}</h2>${sourcesHtml(list)}`;
   }).join('');
-  const body = `<p>Every number on this site is tied to the study, survey or guideline listed on its page. This page collects all ${allSources.length} sources in one place, grouped by topic. Values are given in ng/dL; 1 ng/dL = 0.0347 nmol/L.</p>
-<h2>How the numbers are made</h2><ul><li><strong>Measured, not guessed.</strong> Figures come from blood tests in peer-reviewed studies and national health surveys, not from online polls.</li><li><strong>Every figure is cited.</strong> Each statistic links to its study with a DOI. Sample size, age group and year are stated next to the number.</li><li><strong>Free to reuse.</strong> Charts and tables can be quoted with a link back.</li></ul>
+  const body = `<p>Every number on this site is tied to a source listed on its page: a study, survey, guideline or official notice, or for prices a dated price guide. This page collects all ${allSources.length} sources in one place, grouped by topic. Values are given in ng/dL; 1 ng/dL = 0.0347 nmol/L.</p>
+<h2>How the numbers are made</h2><ul><li><strong>Measured, not guessed.</strong> Figures come from blood tests in peer-reviewed studies, national health surveys, health records and insurance claims, not from online polls. Prices come from dated price guides.</li><li><strong>Every figure is cited.</strong> Each statistic names its source. The lists give authors, year, title, journal or publisher, DOI or PubMed number, study type and the date the source was accessed. Sample size, age group and year are stated next to the number.</li><li><strong>Checked by hand.</strong> Each source carries a note on what was checked (full text, abstract or web page) and when. Where only an abstract or a summary was available, the note says so. Retracted studies are marked and cited only to explain where a claim comes from.</li><li><strong>Free to reuse.</strong> Charts and tables can be quoted with a link back.</li></ul>
 ${byCat}<p class="med-note"><strong>${ADVICE}</strong></p>`;
   return simplePage({ slug: '/sources', title: 'Sources and Methodology | Testosterone Statistics', desc: `All ${allSources.length} studies, surveys and guidelines behind the figures on testosteronestatistics.com, grouped by topic.`, h1: 'Sources and methodology', lead: 'Where every number on this site comes from.', body });
 }

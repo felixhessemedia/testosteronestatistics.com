@@ -13,7 +13,7 @@
     },
     {
       "q": "Do all older men have low testosterone?",
-      "a": "No. One long-running study found low levels in up to 20% of men over 60, 30% over 70 and 50% over 80."
+      "a": "No. One long-running US study (Baltimore Longitudinal Study of Aging) found low levels in about 20% of men over 60, 30% over 70 and 50% over 80."
     }
   ],
   "sources": [
@@ -23,11 +23,23 @@
     },
     {
       "label": "Zhu 2022",
-      "url": "https://www.pubmed.gov/36282060/"
+      "url": "https://pubmed.ncbi.nlm.nih.gov/36282060/"
     },
     {
       "label": "Travison 2007, JCEM",
       "url": "https://pubmed.ncbi.nlm.nih.gov/17062768/"
+    },
+    {
+      "label": "Feldman 2002, JCEM (MMAS)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/11836290/"
+    },
+    {
+      "label": "Healio summary of Travison 2007",
+      "url": "https://www.healio.com/news/endocrinology/20120325/generational-decline-in-testosterone-levels-observed"
+    },
+    {
+      "label": "Harman 2001, JCEM (BLSA)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/11158037/"
     }
   ],
   "tables": [
@@ -58,12 +70,12 @@
         [
           "Comparing men of different ages",
           "minus 0.4% per year",
-          "Travison 2007"
+          "Travison 2007 (Healio summary)"
         ],
         [
           "Following the same men over time",
           "minus 1.6% per year",
-          "Travison 2007"
+          "Travison 2007 (Healio summary); Feldman 2002"
         ]
       ]
     }
@@ -88,7 +100,7 @@
     {
       "value": "minus 1.6%",
       "label": "per year when the same men are followed over time",
-      "source": "Travison 2007"
+      "source": "Travison 2007; Feldman 2002"
     }
   ]
 }

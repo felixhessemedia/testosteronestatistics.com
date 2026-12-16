@@ -12,11 +12,11 @@
       "url": "https://academic.oup.com/humupd/article/32/3/277/8424333"
     },
     {
-      "label": "WHO fact sheet on PCOS, via Euronews",
-      "url": "https://www.euronews.com/2024/09/12/pcos-patient-advocates-call-out-lack-of-research-as-up-to-70-of-women-remain-undiagnosed-w"
+      "label": "WHO fact sheet on PCOS",
+      "url": "https://www.who.int/news-room/fact-sheets/detail/polycystic-ovary-syndrome"
     },
     {
-      "label": "Braunstein 1999",
+      "label": "Ayala 1999",
       "url": "https://pubmed.ncbi.nlm.nih.gov/15251653/"
     },
     {
@@ -26,7 +26,7 @@
   ],
   "tables": [
     {
-      "caption": "testosterone by symptoms in 271 women (Braunstein 1999)",
+      "caption": "testosterone by symptoms in 271 women (Ayala 1999)",
       "note": "",
       "header": [
         "Group",
@@ -72,7 +72,7 @@
     {
       "value": "49.0 ng/dL",
       "label": "mean in women with moderate to severe excess hair growth",
-      "source": "Braunstein 1999"
+      "source": "Ayala 1999"
     }
   ]
 }

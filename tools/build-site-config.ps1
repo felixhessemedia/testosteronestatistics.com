@@ -44,9 +44,11 @@ $site = [ordered]@{
 }
 [IO.File]::WriteAllText("$Root\data\site.json", ($site | ConvertTo-Json -Depth 10), [Text.UTF8Encoding]::new($false))
 
-# Aggregated sources for /sources (dedupe by URL)
+# Aggregated sources for /sources (dedupe by URL), each with its full citation from data/source-meta.json
+# (authors, year, title, journal, DOI/PMID, type, accessed, check note; owner rule 2026-12-15)
+$meta = Get-Content "$Root\data\source-meta.json" -Raw -Encoding UTF8 | ConvertFrom-Json
 $src = [ordered]@{}
-foreach ($p in $pages) { foreach ($s in @($p.sources)) { if (-not $s.url) { continue }; if (-not $src.Contains($s.url)) { $src[$s.url] = [ordered]@{ label = $s.label; url = $s.url; usedOn = @() } }; $src[$s.url].usedOn += $p.slug } }
+foreach ($p in $pages) { foreach ($s in @($p.sources)) { if (-not $s.url) { continue }; if (-not $src.Contains($s.url)) { $e = [ordered]@{ label = $s.label; url = $s.url }; $m = $meta.($s.url); if ($m) { foreach ($k in $m.PSObject.Properties) { $e[$k.Name] = [string]$k.Value } } else { Write-Warning "no citation in data/source-meta.json: $($s.label)" }; $e['usedOn'] = @(); $src[$s.url] = $e }; $src[$s.url].usedOn += $p.slug } }
 [IO.File]::WriteAllText("$Root\data\sources.json", (@($src.Values) | ConvertTo-Json -Depth 5), [Text.UTF8Encoding]::new($false))
 
 # sitemap + robots

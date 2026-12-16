@@ -4,8 +4,8 @@
   "type": "range",
   "title": "Mean testosterone by time of blood draw, men under 45",
   "unit": "ng/dL",
-  "tableCaption": "mean level by time of blood draw, men under 45",
-  "sourceLine": "Source: Brambilla 2009",
+  "tableCaption": "mean level by time of blood draw, men under 45 seen for erectile dysfunction",
+  "sourceLine": "Source: Welliver 2014, NEJM Journal Watch",
   "series": [
     {
       "name": "Mean",
@@ -33,5 +33,5 @@
       ]
     }
   ],
-  "meta": "Single values are approximate means; 2 pm is a range"
+  "meta": "Men seen for erectile dysfunction; single values are approximate means; 2 pm is a range"
 }

@@ -29,15 +29,15 @@
     },
     {
       "label": "Zhu 2022",
-      "url": "https://www.pubmed.gov/36282060/"
+      "url": "https://pubmed.ncbi.nlm.nih.gov/36282060/"
     },
     {
       "label": "Frontiers in Endocrinology review, 2020",
-      "url": "https://www.frontiersin.org/articles/10.3389/fendo.2019.00916"
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6966696/"
     },
     {
       "label": "AUA press release 2020",
-      "url": "https://www.auanet.org/press-center/studies-highlight-key-relationships-between-lifestyle-sexual-health"
+      "url": "https://web.archive.org/web/20231014001731/https://www.auanet.org/press-center/studies-highlight-key-relationships-between-lifestyle-sexual-health"
     }
   ],
   "tables": [
@@ -98,7 +98,7 @@
     {
       "value": "20%",
       "label": "prevalence in men 15 to 39",
-      "source": "Lokeshwar 2020"
+      "source": "Lokeshwar 2020; AUA press release 2020"
     },
     {
       "value": "minus 25%",

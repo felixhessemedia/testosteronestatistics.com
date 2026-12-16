@@ -28,7 +28,7 @@
   "tables": [
     {
       "caption": "how common male pattern hair loss is",
-      "note": "",
+      "note": "StatPearls gives the shares by age 50 and 70 for white men. The Australian study drew 1,390 men aged 40 to 69 at random from the electoral rolls and counted crown or full baldness.",
       "header": [
         "Age",
         "Share of men affected",
@@ -62,7 +62,7 @@
   "pills": [
     {
       "value": "about 50%",
-      "label": "of men are affected by age 50",
+      "label": "of white men are affected by age 50",
       "source": "StatPearls"
     },
     {
@@ -78,7 +78,7 @@
     {
       "value": "about 80%",
       "label": "of the tendency to bald is inherited",
-      "source": "StatPearls"
+      "source": "Endotext"
     }
   ]
 }

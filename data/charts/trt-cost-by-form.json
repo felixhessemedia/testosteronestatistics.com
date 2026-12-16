@@ -5,18 +5,15 @@
   "title": "Monthly cost of testosterone without insurance",
   "unit": "dollars",
   "tableCaption": "monthly cost without insurance, US price guides 2026",
-  "sourceLine": "Source: SingleCare, CoveredUSA, Haute Living, MedSwitcher",
+  "sourceLine": "Source: CoveredUSA, MedSwitcher, PolicyLab, Haute Living",
   "series": [
     {
       "name": "Reported price",
       "points": [
         {
-          "label": "Generic cypionate injection, with discount cards",
+          "label": "Generic cypionate injection",
           "low": 30,
-          "high": 50,
-          "marker": 105,
-          "markerLabel": "retail",
-          "markerApprox": true,
+          "high": 80,
           "cite": "t0r0c1"
         },
         {
@@ -28,8 +25,14 @@
         {
           "label": "Telehealth clinic, all-inclusive",
           "low": 149,
-          "high": 250,
+          "high": 289,
           "cite": "t0r6c1"
+        },
+        {
+          "label": "Nasal gel (Natesto)",
+          "low": 300,
+          "high": 700,
+          "cite": "t0r3c1"
         },
         {
           "label": "Brand gel (AndroGel and similar)",
@@ -38,22 +41,14 @@
           "cite": "t0r2c1"
         },
         {
-          "label": "Nasal gel (Natesto)",
-          "low": 1000,
+          "label": "Oral capsules (Jatenzo), up to over 1,000",
+          "low": 400,
           "high": 1000,
-          "approx": true,
-          "cite": "t0r3c1"
-        },
-        {
-          "label": "Oral capsules",
-          "low": 1000,
-          "high": 2000,
           "cite": "t0r4c1"
         }
       ]
     }
   ],
   "meta": "Reported prices in US dollars, price guides 2026; pellets are priced per insertion and not shown",
-  "markerName": "Injection, retail price",
   "orient": "h"
 }

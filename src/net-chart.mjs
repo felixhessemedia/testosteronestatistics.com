@@ -43,6 +43,35 @@ const isMuted = (d) => d.muted ?? (MUTED_START.test(String(d.label)) || MUTED_LA
 // Text width estimate (px) for fitting; sans ≈ .55 em, mono ≈ .62 em per character.
 const tw = (s, px, mono) => String(s ?? '').length * px * (mono ? 0.62 : 0.55);
 const cut = (s, px, max, mono) => { s = String(s ?? ''); if (tw(s, px, mono) <= max) return s; const n = Math.max(1, Math.floor(max / (px * (mono ? 0.62 : 0.55))) - 1); return s.slice(0, n).replace(/[\s,;:·-]+$/, '') + '…'; };
+// Source lines that do not fit: whole source names plus "and others" instead of a cut inside a name; a name that
+// repeats is listed once. Splits only at ", " outside brackets before a capital or digit, so names such as
+// "Prostaglandins, leukotrienes, and essential fatty acids" stay whole. Lines that fit stay as they are
+// (omega-3 2026-12-15, after berberine's hint: 35 cut source lines on 4 sites).
+function fitSources(s, px, max, site) {
+  s = String(s ?? '');
+  if (tw(s, px) <= max) return s;
+  const m = s.match(/^((?:Sources?|Quellen?):\s*)([\s\S]+)$/);
+  if (!m) return cut(s, px, max);
+  const items = [];
+  let depth = 0, cur = '';
+  for (let i = 0; i < m[2].length; i++) {
+    const c = m[2][i];
+    if (c === '(' || c === '[') depth++;
+    else if ((c === ')' || c === ']') && depth) depth--;
+    if (c === ',' && !depth && m[2][i + 1] === ' ' && /[A-Z0-9ÄÖÜ]/.test(m[2][i + 2] || '')) { items.push(cur.trim()); cur = ''; i++; continue; }
+    cur += c;
+  }
+  if (cur.trim()) items.push(cur.trim());
+  const names = [...new Set(items)], more = /^de/i.test((site && site.lang) || '') ? ' und weitere' : ' and others';
+  if (names.length < 2) return cut(s, px, max);
+  const all = m[1] + names.join(', ');
+  if (tw(all, px) <= max) return all;
+  // Keep the order, skip a name that no longer fits and try the next ones, so a single long name does not end the list.
+  const picked = [];
+  for (const n of names) if (tw(m[1] + [...picked, n].join(', ') + more, px) <= max) picked.push(n);
+  return picked.length ? m[1] + picked.join(', ') + more : cut(m[1] + names[0], px, max - tw(more, px)) + more;
+}
+
 // Split into at most `lines` lines that each fit `max` px; the last line is cut with "…".
 function wrap(s, px, max, lines = 2) {
   const words = String(s ?? '').split(/\s+/).filter(Boolean), out = [];
@@ -224,7 +253,7 @@ export function chartSVG(chart, site, sourceLine) {
   const noteLines = chart.note ? wrap(chart.note, PX.note, R - L, 2) : [];
   const note = noteLines.map((t, i) => `<text x="${L}" y="${552 - (noteLines.length - 1 - i) * 15}" class="ink3 note">${esc(t)}</text>`).join('');
   const domW = tw(site.domain, PX.footer);
-  const src = cut(sourceLine, PX.footer, R - L - domW - 32);
+  const src = fitSources(sourceLine, PX.footer, R - L - domW - 32, site);
   return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${W} ${H}" width="${W}" height="${H}" role="img" aria-label="${esc(chart.title)}">${metadata(chart, site)}<title>${esc(chart.title)}</title><desc>${esc(chart.subtitle || '')}</desc>${STYLE}${defs ? `<defs>${defs}</defs>` : ''}
 <rect width="100%" height="100%" class="bg" rx="14"/>
 <text x="${L}" y="62" class="ink title">${esc(cut(chart.title, PX.title, R - L))}</text>

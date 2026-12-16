@@ -19,11 +19,15 @@
     },
     {
       "label": "Zhu 2022",
-      "url": "https://www.pubmed.gov/36282060/"
+      "url": "https://pubmed.ncbi.nlm.nih.gov/36282060/"
     },
     {
       "label": "Lokeshwar 2020",
       "url": "https://pubmed.ncbi.nlm.nih.gov/32081788/"
+    },
+    {
+      "label": "AUA press release 2020",
+      "url": "https://web.archive.org/web/20231014001731/https://www.auanet.org/press-center/studies-highlight-key-relationships-between-lifestyle-sexual-health"
     },
     {
       "label": "Mulligan 2006",
@@ -50,7 +54,7 @@
     {
       "value": "605 to 451 ng/dL",
       "label": "mean in US men aged 15 to 39, 1999 to 2000 versus 2015 to 2016",
-      "source": "Lokeshwar 2020"
+      "source": "Lokeshwar 2020; AUA press release 2020"
     },
     {
       "value": "38.7%",

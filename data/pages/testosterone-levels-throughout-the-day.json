@@ -22,6 +22,10 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/19088162/"
     },
     {
+      "label": "Welliver 2014, Journal of Urology",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/24518771/"
+    },
+    {
       "label": "NEJM Journal Watch summary",
       "url": "https://clinician.nejm.org/nejm-jw.NA35179"
     },
@@ -36,8 +40,8 @@
   ],
   "tables": [
     {
-      "caption": "mean level by time of blood draw, men under 45",
-      "note": "",
+      "caption": "mean level by time of blood draw, men under 45 seen for erectile dysfunction",
+      "note": "2,569 men seen for erectile dysfunction (Welliver 2014). Values are approximate means read from the study figure, as reported by NEJM Journal Watch. The study abstract gives the gap between draws at 7 to 9 am and 9 am to 2 pm as 207 ng/dL in men under 40 and 149 ng/dL in men 40 to 44.",
       "header": [
         "Time",
         "Mean (ng/dL)"
@@ -67,13 +71,13 @@
     },
     {
       "value": "about 600 ng/dL",
-      "label": "mean at 7 am, men under 45",
-      "source": "Brambilla 2009"
+      "label": "mean at 7 am, men under 45 seen for erectile dysfunction",
+      "source": "Welliver 2014; NEJM Journal Watch summary"
     },
     {
       "value": "400 to 450 ng/dL",
       "label": "mean at 2 pm, same men",
-      "source": "Brambilla 2009"
+      "source": "Welliver 2014; NEJM Journal Watch summary"
     },
     {
       "value": "at least 43%",

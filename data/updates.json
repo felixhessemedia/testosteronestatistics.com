@@ -1,6 +1,7 @@
 {
   "_schema": "Dated log of real changes (new page, new data, correction). Newest entries appear on the homepage and in /feed.xml. Only log what actually changed.",
   "updates": [
+    { "date": "2026-12-16", "title": "Sources completed and figures re-checked", "href": "/sources", "text": "Every source now lists authors, year, journal or publisher, DOI or PubMed number, access date and a note on how it was checked. Corrected: the exercise meta-analysis (Potter 2021, 11 trials, 421 men), the time-of-day study (Welliver 2014), the women’s study (Ayala 1999, not Braunstein), hair-loss shares and TRT prices (checked 15 December 2026)." },
     { "date": "2026-12-08", "title": "Site published with 29 statistics pages and a testosterone calculator", "href": "/", "text": "Levels by age, reference ranges, prevalence of low testosterone, lifestyle effects and TRT, each figure with its source." }
   ]
 }

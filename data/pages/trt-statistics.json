@@ -11,27 +11,23 @@
     "Medicare spending on testosterone rose from 108 million dollars in 2007 to 402 million dollars in 2016",
     "up to 25% of men on testosterone were never tested first"
   ],
-  "plainWords": "Use tripled in the 2000s, mostly in men without a clear medical reason. It fell sharply after two studies in 2013 and 2014 linked testosterone to heart attack and stroke and the FDA issued a warning. In February 2025 the FDA removed that boxed warning after the TRAVERSE trial, and prescribing has been climbing since.",
+  "plainWords": "Use tripled in the 2000s, mostly in men without a clear medical reason. It fell sharply after two studies in late 2013 and early 2014 linked testosterone to heart attack and stroke and the FDA issued a safety notice in January 2014. In February 2025 the FDA removed the heart-risk language from the boxed warning of testosterone products after the TRAVERSE trial, and prescribing has been climbing since.",
   "sources": [
     {
       "label": "Baillargeon 2018, JAMA",
       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6396809"
     },
     {
-      "label": "UTMB press summary",
-      "url": "https://medicalxpress.com/news/2018-07-testosterone-prescriptions-sharply-years.pdf"
-    },
-    {
       "label": "Epic Research 2026",
       "url": "https://www.epicresearch.org/articles/after-nearly-a-decade-long-decrease-testosterone-prescribing-rates-rising-again"
     },
     {
-      "label": "JAMA Internal Medicine, Medicare analysis",
-      "url": "https://jamanetwork.com/journals/jamainternalmedicine/fullarticle/2719423"
+      "label": "Morden 2019, JAMA Internal Medicine",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6440228/"
     },
     {
-      "label": "AUA guideline",
-      "url": "https://www.auanet.org/Guidelines-and-Quality/Guidelines/Testosterone-Deficiency-Guideline"
+      "label": "FDA 2025, class-wide labeling change",
+      "url": "https://www.fda.gov/drugs/drug-alerts-and-statements/fda-issues-class-wide-labeling-changes-testosterone-products"
     }
   ],
   "tables": [
@@ -77,7 +73,7 @@
     {
       "value": null,
       "label": "Medicare spending on testosterone rose from 108 million dollars in 2007 to 402 million dollars in 2016",
-      "source": "JAMA Internal Medicine, Medicare analysis"
+      "source": "Morden 2019"
     }
   ]
 }

@@ -202,9 +202,10 @@
   ],
   "unit": "ng/dL",
   "title": "Mean testosterone by time of blood draw, men under 45",
-  "meta": "Single values are approximate means; 2 pm is a range",
+  "meta": "Men seen for erectile dysfunction; single values are approximate means; 2 pm is a range",
   "source": [
-   "Brambilla 2009"
+   "Welliver 2014",
+   "NEJM Journal Watch"
   ]
  },
  {
@@ -245,7 +246,7 @@
   "title": "Mean testosterone by symptoms in 271 women",
   "meta": "Total testosterone by symptom group",
   "source": [
-   "Braunstein 1999"
+   "Ayala 1999"
   ]
  },
  {
@@ -619,25 +620,21 @@
   "unit": "dollars",
   "title": "Monthly cost of testosterone without insurance",
   "meta": "Reported prices in US dollars, price guides 2026; pellets are priced per insertion and not shown",
-  "markerName": "Injection, retail price",
   "source": [
-   "SingleCare",
    "CoveredUSA",
-   "Haute Living",
-   "MedSwitcher"
+   "MedSwitcher",
+   "PolicyLab",
+   "Haute Living"
   ],
   "series": [
    {
     "name": "Reported price",
     "points": [
      {
-      "label": "Generic cypionate injection, with discount cards",
+      "label": "Generic cypionate injection",
       "low": 30,
-      "high": 50,
-      "marker": 105,
-      "from": "t0r0c1",
-      "markerLabel": "retail",
-      "markerApprox": true
+      "high": 80,
+      "from": "t0r0c1"
      },
      {
       "label": "Generic gel",
@@ -648,8 +645,14 @@
      {
       "label": "Telehealth clinic, all-inclusive",
       "low": 149,
-      "high": 250,
+      "high": 289,
       "from": "t0r6c1"
+     },
+     {
+      "label": "Nasal gel (Natesto)",
+      "low": 300,
+      "high": 700,
+      "from": "t0r3c1"
      },
      {
       "label": "Brand gel (AndroGel and similar)",
@@ -658,16 +661,9 @@
       "from": "t0r2c1"
      },
      {
-      "label": "Nasal gel (Natesto)",
-      "low": 1000,
+      "label": "Oral capsules (Jatenzo), up to over 1,000",
+      "low": 400,
       "high": 1000,
-      "from": "t0r3c1",
-      "approx": true
-     },
-     {
-      "label": "Oral capsules",
-      "low": 1000,
-      "high": 2000,
       "from": "t0r4c1"
      }
     ]
@@ -823,7 +819,7 @@
   "type": "hbar",
   "unit": "%",
   "title": "Share of men with male pattern hair loss",
-  "meta": "StatPearls (approximate) and an Australian study of 1,390 men (crown or full baldness)",
+  "meta": "StatPearls (approximate, white men) and an Australian population sample of 1,390 men (crown or full baldness)",
   "source": [
    "StatPearls",
    "Severi 2003"
