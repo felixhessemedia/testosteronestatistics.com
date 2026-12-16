@@ -5,7 +5,7 @@
   "h1": "High Testosterone Levels in Men",
   "metaDescription": "The upper limit of normal testosterone is 916 ng/dL in healthy young men. Only 1 in 40 scores higher. See the top of the range by age.",
   "shortAnswer": "In healthy, non-obese men aged 19 to 39, 95% score below 852 ng/dL and 97.5% below 916 ng/dL. At the peak age of 19, the 97.5th percentile is 31.1 nmol/L, about 896 ng/dL.",
-  "plainWords": "High testosterone in a healthy man is simply the top end of the normal spread. The upper limit hardly moves with age, even though the average falls: the spread between men gets wider after 40.",
+  "plainWords": "High testosterone in a healthy man is simply the top end of the normal spread. The upper limit falls from 31.1 nmol/L at age 19 to 25.3 nmol/L at 40 in one model; after 40 the average no longer falls clearly, but the spread between men gets wider.",
   "faq": [],
   "sources": [
     {
@@ -24,7 +24,7 @@
   "tables": [
     {
       "caption": "top of the normal range",
-      "note": "",
+      "note": "Travison 2017: healthy non-obese men, values harmonized to the CDC reference method. Kelsey 2014: model built on 13 studies. MMAS (Mohr 2005): apparently healthy men (body mass index up to 29, non-smokers), non-fasting samples taken 1987 to 2004. The ranges are not directly comparable.",
       "header": [
         "Group",
         "97.5th percentile (ng/dL)",

@@ -50,3 +50,26 @@ not checked in full | 17 pages (19% of the volume): do-testosterone-boosters-wor
 open, owner | high-testosterone-in-women: PCOS framing; does-masturbation-decrease-testosterone: Purvis 1976 and Isenmann 2021 would complete the table; does-testosterone-cause-hair-loss: sentence on TRT and hair loss needs a source; what-is-a-good-testosterone-level: "A higher number inside the range is not proven to be better" has no source; trt-statistics: "mostly in men without a clear medical reason" not re-checked; low-testosterone-in-young-men: no primary source with a definition for the prevalence, title still asks "How Common"
 open, sources | full texts not open: Endocrine Society and AUA guidelines 2018, Bhasin 2011, Mohr 2005, Skiba 2019, Brambilla 2009, Travison 2007, Lokeshwar 2020 (press release and news summary used and named as such)
 repo | commits ce8bafa and the one after it are local only (Vercel-linked repo: push = production deploy, needs the owner)
+
+== 2026-12-16 nachmittags, Prüfdurchgang (Sauna-Chat, Owner-Auftrag "13 Sites zur Veröffentlichung fertig prüfen") ==
+Die 17 Seiten, die am Vormittag offen geblieben waren, sind unabhängig gegengelesen (Prüfer testo-o1, o2, o3 auf Opus; Befunde in _network/fable-pass/2026-12-16/testosterone-testo-o1.json, -o2.json, -o3.json). 37 Befunde, 35 eingespielt (41 Textstellen, 2 Charts, 1 Tabellenhinweis, 2 Prüfvermerke), jeder vorher am Beleg geprüft (Abstract, Volltext in PMC, Seite selbst). Build 36 Seiten, Check ohne Fehler, Quellen-Audit 0 ERROR. Damit sind alle 30 Inhaltsseiten und die Startseite durch den Durchgang gegangen.
+Die wichtigsten Korrekturen:
+- testosterone-levels-by-country: "BMI erklärt den Abstand nicht" stimmte für Gesamt-Testosteron nicht (Orwoll 2010, Volltext: nach BMI-Anpassung ähnlich); "about 20%" ist jetzt 16 % (altersbereinigt, wie in den Ergebnissen und der eigenen Tabelle); freies Testosteron in Japan niedriger; Japan-Proben 9 bis 15 Uhr.
+- testosterone-levels-by-race: "Differences shrink in lean, healthy men" war falsch (Abstände werden größer); "in every group" stimmt nicht für mexikanisch-amerikanische Männer ab 60; die drei Mediane tragen jetzt ihre Gruppe; Tabellen nennen Messverfahren und Morgentermin.
+- low-testosterone-statistics: 2,1 % steht jetzt bei der EMAS-Auswertung von 2012 (2.966 Männer); 5,6 % gilt für eine Bostoner Erhebung, nicht für "US men"; Spanne 2 bis 39 % nennt jetzt, dass verschiedene Gruppen getestet wurden.
+- trt-cost: Pellets kosten 800 bis 1.800 Dollar je Einsetzen alle 3 bis 6 Monate, nicht im Monat.
+- testosterone-levels-over-time und when-does-testosterone-peak: Travison 2007 fand, dass Gewicht, Rauchen und Gesundheit den Rückgang nicht erklären; die Seite sagte das Gegenteil.
+- does-nicotine-lower-testosterone: "verschwindet nach dem Aufhören" war ein Vorher-nachher-Schluss aus einer Querschnittsstudie.
+- do-testosterone-boosters-work: Chart hatte keine Quelle und keinen Hinweis, dass die Anteile zusammen über 100 % ergeben; "nobody has tested" ist jetzt "found no published study".
+- does-creatine-increase-testosterone: "never repeated" ist jetzt "not replicated"; neu ein Satz zu den erklärten Verbindungen der Autoren zu Kreatin-Herstellern.
+- Startseite: "Every figure sourced from peer-reviewed studies" stimmte nicht (Pressemitteilung, Preislisten).
+- Prüfvermerk Dobs 2022: "320 ng/dL in Figure 1" stand nicht im Volltext; ersetzt durch den dort belegten Grenzwert der EAU und ISSM (350 ng/dL).
+Nicht übernommen: zwei Hinweise auf abweichende Anzeigenamen von Quellen (Brambilla 2009, Mulligan 2006): die Site ordnet Zitate über die URL zu, die Quellenliste der Seite ist vollständig.
+Offen (für die Site-Session oder den Owner):
+- low-testosterone-levels: die Grenzwert-Tabelle nennt AUA 300, Endocrine Society 264 und EMAS 320, aber nicht die 350 ng/dL der EAU und ISSM (belegt in Dobs 2022, schon Quelle der Seite).
+- testosterone-levels-throughout-the-day: die Uhrzeit-Mittelwerte (rund 600 ng/dL um 7 Uhr) stammen aus einer Zusammenfassung von NEJM Journal Watch, nicht aus dem Volltext von Welliver 2014 (Bezahlschranke); die Tabelle sagt das, die Pills nicht. Kein zitierter Beleg nennt die Uhrzeit des Tiefpunkts (FAQ).
+- Travison 2007: Raten und Mediane stammen aus einem Bericht von Healio; Volltext einmal lesen. when-does-testosterone-peak nennt 0,4 % je Jahr im Querschnitt (Travison über Healio), Feldman 2002 nennt für dieselbe Kohorte 0,8 %.
+- EMAS 2,1 %: falls der Volltext von Wu 2010 (NEJM) die 2,1 % für alle 3.369 Männer nennt, kann die Zeile wieder das Jahr 2010 tragen; der Volltext war nicht erreichbar.
+- low-testosterone-in-young-men: Anzeigename "Frontiers in Endocrinology review, 2020", Zitat nennt 2019 (online Januar 2020).
+- Startseite: Pill 38,7 % (Mulligan 2006, im Auftrag von Solvay) ohne Finanzierungshinweis an der Pill; der Prüfvermerk nennt ihn.
+- trt-statistics: FDA-Seite zur Kennzeichnung 2025 war für automatische Abrufe gesperrt; die Aussage zum entfernten Warnhinweis ist über Epic Research bestätigt.

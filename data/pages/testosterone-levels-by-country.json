@@ -3,13 +3,13 @@
   "slug": "/testosterone-levels-by-country",
   "title": "Testosterone Levels by Country: What Was Actually Measured",
   "h1": "Testosterone Levels by Country",
-  "metaDescription": "Only one large study measured testosterone the same way in several countries. Men in Hong Kong and Japan scored about 20% higher.",
-  "shortAnswer": "No measured ranking of all countries exists. The largest like-for-like comparison tested 5,003 men aged 65 and older in 5 countries with the same lab method. Men in Hong Kong and Japan had total testosterone about 20% higher than men in Sweden, Tobago and the United States.",
-  "plainWords": "Country lists found online usually mix studies that used different lab tests, ages and times of day. When four US and European cohorts were re-measured against one CDC standard, much of the apparent difference between them came from the lab method. Asian men living in the United States did not show the higher levels seen in Hong Kong and Japan.",
+  "metaDescription": "Only one large study measured testosterone the same way in several countries. Older men in Hong Kong and Japan scored 16% higher.",
+  "shortAnswer": "No measured ranking of all countries exists. The largest like-for-like comparison tested 5,003 men aged 65 and older in 5 countries with the same lab method. Men in Hong Kong and Japan had age-adjusted total testosterone 16% higher than men in Sweden, Tobago and the United States.",
+  "plainWords": "Country lists found online usually mix studies that used different lab tests, ages and times of day. When four US and European cohorts were calibrated to one CDC reference method, much of the apparent difference between them came from the lab method. Asian men living in the United States did not show the higher levels seen in Hong Kong and Japan.",
   "faq": [
     {
       "q": "Which country has the highest testosterone?",
-      "a": "Among the five countries measured the same way, Hong Kong and Japan."
+      "a": "Among the five countries measured the same way, Hong Kong and Japan had the highest total testosterone in men 65 and older; free testosterone was lower in Japan."
     }
   ],
   "sources": [
@@ -24,8 +24,8 @@
   ],
   "tables": [
     {
-      "caption": "total testosterone in men aged 65 and older, one mass-spectrometry method (Orwoll 2010, Table 1)",
-      "note": "Age-adjusted means. The paper's abstract describes the gap as approximately 20% higher total testosterone in Hong Kong and Japan than in the other groups, and states that group differences in body mass index did not explain most geographical differences. The US cohort is split by race in the table. BMI is the group average. 1 ng/mL = 100 ng/dL.",
+      "caption": "total testosterone in men aged 65 and older, one mass-spectrometry method, morning samples except Japan (9 am to 3 pm) (Orwoll 2010, Table 1)",
+      "note": "Age-adjusted means. The paper's abstract describes the gap as approximately 20% higher total testosterone in Hong Kong and Japan than in the other groups, and states that group differences in body mass index did not explain most geographical differences in sex steroids; for total testosterone itself, the full text reports similar levels across groups after adjustment for body mass index. The US cohort is split by race in the table. BMI is the group average. 1 ng/mL = 100 ng/dL.",
       "header": [
         "Group",
         "Testosterone (ng/dL)",
@@ -99,13 +99,13 @@
       "source": "Orwoll 2010"
     },
     {
-      "value": "about 20%",
+      "value": "16%",
       "label": "higher in Hong Kong and Japan",
       "source": "Orwoll 2010"
     },
     {
       "value": null,
-      "label": "differences in body mass index did not explain most of the gap",
+      "label": "after adjustment for body mass index, total testosterone was similar across the groups",
       "source": "Orwoll 2010"
     }
   ]

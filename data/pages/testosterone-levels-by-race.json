@@ -3,9 +3,9 @@
   "slug": "/testosterone-levels-by-race",
   "title": "Testosterone Levels by Race and Ethnicity (US Data)",
   "h1": "Testosterone Levels by Race and Ethnicity",
-  "metaDescription": "Median testosterone by race and age in nationally representative US data. Differences shrink with age and in lean, healthy men.",
+  "metaDescription": "Median testosterone by race and age in nationally representative US data. Differences shrink with age; lean, healthy men score higher in most groups.",
   "shortAnswer": "In US national data from 1999 to 2004, non-Hispanic Black men aged 20 to 39 had a median of 644 ng/dL, Mexican-American men 545 ng/dL and non-Hispanic white men 520 ng/dL. By age 60 and older the medians were close: 426, 398 and 385 ng/dL.",
-  "plainWords": "Health and body weight move the numbers more than group membership: lean, healthy men in every group scored well above the average for their group. In the earlier survey from 1988 to 1991 the groups were much closer, with medians of 604, 623 and 584 ng/dL at ages 20 to 39. Estimated free testosterone was nearly identical across groups.",
+  "plainWords": "Health and body weight also move the numbers: lean men without these health conditions generally scored above the median for their group, though not in every age band. In the earlier survey from 1988 to 1991 the groups were much closer, with medians of 604 (white), 623 (Black) and 584 ng/dL (Mexican-American) at ages 20 to 39. Estimated free testosterone differed less: at ages 20 to 39 in 1999 to 2004, medians were 0.12 to 0.14 ng/mL across the three groups.",
   "sources": [
     {
       "label": "Platz 2019, J Endocr Soc",
@@ -14,7 +14,7 @@
   ],
   "tables": [
     {
-      "caption": "median total testosterone, all men, NHANES 1999 to 2004 (ng/dL)",
+      "caption": "median total testosterone, all men, NHANES 1999 to 2004, morning sessions, immunoassay (ng/dL); some subgroups are small",
       "note": "",
       "header": [
         "Group",

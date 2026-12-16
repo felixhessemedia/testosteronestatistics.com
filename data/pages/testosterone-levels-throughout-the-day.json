@@ -5,7 +5,7 @@
   "h1": "Testosterone Levels Throughout the Day",
   "metaDescription": "Testosterone is highest in the early morning and 20 to 25% lower by 4 pm in men in their 30s. See the daily curve by age.",
   "shortAnswer": "Testosterone peaks in the early morning. In men aged 30 to 40, levels at 4 pm were 20 to 25% lower than at 8 am. The swing gets smaller with age.",
-  "plainWords": "This is why guidelines ask for a morning blood test. An afternoon test can make a normal level look low. Over a full 24 hours the fall from peak to lowest point is at least 43%. For men 45 and older, one analysis found that testing any time before 2 pm is acceptable.",
+  "plainWords": "This is why guidelines ask for a morning blood test. An afternoon test can make a normal level look low. In one small study of 18 healthy men, the fall from peak to lowest point over 24 hours was at least 43% in every man. For men 45 and older seen for erectile dysfunction, one chart review found that testing any time before 2 pm is acceptable; a community study still supports morning tests in both young and older men.",
   "faq": [
     {
       "q": "When is testosterone lowest?",
@@ -81,7 +81,7 @@
     },
     {
       "value": "at least 43%",
-      "label": "fall from peak to low point over 24 hours",
+      "label": "fall from peak to low point over 24 hours, 18 healthy men",
       "source": "Diver 2003"
     }
   ]

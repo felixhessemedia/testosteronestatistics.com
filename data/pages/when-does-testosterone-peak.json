@@ -5,7 +5,7 @@
   "h1": "When Does Testosterone Peak?",
   "metaDescription": "Testosterone peaks at about age 19, at an average of 15.4 nmol/L (444 ng/dL). See how fast it falls afterwards.",
   "shortAnswer": "Total testosterone peaks at an average age of 19, at 15.4 nmol/L (about 444 ng/dL). By age 40 the average is 13.0 nmol/L (about 375 ng/dL). This comes from a model built on 13 studies of healthy males.",
-  "plainWords": "The steepest drop happens between 19 and 40. After 40, the model found no further fall in the average for healthy men, but the spread between men grows. Studies that follow the same men for years find a faster decline than studies that compare age groups at one point in time, partly because health and weight change with age.",
+  "plainWords": "The steepest drop happens between 19 and 40. After 40, the model found no further fall in the average for healthy men, but the spread between men grows. Studies that follow the same men for years find a faster decline than studies that compare age groups at one point in time, which the authors of one such study suggest may partly reflect new illness with age.",
   "faq": [
     {
       "q": "When does testosterone start to decline?",
@@ -54,12 +54,12 @@
       "rows": [
         [
           "Average at peak (age 19)",
-          "15.4 nmol/L, range 7.2 to 31.1",
+          "15.4 nmol/L, 2.5th to 97.5th percentile 7.2 to 31.1",
           "Kelsey 2014"
         ],
         [
           "Average at age 40",
-          "13.0 nmol/L, range 6.6 to 25.3",
+          "13.0 nmol/L, 2.5th to 97.5th percentile 6.6 to 25.3",
           "Kelsey 2014"
         ],
         [
@@ -99,7 +99,7 @@
     },
     {
       "value": "minus 1.6%",
-      "label": "per year when the same men are followed over time",
+      "label": "per year when the same men, aged 40 to 70 at the start, are followed over time",
       "source": "Travison 2007; Feldman 2002"
     }
   ]

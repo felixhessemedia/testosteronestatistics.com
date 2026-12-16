@@ -4,7 +4,7 @@
   "type": "groupedBar",
   "title": "Median total testosterone by race and age, all US men",
   "unit": "ng/dL",
-  "tableCaption": "median total testosterone, all men, NHANES 1999 to 2004 (ng/dL)",
+  "tableCaption": "median total testosterone, all men, NHANES 1999 to 2004, morning sessions, immunoassay (ng/dL); some subgroups are small",
   "sourceLine": "Source: Platz 2019",
   "series": [
     {

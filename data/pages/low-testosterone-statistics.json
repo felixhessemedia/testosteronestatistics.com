@@ -3,8 +3,8 @@
   "slug": "/low-testosterone-statistics",
   "title": "Low Testosterone Statistics: How Common Is Low T?",
   "h1": "Low Testosterone Statistics",
-  "metaDescription": "Between 2% and 39% of men have low testosterone, depending on the definition. See the prevalence by study, age and criteria.",
-  "shortAnswer": "It depends on the definition. Counting a blood level below 300 ng/dL or current testosterone treatment, 38.7% of men aged 45 and older in US primary care were classed as hypogonadal; among the men not on treatment it was 36.3%. Counting low levels plus symptoms, the figure is 5.6% of US men aged 30 to 79 and 2.1% of European men aged 40 to 79.",
+  "metaDescription": "Between 2% and 39% of men had low testosterone in major studies, depending on the definition and on who was tested. See the prevalence by study, age and criteria.",
+  "shortAnswer": "It depends on the definition. Counting a blood level below 300 ng/dL or current testosterone treatment, 38.7% of men aged 45 and older in US primary care were classed as hypogonadal; among the men not on treatment it was 36.3%. Counting low levels plus symptoms, the figure is 5.6% of men aged 30 to 79 in a Boston community survey and 2.1% of European men aged 40 to 79.",
   "plainWords": "Many men have a low number on a blood test. Far fewer have a low number and symptoms, which is what doctors call hypogonadism. The 38.7% figure comes from men who were already visiting a doctor, so it is higher than in the general population. It also counts men already on testosterone treatment, and the study was run on behalf of the drug company Solvay Pharmaceuticals. Among the men not on treatment, the odds of a low level were 2.4 times higher with obesity, 2.1 times with diabetes and 1.8 times with high blood pressure. The authors extrapolated their rate to 13.8 million US men aged 45 and older who visit a primary care doctor.",
   "sources": [
     {
@@ -43,13 +43,13 @@
         ],
         [
           "Boston Area Community Health Survey, 2007",
-          "US men 30 to 79",
+          "1,475 men 30 to 79, Boston area",
           "Low total and free testosterone plus symptoms",
           "5.6%"
         ],
         [
-          "European Male Ageing Study, 2010",
-          "3,369 men 40 to 79, eight centres",
+          "European Male Ageing Study, 2012 analysis",
+          "2,966 men 40 to 79, eight countries",
           "Below 11 nmol/L, low free testosterone and three sexual symptoms",
           "2.1%"
         ]

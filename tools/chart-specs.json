@@ -316,8 +316,8 @@
   ],
   "unit": "%",
   "title": "Published evidence for 109 testosterone booster ingredients",
-  "meta": "Share of ingredients by what the published data show",
-  "source": []
+  "meta": "Share of ingredients by what the published data show; an ingredient can fall in more than one group",
+  "source": ["Clemesha 2020"]
  },
  {
   "id": "trt-use-by-year",
@@ -424,7 +424,7 @@
   ],
   "series": [
    {
-    "name": "Range",
+    "name": "2.5th to 97.5th percentile",
     "points": [
      {
       "label": "Age 19 (peak)",

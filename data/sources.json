@@ -343,7 +343,7 @@
         "pmcid":  "PMC9552794",
         "type":  "Review with diagnostic algorithm",
         "accessed":  "2026-12-15",
-        "verified":  "Checked 2026-12-15: full text read (PMC9552794): AUA cutoff 300 ng/dL, Endocrine Society 264 ng/dL (9.2 nmol/L), algorithm in Figure 1 with 320 ng/dL.",
+        "verified":  "Checked 2026-12-15: full text read (PMC9552794): AUA cutoff 300 ng/dL, Endocrine Society 264 ng/dL (9.2 nmol/L); the EAU and ISSM guidelines use a 350 ng/dL cutoff (re-read 2026-12-16).",
         "usedOn":  [
                        "/low-testosterone-levels"
                    ]
@@ -821,7 +821,7 @@
         "pmcid":  "PMC7950239",
         "type":  "Cross-sectional multicentre study",
         "accessed":  "2026-12-15",
-        "verified":  "Checked 2026-12-15: full text read (PMC7950239): 5,965 men aged 40–79; mean total testosterone 15.74 nmol/L in smokers and 14.73 nmol/L in non-smokers.",
+        "verified":  "Checked 2026-12-15: full text read (PMC7950239): 5,965 men aged 40–79; mean total testosterone 15.74 nmol/L in current smokers, 15.06 nmol/L in past smokers and 14.73 nmol/L in never smokers (past versus never smokers not significant, P = 0.162).",
         "usedOn":  [
                        "/does-nicotine-lower-testosterone"
                    ]

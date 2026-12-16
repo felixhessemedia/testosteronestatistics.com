@@ -4,7 +4,7 @@
   "type": "hbar",
   "title": "Testosterone in men 65 and older, by country and group",
   "unit": "ng/dL",
-  "tableCaption": "total testosterone in men aged 65 and older, one mass-spectrometry method (Orwoll 2010, Table 1)",
+  "tableCaption": "total testosterone in men aged 65 and older, one mass-spectrometry method, morning samples except Japan (9 am to 3 pm) (Orwoll 2010, Table 1)",
   "sourceLine": "Source: Orwoll 2010",
   "series": [
     {
