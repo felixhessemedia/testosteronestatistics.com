@@ -1,0 +1,44 @@
+{
+  "id": "weed-testosterone-by-last-use",
+  "page": "/does-weed-lower-testosterone",
+  "type": "column",
+  "title": "Testosterone by time since last marijuana use, US men",
+  "unit": "ng/mL",
+  "tableCaption": "adjusted mean testosterone by time since last marijuana use (NHANES 2011 to 2012, 1,577 US men aged 18 to 59)",
+  "sourceLine": "Source: Thistle 2017",
+  "series": [
+    {
+      "name": "Adjusted mean testosterone",
+      "points": [
+        {
+          "label": "Never used",
+          "value": 3.7,
+          "muted": true,
+          "cite": "t0r0c2"
+        },
+        {
+          "label": "More than 5 years ago",
+          "value": 3.65,
+          "cite": "t0r1c2"
+        },
+        {
+          "label": "1 to 5 years ago",
+          "value": 3.73,
+          "cite": "t0r2c2"
+        },
+        {
+          "label": "1 month to 1 year ago",
+          "value": 3.89,
+          "cite": "t0r3c2"
+        },
+        {
+          "label": "Within the last month",
+          "value": 3.97,
+          "cite": "t0r4c2"
+        }
+      ]
+    }
+  ],
+  "meta": "Adjusted means, NHANES 2011 to 2012, 1,577 men aged 18 to 59; mass spectrometry",
+  "decimals": 2
+}

@@ -1,0 +1,260 @@
+{
+  "num": 40,
+  "slug": "/does-testosterone-make-you-aggressive",
+  "title": "Does Testosterone Make You Aggressive? The Correlation Data",
+  "h1": "Does Testosterone Make You Aggressive?",
+  "metaDescription": "Does testosterone make you aggressive? Across studies the link was weak (r = 0.054), and trials that raised testosterone found no significant effect.",
+  "shortAnswer": "Does testosterone make you aggressive? Studies find only a weak link. In a 2020 meta-analysis the correlation between testosterone level and aggression was r = 0.054, on a scale where 0 means no link and 1 a perfect one: 0.071 in men and 0.002 in women. Trials that raised testosterone with a drug found no significant effect overall (r = 0.046). Single trials differ: in a trial of 43 men, 600 mg testosterone a week for 10 weeks did not change anger ratings compared with placebo, while in a crossover trial of 56 men testosterone increased aggressive responses in a computer provocation task.",
+  "plainWords": "Researchers measure aggression in three main ways: questionnaires about anger and aggression, filled in by the person or by a partner; computer games that measure how a player responds when provoked; and records of behavior such as crime. They link these to testosterone in three ways: by comparing levels between people, by following how testosterone changes during a contest or provocation, and by giving testosterone or a placebo in a trial. Only trials can show cause and effect. In all three approaches the links were small. Changes in testosterone tracked aggression more closely than the resting level (r = 0.162 in men), and in women neither was linked. In trials the result seems to depend on the person: one found more aggression only in men high in dominance or low in self-control, and in another most men showed minimal psychiatric effects while a few became hypomanic. Men with low testosterone reported less anger and irritability after treatment, in studies without a placebo group.",
+  "faq": [
+    {
+      "q": "Is there a correlation between testosterone and aggression?",
+      "a": "Yes, but a weak one. Pooled over many studies, the correlation between a person's testosterone level and aggression was r = 0.054 (95% CI 0.028 to 0.080). It was 0.071 in men and 0.002 in women, where it was not significant."
+    },
+    {
+      "q": "Does taking testosterone make men angry?",
+      "a": "In most trials of healthy men it did not. In a trial of 43 men, 600 mg testosterone enanthate a week for 10 weeks changed neither an anger inventory nor ratings by a partner or parent compared with placebo, and in a trial of 30 men, 200 mg a week for 8 weeks did not significantly change self- or partner-reported aggression. A 2021 meta-analysis of 12 trials found a small rise in self-reported aggression only after one outlying trial was left out (g = 0.171), and none in ratings by observers."
+    },
+    {
+      "q": "What about roid rage at high doses?",
+      "a": "The trials on this page gave one drug at up to 600 mg a week. Within them responses varied: of 50 men on 600 mg a week, 42 (84%) showed minimal psychiatric effects, 6 (12%) became mildly hypomanic and 2 (4%) markedly hypomanic. The authors of the 43-man trial note that their results do not rule out effects of still higher doses of several steroids in men with psychiatric problems."
+    },
+    {
+      "q": "Do men with low testosterone get angrier?",
+      "a": "In 51 men with low testosterone, ratings of anger and irritability fell during 60 days of treatment (P = 0.0045 and P = 0.0009), and 8 men with low testosterone reported less anger and tension on treatment. Neither study had a placebo group, so part of the change may have other causes."
+    },
+    {
+      "q": "Do offenders have more testosterone?",
+      "a": "For sex offenders, a meta-analysis of 7 studies found no overall difference in baseline testosterone compared with other men. The 2020 meta-analysis names offender status as one factor that changed the size of the testosterone link but gives no separate figure for it in its abstract."
+    },
+    {
+      "q": "Is testosterone linked to aggression in teenage boys?",
+      "a": "A review of 27 studies of boys aged 9 to 18 found that most of the 26 cross-sectional studies reported a link between testosterone and aggression, while the only study that followed boys over time found little relationship. The authors judged the data insufficient to confirm an effect."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Geniole 2020, Hormones and Behavior (meta-analysis)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/31785281/"
+    },
+    {
+      "label": "Chegeni 2021, Psychopharmacology (meta-analysis)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8233285/"
+    },
+    {
+      "label": "Tricker 1996, JCEM",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/8855834/"
+    },
+    {
+      "label": "Pope 2000, Archives of General Psychiatry",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/10665615/"
+    },
+    {
+      "label": "Carré 2017, Biological Psychiatry",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/27524498/"
+    },
+    {
+      "label": "O'Connor 2002, Physiology and Behavior",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/12062320/"
+    },
+    {
+      "label": "Anderson 1992, JCEM",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/1464655/"
+    },
+    {
+      "label": "Wang 1996, JCEM",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/8855804/"
+    },
+    {
+      "label": "Wong 2018, Sexual Abuse (meta-analysis)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/27000267/"
+    },
+    {
+      "label": "Duke 2014, Journal of Adolescent Health",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/25151053/"
+    }
+  ],
+  "tables": [
+    {
+      "caption": "correlation between testosterone and aggression in a 2020 meta-analysis",
+      "note": "Geniole 2020 pooled three kinds of studies: resting (baseline) testosterone compared between people, changes in testosterone during a contest or provocation, and trials that raised testosterone with a drug. r is the correlation coefficient: 0 means no link, 1 a perfect link. Aggression was measured by questionnaires, laboratory provocation tasks or records of behavior. The abstract does not give the number of studies.",
+      "header": [
+        "What was compared",
+        "Group",
+        "r (95% CI)",
+        "Significant"
+      ],
+      "rows": [
+        [
+          "Baseline testosterone",
+          "All",
+          "0.054 (0.028 to 0.080)",
+          "Yes"
+        ],
+        [
+          "Baseline testosterone",
+          "Men",
+          "0.071 (0.041 to 0.101)",
+          "Yes"
+        ],
+        [
+          "Baseline testosterone",
+          "Women",
+          "0.002 (-0.041 to 0.044)",
+          "No"
+        ],
+        [
+          "Change in testosterone",
+          "Men",
+          "0.162 (0.076 to 0.246)",
+          "Yes"
+        ],
+        [
+          "Change in testosterone",
+          "Women",
+          "0.010 (-0.090 to 0.109)",
+          "No"
+        ],
+        [
+          "Testosterone raised in trials",
+          "All",
+          "0.046 (-0.015 to 0.108)",
+          "No"
+        ]
+      ]
+    },
+    {
+      "caption": "placebo-controlled trials that gave healthy men testosterone, with their measure of aggression",
+      "note": "Doses are those used in the studies, mostly above the body's own range (supraphysiological). Testosterone enanthate and cypionate were given by injection; Carré 2017 gave one dose of testosterone gel (150 mg, as listed by Chegeni 2021). The computer provocation task (Point Subtraction Aggression Paradigm) is a game that measures aggressive responses when another player provokes. Anderson 1992 was single-blind; the others were double-blind.",
+      "header": [
+        "Study",
+        "Men",
+        "Testosterone given",
+        "Measure",
+        "Result"
+      ],
+      "rows": [
+        [
+          "Anderson 1992",
+          "31, aged 21 to 41",
+          "200 mg a week for 8 weeks, or placebo then 4 weeks",
+          "Daily diaries and mood self-ratings",
+          "No change in any mood, including those linked to aggression"
+        ],
+        [
+          "Tricker 1996",
+          "43, aged 19 to 40",
+          "600 mg a week for 10 weeks",
+          "Anger inventory (5 parts); mood ratings by the man and by a partner or parent",
+          "No difference from placebo"
+        ],
+        [
+          "Pope 2000",
+          "56, aged 20 to 50",
+          "Rising to 600 mg a week for 6 weeks (crossover)",
+          "Computer provocation task; mania rating scale; questionnaires",
+          "More aggressive responses in the task (P = .03); manic scores up (P = .002)"
+        ],
+        [
+          "O'Connor 2002",
+          "30 with partners",
+          "200 mg a week for 8 weeks",
+          "Self- and partner-reported aggression and mood",
+          "No significant change"
+        ],
+        [
+          "Carré 2017",
+          "121",
+          "One dose of gel, tested within about an hour",
+          "Computer provocation task",
+          "No overall effect; more aggression only in men high in dominance or low in self-control"
+        ]
+      ]
+    },
+    {
+      "caption": "reviews and studies of other groups: all trials pooled, offenders, boys and men with low testosterone",
+      "note": "Chegeni 2021 pooled 12 placebo-controlled trials with 562 healthy men, mostly with testosterone; g is a standardized difference between testosterone and placebo; the authors call 0.171 small. The studies of men with low testosterone had no placebo group.",
+      "header": [
+        "Study",
+        "Who",
+        "Finding"
+      ],
+      "rows": [
+        [
+          "Chegeni 2021 (meta-analysis)",
+          "12 trials, 562 healthy men",
+          "Self-reported aggression g = 0.171 without one outlying trial (g = 0.081, not significant, with it); observer-reported g = 0.157, not significant"
+        ],
+        [
+          "Wong 2018 (meta-analysis)",
+          "7 studies of sex offenders and other men",
+          "No overall difference in baseline testosterone"
+        ],
+        [
+          "Duke 2014 (systematic review)",
+          "27 studies of boys aged 9 to 18",
+          "Most cross-sectional studies found a link; the one longitudinal study found little"
+        ],
+        [
+          "Wang 1996",
+          "51 men with low testosterone, 60 days of treatment",
+          "Anger (P = 0.0045) and irritability (P = 0.0009) fell compared with before treatment"
+        ],
+        [
+          "O'Connor 2002",
+          "8 men with low testosterone, 8 weeks of treatment",
+          "Less tension, anger and fatigue"
+        ]
+      ]
+    },
+    {
+      "caption": "mania ratings of 50 men on 600 mg testosterone a week (Pope 2000)",
+      "note": "Highest score on the Young Mania Rating Scale during treatment: below 10 counted as minimal effects, 10 to 19 as mild hypomania, 20 or more as marked hypomania. Responders and non-responders did not differ in any baseline measure. Mania scores are not a measure of aggression; the same trial measured aggression with the provocation task.",
+      "header": [
+        "Response",
+        "Men",
+        "Share"
+      ],
+      "rows": [
+        [
+          "Minimal psychiatric effects",
+          "42",
+          "84%"
+        ],
+        [
+          "Mildly hypomanic",
+          "6",
+          "12%"
+        ],
+        [
+          "Markedly hypomanic",
+          "2",
+          "4%"
+        ]
+      ]
+    }
+  ],
+  "extras": [],
+  "pills": [
+    {
+      "value": "r = 0.054",
+      "label": "testosterone level and aggression",
+      "source": "Geniole 2020"
+    },
+    {
+      "value": "r = 0.046",
+      "label": "in trials, not significant",
+      "source": "Geniole 2020"
+    },
+    {
+      "value": "12 trials",
+      "label": "pooled: no rise in observer ratings",
+      "source": "Chegeni 2021"
+    },
+    {
+      "value": "4%",
+      "label": "markedly hypomanic on 600 mg a week",
+      "source": "Pope 2000"
+    }
+  ]
+}

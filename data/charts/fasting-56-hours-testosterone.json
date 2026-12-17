@@ -1,0 +1,29 @@
+{
+  "id": "fasting-56-hours-testosterone",
+  "page": "/does-fasting-increase-testosterone",
+  "type": "column",
+  "title": "Resting testosterone before and after a 56-hour fast",
+  "unit": "µg/L",
+  "tableCaption": "testosterone during total fasts of two to ten days (small studies in healthy men and men with obesity)",
+  "sourceLine": "Source: Röjdmark 1987",
+  "series": [
+    {
+      "name": "Resting testosterone",
+      "points": [
+        {
+          "label": "After an overnight fast",
+          "value": 8.7,
+          "muted": true,
+          "cite": "t0r0c3"
+        },
+        {
+          "label": "After 56 hours without food",
+          "value": 5.7,
+          "cite": "t0r0c3"
+        }
+      ]
+    }
+  ],
+  "meta": "10 healthy men of normal weight; blood after an overnight fast and again 48 hours later",
+  "decimals": 1
+}

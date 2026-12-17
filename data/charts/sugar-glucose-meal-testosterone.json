@@ -1,0 +1,43 @@
+{
+  "id": "sugar-glucose-meal-testosterone",
+  "page": "/does-sugar-lower-testosterone",
+  "type": "groupedBar",
+  "title": "Testosterone before and at its lowest after glucose or a meal",
+  "unit": "ng/dL",
+  "tableCaption": "testosterone after a glucose drink or a meal (short tests after an overnight fast)",
+  "sourceLine": "Source: Gagliano-Jucá 2019",
+  "series": [
+    {
+      "name": "Before (fasting)",
+      "muted": true,
+      "points": [
+        {
+          "label": "75 g glucose drink",
+          "value": 552,
+          "cite": "t0r1c3"
+        },
+        {
+          "label": "Liquid mixed meal",
+          "value": 465,
+          "cite": "t0r2c3"
+        }
+      ]
+    },
+    {
+      "name": "Lowest point after",
+      "points": [
+        {
+          "label": "75 g glucose drink",
+          "value": 452,
+          "cite": "t0r1c3"
+        },
+        {
+          "label": "Liquid mixed meal",
+          "value": 342,
+          "cite": "t0r2c3"
+        }
+      ]
+    }
+  ],
+  "meta": "Mean total testosterone by LC-MS/MS; 51 men drank 75 g glucose, 9 men a liquid meal"
+}

@@ -1,0 +1,42 @@
+{
+  "id": "testosterone-range-men-women-reviews",
+  "page": "/testosterone-men-vs-women",
+  "type": "range",
+  "title": "Testosterone ranges of healthy men and women in two reviews",
+  "unit": "nmol/L",
+  "tableCaption": "testosterone in healthy men and women in reviews and mass spectrometry studies",
+  "sourceLine": "Source: Handelsman 2018, Clark 2019",
+  "series": [
+    {
+      "name": "Range",
+      "points": [
+        {
+          "label": "Men 18 to 40, pooled (Handelsman)",
+          "low": 7.7,
+          "high": 29.4,
+          "cite": "t1r0c1"
+        },
+        {
+          "label": "Women under 40, pooled (Handelsman)",
+          "low": 0,
+          "high": 1.7,
+          "cite": "t1r0c2"
+        },
+        {
+          "label": "Men, review (Clark)",
+          "low": 8.8,
+          "high": 30.9,
+          "cite": "t1r1c1"
+        },
+        {
+          "label": "Women, review (Clark)",
+          "low": 0.4,
+          "high": 2,
+          "cite": "t1r1c2"
+        }
+      ]
+    }
+  ],
+  "meta": "Based on mass spectrometry studies of adults; the male and female ranges do not overlap",
+  "orient": "h"
+}

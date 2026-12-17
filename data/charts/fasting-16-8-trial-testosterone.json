@@ -1,0 +1,43 @@
+{
+  "id": "fasting-16-8-trial-testosterone",
+  "page": "/does-fasting-increase-testosterone",
+  "type": "groupedBar",
+  "title": "Total testosterone before and after 8 weeks of 16/8 eating",
+  "unit": "nmol/L",
+  "tableCaption": "total testosterone in time-restricted eating trials, during Ramadan and after years of calorie restriction",
+  "sourceLine": "Source: Moro 2016",
+  "series": [
+    {
+      "name": "Before",
+      "muted": true,
+      "points": [
+        {
+          "label": "16/8 eating window",
+          "value": 21.26,
+          "cite": "t1r0c3"
+        },
+        {
+          "label": "Normal meal times",
+          "value": 18.6,
+          "cite": "t1r1c3"
+        }
+      ]
+    },
+    {
+      "name": "After 8 weeks",
+      "points": [
+        {
+          "label": "16/8 eating window",
+          "value": 16.86,
+          "cite": "t1r0c3"
+        },
+        {
+          "label": "Normal meal times",
+          "value": 18.85,
+          "cite": "t1r1c3"
+        }
+      ]
+    }
+  ],
+  "meta": "Randomized trial, 34 resistance-trained men with the same calories and training"
+}

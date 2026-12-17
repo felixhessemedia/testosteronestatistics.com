@@ -593,7 +593,7 @@
     },
     {
       "slug": "/does-fasting-increase-testosterone",
-      "status": "planned",
+      "status": "live",
       "prio": 1,
       "category": "Lifestyle and supplements",
       "keyword": "does fasting increase testosterone",
@@ -606,7 +606,8 @@
       ],
       "h1": "Does Fasting Increase Testosterone?",
       "title": "Does Fasting Increase Testosterone? What Studies Measured",
-      "why": "Own parent topic, low difficulty, fits the lifestyle cluster."
+      "why": "Own parent topic, low difficulty, fits the lifestyle cluster.",
+      "dataHeading": "Fasting and testosterone: what the studies measured"
     },
     {
       "slug": "/testosterone-and-prostate-cancer",
@@ -629,7 +630,7 @@
     },
     {
       "slug": "/does-weed-lower-testosterone",
-      "status": "planned",
+      "status": "live",
       "prio": 1,
       "category": "Lifestyle and supplements",
       "keyword": "does weed lower testosterone",
@@ -642,11 +643,12 @@
       ],
       "h1": "Does Weed Lower Testosterone?",
       "title": "Does Weed Lower Testosterone? Data From Large Studies",
-      "why": "Appears in the seed terms; completes alcohol and nicotine."
+      "why": "Appears in the seed terms; completes alcohol and nicotine.",
+      "dataHeading": "Cannabis and testosterone: what large studies found"
     },
     {
       "slug": "/does-sugar-lower-testosterone",
-      "status": "planned",
+      "status": "live",
       "prio": 2,
       "category": "Lifestyle and supplements",
       "keyword": "does sugar lower testosterone",
@@ -657,7 +659,8 @@
       "secondary": [],
       "h1": "Does Sugar Lower Testosterone?",
       "title": "Does Sugar Lower Testosterone? What Was Measured",
-      "why": "Low difficulty, own parent topic."
+      "why": "Low difficulty, own parent topic.",
+      "dataHeading": "Sugar and testosterone: what was measured"
     },
     {
       "slug": "/does-trt-cause-infertility",
@@ -679,7 +682,7 @@
     },
     {
       "slug": "/does-testosterone-make-you-aggressive",
-      "status": "planned",
+      "status": "live",
       "prio": 2,
       "category": "Comparisons",
       "keyword": "does testosterone make you aggressive",
@@ -693,11 +696,12 @@
       ],
       "h1": "Does Testosterone Make You Aggressive?",
       "title": "Does Testosterone Make You Aggressive? The Correlation Data",
-      "why": "Three seed terms ask for the correlation data; a classic press question."
+      "why": "Three seed terms ask for the correlation data; a classic press question.",
+      "dataHeading": "Testosterone and aggression: what trials and meta-analyses found"
     },
     {
       "slug": "/testosterone-during-menstrual-cycle",
-      "status": "planned",
+      "status": "live",
       "prio": 2,
       "category": "Age and time",
       "keyword": "testosterone during menstrual cycle",
@@ -711,11 +715,12 @@
       ],
       "h1": "Testosterone During the Menstrual Cycle",
       "title": "Testosterone During the Menstrual Cycle: Chart by Day",
-      "why": "Eight seed terms ask for this chart and data table."
+      "why": "Eight seed terms ask for this chart and data table.",
+      "dataHeading": "Testosterone by menstrual cycle phase: measured levels"
     },
     {
       "slug": "/testosterone-men-vs-women",
-      "status": "planned",
+      "status": "live",
       "prio": 3,
       "category": "Comparisons",
       "keyword": "testosterone men vs women",
@@ -728,7 +733,8 @@
       ],
       "h1": "Testosterone in Men vs Women",
       "title": "Testosterone in Men vs Women: The Gap in Numbers",
-      "why": "Almost no volume, but a figure journalists quote; built from data already on the site."
+      "why": "Almost no volume, but a figure journalists quote; built from data already on the site.",
+      "dataHeading": "Testosterone in men and women: measured ranges"
     },
     {
       "slug": "/trt-side-effects",

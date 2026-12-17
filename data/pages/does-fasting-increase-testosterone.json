@@ -1,0 +1,224 @@
+{
+  "num": 37,
+  "slug": "/does-fasting-increase-testosterone",
+  "title": "Does Fasting Increase Testosterone? What Studies Measured",
+  "h1": "Does Fasting Increase Testosterone?",
+  "metaDescription": "Does fasting increase testosterone? In 10 normal-weight men a 56-hour fast cut resting levels from 8.7 to 5.7 µg/L; 16/8 eating lowered them too.",
+  "shortAnswer": "Does fasting increase testosterone? Not at rest, in the studies that measured it. In 10 normal-weight men, 48 more hours without food after an overnight fast lowered resting testosterone from 8.7 to 5.7 µg/L (870 to 570 ng/dL). In a trial of daily 16/8 eating in 34 resistance-trained men, total testosterone fell from 21.26 to 16.86 nmol/L in 8 weeks with the eating window and did not change with normal meal times. The often quoted 180% rise is the response to a GnRH injection after a 56-hour fast in 8 lean men, not a change in resting levels.",
+  "plainWords": "Fasting means different things in these studies: a total fast of two to ten days, a daily eating window of 8 hours (16/8 time-restricted eating), the month of Ramadan, or years of eating less (calorie restriction). In lean men, a short total fast lowered resting testosterone and LH, the pituitary hormone that drives it; small doses of glucose during the fast prevented the fall. In men with obesity a 10-day fast also lowered testosterone, even with up to 45 g of carbohydrate a day. A 2022 review found four trials of time-restricted eating in men, all in lean, physically active young men: total or free testosterone fell in each, while muscle mass and strength did not suffer; the trials were small and measured hormones as secondary outcomes. Fasting does raise growth hormone: in six men a 5-day fast increased 24-hour integrated growth hormone from 2.82 to 8.75 µg·min/mL. For men with obesity, losing weight is linked to higher testosterone: a meta-analysis of 24 studies found increases after low-calorie diets and after bariatric surgery, larger with more weight lost.",
+  "faq": [
+    {
+      "q": "Does intermittent fasting increase testosterone?",
+      "a": "Not in the trials found by a 2022 review: four trials of 8-hour eating windows, all in lean, physically active young men; total or free testosterone fell in each. In the largest, 34 resistance-trained men, total testosterone went from 21.26 to 16.86 nmol/L in 8 weeks with the eating window and from 18.60 to 18.85 nmol/L with normal meal times."
+    },
+    {
+      "q": "Where does the claim that fasting raises testosterone by 180% come from?",
+      "a": "From a 1989 study of 8 non-obese men who had a GnRH injection after an overnight fast and again after 56 hours without food. After the fast, the testosterone response to the injection was 180% larger. That measures how the testes react to a hormone signal, not resting testosterone; in 9 men with severe obesity the response did not change. In a similar study, resting testosterone fell from 8.7 to 5.7 µg/L after the same fast."
+    },
+    {
+      "q": "Does fasting increase growth hormone?",
+      "a": "In the study that measured it, yes. In six men, a 5-day fast raised the number of growth hormone pulses from 5.8 to 9.9 a day and 24-hour integrated growth hormone from 2.82 to 8.75 µg·min/mL, while somatomedin C (IGF-1) fell from 1.31 to 0.77 U/mL between day 1 and day 5."
+    },
+    {
+      "q": "Does Ramadan fasting change testosterone?",
+      "a": "Not on average. A 2024 meta-analysis pooled 8 studies of men measured before and after Ramadan and found no significant change in testosterone, LH or FSH; the results of the single studies differed widely."
+    },
+    {
+      "q": "Can fasting help men with obesity and low testosterone?",
+      "a": "Weight loss can: a meta-analysis of 24 studies found that testosterone rose after low-calorie diets and after bariatric surgery, more with more weight lost. A total fast is different: in two studies of men with obesity, a 10-day fast lowered total testosterone, also when the men received 15 or 45 g of carbohydrate a day."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Röjdmark 1987, Hormone Research",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/3106181/"
+    },
+    {
+      "label": "Röjdmark 1989, Acta Endocrinologica",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/2686332/"
+    },
+    {
+      "label": "Klibanski 1981, JCEM",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/6788791/"
+    },
+    {
+      "label": "Kyung 1985, JCEM",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/3920232/"
+    },
+    {
+      "label": "Moro 2016, Journal of Translational Medicine",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5064803/"
+    },
+    {
+      "label": "Moro 2021, Medicine and Science in Sports and Exercise",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10115489/"
+    },
+    {
+      "label": "Cienfuegos 2022, Nutrients",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9182756/"
+    },
+    {
+      "label": "Poursalehian 2024, PLOS ONE",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11115274/"
+    },
+    {
+      "label": "Ho 1988, Journal of Clinical Investigation",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/3127426/"
+    },
+    {
+      "label": "Cangemi 2010, Aging Cell",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3569090/"
+    },
+    {
+      "label": "Corona 2013, European Journal of Endocrinology",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/23482592/"
+    }
+  ],
+  "tables": [
+    {
+      "caption": "testosterone during total fasts of two to ten days (small studies in healthy men and men with obesity)",
+      "note": "Röjdmark 1987 and 1989: blood taken after an overnight fast and again after 56 hours without food (the overnight fast plus 48 hours). The GnRH test measures how much testosterone rises after an injection of the brain hormone GnRH (incremental area under the curve: 111 before and 311 µg/L·min after the fast in the 8 lean men); it does not show resting levels. In the 1987 study GnRH also raised testosterone by 55% after the fast but not after the overnight fast, while resting levels fell. Klibanski 1981 and Kyung 1985 come from the same research group; the abstracts give no testosterone values. 1 µg/L = 100 ng/dL.",
+      "header": [
+        "Study",
+        "Men",
+        "Fast",
+        "Testosterone result"
+      ],
+      "rows": [
+        [
+          "Röjdmark 1987",
+          "10 of normal weight",
+          "56 hours",
+          "Resting level 8.7 to 5.7 µg/L; LH 6.9 to 5.0 U/L"
+        ],
+        [
+          "Röjdmark 1987",
+          "9 of normal weight",
+          "56 hours with 9 small glucose doses",
+          "No fall in testosterone or LH"
+        ],
+        [
+          "Röjdmark 1989",
+          "8 non-obese (BMI 22.2)",
+          "56 hours, then GnRH test",
+          "Response to GnRH 180% larger; LH response 67% larger"
+        ],
+        [
+          "Röjdmark 1989",
+          "9 with severe obesity (BMI 39.0)",
+          "56 hours, then GnRH test",
+          "Response to GnRH unchanged; LH response 26% larger"
+        ],
+        [
+          "Klibanski 1981",
+          "6 with obesity (20% to 74% over ideal weight)",
+          "10 days, no food",
+          "Significantly lower by day 9"
+        ],
+        [
+          "Kyung 1985",
+          "14 with mild obesity, aged 24 to 54",
+          "10 days with 0, 15 or 45 g carbohydrate a day",
+          "Total and free testosterone fell with every dose"
+        ]
+      ]
+    },
+    {
+      "caption": "total testosterone in time-restricted eating trials, during Ramadan and after years of calorie restriction",
+      "note": "Moro 2016: resistance-trained men (mean age 29) who ate at 1, 4 and 8 pm (16/8) or at 8 am, 1 pm and 8 pm, with the same calories and the same training; fat mass fell with the eating window, fat-free mass and strength were maintained. Moro 2021: the 20 men of the same trial who completed 12 months; the eating-window group spontaneously ate fewer calories; values are the means of Table 3 (the text of the paper gives the fall at 12 months as 16.81%). Both trials measured testosterone by immunoassay. Poursalehian 2024 compares measurements before and after Ramadan. Cangemi 2010 compares three groups of 24 men at one point in time (cross-sectional): men practising calorie restriction for 7.4 years on average, endurance runners and sedentary men on Western diets.",
+      "header": [
+        "Group",
+        "Men",
+        "Duration",
+        "Total testosterone"
+      ],
+      "rows": [
+        [
+          "Moro 2016, 16/8 eating window",
+          "17",
+          "8 weeks",
+          "21.26 to 16.86 nmol/L"
+        ],
+        [
+          "Moro 2016, normal meal times",
+          "17",
+          "8 weeks",
+          "18.60 to 18.85 nmol/L"
+        ],
+        [
+          "Moro 2021, 16/8 eating window",
+          "10",
+          "12 months",
+          "19.55 to 14.61 nmol/L"
+        ],
+        [
+          "Moro 2021, normal meal times",
+          "10",
+          "12 months",
+          "18.21 to 18.97 nmol/L"
+        ],
+        [
+          "Ramadan fasting (Poursalehian 2024)",
+          "8 studies",
+          "About 1 month",
+          "No significant change in pooled data"
+        ],
+        [
+          "Calorie restriction (Cangemi 2010)",
+          "24, mean age 51.5",
+          "Years (cross-sectional)",
+          "12.0 nmol/L, vs 17.6 on Western diets and 18.8 in runners"
+        ]
+      ]
+    },
+    {
+      "caption": "growth hormone in six men on a fed day and during a 5-day fast (Ho 1988)",
+      "note": "24-hour blood sampling in six healthy men. The study did not report testosterone.",
+      "header": [
+        "Measure",
+        "Fed day",
+        "5-day fast"
+      ],
+      "rows": [
+        [
+          "Growth hormone pulses per 24 hours",
+          "5.8",
+          "9.9"
+        ],
+        [
+          "24-hour growth hormone, µg·min/mL",
+          "2.82",
+          "8.75"
+        ],
+        [
+          "Highest pulse, ng/mL",
+          "5.9",
+          "12.3"
+        ]
+      ]
+    }
+  ],
+  "extras": [],
+  "pills": [
+    {
+      "value": "8.7 to 5.7 µg/L",
+      "label": "resting level, 56-hour fast",
+      "source": "Röjdmark 1987"
+    },
+    {
+      "value": "21.26 to 16.86 nmol/L",
+      "label": "8 weeks of 16/8 eating",
+      "source": "Moro 2016"
+    },
+    {
+      "value": "180%",
+      "label": "GnRH test response, not at rest",
+      "source": "Röjdmark 1989"
+    },
+    {
+      "value": "8 studies",
+      "label": "Ramadan: no significant change",
+      "source": "Poursalehian 2024"
+    }
+  ]
+}

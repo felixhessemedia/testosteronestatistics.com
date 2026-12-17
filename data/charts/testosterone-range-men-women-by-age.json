@@ -1,0 +1,58 @@
+{
+  "id": "testosterone-range-men-women-by-age",
+  "page": "/testosterone-men-vs-women",
+  "type": "range",
+  "title": "Normal testosterone range by age, men vs women",
+  "unit": "ng/dL",
+  "tableCaption": "normal total testosterone by age, men and women, at one lab using LC-MS/MS (Penn State Health)",
+  "sourceLine": "Source: Penn State Health",
+  "series": [
+    {
+      "name": "Men",
+      "points": [
+        {
+          "label": "18 to 39",
+          "low": 270,
+          "high": 972,
+          "cite": "t0r0c1"
+        },
+        {
+          "label": "40 to 59",
+          "low": 270,
+          "high": 801,
+          "cite": "t0r1c1"
+        },
+        {
+          "label": "60 and older",
+          "low": 270,
+          "high": 648,
+          "cite": "t0r2c1"
+        }
+      ]
+    },
+    {
+      "name": "Women",
+      "points": [
+        {
+          "label": "18 to 39",
+          "low": 8,
+          "high": 50,
+          "cite": "t0r0c2"
+        },
+        {
+          "label": "40 to 59",
+          "low": 8,
+          "high": 50,
+          "cite": "t0r1c2"
+        },
+        {
+          "label": "60 and older",
+          "low": 5,
+          "high": 29,
+          "cite": "t0r2c2"
+        }
+      ]
+    }
+  ],
+  "meta": "Reference intervals by LC-MS/MS at one US hospital lab; the ranges do not overlap"
+}

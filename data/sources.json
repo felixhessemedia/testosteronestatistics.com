@@ -22,7 +22,8 @@
                        "/what-is-a-good-testosterone-level",
                        "/high-testosterone-levels",
                        "/testosterone-levels-by-country",
-                       "/total-testosterone"
+                       "/total-testosterone",
+                       "/testosterone-men-vs-women"
                    ]
     },
     {
@@ -218,7 +219,8 @@
                        "/shbg-levels",
                        "/total-testosterone",
                        "/does-trt-cause-infertility",
-                       "/testosterone-and-prostate-cancer"
+                       "/testosterone-and-prostate-cancer",
+                       "/does-sugar-lower-testosterone"
                    ]
     },
     {
@@ -253,7 +255,9 @@
         "usedOn":  [
                        "/normal-testosterone-levels",
                        "/testosterone-levels-in-women",
-                       "/low-testosterone-in-women"
+                       "/low-testosterone-in-women",
+                       "/testosterone-during-menstrual-cycle",
+                       "/testosterone-men-vs-women"
                    ]
     },
     {
@@ -287,7 +291,9 @@
         "verified":  "Checked 2026-12-15: abstract (PubMed 31390028): median testosterone 0.34 nmol/L in 588 healthy women aged 18–39. Full text not read.",
         "usedOn":  [
                        "/testosterone-levels-in-women",
-                       "/low-testosterone-in-women"
+                       "/low-testosterone-in-women",
+                       "/testosterone-during-menstrual-cycle",
+                       "/testosterone-men-vs-women"
                    ]
     },
     {
@@ -305,7 +311,8 @@
         "verified":  "Checked 2026-12-15: abstract (PubMed): in 31 premenopausal women, testosterone and free testosterone peaked at midcycle and remained higher in the mid-luteal phase (LC-MS/MS). Checked 2026-12-16: full text (PMC3005029), introduction: many commercial assays list a normal range in women of up to 90 ng/dL; “most experts have argued that a testosterone above 50ng/dl is often associated with clinical hyperandrogenism, such as acne and/or hirsutism” (the paper cites Guay 2004 for this).",
         "usedOn":  [
                        "/testosterone-levels-in-women",
-                       "/high-testosterone-in-women"
+                       "/high-testosterone-in-women",
+                       "/testosterone-during-menstrual-cycle"
                    ]
     },
     {
@@ -1366,7 +1373,8 @@
         "accessed":  "2026-12-17",
         "verified":  "Checked 2026-12-17: full text read (PMC8571812): 4,093 adults aged 20 and older with fasting SHBG (1,977 men, 2,116 women); median SHBG 38.9 nmol/L in men and 62.2 nmol/L in women (Table 1); reference intervals in a healthy sub-cohort (Table 2): men 12.6–92.4 nmol/L (mean 34.1, n = 814), women 18.4–211.5 (mean 62.4, n = 661); men 20–29 12.2–74.6 (mean 30.2), 30–39 11.3–83.3 (30.7), 40–49 14.4–81.2 (34.1), 50–59 21.8–113.3 (49.7), 60–80 27.4–114.1 (55.9); women 20–29 14.5–249.8 (60.2), 30–39 21.4–191.5 (64.0), 40–49 23.8–195.5 (68.2), 50–59 20.8–144.9 (54.9), 60–80 22.6–173.5 (62.6); simplified limits men 20–49 12.3–79.6, men 50–80 23.5–114.7, women 30–80 21.9–186.0; low SHBG in 3.3% of men, 2.7% of women and 3.0% overall; 7.1% with diabetes vs 2.3% without (Table 4); low testosterone and low SHBG adjusted odds ratio 5.28 (Table 6). Second source: SHBG rises with age in men also in the Massachusetts Male Aging Study (Feldman 2002 abstract) and in the Labcorp age bands.",
         "usedOn":  [
-                       "/shbg-levels"
+                       "/shbg-levels",
+                       "/testosterone-men-vs-women"
                    ]
     },
     {
@@ -1377,7 +1385,7 @@
         "title":  "Sex Hormone-binding Globulin (test 082016)",
         "container":  "Labcorp test menu, page version read on 17 December 2026",
         "type":  "Commercial laboratory test information with reference intervals",
-        "verified":  "Checked 2026-12-17: page read: electrochemiluminescence immunoassay (ECLIA) on Roche cobas; reference intervals men 20–49 years 16.5–55.9 nmol/L, men older than 49 19.3–76.4, women 20–49 24.6–122.0, women older than 49 17.3–125.0; increased levels listed for hyperthyroidism, cirrhosis, pregnancy, oral contraceptive use, elderly men and antiepileptic drugs; decreased levels for obesity, polycystic ovary syndrome, hypothyroidism, elevated androgens and acromegaly; high-dose biotin can interfere. Second source: Wang 2021 (NHANES reference intervals, a different method and population).",
+        "verified":  "Checked 2026-12-17: page read in a browser (reference intervals, method and biotin note confirmed by eye on the live page the same day): electrochemiluminescence immunoassay (ECLIA) on Roche cobas; reference intervals men 20–49 years 16.5–55.9 nmol/L, men older than 49 19.3–76.4, women 20–49 24.6–122.0, women older than 49 17.3–125.0; increased levels listed for hyperthyroidism, cirrhosis, pregnancy, oral contraceptive use, elderly men and antiepileptic drugs; decreased levels for obesity, polycystic ovary syndrome, hypothyroidism, elevated androgens and acromegaly; high-dose biotin can interfere. Second source: Wang 2021 (NHANES reference intervals, a different method and population).",
         "accessed":  "2026-12-17",
         "usedOn":  [
                        "/shbg-levels"
@@ -1397,7 +1405,8 @@
         "accessed":  "2026-12-17",
         "verified":  "Checked 2026-12-17: full text read (PMC3845679): SHBG rose on combined oral contraceptives by a mean of 99.10 nmol/L (95% CI 86.44–111.75; 39 studies, 1,430 women on the pill; abstract: 99.08); by progestin type (Table III): first generation 89.06, second 35.84, third 136.76, fourth or unclassified 157.39 nmol/L; total testosterone −0.49 nmol/L; free testosterone relative change 0.39 (a mean decrease of 61%); lowest SHBG increase with second-generation progestins and 20–25 µg ethinyl estradiol. Funding: Pantarhei Bioscience; the first author is employed by the company and a co-author is its CEO. Second source: Labcorp lists oral contraceptive use among causes of increased SHBG.",
         "usedOn":  [
-                       "/shbg-levels"
+                       "/shbg-levels",
+                       "/testosterone-during-menstrual-cycle"
                    ]
     },
     {
@@ -1413,7 +1422,8 @@
         "accessed":  "2026-12-17",
         "verified":  "Checked 2026-12-17: abstract (PubMed): 74 men aged 19–74 (mean 51.4) drank 75 g of glucose with blood samples at 0, 30, 60, 90 and 120 minutes; mean testosterone fell by 25% (−4.2 nmol/L); 13.7 vs 16.5 nmol/L at 120 minutes vs baseline; 10 of 66 men (15%) with normal baseline levels fell below 9.7 nmol/L at one or more time points; SHBG, LH and cortisol unchanged. Full text not read (publisher). Second source: the Endocrine Society guideline 2018 abstract recommends fasting morning samples.",
         "usedOn":  [
-                       "/total-testosterone"
+                       "/total-testosterone",
+                       "/does-sugar-lower-testosterone"
                    ]
     },
     {
@@ -1642,6 +1652,709 @@
         "verified":  "Checked 2026-12-17: abstract (PubMed): 77 men with low total or free testosterone, normal digital rectal examination and PSA of 4.0 ng/mL or less (mean age 58) had sextant biopsies; prostate cancer in 14% (11/77) and in 10 men (29%) aged 60 or older; all Gleason 6 or 7. Full text not read. No comparison group; no second source used for these counts, the page names the design.",
         "usedOn":  [
                        "/testosterone-and-prostate-cancer"
+                   ]
+    },
+    {
+        "label":  "Röjdmark 1987, Hormone Research",
+        "url":  "https://pubmed.ncbi.nlm.nih.gov/3106181/",
+        "authors":  "Röjdmark S",
+        "year":  "1987",
+        "title":  "Influence of short-term fasting on the pituitary-testicular axis in normal men",
+        "container":  "Horm Res 25(3):140-6",
+        "doi":  "10.1159/000180645",
+        "pmid":  "3106181",
+        "type":  "Experimental study in healthy normal-weight men (three small groups, before-after design)",
+        "accessed":  "2026-12-17",
+        "verified":  "Checked 2026-12-17: abstract (PubMed): 10 healthy men of normal weight tested after an overnight fast (8 h) and after an additional 48 h of fasting; basal serum testosterone fell from 8.7 ± 0.7 to 5.7 ± 0.8 µg/L (p < 0.01) and LH from 6.9 to 5.0 U/L; blood glucose declined by 22%; 9 further men given 9 small oral glucose doses during a 56-hour fast had no fall in testosterone or LH; in 6 men GnRH raised testosterone by 55% after the 56-hour fast but not after the overnight fast. Full text not read (publisher). Second source: Klibanski 1981 and Kyung 1985 (abstracts) also found lower testosterone during fasting (same direction, other men and longer fasts).",
+        "usedOn":  [
+                       "/does-fasting-increase-testosterone"
+                   ]
+    },
+    {
+        "label":  "Röjdmark 1989, Acta Endocrinologica",
+        "url":  "https://pubmed.ncbi.nlm.nih.gov/2686332/",
+        "authors":  "Röjdmark S, Asplund A, Rössner S",
+        "year":  "1989",
+        "title":  "Pituitary-testicular axis in obese men during short-term fasting",
+        "container":  "Acta Endocrinol (Copenh) 121(5):727-32",
+        "doi":  "10.1530/acta.0.1210727",
+        "pmid":  "2686332",
+        "type":  "Experimental study (GnRH tests before and after a 56-hour fast; 9 obese and 8 non-obese men)",
+        "accessed":  "2026-12-17",
+        "verified":  "Checked 2026-12-17: abstract (PubMed): 9 massively obese men (BMI 39.0) and 8 non-obese men (BMI 22.2) had two GnRH tests, after an overnight fast and after 56 h without food; in the non-obese men fasting increased the GnRH-elicited LH response by 67% and the testosterone response by 180% (incremental areas 111 ± 61 vs 311 ± 49 µg/L·min); in the obese men the LH response rose by 26% and the testosterone response did not change. The 180% describes a stimulated response, not resting levels. Full text not read. Second source: Röjdmark 1987 (abstract) found the same pattern in other men: a larger testosterone response to GnRH (55%) with lower resting testosterone after a 56-hour fast.",
+        "usedOn":  [
+                       "/does-fasting-increase-testosterone"
+                   ]
+    },
+    {
+        "label":  "Klibanski 1981, JCEM",
+        "url":  "https://pubmed.ncbi.nlm.nih.gov/6788791/",
+        "authors":  "Klibanski A, Beitins IZ, Badger T, Little R, McArthur JW",
+        "year":  "1981",
+        "title":  "Reproductive function during fasting in men",
+        "container":  "J Clin Endocrinol Metab 53(2):258-63",
+        "doi":  "10.1210/jcem-53-2-258",
+        "pmid":  "6788791",
+        "type":  "Fasting study (6 obese men, 18 days: 3 control, 10 fasting, 5 refeeding)",
+        "accessed":  "2026-12-17",
+        "verified":  "Checked 2026-12-17: abstract (PubMed): six men 20–74% over ideal body weight, 10-day total fast; serum testosterone significantly lower (P < 0.025) by fasting day 9 than in the control period; serum FSH lower, LH unchanged, urinary LH and FSH higher. The abstract gives no testosterone values. Full text not read. Second source: Kyung 1985 (same group, 14 other men) reports the decline again.",
+        "usedOn":  [
+                       "/does-fasting-increase-testosterone"
+                   ]
+    },
+    {
+        "label":  "Kyung 1985, JCEM",
+        "url":  "https://pubmed.ncbi.nlm.nih.gov/3920232/",
+        "authors":  "Kyung NH, Barkan A, Klibanski A, et al.",
+        "year":  "1985",
+        "title":  "Effect of carbohydrate supplementation on reproductive hormones during fasting in men",
+        "container":  "J Clin Endocrinol Metab 60(5):827-35",
+        "doi":  "10.1210/jcem-60-5-827",
+        "pmid":  "3920232",
+        "type":  "Fasting study (14 mildly obese men, 10-day fast with 0, 15 or 45 g carbohydrate a day)",
+        "accessed":  "2026-12-17",
+        "verified":  "Checked 2026-12-17: abstract (PubMed): 14 mildly obese men aged 24–54, 14–69% above ideal body weight; group I (n = 6) no carbohydrate, group II (n = 4) 15 g and group III (n = 4) 45 g a day during a 10-day fast; neither dose of carbohydrate prevented the decline in total and free testosterone; serum LH did not change. The abstract gives no testosterone values. Full text not read. Second source: Klibanski 1981 (abstract).",
+        "usedOn":  [
+                       "/does-fasting-increase-testosterone"
+                   ]
+    },
+    {
+        "label":  "Moro 2016, Journal of Translational Medicine",
+        "url":  "https://pmc.ncbi.nlm.nih.gov/articles/PMC5064803/",
+        "authors":  "Moro T, Tinsley G, Bianco A, et al.",
+        "year":  "2016",
+        "title":  "Effects of eight weeks of time-restricted feeding (16/8) on basal metabolism, maximal strength, body composition, inflammation, and cardiovascular risk factors in resistance-trained males",
+        "container":  "J Transl Med 14(1):290",
+        "doi":  "10.1186/s12967-016-1044-0",
+        "pmid":  "27737674",
+        "pmcid":  "PMC5064803",
+        "type":  "Randomized trial (single-blind), 34 resistance-trained men",
+        "accessed":  "2026-12-17",
+        "verified":  "Checked 2026-12-17: full text read (PMC5064803): 34 resistance-trained men (age 29.21 ± 3.8) randomized to time-restricted feeding (meals at 1, 4 and 8 pm; n = 17) or normal diet (8 am, 1 pm, 8 pm; n = 17), matched for calories, 8 weeks with resistance training; Table 3: total testosterone 21.26 ± 6.51 to 16.86 ± 4.25 nmol/L in the TRF group (p = 0.0001) and 18.60 ± 5.68 to 18.85 ± 4.57 in the normal-diet group (n.s.), interaction p = 0.0476; fat mass fell, fat-free mass and strength were maintained; testosterone by electrochemiluminescence immunoassay (Roche). Second source: Cienfuegos 2022 (full text) lists the trial among four that found lower total or free testosterone with 8-hour eating windows.",
+        "usedOn":  [
+                       "/does-fasting-increase-testosterone"
+                   ]
+    },
+    {
+        "label":  "Moro 2021, Medicine and Science in Sports and Exercise",
+        "url":  "https://pmc.ncbi.nlm.nih.gov/articles/PMC10115489/",
+        "authors":  "Moro T, Tinsley G, Pacelli FQ, Marcolin G, Bianco A, Paoli A",
+        "year":  "2021",
+        "title":  "Twelve Months of Time-restricted Eating and Resistance Training Improves Inflammatory Markers and Cardiometabolic Risk Factors",
+        "container":  "Med Sci Sports Exerc 53(12):2577-2585",
+        "doi":  "10.1249/MSS.0000000000002738",
+        "pmid":  "34649266",
+        "pmcid":  "PMC10115489",
+        "type":  "Randomized trial (single-blind, 12 months), continuation of Moro 2016",
+        "accessed":  "2026-12-17",
+        "verified":  "Checked 2026-12-17: full text read (PMC10115489): 26 of the 34 men of the 2016 trial continued, 6 withdrew, 10 per group completed 12 months; Table 3: total testosterone 19.55 ± 6.35 (baseline), 15.83 ± 3.89 (2 months) and 14.61 ± 0.63 nmol/L (12 months) with time-restricted eating and 18.21, 18.79 and 18.97 nmol/L with normal meal times; the text gives the falls as 3.12% and 16.81%, which do not match the table means, so the page shows the table means; the TRE group spontaneously ate fewer calories and lost weight; authors declare no conflict of interest. Second source: Cienfuegos 2022 (full text).",
+        "usedOn":  [
+                       "/does-fasting-increase-testosterone"
+                   ]
+    },
+    {
+        "label":  "Cienfuegos 2022, Nutrients",
+        "url":  "https://pmc.ncbi.nlm.nih.gov/articles/PMC9182756/",
+        "authors":  "Cienfuegos S, Corapi S, Gabel K, et al.",
+        "year":  "2022",
+        "title":  "Effect of Intermittent Fasting on Reproductive Hormone Levels in Females and Males: A Review of Human Trials",
+        "container":  "Nutrients 14(11):2343",
+        "doi":  "10.3390/nu14112343",
+        "pmid":  "35684143",
+        "pmcid":  "PMC9182756",
+        "type":  "Narrative review of human trials",
+        "accessed":  "2026-12-17",
+        "verified":  "Checked 2026-12-17: full text read (PMC9182756): four clinical trials have examined fasting and testosterone in men, all with 8 h time-restricted eating, each in physically active, lean, young men; total testosterone fell in three and free testosterone in one after 4 to 44 weeks; weight loss 1–3%; fat-free mass unchanged and strength not compromised; only one trial measured SHBG (unchanged); the trials were small (n = 16–107) and measured hormones as secondary outcomes.",
+        "usedOn":  [
+                       "/does-fasting-increase-testosterone"
+                   ]
+    },
+    {
+        "label":  "Poursalehian 2024, PLOS ONE",
+        "url":  "https://pmc.ncbi.nlm.nih.gov/articles/PMC11115274/",
+        "authors":  "Poursalehian M, Mohseni S, Shadman Z, et al.",
+        "year":  "2024",
+        "title":  "Impact of Ramadan fasting on serum levels of major endocrinology hormonal and biochemical parameters in healthy non-athlete adults: A systematic review and meta-analyses",
+        "container":  "PLoS One 19(5):e0299695",
+        "doi":  "10.1371/journal.pone.0299695",
+        "pmid":  "38781203",
+        "pmcid":  "PMC11115274",
+        "type":  "Systematic review and meta-analysis of observational studies",
+        "accessed":  "2026-12-17",
+        "verified":  "Checked 2026-12-17: full text read (PMC11115274): 35 articles, 1,107 healthy non-athlete adults; 8 studies assessed testosterone, LH and FSH in men during Ramadan; pooled data showed no significant change in testosterone, with high heterogeneity between studies; included study designs were observational, case-control and quasi-controlled (before and after Ramadan).",
+        "usedOn":  [
+                       "/does-fasting-increase-testosterone"
+                   ]
+    },
+    {
+        "label":  "Ho 1988, Journal of Clinical Investigation",
+        "url":  "https://pubmed.ncbi.nlm.nih.gov/3127426/",
+        "authors":  "Ho KY, Veldhuis JD, Johnson ML, et al.",
+        "year":  "1988",
+        "title":  "Fasting enhances growth hormone secretion and amplifies the complex rhythms of growth hormone secretion in man",
+        "container":  "J Clin Invest 81(4):968-75",
+        "doi":  "10.1172/JCI113450",
+        "pmid":  "3127426",
+        "pmcid":  "PMC329619",
+        "type":  "Experimental study (6 men, 24-hour sampling on a fed day and on days 1 and 5 of a 5-day fast)",
+        "accessed":  "2026-12-17",
+        "verified":  "Checked 2026-12-17: abstract (PubMed): six normal adult men; the 5-day fast increased GH pulse frequency (5.8 vs 9.9 pulses/24 h), 24-h integrated GH concentration (2.82 vs 8.75 µg·min/mL) and maximal pulse amplitude (5.9 vs 12.3 ng/mL); somatomedin C fell from 1.31 to 0.77 U/mL (day 1 vs day 5). The PMC copy is a scan without machine-readable text; full text not read. No second source for these values; the page names the study size.",
+        "usedOn":  [
+                       "/does-fasting-increase-testosterone"
+                   ]
+    },
+    {
+        "label":  "Cangemi 2010, Aging Cell",
+        "url":  "https://pmc.ncbi.nlm.nih.gov/articles/PMC3569090/",
+        "authors":  "Cangemi R, Friedmann AJ, Holloszy JO, Fontana L",
+        "year":  "2010",
+        "title":  "Long-term effects of calorie restriction on serum sex-hormone concentrations in men",
+        "container":  "Aging Cell 9(2):236-42",
+        "doi":  "10.1111/j.1474-9726.2010.00553.x",
+        "pmid":  "20096034",
+        "pmcid":  "PMC3569090",
+        "type":  "Cross-sectional comparison of three groups of men (24 each)",
+        "accessed":  "2026-12-17",
+        "verified":  "Checked 2026-12-17: full text read (PMC3569090): 24 men (mean age 51.5) practising calorie restriction with adequate nutrition for 7.4 years on average, 24 endurance runners and 24 sedentary men on Western diets; Table 2: total testosterone 12.0 ± 5.3, 18.8 ± 3.6 and 17.6 ± 6.3 nmol/L; SHBG higher in the calorie restriction group; testosterone by enzyme immunoassay. Single cross-sectional study; no independent second source for these values, the page names the design and the group sizes.",
+        "usedOn":  [
+                       "/does-fasting-increase-testosterone"
+                   ]
+    },
+    {
+        "label":  "Corona 2013, European Journal of Endocrinology",
+        "url":  "https://pubmed.ncbi.nlm.nih.gov/23482592/",
+        "authors":  "Corona G, Rastrelli G, Monami M, et al.",
+        "year":  "2013",
+        "title":  "Body weight loss reverts obesity-associated hypogonadotropic hypogonadism: a systematic review and meta-analysis",
+        "container":  "Eur J Endocrinol 168(6):829-43",
+        "doi":  "10.1530/EJE-12-0955",
+        "pmid":  "23482592",
+        "type":  "Systematic review and meta-analysis (24 studies)",
+        "accessed":  "2026-12-17",
+        "verified":  "Checked 2026-12-17: abstract (PubMed): 24 of 266 retrieved articles included; low-calorie diets and bariatric surgery were both associated with a significant increase in total testosterone, larger after surgery; the rise was greater with more weight lost and in younger, non-diabetic men with more obesity. The abstract gives the increases without units, so the page uses no number from it. Full text not read.",
+        "usedOn":  [
+                       "/does-fasting-increase-testosterone"
+                   ]
+    },
+    {
+        "label":  "Thistle 2017, Andrology (NHANES)",
+        "url":  "https://pmc.ncbi.nlm.nih.gov/articles/PMC5660879/",
+        "authors":  "Thistle JE, Graubard BI, Braunlin M, et al.",
+        "year":  "2017",
+        "title":  "Marijuana use and serum testosterone concentrations among U.S. males",
+        "container":  "Andrology 5(4):732-738",
+        "doi":  "10.1111/andr.12358",
+        "pmid":  "28395129",
+        "pmcid":  "PMC5660879",
+        "type":  "Cross-sectional analysis of a national survey (NHANES 2011–2012, 1,577 men aged 18–59)",
+        "accessed":  "2026-12-17",
+        "verified":  "Checked 2026-12-17: full text read (PMC5660879): testosterone by isotope dilution LC-MS/MS; 66.2% ever used marijuana, 26.6% of ever users current use; Table 3 adjusted means: never users 3.70 ng/mL (614 men), ever users 3.69 (963); by time since last use: more than 5 years 3.65 (372), 1–5 years 3.73 (124), 1 month–1 year 3.89 (163), within 1 month 3.97 (300), p for trend 0.19 adjusted; time since last regular use p for trend 0.02; Table 4: men 18–29 ever 4.03 vs never 4.35 ng/mL, men 30 and older 3.51 vs 3.41, confidence intervals overlapping; adjusted for age, race and ethnicity, BMI, physical activity, smoking, diabetes, fasting length and time of blood draw; funded by the NCI intramural programme. Second source: Belladelli 2021 and Marquardt Filho 2027 (meta-analyses, abstracts) found no significant testosterone difference between users and non-users.",
+        "usedOn":  [
+                       "/does-weed-lower-testosterone"
+                   ]
+    },
+    {
+        "label":  "Gundersen 2015, American Journal of Epidemiology",
+        "url":  "https://pubmed.ncbi.nlm.nih.gov/26283092/",
+        "authors":  "Gundersen TD, Jørgensen N, Andersson AM, et al.",
+        "year":  "2015",
+        "title":  "Association Between Use of Marijuana and Male Reproductive Hormones and Semen Quality: A Study Among 1,215 Healthy Young Men",
+        "container":  "Am J Epidemiol 182(6):473-81",
+        "doi":  "10.1093/aje/kwv135",
+        "pmid":  "26283092",
+        "type":  "Cross-sectional study (1,215 Danish men aged 18–28 at the military fitness examination, 2008–2012)",
+        "accessed":  "2026-12-17",
+        "verified":  "Checked 2026-12-17: abstract (PubMed): 45% had smoked marijuana within the last 3 months; use more than once per week was associated with a 28% (95% CI -48 to -1) lower sperm concentration and a 29% lower total sperm count; with other recreational drugs 52% and 55%; marijuana smokers had higher testosterone, within the same range as cigarette smokers. The abstract gives no testosterone values. Full text not read. Second source: Thistle 2017 (full text) also found slightly higher testosterone in recent users, with overlapping confidence intervals.",
+        "usedOn":  [
+                       "/does-weed-lower-testosterone"
+                   ]
+    },
+    {
+        "label":  "Belladelli 2021, Andrology",
+        "url":  "https://pubmed.ncbi.nlm.nih.gov/33251770/",
+        "authors":  "Belladelli F, Del Giudice F, Kasman A, et al.",
+        "year":  "2021",
+        "title":  "The association between cannabis use and testicular function in men: A systematic review and meta-analysis",
+        "container":  "Andrology 9(2):503-510",
+        "doi":  "10.1111/andr.12953",
+        "pmid":  "33251770",
+        "type":  "Systematic review and meta-analysis of population-based retrospective cohort studies",
+        "accessed":  "2026-12-17",
+        "verified":  "Checked 2026-12-17: abstract (PubMed): 9 studies, 4,014 men with semen data and 4,787 with hormone data; abnormal semen parameters in 44.9% of 1,158 users vs 24.5% of 2,856 non-users, relative risk 1.159 (95% CI 0.840 to 1.599, P = 0.369); testosterone standardized mean difference -0.139 (95% CI -0.413 to 0.134, P = 0.318); FSH -0.142 (P = 0.005); LH -0.318 (P = 0.206). Full text not read. Second source: Marquardt Filho 2027 (abstract), a later meta-analysis, also found no testosterone difference.",
+        "usedOn":  [
+                       "/does-weed-lower-testosterone"
+                   ]
+    },
+    {
+        "label":  "Marquardt Filho 2027, International Brazilian Journal of Urology",
+        "url":  "https://pubmed.ncbi.nlm.nih.gov/43012629/",
+        "authors":  "Marquardt N Filho, Felkl OR, Veiga DM, et al.",
+        "year":  "2027",
+        "title":  "Exploring the Association Between Cannabis Use and Male Reproductive Parameters: A Systematic Review and Meta-Analysis",
+        "container":  "Int Braz J Urol 53(1)",
+        "pmid":  "43012629",
+        "type":  "Systematic review and meta-analysis (PROSPERO CRD420251132635)",
+        "accessed":  "2026-12-17",
+        "verified":  "Checked 2026-12-17: abstract (PubMed; issue dated 2027): searches August–September 2025; 18 studies with 5,766 patients for sperm outcomes and 21,066 patients (mean age 37.4) for hormone outcomes; users smoked more than one joint per week; lower sperm morphology in users (mean difference -1.02); no differences in testosterone, FSH or LH; SHBG higher in users. Full text not read. Second source: Belladelli 2021 (abstract). The DOI listed by PubMed did not resolve on 2026-12-17 (not yet registered), so the entry links to PubMed only.",
+        "usedOn":  [
+                       "/does-weed-lower-testosterone"
+                   ]
+    },
+    {
+        "label":  "Payne 2019, Journal of Urology",
+        "url":  "https://pmc.ncbi.nlm.nih.gov/articles/PMC7385722/",
+        "authors":  "Payne KS, Mazur DJ, Hotaling JM, Pastuszak AW",
+        "year":  "2019",
+        "title":  "Cannabis and Male Fertility: A Systematic Review",
+        "container":  "J Urol 202(4):674-681",
+        "doi":  "10.1097/JU.0000000000000248",
+        "pmid":  "30916627",
+        "pmcid":  "PMC7385722",
+        "type":  "Systematic review (PubMed/MEDLINE search, no meta-analysis)",
+        "accessed":  "2026-12-17",
+        "verified":  "Checked 2026-12-17: full text read (PMC7385722): effects of cannabis on testosterone widely variable and inconclusive across studies; LH consistently lowered, FSH unchanged; describes Kolodny 1974 (20 chronic users, significantly lower testosterone than never users) and Mendelson 1974 (27 chronic users given marijuana for 21 days, no significant change). The page uses these two only as described by the review; their numbers stay off the page because the original full texts were not read (the review prints the Kolodny means in ng/ml, which does not fit the values).",
+        "usedOn":  [
+                       "/does-weed-lower-testosterone"
+                   ]
+    },
+    {
+        "label":  "Block 1991, Drug and Alcohol Dependence",
+        "url":  "https://pubmed.ncbi.nlm.nih.gov/1935564/",
+        "authors":  "Block RI, Farinpour R, Schlechte JA",
+        "year":  "1991",
+        "title":  "Effects of chronic marijuana use on testosterone, luteinizing hormone, follicle stimulating hormone, prolactin and cortisol in men and women",
+        "container":  "Drug Alcohol Depend 28(2):121-8",
+        "doi":  "10.1016/0376-8716(91)90068-a",
+        "pmid":  "1935564",
+        "type":  "Cross-sectional comparison of users and non-users (93 men and 56 women)",
+        "accessed":  "2026-12-17",
+        "verified":  "Checked 2026-12-17: abstract (PubMed): 93 men and 56 women, mean age 23.5; frequent, moderate and infrequent users (27, 18 and 30) and 74 non-using controls; chronic marijuana use showed no significant effect on hormone concentrations in men or women. Full text not read.",
+        "usedOn":  [
+                       "/does-weed-lower-testosterone"
+                   ]
+    },
+    {
+        "label":  "Cushman 1975, American Journal of Drug and Alcohol Abuse",
+        "url":  "https://pubmed.ncbi.nlm.nih.gov/1211384/",
+        "authors":  "Cushman P Jr",
+        "year":  "1975",
+        "title":  "Plasma testosterone levels in healthy male marijuana smokers",
+        "container":  "Am J Drug Alcohol Abuse 2(2):269-75",
+        "doi":  "10.3109/00952997509002740",
+        "pmid":  "1211384",
+        "type":  "Cross-sectional comparison (25 student users, 13 controls)",
+        "accessed":  "2026-12-17",
+        "verified":  "Checked 2026-12-17: abstract (PubMed): 25 healthy male university students who smoked marijuana at least once weekly (average 5.1 joints per week); testosterone, FSH and LH within the normal range, means not significantly different from 13 controls. Full text not read.",
+        "usedOn":  [
+                       "/does-weed-lower-testosterone"
+                   ]
+    },
+    {
+        "label":  "Davis 2025, Journal of Sexual Medicine",
+        "url":  "https://pubmed.ncbi.nlm.nih.gov/40121549/",
+        "authors":  "Davis R, Hershenhouse J, Maas M, Loh-Doyle J, Asanad K",
+        "year":  "2025",
+        "title":  "Association of cannabis abuse/dependence on risks of erectile dysfunction and testosterone deficiency using a large claims database analysis",
+        "container":  "J Sex Med 22(5):711-718",
+        "doi":  "10.1093/jsxmed/qdaf043",
+        "pmid":  "40121549",
+        "type":  "Retrospective cohort study in a claims database (TriNetX), propensity-score matched",
+        "accessed":  "2026-12-17",
+        "verified":  "Checked 2026-12-17: abstract (PubMed): men 18 and older, 29,442 with a cannabis abuse or dependence diagnosis and 29,442 matched men without (2005–2024); testosterone deficiency (testosterone below 300 ng/dL) at 3 months to 1 year 0.2% vs 0.1%, RR 2.19 (1.45 to 3.31); at 3–5 years only erectile dysfunction remained significant; no association with TRT; diagnosis codes used as proxies for cannabis use. Full text not read.",
+        "usedOn":  [
+                       "/does-weed-lower-testosterone"
+                   ]
+    },
+    {
+        "label":  "Zhang 2025, International Journal of Impotence Research",
+        "url":  "https://pubmed.ncbi.nlm.nih.gov/38834872/",
+        "authors":  "Zhang Y, Su Y, Tang Z, Li L",
+        "year":  "2025",
+        "title":  "The impact of cannabis use on erectile dysfunction and sex hormones: a Mendelian randomization analysis",
+        "container":  "Int J Impot Res 37(8):587-594",
+        "doi":  "10.1038/s41443-024-00925-3",
+        "pmid":  "38834872",
+        "type":  "Mendelian randomization analysis of genome-wide association data (FinnGen, UK Biobank)",
+        "accessed":  "2026-12-17",
+        "verified":  "Checked 2026-12-17: abstract (PubMed): no causal relationship between genetically predicted cannabis use disorder or lifetime cannabis use and bioavailable testosterone (CUD beta 0.00, P = 0.90; lifetime use beta 0.02, P = 0.46), estradiol, FSH, LH or erectile dysfunction. Full text not read.",
+        "usedOn":  [
+                       "/does-weed-lower-testosterone"
+                   ]
+    },
+    {
+        "label":  "Gagliano-Jucá 2019, Endocrine",
+        "url":  "https://pmc.ncbi.nlm.nih.gov/articles/PMC6445266/",
+        "authors":  "Gagliano-Jucá T, Li Z, Pencina KM, et al.",
+        "year":  "2019",
+        "title":  "Oral glucose load and mixed meal feeding lowers testosterone levels in healthy eugonadal men",
+        "container":  "Endocrine 63(1):149-156",
+        "doi":  "10.1007/s12020-018-1741-y",
+        "pmid":  "30191441",
+        "pmcid":  "PMC6445266",
+        "type":  "Experimental study with two cohorts (glucose tolerance test and mixed meal test), testosterone by LC-MS/MS",
+        "accessed":  "2026-12-17",
+        "verified":  "Checked 2026-12-17: full text read (PMC6445266): OGTT cohort 51 men (median age 69, range 40–97) without prediabetes or diabetes, mean baseline 552 ng/dL, mean nadir 452 ± 22 ng/dL (18% reduction), 5 of 47 men with at least one value below 300 ng/dL, 41 of 47 below baseline at some point, 73% still below baseline at 120 min; MMTT cohort 9 men (median age 31) given a liquid meal replacement (Ensure Plus, 58% carbohydrate), mean baseline 465 ng/dL, nadir 342 ± 34 ng/dL (26% reduction), mean falls 13.6%, 21.4% and 14.9% at 20, 60 and 120 min, 5 of 9 below 300 ng/dL, all values back to normal at 150 min; LC-MS/MS in a CDC-certified laboratory; funded by National Institute on Aging intramural grants. Second source: Caronia 2013 (abstract) found a 25% fall after 75 g glucose in 74 other men.",
+        "usedOn":  [
+                       "/does-sugar-lower-testosterone"
+                   ]
+    },
+    {
+        "label":  "Iranmanesh 2012, American Journal of Physiology",
+        "url":  "https://pubmed.ncbi.nlm.nih.gov/22252939/",
+        "authors":  "Iranmanesh A, Lawson D, Veldhuis JD",
+        "year":  "2012",
+        "title":  "Glucose ingestion acutely lowers pulsatile LH and basal testosterone secretion in men",
+        "container":  "Am J Physiol Endocrinol Metab 302(6):E724-30",
+        "doi":  "10.1152/ajpendo.00520.2011",
+        "pmid":  "22252939",
+        "pmcid":  "PMC3311294",
+        "type":  "Randomized crossover study (glucose vs water), 57 healthy men",
+        "accessed":  "2026-12-17",
+        "verified":  "Checked 2026-12-17: abstract (PubMed): prospectively randomized crossover comparison of glucose vs water ingestion in 57 healthy men aged 19–78 with BMI 20–39; glucose reduced basal (non-pulsatile) and total testosterone secretion (P < 0.001) and pulsatile LH secretion (P = 0.043); within 120 min, testosterone fell by 86 ng/dL for each unit fall in LH. The PMC record has no machine-readable body; full text not read.",
+        "usedOn":  [
+                       "/does-sugar-lower-testosterone"
+                   ]
+    },
+    {
+        "label":  "Van de Velde 2020, Clinical Endocrinology",
+        "url":  "https://pubmed.ncbi.nlm.nih.gov/31821582/",
+        "authors":  "Van de Velde F, Reyns T, Toye K, et al.",
+        "year":  "2020",
+        "title":  "The effects of age and obesity on postprandial dynamics of serum testosterone levels in men",
+        "container":  "Clin Endocrinol (Oxf) 92(3):214-221",
+        "doi":  "10.1111/cen.14141",
+        "pmid":  "31821582",
+        "type":  "Experimental study (solid mixed meal tolerance test, 43 men), total testosterone by LC-MS/MS",
+        "accessed":  "2026-12-17",
+        "verified":  "Checked 2026-12-17: abstract (PubMed): 43 men had a solid mixed meal; total and free testosterone lower at 30, 60 and 120 min than fasting (P < .005); maximum mean decreases at 60 min of 15 ± 15% (total) and 17 ± 16% (free); smaller decreases in men older than 40 and in men with obesity; SHBG unchanged; total testosterone by LC-MS/MS, free testosterone calculated. Full text not read. Second source: Gagliano-Jucá 2019 (full text) also found the largest fall at about 60 min.",
+        "usedOn":  [
+                       "/does-sugar-lower-testosterone"
+                   ]
+    },
+    {
+        "label":  "Dhindsa 2024, Journal of Investigative Medicine",
+        "url":  "https://pubmed.ncbi.nlm.nih.gov/38644376/",
+        "authors":  "Dhindsa S, Ghanim H, McPhaul MJ, Ghoshal AK, Dandona P",
+        "year":  "2024",
+        "title":  "Glucose ingestion does not lower testosterone concentrations in men on testosterone therapy",
+        "container":  "J Investig Med 72(5):487-491",
+        "doi":  "10.1177/10815589241252510",
+        "pmid":  "38644376",
+        "type":  "Secondary analysis of a treatment study (14 hypogonadal men with type 2 diabetes)",
+        "accessed":  "2026-12-17",
+        "verified":  "Checked 2026-12-17: abstract (PubMed): 14 hypogonadal men with type 2 diabetes (mean age 53, BMI 38) drank 75 g glucose before and after 23 weeks of intramuscular testosterone; before therapy testosterone fell significantly (p = 0.04), nadir at 1 h, back to baseline by 2 h; on therapy no change; change at 60 min -11 ± 10% vs 0 ± 16% (p = 0.05). Full text not read.",
+        "usedOn":  [
+                       "/does-sugar-lower-testosterone"
+                   ]
+    },
+    {
+        "label":  "Chen 2018, Reproductive Biology and Endocrinology (NHANES)",
+        "url":  "https://pmc.ncbi.nlm.nih.gov/articles/PMC6015465/",
+        "authors":  "Chen L, Xie YM, Pei JH, et al.",
+        "year":  "2018",
+        "title":  "Sugar-sweetened beverage intake and serum testosterone levels in adult males 20-39 years old in the United States",
+        "container":  "Reprod Biol Endocrinol 16(1):61",
+        "doi":  "10.1186/s12958-018-0378-2",
+        "pmid":  "29935533",
+        "pmcid":  "PMC6015465",
+        "type":  "Cross-sectional analysis of a national survey (NHANES 2011–2012, 545 men aged 20–39)",
+        "accessed":  "2026-12-17",
+        "verified":  "Checked 2026-12-17: full text read (PMC6015465): 545 men, 59 (9.6%) with testosterone below 231 ng/dL; sugar-sweetened beverage intake from 24-hour dietary recalls in quartiles (≤137, 138–272, 273–441, ≥442 kcal/day); Table 2 adjusted odds ratios of low testosterone vs Q1: 1.96 (0.84–4.59), 2.20 (0.56–8.70) and 2.29 (1.04–5.02, p = 0.041); adjusted for age, race, income, cotinine, BMI, heavy drinking and physical activity; BMI 25 or more aOR 3.68; authors note that the cross-sectional design cannot show causality. Single survey analysis; no second source for these odds ratios.",
+        "usedOn":  [
+                       "/does-sugar-lower-testosterone"
+                   ]
+    },
+    {
+        "label":  "Nassan 2021, Human Reproduction",
+        "url":  "https://pubmed.ncbi.nlm.nih.gov/34585250/",
+        "authors":  "Nassan FL, Priskorn L, Salas-Huetos A, et al.",
+        "year":  "2021",
+        "title":  "Association between intake of soft drinks and testicular function in young men",
+        "container":  "Hum Reprod 36(12):3036-3048",
+        "doi":  "10.1093/humrep/deab179",
+        "pmid":  "34585250",
+        "pmcid":  "PMC8600659",
+        "type":  "Cross-sectional study (2,935 young Danish men, 2008–2017)",
+        "accessed":  "2026-12-17",
+        "verified":  "Checked 2026-12-17: abstract (PubMed): 2,935 men, median age 19; highest sugar-sweetened beverage intake (median 1.1 servings, about 220 ml a day) vs none: 13.2 million/ml lower median sperm concentration, 28 million lower total count, 12 pg/ml lower inhibin B; total and free testosterone were measured, and the abstract names no association for them; authors note the cross-sectional design limits causal inference; no conflict of interest. Full text not read (PMC record without machine-readable body).",
+        "usedOn":  [
+                       "/does-sugar-lower-testosterone"
+                   ]
+    },
+    {
+        "label":  "Kiwitt-Cárdenas 2022, Revista Internacional de Andrología",
+        "url":  "https://pubmed.ncbi.nlm.nih.gov/35545500/",
+        "authors":  "Kiwitt-Cárdenas J, Arense-Gonzalo JJ, Mendiola-Olivares J, Adoamnei E, Torres-Cantero AM",
+        "year":  "2022",
+        "title":  "Sugar-sweetened beverage intake in relation to reproductive parameters in young men",
+        "container":  "Rev Int Androl 20 Suppl 1:S39-S47",
+        "doi":  "10.1016/j.androl.2021.04.001",
+        "pmid":  "35545500",
+        "type":  "Cross-sectional study (209 men aged 18–23, Murcia, Spain)",
+        "accessed":  "2026-12-17",
+        "verified":  "Checked 2026-12-17: abstract (PubMed): 209 men; highest vs lowest quartile of sugar-sweetened beverage intake: a higher percentage of morphologically normal sperm (abstract: 37.4%, 95% CI 6.1 to 68.3) and 9.5% higher estradiol (p for trend 0.047 each); intake unrelated to other semen parameters or reproductive hormone levels, testosterone included. Full text not read.",
+        "usedOn":  [
+                       "/does-sugar-lower-testosterone"
+                   ]
+    },
+    {
+        "label":  "Geniole 2020, Hormones and Behavior (meta-analysis)",
+        "url":  "https://pubmed.ncbi.nlm.nih.gov/31785281/",
+        "authors":  "Geniole SN, Bird BM, McVittie JS, Purcell RB, Archer J, Carré JM",
+        "year":  "2020",
+        "title":  "Is testosterone linked to human aggression? A meta-analytic examination of the relationship between baseline, dynamic, and manipulated testosterone on human aggression",
+        "container":  "Horm Behav 123:104644",
+        "doi":  "10.1016/j.yhbeh.2019.104644",
+        "pmid":  "31785281",
+        "type":  "Meta-analysis (baseline, change and manipulation studies)",
+        "accessed":  "2026-12-17",
+        "verified":  "Checked 2026-12-17: abstract (PubMed): baseline testosterone and aggression r = 0.054 (95% CI 0.028 to 0.080); men r = 0.071 (0.041 to 0.101), women r = 0.002 (-0.041 to 0.044); changes in testosterone and aggression r = 0.108 (0.041 to 0.174), men r = 0.162 (0.076 to 0.246), women r = 0.010 (-0.090 to 0.109); studies that manipulated testosterone r = 0.046 (-0.015 to 0.108), not significant. The abstract gives no study counts; full text not read (no PMC copy). Second source: Chegeni 2021 (full text) found a small effect of steroid administration on self-reported aggression only, not on observer-reported aggression.",
+        "usedOn":  [
+                       "/does-testosterone-make-you-aggressive"
+                   ]
+    },
+    {
+        "label":  "Chegeni 2021, Psychopharmacology (meta-analysis)",
+        "url":  "https://pmc.ncbi.nlm.nih.gov/articles/PMC8233285/",
+        "authors":  "Chegeni R, Pallesen S, McVeigh J, Sagoe D",
+        "year":  "2021",
+        "title":  "Anabolic-androgenic steroid administration increases self-reported aggression in healthy males: a systematic review and meta-analysis of experimental studies",
+        "container":  "Psychopharmacology (Berl) 238(7):1911-1922",
+        "doi":  "10.1007/s00213-021-05818-7",
+        "pmid":  "33745011",
+        "pmcid":  "PMC8233285",
+        "type":  "Systematic review and meta-analysis of 12 randomized controlled trials",
+        "accessed":  "2026-12-17",
+        "verified":  "Checked 2026-12-17: full text read (PMC8233285): 12 placebo-controlled trials, 562 healthy men, mostly testosterone; self-reported aggression with all 12 trials g = 0.081 (95% CI -0.111 to 0.273, p = .408), after excluding one outlier (Björkqvist 1994) g = 0.171 (0.029 to 0.312, k = 11, p = .018); single-dose trials g = 0.291 (k = 4, fixed effect); doses over 500 mg g = 0.191 (p = .059, k = 5); longer use (3 days to 14 weeks) g = 0.100 (p = .273); observer-reported aggression g = 0.157 (k = 3, p = .469); Table 1 lists Carré 2017 as one 150 mg dose of testosterone gel with the Point Subtraction Aggression Paradigm. No competing interests. Second source: Geniole 2020 (abstract) found a non-significant pooled effect of manipulated testosterone (r = 0.046).",
+        "usedOn":  [
+                       "/does-testosterone-make-you-aggressive"
+                   ]
+    },
+    {
+        "label":  "Tricker 1996, JCEM",
+        "url":  "https://pubmed.ncbi.nlm.nih.gov/8855834/",
+        "authors":  "Tricker R, Casaburi R, Storer TW, et al.",
+        "year":  "1996",
+        "title":  "The effects of supraphysiological doses of testosterone on angry behavior in healthy eugonadal men--a clinical research center study",
+        "container":  "J Clin Endocrinol Metab 81(10):3754-8",
+        "doi":  "10.1210/jcem.81.10.8855834",
+        "pmid":  "8855834",
+        "type":  "Randomized double-blind placebo-controlled trial (43 men, 10 weeks)",
+        "accessed":  "2026-12-17",
+        "verified":  "Checked 2026-12-17: abstract (PubMed): 43 eugonadal men aged 19 to 40, randomized to placebo or 600 mg testosterone enanthate a week, with or without strength training, for 10 weeks; Multi-Dimensional Anger Inventory (5 subdomains), Mood Inventory and an Observer Mood Inventory filled in by a spouse, partner or parent; no differences between placebo and testosterone in any anger subdomain, no significant changes in mood ratings. US public funding (NIH). Full text not read. Second source: Chegeni 2021 (full text) lists the trial (40 analysed) with no effect on any anger subscale.",
+        "usedOn":  [
+                       "/does-testosterone-make-you-aggressive"
+                   ]
+    },
+    {
+        "label":  "Pope 2000, Archives of General Psychiatry",
+        "url":  "https://pubmed.ncbi.nlm.nih.gov/10665615/",
+        "authors":  "Pope HG Jr, Kouri EM, Hudson JI",
+        "year":  "2000",
+        "title":  "Effects of supraphysiologic doses of testosterone on mood and aggression in normal men: a randomized controlled trial",
+        "container":  "Arch Gen Psychiatry 57(2):133-40; discussion 155-6",
+        "doi":  "10.1001/archpsyc.57.2.133",
+        "pmid":  "10665615",
+        "type":  "Randomized placebo-controlled crossover trial (56 men)",
+        "accessed":  "2026-12-17",
+        "verified":  "Checked 2026-12-17: abstract (PubMed): 56 men aged 20 to 50, testosterone cypionate for 6 weeks in doses rising to 600 mg a week vs placebo for 6 weeks; testosterone increased manic scores on the Young Mania Rating Scale (P = .002) and aggressive responses on the Point Subtraction Aggression Paradigm (P = .03); of 50 men on 600 mg a week, 42 (84%) minimal psychiatric effects, 6 (12%) mildly hypomanic, 2 (4%) markedly hypomanic. Funded by NIDA. Full text not read. Second source: Chegeni 2021 (full text) lists the PSAP result (p = .03) and no dose effect on the Buss-Perry Aggression Questionnaire (p = .35).",
+        "usedOn":  [
+                       "/does-testosterone-make-you-aggressive"
+                   ]
+    },
+    {
+        "label":  "Carré 2017, Biological Psychiatry",
+        "url":  "https://pubmed.ncbi.nlm.nih.gov/27524498/",
+        "authors":  "Carré JM, Geniole SN, Ortiz TL, Bird BM, Videto A, Bonin PL",
+        "year":  "2017",
+        "title":  "Exogenous Testosterone Rapidly Increases Aggressive Behavior in Dominant and Impulsive Men",
+        "container":  "Biol Psychiatry 82(4):249-256",
+        "doi":  "10.1016/j.biopsych.2016.06.009",
+        "pmid":  "27524498",
+        "type":  "Randomized double-blind placebo-controlled trial (121 men, single dose)",
+        "accessed":  "2026-12-17",
+        "verified":  "Checked 2026-12-17: abstract (PubMed): 121 healthy men given testosterone or placebo, then a decision-making game that measures aggression after provocation; testosterone alone did not change aggressive behavior; it increased aggression only in men high in trait dominance or low in trait self-control, within 60 minutes. Full text not read. Second source: Chegeni 2021 (full text) lists 114 men analysed, one 150 mg dose of testosterone gel, PSAP, no overall effect (p = .11). Note: Geniole and Carré are authors of both this trial and the 2020 meta-analysis.",
+        "usedOn":  [
+                       "/does-testosterone-make-you-aggressive"
+                   ]
+    },
+    {
+        "label":  "O'Connor 2002, Physiology and Behavior",
+        "url":  "https://pubmed.ncbi.nlm.nih.gov/12062320/",
+        "authors":  "O'Connor DB, Archer J, Hair WM, Wu FC",
+        "year":  "2002",
+        "title":  "Exogenous testosterone, aggression, and mood in eugonadal and hypogonadal men",
+        "container":  "Physiol Behav 75(4):557-66",
+        "doi":  "10.1016/s0031-9384(02)00647-9",
+        "pmid":  "12062320",
+        "type":  "Randomized placebo-controlled trial (30 eugonadal men) with an open group of 8 hypogonadal men",
+        "accessed":  "2026-12-17",
+        "verified":  "Checked 2026-12-17: abstract (PubMed): 30 eugonadal men with partners randomized to 200 mg testosterone enanthate or saline weekly for 8 weeks; no significant changes in self- or partner-reported aggression or mood; impulsivity predicted self-reported aggression; 8 hypogonadal men on testosterone had less tension, anger and fatigue and more vigor. Full text not read. Second source: Chegeni 2021 (full text) lists the measures (POMS anger-hostility, Buss-Perry questionnaire and others).",
+        "usedOn":  [
+                       "/does-testosterone-make-you-aggressive"
+                   ]
+    },
+    {
+        "label":  "Anderson 1992, JCEM",
+        "url":  "https://pubmed.ncbi.nlm.nih.gov/1464655/",
+        "authors":  "Anderson RA, Bancroft J, Wu FC",
+        "year":  "1992",
+        "title":  "The effects of exogenous testosterone on sexuality and mood of normal men",
+        "container":  "J Clin Endocrinol Metab 75(6):1503-7",
+        "doi":  "10.1210/jcem.75.6.1464655",
+        "pmid":  "1464655",
+        "type":  "Single-blind placebo-controlled trial (31 men)",
+        "accessed":  "2026-12-17",
+        "verified":  "Checked 2026-12-17: abstract (PubMed): 31 healthy men aged 21 to 41 in a male contraception study, 200 mg testosterone enanthate weekly for 8 weeks or placebo then testosterone; trough testosterone up 80%; no change in any mood state in daily diaries and self-rating scales, in particular none associated with aggression. Full text not read.",
+        "usedOn":  [
+                       "/does-testosterone-make-you-aggressive"
+                   ]
+    },
+    {
+        "label":  "Wang 1996, JCEM",
+        "url":  "https://pubmed.ncbi.nlm.nih.gov/8855804/",
+        "authors":  "Wang C, Alexander G, Berman N, et al.",
+        "year":  "1996",
+        "title":  "Testosterone replacement therapy improves mood in hypogonadal men--a clinical research center study",
+        "container":  "J Clin Endocrinol Metab 81(10):3578-83",
+        "doi":  "10.1210/jcem.81.10.8855804",
+        "pmid":  "8855804",
+        "type":  "Treatment study in 51 hypogonadal men (three preparations, mood compared with baseline, no placebo group)",
+        "accessed":  "2026-12-17",
+        "verified":  "Checked 2026-12-17: abstract (PubMed): 51 hypogonadal men off treatment for at least 6 weeks, then 60 days of testosterone (injection or sublingual); compared with baseline, anger (P = 0.0045) and irritability (P = 0.0009) fell, friendliness and well-being rose; 7-point self-rating scales. No placebo group. Full text not read. Second source: O'Connor 2002 (abstract) also found less anger in 8 hypogonadal men on testosterone.",
+        "usedOn":  [
+                       "/does-testosterone-make-you-aggressive"
+                   ]
+    },
+    {
+        "label":  "Wong 2018, Sexual Abuse (meta-analysis)",
+        "url":  "https://pubmed.ncbi.nlm.nih.gov/27000267/",
+        "authors":  "Wong JS, Gravel J",
+        "year":  "2018",
+        "title":  "Do Sex Offenders Have Higher Levels of Testosterone? Results From a Meta-Analysis",
+        "container":  "Sex Abuse 30(2):147-168",
+        "doi":  "10.1177/1079063216637857",
+        "pmid":  "27000267",
+        "type":  "Meta-analysis (7 studies, 11 effect sizes)",
+        "accessed":  "2026-12-17",
+        "verified":  "Checked 2026-12-17: abstract (PubMed): 7 studies comparing baseline testosterone in sex offenders and non-sex offenders, 11 effect sizes; pooled results show no overall difference. Full text not read.",
+        "usedOn":  [
+                       "/does-testosterone-make-you-aggressive"
+                   ]
+    },
+    {
+        "label":  "Duke 2014, Journal of Adolescent Health",
+        "url":  "https://pubmed.ncbi.nlm.nih.gov/25151053/",
+        "authors":  "Duke SA, Balzer BW, Steinbeck KS",
+        "year":  "2014",
+        "title":  "Testosterone and its effects on human male adolescent mood and behavior: a systematic review",
+        "container":  "J Adolesc Health 55(3):315-22",
+        "doi":  "10.1016/j.jadohealth.2014.05.007",
+        "pmid":  "25151053",
+        "type":  "Systematic review (27 studies of boys aged 9 to 18)",
+        "accessed":  "2026-12-17",
+        "verified":  "Checked 2026-12-17: abstract (PubMed): 27 community-based studies of healthy boys aged 9 to 18, 26 cross-sectional and 1 longitudinal; most cross-sectional studies found relationships between testosterone and aggression, the one longitudinal study little relationship; no meta-analysis because the measures differed. Full text not read.",
+        "usedOn":  [
+                       "/does-testosterone-make-you-aggressive"
+                   ]
+    },
+    {
+        "label":  "Huang 2022, Fertility and Sterility",
+        "url":  "https://pubmed.ncbi.nlm.nih.gov/36371319/",
+        "authors":  "Huang G, Bhasin S, Pencina K, Cheng M, Jasuja R",
+        "year":  "2022",
+        "title":  "Circulating dihydrotestosterone, testosterone, and free testosterone levels and dihydrotestosterone-to-testosterone ratios in healthy women across the menstrual cycle",
+        "container":  "Fertil Steril 118(6):1150-1158",
+        "doi":  "10.1016/j.fertnstert.2022.09.011",
+        "pmid":  "36371319",
+        "type":  "Prospective cohort study (21 women, total testosterone by LC-MS/MS, free testosterone by equilibrium dialysis)",
+        "accessed":  "2026-12-17",
+        "verified":  "Checked 2026-12-17: abstract (PubMed): 21 healthy premenopausal women aged 19–40 with regular cycles; total testosterone by LC-MS/MS, free testosterone by equilibrium dialysis with LC-MS/MS; total and free testosterone rose across the follicular phase, peaked at midcycle (total 43.6 ± 16.2 ng/dL, free 15.6 ± 11.9 pg/mL) and declined gradually in the luteal phase; DHT did not change; the authors call for phase-specific reference ranges. Funded by the NIA (NIH). Full text not read (no PMC copy). Second source: Rothman 2011 (full text, LC-MS/MS) also found the highest mean at midcycle, at a lower level (22.7 ng/dL).",
+        "usedOn":  [
+                       "/testosterone-during-menstrual-cycle"
+                   ]
+    },
+    {
+        "label":  "Bui 2013, Steroids",
+        "url":  "https://pubmed.ncbi.nlm.nih.gov/23127814/",
+        "authors":  "Bui HN, Sluss PM, Blincko S, Knol DL, Blankenstein MA, Heijboer AC",
+        "year":  "2013",
+        "title":  "Dynamics of serum testosterone during the menstrual cycle evaluated by daily measurements with an ID-LC-MS/MS method and a 2nd generation automated immunoassay",
+        "container":  "Steroids 78(1):96-101",
+        "doi":  "10.1016/j.steroids.2012.10.010",
+        "pmid":  "23127814",
+        "type":  "Method comparison study with daily blood samples over one cycle (25 women)",
+        "accessed":  "2026-12-17",
+        "verified":  "Checked 2026-12-17: abstract (PubMed): serum taken daily during the menstrual cycle of 25 healthy women; testosterone by isotope dilution LC-MS/MS and by the ARCHITECT 2nd generation automated immunoassay (immunoassay vs LC-MS/MS: y = 1.095x + 0.104 nmol/L, r = 0.9031, persistent positive bias); concentrations higher at midcycle, but a peak not discernible in each woman; the rise is statistically significant but smaller than day-to-day variation; reference interval 0.30–1.69 nmol/L (8.7–48.7 ng/dL) by LC-MS/MS and 0.50–2.00 nmol/L (14.4–57.7 ng/dL) by immunoassay. Funding not stated in the abstract. Full text not read (publisher). Second source: Bui 2015 (Clinica Chimica Acta, PubMed 26327459, abstract) reports intervals of 0.3–1.6 and 0.5–2.0 nmol/L from the same 25 women.",
+        "usedOn":  [
+                       "/testosterone-during-menstrual-cycle",
+                       "/testosterone-men-vs-women"
+                   ]
+    },
+    {
+        "label":  "Sinha-Hikim 1998, JCEM",
+        "url":  "https://pubmed.ncbi.nlm.nih.gov/9543161/",
+        "authors":  "Sinha-Hikim I, Arver S, Beall G, et al.",
+        "year":  "1998",
+        "title":  "The use of a sensitive equilibrium dialysis method for the measurement of free testosterone levels in healthy, cycling women and in human immunodeficiency virus-infected women",
+        "container":  "J Clin Endocrinol Metab 83(4):1312-8",
+        "doi":  "10.1210/jcem.83.4.4718",
+        "pmid":  "9543161",
+        "type":  "Cross-sectional study with a sensitive immunoassay (34 healthy cycling women, 37 women with HIV)",
+        "accessed":  "2026-12-17",
+        "verified":  "Checked 2026-12-17: abstract (PubMed): total testosterone by an antibody-based assay made more sensitive (detection limit 0.008 nmol/L), free testosterone by equilibrium dialysis; in healthy cycling women total and free testosterone did not differ between the follicular and luteal phases, with a modest rise 3 days before the LH peak; healthy women (n = 34) mean total testosterone 1.2 ± 0.7 nmol/L (34.3 ± 21.0 ng/dL), women with HIV (n = 37) 0.50 ± 0.32 nmol/L; free testosterone about 1.0% of total. US public funding (NIH). Full text not read.",
+        "usedOn":  [
+                       "/testosterone-during-menstrual-cycle"
+                   ]
+    },
+    {
+        "label":  "Salmi 2026, BMC Women's Health",
+        "url":  "https://pmc.ncbi.nlm.nih.gov/articles/PMC12918223/",
+        "authors":  "Salmi VM, Mikkonen RS, Löfberg IE, et al.",
+        "year":  "2026",
+        "title":  "Changes in androgen profile over the menstrual cycle and hormonal contraceptive phases in physically active females",
+        "container":  "BMC Womens Health 26(1):118",
+        "doi":  "10.1186/s12905-025-04253-6",
+        "pmid":  "41593608",
+        "pmcid":  "PMC12918223",
+        "type":  "Cross-sectional analysis at four time points (36 naturally menstruating, 12 hormonal IUD and 25 combined contraceptive users; immunoassay)",
+        "accessed":  "2026-12-17",
+        "verified":  "Checked 2026-12-17: full text read (PMC12918223): physically active women (naturally menstruating mean age 25.8, BMI 23.3); total testosterone by Immulite 2000 XPi chemiluminescent immunoassay, analytical sensitivity 0.5 nmol/L; Table 3 medians (IQR) in naturally menstruating women: bleeding (2–4 days after onset) 0.8 (0.4–1.0), mid-follicular (days 7–11) 0.7 (0.4–1.0), ovulatory (1–2 days after a positive urine LH test) 1.0 (0.5–1.3), mid-luteal 0.9 (0.5–1.1) nmol/L; ovulatory vs bleeding beta 0.16, p = 0.050; combined contraceptive users 0.5–0.8 nmol/L with no change between pill phases, SHBG 153–245 vs about 60 nmol/L in naturally menstruating women. Funded by Finnish foundations and the Ministry of Education and Culture. Second source: Rothman 2011 (LC-MS/MS) also found the highest testosterone around ovulation.",
+        "usedOn":  [
+                       "/testosterone-during-menstrual-cycle"
+                   ]
+    },
+    {
+        "label":  "Handelsman 2018, Endocrine Reviews",
+        "url":  "https://pmc.ncbi.nlm.nih.gov/articles/PMC6391653/",
+        "authors":  "Handelsman DJ, Hirschberg AL, Bermon S",
+        "year":  "2018",
+        "title":  "Circulating Testosterone as the Hormonal Basis of Sex Differences in Athletic Performance",
+        "container":  "Endocr Rev 39(5):803-829",
+        "doi":  "10.1210/er.2018-00020",
+        "pmid":  "30010735",
+        "pmcid":  "PMC6391653",
+        "type":  "Narrative review with pooled reference ranges from mass spectrometry studies",
+        "accessed":  "2026-12-17",
+        "verified":  "Checked 2026-12-17: full text read (PMC6391653): Table 1 pools LC-MS studies: 95% reference range 7.7 to 29.4 nmol/L in healthy men aged 18 to 40 (8 studies, number-weighted) and 0 to 1.7 nmol/L in healthy menstruating women under 40 (9 studies; table mean 0.06 to 1.68); no overlap (bimodal); before puberty no sex difference; at puberty the testes produce 30 times more testosterone than before; men produce 20 times more testosterone than women, giving 15-fold higher circulating levels (15 vs 1 nmol/L); the smaller gap in blood than in production is due to women's higher SHBG, which slows clearance. Disclosures: the first author consults for the IAAF and the Australian Sports Anti-Doping Agency and has received institutional grants from Besins Healthcare and Lawley; the other authors also work with sports bodies. Second source: Clark 2019 (abstract) reports a bimodal distribution with ranges of 8.8 to 30.9 nmol/L (men) and 0.4 to 2.0 nmol/L (women).",
+        "usedOn":  [
+                       "/testosterone-men-vs-women"
+                   ]
+    },
+    {
+        "label":  "Clark 2019, Clinical Endocrinology",
+        "url":  "https://pubmed.ncbi.nlm.nih.gov/30136295/",
+        "authors":  "Clark RV, Wald JA, Swerdloff RS, et al.",
+        "year":  "2019",
+        "title":  "Large divergence in testosterone concentrations between men and women: Frame of reference for elite athletes in sex-specific competition in sports, a narrative review",
+        "container":  "Clin Endocrinol (Oxf) 90(1):15-22",
+        "doi":  "10.1111/cen.13840",
+        "pmid":  "30136295",
+        "type":  "Narrative review",
+        "accessed":  "2026-12-17",
+        "verified":  "Checked 2026-12-17: abstract (PubMed): in healthy men and women testosterone had a clear bimodal distribution, the lower end of the male range four- to fivefold higher than the upper end of the female range (men 8.8–30.9 nmol/L, women 0.4–2.0 nmol/L); women with polycystic ovary syndrome or congenital adrenal hyperplasia were above the female range but below the male range; people with 46,XY differences of sex development (5-alpha reductase type 2 deficiency, androgen insensitivity) had levels in the male range. Funding not stated in the abstract (PubMed: non-US government support). Full text not read. Second source: Handelsman 2018 (full text) pooled 7.7–29.4 nmol/L (men) and 0–1.7 nmol/L (women).",
+        "usedOn":  [
+                       "/testosterone-men-vs-women"
                    ]
     }
 ]

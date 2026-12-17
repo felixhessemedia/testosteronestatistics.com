@@ -1,0 +1,32 @@
+{
+  "id": "testosterone-mania-ratings-600mg",
+  "page": "/does-testosterone-make-you-aggressive",
+  "type": "donut",
+  "title": "Mania ratings of 50 men on 600 mg testosterone a week",
+  "unit": "%",
+  "tableCaption": "mania ratings of 50 men on 600 mg testosterone a week (Pope 2000)",
+  "sourceLine": "Source: Pope 2000",
+  "series": [
+    {
+      "name": "Share of men",
+      "points": [
+        {
+          "label": "Minimal effects",
+          "value": 84,
+          "cite": "t3r0c2"
+        },
+        {
+          "label": "Mildly hypomanic",
+          "value": 12,
+          "cite": "t3r1c2"
+        },
+        {
+          "label": "Markedly hypomanic",
+          "value": 4,
+          "cite": "t3r2c2"
+        }
+      ]
+    }
+  ],
+  "meta": "Highest Young Mania Rating Scale score in a placebo-controlled crossover trial"
+}

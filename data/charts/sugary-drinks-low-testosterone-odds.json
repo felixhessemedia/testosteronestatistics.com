@@ -1,0 +1,39 @@
+{
+  "id": "sugary-drinks-low-testosterone-odds",
+  "page": "/does-sugar-lower-testosterone",
+  "type": "column",
+  "title": "Odds of low testosterone by sugary drink calories a day",
+  "unit": "",
+  "tableCaption": "odds of low testosterone by sugar-sweetened beverage calories (Chen 2018, 545 US men aged 20 to 39, NHANES 2011 to 2012)",
+  "sourceLine": "Source: Chen 2018",
+  "series": [
+    {
+      "name": "Adjusted odds ratio",
+      "points": [
+        {
+          "label": "137 kcal or less",
+          "value": 1,
+          "muted": true,
+          "cite": "t2r0c1"
+        },
+        {
+          "label": "138 to 272 kcal",
+          "value": 1.96,
+          "cite": "t2r1c1"
+        },
+        {
+          "label": "273 to 441 kcal",
+          "value": 2.2,
+          "cite": "t2r2c1"
+        },
+        {
+          "label": "442 kcal or more",
+          "value": 2.29,
+          "cite": "t2r3c1"
+        }
+      ]
+    }
+  ],
+  "meta": "Adjusted odds ratio vs lowest quarter; 545 US men aged 20 to 39; only the top quarter is significant",
+  "decimals": 2
+}

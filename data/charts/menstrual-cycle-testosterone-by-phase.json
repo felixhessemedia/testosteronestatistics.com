@@ -1,0 +1,32 @@
+{
+  "id": "menstrual-cycle-testosterone-by-phase",
+  "page": "/testosterone-during-menstrual-cycle",
+  "type": "column",
+  "title": "Total testosterone by menstrual cycle phase, LC-MS/MS",
+  "unit": "ng/dL",
+  "tableCaption": "hormones by cycle phase in 14 healthy women, testosterone by LC-MS/MS (Rothman 2011)",
+  "sourceLine": "Source: Rothman 2011",
+  "series": [
+    {
+      "name": "Mean total testosterone",
+      "points": [
+        {
+          "label": "Early follicular, days 1 to 5",
+          "value": 15.4,
+          "cite": "t0r0c1"
+        },
+        {
+          "label": "Midcycle, after the LH surge",
+          "value": 22.7,
+          "cite": "t0r1c1"
+        },
+        {
+          "label": "Mid-luteal",
+          "value": 18.7,
+          "cite": "t0r2c1"
+        }
+      ]
+    }
+  ],
+  "meta": "Means of 14 healthy women with confirmed ovulation; blood taken between 8 and 10 am"
+}

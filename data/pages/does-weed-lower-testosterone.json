@@ -1,0 +1,207 @@
+{
+  "num": 38,
+  "slug": "/does-weed-lower-testosterone",
+  "title": "Does Weed Lower Testosterone? Data From Large Studies",
+  "h1": "Does Weed Lower Testosterone?",
+  "metaDescription": "Does weed lower testosterone? In 1,577 US men, users and never users had the same level (3.69 vs 3.70 ng/mL); two meta-analyses found no significant gap.",
+  "shortAnswer": "Does weed lower testosterone? The large studies found no consistent drop. In a US national survey of 1,577 men aged 18 to 59 (NHANES 2011 to 2012, measured by mass spectrometry), men who had ever used marijuana and men who never had showed the same adjusted mean testosterone: 3.69 and 3.70 ng/mL (369 and 370 ng/dL). Two meta-analyses, of 9 studies and of hormone data from 21,066 men, found no significant difference in testosterone between users and non-users. Most of this evidence is cross-sectional: it compares users with non-users at one point in time and cannot show cause and effect.",
+  "plainWords": "Weed, marijuana and cannabis name the same plant. Two small studies from 1974 disagreed: one found lower testosterone in 20 chronic users, the other no significant change in 27 chronic users given marijuana for 21 days (both as summarized in a 2019 systematic review). Later surveys with hundreds or thousands of men found no lower testosterone in users, and two found slightly higher levels in recent users: young Danish men and the US survey, where the confidence intervals overlapped. In a large US claims database, men with a diagnosis of cannabis abuse or dependence were diagnosed with low testosterone more often within the first year (0.2% vs 0.1%), but not after 3 to 5 years; such diagnoses also depend on who gets tested. A genetic study (Mendelian randomization) found no evidence that cannabis use changes bioavailable testosterone. Sperm are a different matter: in 1,215 young Danish men, smoking marijuana more than once a week was linked to a 28% lower sperm concentration.",
+  "faq": [
+    {
+      "q": "Does smoking weed lower testosterone?",
+      "a": "Not on average in the large studies. In 1,577 US men the adjusted mean was 3.69 ng/mL in men who had ever used marijuana and 3.70 ng/mL in men who never had. A meta-analysis of 9 studies found a standardized difference of -0.139 that was not significant, and a later meta-analysis with hormone data from 21,066 men found no difference in testosterone, FSH or LH."
+    },
+    {
+      "q": "Does weed raise testosterone?",
+      "a": "Some surveys found slightly higher levels in recent users. In the US survey, men who had used marijuana within the last month had an adjusted mean of 3.97 ng/mL against 3.70 ng/mL in never users, with overlapping confidence intervals and no significant trend after adjustment. Young Danish men who smoked marijuana also had higher testosterone. These are cross-sectional comparisons, so they do not show that cannabis raises testosterone."
+    },
+    {
+      "q": "What about heavy users?",
+      "a": "The data are thin. A 1974 study of 20 chronic users found lower testosterone, but a 1991 study comparing frequent, moderate and infrequent users with 74 non-users found no significant difference. In a claims database, men with a cannabis abuse or dependence diagnosis were diagnosed with low testosterone in 0.2% vs 0.1% of matched men within a year (risk ratio 2.19)."
+    },
+    {
+      "q": "Does weed affect sperm?",
+      "a": "Possibly. In 1,215 Danish men aged 18 to 28, smoking marijuana more than once a week was linked to a 28% lower sperm concentration, and 52% lower when combined with other recreational drugs. A meta-analysis found abnormal semen results in 44.9% of users vs 24.5% of non-users, but the relative risk of 1.159 was not significant; a later one found lower sperm morphology in users."
+    },
+    {
+      "q": "How strong is the evidence?",
+      "a": "Moderate at best. The single studies are cross-sectional surveys or record analyses, and the two meta-analyses pool such observational studies; the 1974 study that gave men marijuana for 21 days had 27 participants. A genetic study, which avoids some confounding, found no causal effect of cannabis use on bioavailable testosterone."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Thistle 2017, Andrology (NHANES)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5660879/"
+    },
+    {
+      "label": "Gundersen 2015, American Journal of Epidemiology",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/26283092/"
+    },
+    {
+      "label": "Belladelli 2021, Andrology",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/33251770/"
+    },
+    {
+      "label": "Marquardt Filho 2027, International Brazilian Journal of Urology",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43012629/"
+    },
+    {
+      "label": "Payne 2019, Journal of Urology",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7385722/"
+    },
+    {
+      "label": "Block 1991, Drug and Alcohol Dependence",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/1935564/"
+    },
+    {
+      "label": "Cushman 1975, American Journal of Drug and Alcohol Abuse",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/1211384/"
+    },
+    {
+      "label": "Davis 2025, Journal of Sexual Medicine",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40121549/"
+    },
+    {
+      "label": "Zhang 2025, International Journal of Impotence Research",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38834872/"
+    }
+  ],
+  "tables": [
+    {
+      "caption": "adjusted mean testosterone by time since last marijuana use (NHANES 2011 to 2012, 1,577 US men aged 18 to 59)",
+      "note": "Cross-sectional survey; testosterone measured by isotope dilution LC-MS/MS. Means adjusted for age, race and ethnicity, BMI, physical activity, cigarette smoking, diabetes, fasting length and time of blood draw (Thistle 2017, Table 3). After adjustment the trend across the four groups of users was not significant (p = 0.19); by time since last regular use it was (p = 0.02); slightly higher levels in current users overlapped widely with never users. 1 ng/mL = 100 ng/dL.",
+      "header": [
+        "Last use of marijuana",
+        "Men",
+        "Adjusted mean"
+      ],
+      "rows": [
+        [
+          "Never used",
+          "614",
+          "3.70 ng/mL"
+        ],
+        [
+          "More than 5 years ago",
+          "372",
+          "3.65 ng/mL"
+        ],
+        [
+          "1 to 5 years ago",
+          "124",
+          "3.73 ng/mL"
+        ],
+        [
+          "1 month to 1 year ago",
+          "163",
+          "3.89 ng/mL"
+        ],
+        [
+          "Within the last month",
+          "300",
+          "3.97 ng/mL"
+        ]
+      ]
+    },
+    {
+      "caption": "testosterone in cannabis users and non-users: single studies",
+      "note": "All studies compare users with non-users at one point in time (cross-sectional) or follow diagnoses in health records; none can show cause and effect. Thistle 2017: confidence intervals of the age groups overlap widely (men 18 to 29: 3.26 to 4.97 in ever users vs 3.40 to 5.58 in never users). Davis 2025 counts diagnoses of testosterone deficiency (testosterone below 300 ng/dL) in the TriNetX claims database, with cannabis abuse or dependence taken from diagnosis codes.",
+      "header": [
+        "Study",
+        "Design and men",
+        "Testosterone finding"
+      ],
+      "rows": [
+        [
+          "Thistle 2017 (NHANES)",
+          "1,577 US men aged 18 to 59",
+          "3.69 ng/mL in ever users vs 3.70 in never users (adjusted)"
+        ],
+        [
+          "Thistle 2017, men 18 to 29",
+          "537 men of the same survey",
+          "4.03 ng/mL in ever users vs 4.35 in never users (adjusted)"
+        ],
+        [
+          "Thistle 2017, men 30 to 59",
+          "1,040 men of the same survey",
+          "3.51 ng/mL in ever users vs 3.41 in never users (adjusted)"
+        ],
+        [
+          "Gundersen 2015",
+          "1,215 Danish men aged 18 to 28, 2008 to 2012",
+          "Higher in users, similar to cigarette smokers"
+        ],
+        [
+          "Block 1991",
+          "93 men and 56 women, mean age 23.5",
+          "No significant difference by frequency of use"
+        ],
+        [
+          "Cushman 1975",
+          "25 student users (average 5.1 joints a week), 13 controls",
+          "No significant difference"
+        ],
+        [
+          "Davis 2025 (claims database)",
+          "29,442 men with a cannabis abuse or dependence diagnosis, 29,442 matched men",
+          "Low testosterone diagnosed within 3 months to 1 year: 0.2% vs 0.1% (risk ratio 2.19); not significant at 3 to 5 years"
+        ]
+      ]
+    },
+    {
+      "caption": "testosterone in cannabis users: meta-analyses, systematic reviews and a genetic study",
+      "note": "A standardized mean difference expresses the gap between users and non-users in standard deviations; 0 means no difference. Belladelli 2021 pooled population-based retrospective studies; Marquardt Filho 2027 (registered protocol, searches in 2025) included 18 studies for sperm outcomes; its users smoked more than one joint a week. Zhang 2025 used genetic variants linked to cannabis use (FinnGen and UK Biobank data).",
+      "header": [
+        "Review",
+        "What was pooled",
+        "Testosterone result"
+      ],
+      "rows": [
+        [
+          "Belladelli 2021",
+          "9 studies, hormone data from 4,787 men",
+          "Standardized mean difference -0.139 (95% CI -0.413 to 0.134), not significant"
+        ],
+        [
+          "Marquardt Filho 2027",
+          "Hormone data from 21,066 men",
+          "No difference in testosterone, FSH or LH; SHBG higher in users"
+        ],
+        [
+          "Payne 2019",
+          "Systematic review of human and animal studies",
+          "Effects on testosterone inconclusive; LH lower, FSH unchanged"
+        ],
+        [
+          "Zhang 2025",
+          "Mendelian randomization (genetic data)",
+          "No causal effect of cannabis use on bioavailable testosterone"
+        ]
+      ]
+    }
+  ],
+  "extras": [],
+  "pills": [
+    {
+      "value": "3.69 vs 3.70 ng/mL",
+      "label": "ever vs never users, US men",
+      "source": "Thistle 2017"
+    },
+    {
+      "value": "9 studies",
+      "label": "pooled: no significant gap",
+      "source": "Belladelli 2021"
+    },
+    {
+      "value": "21,066 men",
+      "label": "no testosterone difference",
+      "source": "Marquardt Filho 2027"
+    },
+    {
+      "value": "28%",
+      "label": "lower sperm concentration",
+      "source": "Gundersen 2015"
+    }
+  ]
+}

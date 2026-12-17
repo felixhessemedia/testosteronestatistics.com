@@ -1,0 +1,36 @@
+{
+  "id": "women-testosterone-range-by-assay",
+  "page": "/testosterone-during-menstrual-cycle",
+  "type": "range",
+  "title": "Normal testosterone range for women by assay",
+  "unit": "ng/dL",
+  "tableCaption": "normal range of testosterone in women by assay",
+  "sourceLine": "Source: Bui 2013, Penn State Health",
+  "series": [
+    {
+      "name": "Normal range",
+      "points": [
+        {
+          "label": "LC-MS/MS (Bui 2013)",
+          "low": 8.7,
+          "high": 48.7,
+          "cite": "t2r0c3"
+        },
+        {
+          "label": "Immunoassay (Bui 2013)",
+          "low": 14.4,
+          "high": 57.7,
+          "cite": "t2r1c3"
+        },
+        {
+          "label": "LC-MS/MS (Penn State lab)",
+          "low": 8,
+          "high": 50,
+          "cite": "t2r2c3"
+        }
+      ]
+    }
+  ],
+  "meta": "Bui 2013: 25 healthy women sampled daily over one cycle; Penn State: lab interval, ages 18 to 39",
+  "orient": "h"
+}

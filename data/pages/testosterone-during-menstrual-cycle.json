@@ -1,0 +1,221 @@
+{
+  "num": 41,
+  "slug": "/testosterone-during-menstrual-cycle",
+  "title": "Testosterone During the Menstrual Cycle: Levels by Phase",
+  "h1": "Testosterone During the Menstrual Cycle",
+  "metaDescription": "Testosterone during the menstrual cycle peaks around ovulation: 22.7 ng/dL at midcycle vs 15.4 ng/dL on days 1 to 5, by LC-MS/MS in 14 women.",
+  "shortAnswer": "Testosterone during the menstrual cycle rises toward ovulation and falls slowly afterwards. Measured by mass spectrometry (LC-MS/MS) in 14 healthy women with confirmed ovulation, mean total testosterone was 15.4 ng/dL in the early follicular phase (days 1 to 5), 22.7 ng/dL at midcycle and 18.7 ng/dL in the mid-luteal phase. The rise is small next to day-to-day swings: in 25 women sampled every day, a midcycle peak was not visible in every woman.",
+  "plainWords": "A cycle starts on the first day of bleeding. The follicular phase runs up to ovulation, around the middle of the cycle, and the luteal phase follows it. Testosterone in women is low, so the measuring method matters. Mass spectrometry (LC-MS/MS) is the most accurate; an automated immunoassay read higher in the same women, with a normal range of 14.4 to 57.7 ng/dL against 8.7 to 48.7 ng/dL by LC-MS/MS. Every study here found higher values around ovulation than at the start of the cycle, but the level differs between labs: the midcycle mean was 22.7 ng/dL in one LC-MS/MS study and 43.6 ng/dL in another, and in 588 Australian women measured once each the median across the cycle was 0.34 nmol/L. Free testosterone, the part not bound to proteins, follows the same pattern. Combined birth control pills suppress the hormonal cycle; in a meta-analysis they lowered total testosterone by 0.49 nmol/L and free testosterone by 61%.",
+  "faq": [
+    {
+      "q": "When is testosterone highest in the menstrual cycle?",
+      "a": "Around ovulation. In 14 women it averaged 22.7 ng/dL within 48 hours after the LH surge, about 50% more than on days 1 to 5 (15.4 ng/dL). In 21 women it peaked at midcycle at 43.6 ng/dL, and in 36 physically active women it was highest 1 to 2 days after a positive ovulation test."
+    },
+    {
+      "q": "Is testosterone high during the period?",
+      "a": "No, it is low in the first half of the cycle. By LC-MS/MS the mean was 15.4 ng/dL on days 1 to 5, against 22.7 ng/dL at midcycle. In active women measured by immunoassay the median was 0.8 nmol/L 2 to 4 days after bleeding began and 0.7 nmol/L on days 7 to 11."
+    },
+    {
+      "q": "What happens to testosterone after ovulation?",
+      "a": "It falls slowly. In the mid-luteal phase, 7 to 10 days after ovulation, the mean was 18.7 ng/dL, about 25% above the early follicular level (p = 0.056) and not significantly different from midcycle."
+    },
+    {
+      "q": "Does the day of the cycle change a testosterone result?",
+      "a": "A little. In 25 women sampled every day, the midcycle rise was statistically significant but smaller than the day-to-day variation, and the authors concluded that a single measurement might not reflect a woman's overall level. The authors of a 2022 study called for reference ranges by cycle phase."
+    },
+    {
+      "q": "Does the pill lower testosterone?",
+      "a": "Yes. In a meta-analysis, combined oral contraceptives lowered total testosterone by 0.49 nmol/L and free testosterone by 61%, while SHBG, the protein that binds testosterone, rose by 99.1 nmol/L. In 25 active women on combined contraceptives, testosterone did not change between the phases of the pill cycle."
+    },
+    {
+      "q": "Why do labs give different normal ranges for women?",
+      "a": "Mostly because of the assay. In the same 25 women the range was 8.7 to 48.7 ng/dL by LC-MS/MS and 14.4 to 57.7 ng/dL by an automated immunoassay, which read higher throughout. A hospital lab using LC-MS/MS lists 8 to 50 ng/dL for women aged 18 to 39."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Rothman 2011",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3005029"
+    },
+    {
+      "label": "Skiba 2019, JCEM",
+      "url": "https://research.monash.edu/en/publications/androgens-during-the-reproductive-years-whats-normal-for-women/"
+    },
+    {
+      "label": "Huang 2022, Fertility and Sterility",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/36371319/"
+    },
+    {
+      "label": "Bui 2013, Steroids",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/23127814/"
+    },
+    {
+      "label": "Sinha-Hikim 1998, JCEM",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/9543161/"
+    },
+    {
+      "label": "Salmi 2026, BMC Women's Health",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12918223/"
+    },
+    {
+      "label": "Zimmerman 2014, Human Reproduction Update",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3845679/"
+    },
+    {
+      "label": "Penn State Health test catalogue",
+      "url": "https://pennstatehealth.org/pathology-test/testosterone-total-lc-msms"
+    }
+  ],
+  "tables": [
+    {
+      "caption": "hormones by cycle phase in 14 healthy women, testosterone by LC-MS/MS (Rothman 2011)",
+      "note": "Means (standard error) from Table 1 of the full text: 14 premenopausal women (mean age 35.6, BMI 23.5) with all three samples; ovulation confirmed with a urine LH test; blood taken between 8 and 10 am. Testosterone and estradiol by LC-MS/MS, LH by immunoassay; free testosterone calculated. Midcycle testosterone was about 50% above the early follicular level (p < 0.001). 1 nmol/L = 28.84 ng/dL.",
+      "header": [
+        "Phase",
+        "Total testosterone, ng/dL",
+        "Free testosterone, ng/dL",
+        "Estradiol, pg/mL",
+        "LH, IU/L"
+      ],
+      "rows": [
+        [
+          "Early follicular (days 1 to 5)",
+          "15.4 (1.6)",
+          "0.15 (0.013)",
+          "68.1 (18.6)",
+          "5.1 (0.50)"
+        ],
+        [
+          "Midcycle (within 48 hours after the LH surge)",
+          "22.7 (1.7)",
+          "0.20 (0.017)",
+          "98.1 (19.0)",
+          "11.2 (2.8)"
+        ],
+        [
+          "Mid-luteal (7 to 10 days after ovulation)",
+          "18.7 (1.5)",
+          "0.16 (0.021)",
+          "106.8 (8.3)",
+          "3.8 (0.56)"
+        ]
+      ]
+    },
+    {
+      "caption": "testosterone across the cycle in five other studies, with assay and population",
+      "note": "± values are standard deviations. Huang 2022, Bui 2013, Sinha-Hikim 1998 and Skiba 2019: abstracts read; Skiba 2019 measured each woman once (cross-sectional). Salmi 2026: medians from Table 3 of the full text; around ovulation means 1 to 2 days after a positive urine LH test, higher than at bleeding (p = 0.050); the immunoassay cannot measure below 0.5 nmol/L. Sinha-Hikim 1998 compared these women with women with HIV. 1 nmol/L = 28.84 ng/dL.",
+      "header": [
+        "Study",
+        "Women",
+        "Assay",
+        "Finding"
+      ],
+      "rows": [
+        [
+          "Huang 2022",
+          "21 healthy women aged 19 to 40 with regular cycles",
+          "LC-MS/MS",
+          "Rose through the follicular phase, peaked at midcycle (mean 43.6 ± 16.2 ng/dL), then declined slowly"
+        ],
+        [
+          "Bui 2013",
+          "25 healthy women, blood every day for one cycle",
+          "LC-MS/MS and an automated immunoassay",
+          "Higher at midcycle on average, but no peak visible in every woman; day-to-day variation larger than the cycle effect"
+        ],
+        [
+          "Sinha-Hikim 1998",
+          "34 healthy cycling women",
+          "Sensitive immunoassay",
+          "Mean 34.3 ± 21.0 ng/dL; follicular and luteal phases alike; modest rise 3 days before the LH peak"
+        ],
+        [
+          "Salmi 2026",
+          "36 physically active women, mean age 26",
+          "Immunoassay",
+          "Median 0.8 nmol/L at bleeding, 0.7 mid-follicular, 1.0 around ovulation, 0.9 mid-luteal"
+        ],
+        [
+          "Skiba 2019",
+          "588 women aged 18 to 39 with regular cycles, Australia",
+          "LC-MS/MS",
+          "Higher in the mid and luteal phases than in the early follicular phase; median across the cycle 0.34 nmol/L (range 0.04 to 1.01)"
+        ]
+      ]
+    },
+    {
+      "caption": "normal range of testosterone in women by assay",
+      "note": "Bui 2013 derived both ranges from the same 25 healthy women sampled daily over one cycle; the immunoassay read higher throughout (positive bias). Penn State Health lists its LC-MS/MS reference interval for women aged 18 to 39; it is 5 to 29 ng/dL from age 60.",
+      "header": [
+        "Source",
+        "Women",
+        "Assay",
+        "Range"
+      ],
+      "rows": [
+        [
+          "Bui 2013",
+          "25 healthy women, daily samples",
+          "LC-MS/MS",
+          "8.7 to 48.7 ng/dL (0.30 to 1.69 nmol/L)"
+        ],
+        [
+          "Bui 2013",
+          "Same 25 women",
+          "Automated immunoassay",
+          "14.4 to 57.7 ng/dL (0.50 to 2.00 nmol/L)"
+        ],
+        [
+          "Penn State Health",
+          "Lab reference interval, aged 18 to 39",
+          "LC-MS/MS",
+          "8 to 50 ng/dL"
+        ]
+      ]
+    },
+    {
+      "caption": "combined hormonal contraception and testosterone",
+      "note": "Combined contraceptives suppress the hormonal cycle of the ovaries, so there is no natural midcycle rise. Zimmerman 2014 compared levels before and during pill use and was funded by Pantarhei Bioscience, which employed the first author. Salmi 2026 used an immunoassay.",
+      "header": [
+        "Study",
+        "Women",
+        "Finding"
+      ],
+      "rows": [
+        [
+          "Zimmerman 2014 (meta-analysis)",
+          "Healthy women before and during combined pill use",
+          "Total testosterone 0.49 nmol/L lower, free testosterone 61% lower, SHBG 99.1 nmol/L higher"
+        ],
+        [
+          "Salmi 2026",
+          "25 physically active women on combined contraceptives",
+          "Median 0.5 to 0.8 nmol/L with no change between pill phases; SHBG 153 to 245 nmol/L, against about 60 in naturally menstruating women"
+        ]
+      ]
+    }
+  ],
+  "extras": [],
+  "pills": [
+    {
+      "value": "22.7 ng/dL",
+      "label": "midcycle mean, LC-MS/MS",
+      "source": "Rothman 2011"
+    },
+    {
+      "value": "15.4 ng/dL",
+      "label": "early follicular, days 1 to 5",
+      "source": "Rothman 2011"
+    },
+    {
+      "value": "43.6 ng/dL",
+      "label": "midcycle peak in 21 women",
+      "source": "Huang 2022"
+    },
+    {
+      "value": "61%",
+      "label": "less free testosterone on the pill",
+      "source": "Zimmerman 2014"
+    }
+  ]
+}

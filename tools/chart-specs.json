@@ -1439,5 +1439,470 @@
   "source": [
    "Watts 2018"
   ]
+ },
+ {
+  "id": "fasting-16-8-trial-testosterone",
+  "page": "does-fasting-increase-testosterone",
+  "table": 1,
+  "type": "groupedBar",
+  "unit": "nmol/L",
+  "title": "Total testosterone before and after 8 weeks of 16/8 eating",
+  "meta": "Randomized trial, 34 resistance-trained men with the same calories and training",
+  "source": [
+   "Moro 2016"
+  ],
+  "series": [
+   {
+    "name": "Before",
+    "muted": true,
+    "points": [
+     {
+      "label": "16/8 eating window",
+      "value": 21.26,
+      "from": "t1r0c3"
+     },
+     {
+      "label": "Normal meal times",
+      "value": 18.6,
+      "from": "t1r1c3"
+     }
+    ]
+   },
+   {
+    "name": "After 8 weeks",
+    "points": [
+     {
+      "label": "16/8 eating window",
+      "value": 16.86,
+      "from": "t1r0c3"
+     },
+     {
+      "label": "Normal meal times",
+      "value": 18.85,
+      "from": "t1r1c3"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "fasting-56-hours-testosterone",
+  "page": "does-fasting-increase-testosterone",
+  "table": 0,
+  "type": "column",
+  "unit": "µg/L",
+  "decimals": 1,
+  "title": "Resting testosterone before and after a 56-hour fast",
+  "meta": "10 healthy men of normal weight; blood after an overnight fast and again 48 hours later",
+  "source": [
+   "Röjdmark 1987"
+  ],
+  "series": [
+   {
+    "name": "Resting testosterone",
+    "points": [
+     {
+      "label": "After an overnight fast",
+      "value": 8.7,
+      "from": "t0r0c3",
+      "muted": true
+     },
+     {
+      "label": "After 56 hours without food",
+      "value": 5.7,
+      "from": "t0r0c3"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "weed-testosterone-by-last-use",
+  "page": "does-weed-lower-testosterone",
+  "table": 0,
+  "type": "column",
+  "unit": "ng/mL",
+  "decimals": 2,
+  "title": "Testosterone by time since last marijuana use, US men",
+  "meta": "Adjusted means, NHANES 2011 to 2012, 1,577 men aged 18 to 59; mass spectrometry",
+  "source": [
+   "Thistle 2017"
+  ],
+  "series": [
+   {
+    "name": "Adjusted mean testosterone",
+    "points": [
+     {
+      "label": "Never used",
+      "value": 3.7,
+      "from": "t0r0c2",
+      "muted": true
+     },
+     {
+      "label": "More than 5 years ago",
+      "value": 3.65,
+      "from": "t0r1c2"
+     },
+     {
+      "label": "1 to 5 years ago",
+      "value": 3.73,
+      "from": "t0r2c2"
+     },
+     {
+      "label": "1 month to 1 year ago",
+      "value": 3.89,
+      "from": "t0r3c2"
+     },
+     {
+      "label": "Within the last month",
+      "value": 3.97,
+      "from": "t0r4c2"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sugar-glucose-meal-testosterone",
+  "page": "does-sugar-lower-testosterone",
+  "table": 0,
+  "type": "groupedBar",
+  "unit": "ng/dL",
+  "title": "Testosterone before and at its lowest after glucose or a meal",
+  "meta": "Mean total testosterone by LC-MS/MS; 51 men drank 75 g glucose, 9 men a liquid meal",
+  "source": [
+   "Gagliano-Jucá 2019"
+  ],
+  "series": [
+   {
+    "name": "Before (fasting)",
+    "muted": true,
+    "points": [
+     {
+      "label": "75 g glucose drink",
+      "value": 552,
+      "from": "t0r1c3"
+     },
+     {
+      "label": "Liquid mixed meal",
+      "value": 465,
+      "from": "t0r2c3"
+     }
+    ]
+   },
+   {
+    "name": "Lowest point after",
+    "points": [
+     {
+      "label": "75 g glucose drink",
+      "value": 452,
+      "from": "t0r1c3"
+     },
+     {
+      "label": "Liquid mixed meal",
+      "value": 342,
+      "from": "t0r2c3"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sugary-drinks-low-testosterone-odds",
+  "page": "does-sugar-lower-testosterone",
+  "table": 2,
+  "type": "column",
+  "unit": "",
+  "decimals": 2,
+  "title": "Odds of low testosterone by sugary drink calories a day",
+  "meta": "Adjusted odds ratio vs lowest quarter; 545 US men aged 20 to 39; only the top quarter is significant",
+  "source": [
+   "Chen 2018"
+  ],
+  "series": [
+   {
+    "name": "Adjusted odds ratio",
+    "points": [
+     {
+      "label": "137 kcal or less",
+      "value": 1,
+      "from": "t2r0c1",
+      "muted": true
+     },
+     {
+      "label": "138 to 272 kcal",
+      "value": 1.96,
+      "from": "t2r1c1"
+     },
+     {
+      "label": "273 to 441 kcal",
+      "value": 2.2,
+      "from": "t2r2c1"
+     },
+     {
+      "label": "442 kcal or more",
+      "value": 2.29,
+      "from": "t2r3c1"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "testosterone-aggression-men-women",
+  "page": "does-testosterone-make-you-aggressive",
+  "table": 0,
+  "type": "groupedBar",
+  "unit": "",
+  "decimals": 3,
+  "title": "Testosterone and aggression: correlation in men and women",
+  "meta": "Pooled r from a 2020 meta-analysis; 0 means no link, 1 a perfect link; in women not significant",
+  "source": [
+   "Geniole 2020"
+  ],
+  "series": [
+   {
+    "name": "Men",
+    "points": [
+     {
+      "label": "Resting (baseline) level",
+      "value": 0.071,
+      "from": "t0r1c2"
+     },
+     {
+      "label": "Change in a contest or provocation",
+      "value": 0.162,
+      "from": "t0r3c2"
+     }
+    ]
+   },
+   {
+    "name": "Women",
+    "points": [
+     {
+      "label": "Resting (baseline) level",
+      "value": 0.002,
+      "from": "t0r2c2"
+     },
+     {
+      "label": "Change in a contest or provocation",
+      "value": 0.01,
+      "from": "t0r4c2"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "testosterone-mania-ratings-600mg",
+  "page": "does-testosterone-make-you-aggressive",
+  "table": 3,
+  "type": "donut",
+  "unit": "%",
+  "title": "Mania ratings of 50 men on 600 mg testosterone a week",
+  "meta": "Highest Young Mania Rating Scale score in a placebo-controlled crossover trial",
+  "source": [
+   "Pope 2000"
+  ],
+  "series": [
+   {
+    "name": "Share of men",
+    "points": [
+     {
+      "label": "Minimal effects",
+      "value": 84,
+      "from": "t3r0c2"
+     },
+     {
+      "label": "Mildly hypomanic",
+      "value": 12,
+      "from": "t3r1c2"
+     },
+     {
+      "label": "Markedly hypomanic",
+      "value": 4,
+      "from": "t3r2c2"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "menstrual-cycle-testosterone-by-phase",
+  "page": "testosterone-during-menstrual-cycle",
+  "table": 0,
+  "type": "column",
+  "unit": "ng/dL",
+  "title": "Total testosterone by menstrual cycle phase, LC-MS/MS",
+  "meta": "Means of 14 healthy women with confirmed ovulation; blood taken between 8 and 10 am",
+  "source": [
+   "Rothman 2011"
+  ],
+  "series": [
+   {
+    "name": "Mean total testosterone",
+    "points": [
+     {
+      "label": "Early follicular, days 1 to 5",
+      "value": 15.4,
+      "from": "t0r0c1"
+     },
+     {
+      "label": "Midcycle, after the LH surge",
+      "value": 22.7,
+      "from": "t0r1c1"
+     },
+     {
+      "label": "Mid-luteal",
+      "value": 18.7,
+      "from": "t0r2c1"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "women-testosterone-range-by-assay",
+  "page": "testosterone-during-menstrual-cycle",
+  "table": 2,
+  "type": "range",
+  "orient": "h",
+  "unit": "ng/dL",
+  "title": "Normal testosterone range for women by assay",
+  "meta": "Bui 2013: 25 healthy women sampled daily over one cycle; Penn State: lab interval, ages 18 to 39",
+  "source": [
+   "Bui 2013",
+   "Penn State Health"
+  ],
+  "series": [
+   {
+    "name": "Normal range",
+    "points": [
+     {
+      "label": "LC-MS/MS (Bui 2013)",
+      "low": 8.7,
+      "high": 48.7,
+      "from": "t2r0c3"
+     },
+     {
+      "label": "Immunoassay (Bui 2013)",
+      "low": 14.4,
+      "high": 57.7,
+      "from": "t2r1c3"
+     },
+     {
+      "label": "LC-MS/MS (Penn State lab)",
+      "low": 8,
+      "high": 50,
+      "from": "t2r2c3"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "testosterone-range-men-women-by-age",
+  "page": "testosterone-men-vs-women",
+  "table": 0,
+  "type": "range",
+  "unit": "ng/dL",
+  "title": "Normal testosterone range by age, men vs women",
+  "meta": "Reference intervals by LC-MS/MS at one US hospital lab; the ranges do not overlap",
+  "source": [
+   "Penn State Health"
+  ],
+  "series": [
+   {
+    "name": "Men",
+    "points": [
+     {
+      "label": "18 to 39",
+      "low": 270,
+      "high": 972,
+      "from": "t0r0c1"
+     },
+     {
+      "label": "40 to 59",
+      "low": 270,
+      "high": 801,
+      "from": "t0r1c1"
+     },
+     {
+      "label": "60 and older",
+      "low": 270,
+      "high": 648,
+      "from": "t0r2c1"
+     }
+    ]
+   },
+   {
+    "name": "Women",
+    "points": [
+     {
+      "label": "18 to 39",
+      "low": 8,
+      "high": 50,
+      "from": "t0r0c2"
+     },
+     {
+      "label": "40 to 59",
+      "low": 8,
+      "high": 50,
+      "from": "t0r1c2"
+     },
+     {
+      "label": "60 and older",
+      "low": 5,
+      "high": 29,
+      "from": "t0r2c2"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "testosterone-range-men-women-reviews",
+  "page": "testosterone-men-vs-women",
+  "table": 1,
+  "type": "range",
+  "orient": "h",
+  "unit": "nmol/L",
+  "title": "Testosterone ranges of healthy men and women in two reviews",
+  "meta": "Based on mass spectrometry studies of adults; the male and female ranges do not overlap",
+  "source": [
+   "Handelsman 2018",
+   "Clark 2019"
+  ],
+  "series": [
+   {
+    "name": "Range",
+    "points": [
+     {
+      "label": "Men 18 to 40, pooled (Handelsman)",
+      "low": 7.7,
+      "high": 29.4,
+      "from": "t1r0c1"
+     },
+     {
+      "label": "Women under 40, pooled (Handelsman)",
+      "low": 0,
+      "high": 1.7,
+      "from": "t1r0c2"
+     },
+     {
+      "label": "Men, review (Clark)",
+      "low": 8.8,
+      "high": 30.9,
+      "from": "t1r1c1"
+     },
+     {
+      "label": "Women, review (Clark)",
+      "low": 0.4,
+      "high": 2,
+      "from": "t1r1c2"
+     }
+    ]
+   }
+  ]
  }
 ]

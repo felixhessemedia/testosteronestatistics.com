@@ -1,0 +1,199 @@
+{
+  "num": 39,
+  "slug": "/does-sugar-lower-testosterone",
+  "title": "Does Sugar Lower Testosterone? What Was Measured",
+  "h1": "Does Sugar Lower Testosterone?",
+  "metaDescription": "Does sugar lower testosterone? For an hour or two: a 75 g glucose drink cut mean levels by 25% in 74 men. Surveys of sugary drinks disagree.",
+  "shortAnswer": "Does sugar lower testosterone? For an hour or two, yes. In 74 men a 75 g glucose drink lowered mean total testosterone by 25% (4.2 nmol/L), and after 120 minutes it was still below the start (13.7 vs 16.5 nmol/L). In 51 men measured by mass spectrometry, the mean fell from 552 to 452 ng/dL at its lowest point, usually about 60 minutes after the drink. Whether a sugary diet lowers testosterone in the long run is less clear: in a US survey of 545 men aged 20 to 39, those drinking the most sugar-sweetened beverages had 2.29 times the odds of low testosterone, but a survey cannot show cause and effect.",
+  "plainWords": "Two kinds of evidence answer this question. Short tests give men a sweet drink or a meal after an overnight fast and measure testosterone every 10 to 30 minutes: these are small experiments, one of them a randomized crossover comparison of glucose with water. Each found a fall, largest after about an hour where the timing was reported; a liquid meal and a solid meal lowered testosterone too, so the drop is not specific to sugar. In men already on testosterone injections the drop did not occur. This is why guidelines ask for testosterone tests in the morning before eating. The second kind of evidence is surveys of what men usually eat and drink. In the US survey, the top quarter of sugary drink calories (442 kcal a day or more) went with more low testosterone readings; the second and third quarters did not differ significantly from the lowest. A survey of young Spanish men found no link between sugary drinks and testosterone; a larger Danish survey reported lower sperm counts in the men who drank the most; its abstract mentions no testosterone difference.",
+  "faq": [
+    {
+      "q": "How much does sugar lower testosterone?",
+      "a": "By 15% to 26% on average in short tests, for an hour or two. A 75 g glucose drink lowered mean total testosterone by 25% (4.2 nmol/L) in 74 men and by 18% at the lowest point in 51 men (552 to 452 ng/dL). In the first study 10 of 66 men with a normal level (15%) dipped below 9.7 nmol/L at least once."
+    },
+    {
+      "q": "How long does testosterone stay low after sugar or a meal?",
+      "a": "Usually a few hours. The lowest values came about 60 minutes after the drink or meal. After glucose, 73% of men were still below their starting level at 120 minutes; after a liquid meal, all men were back in the normal range at 150 minutes."
+    },
+    {
+      "q": "Should I avoid sugar before a testosterone test?",
+      "a": "Guidelines ask for a morning sample taken before eating, and the meal studies show why: after glucose, 5 of 47 men with normal levels dipped below 300 ng/dL at least once, after a liquid meal 5 of 9. In 14 men already on testosterone injections, glucose no longer changed the level."
+    },
+    {
+      "q": "Do sugary drinks cause low testosterone?",
+      "a": "That has not been shown. In 545 US men aged 20 to 39, the top quarter of sugary drink calories had 2.29 times the odds of testosterone below 231 ng/dL compared with the bottom quarter, after adjustment for weight and other factors. The survey measured both at one time; a Spanish survey of young men found no link with testosterone, and the abstract of a Danish one mentions none."
+    },
+    {
+      "q": "Is it the sugar or the meal?",
+      "a": "Both lower testosterone. In 9 men a liquid meal replacement with 58% of its energy from carbohydrate lowered testosterone by 26% at the lowest point, against 18% after a 75 g glucose drink in 51 other men, and a solid mixed meal lowered it by 15% at 60 minutes in 43 men."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Caronia 2013, Clinical Endocrinology",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/22804876/"
+    },
+    {
+      "label": "Gagliano-Jucá 2019, Endocrine",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6445266/"
+    },
+    {
+      "label": "Iranmanesh 2012, American Journal of Physiology",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/22252939/"
+    },
+    {
+      "label": "Van de Velde 2020, Clinical Endocrinology",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/31821582/"
+    },
+    {
+      "label": "Dhindsa 2024, Journal of Investigative Medicine",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38644376/"
+    },
+    {
+      "label": "Chen 2018, Reproductive Biology and Endocrinology (NHANES)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6015465/"
+    },
+    {
+      "label": "Nassan 2021, Human Reproduction",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/34585250/"
+    },
+    {
+      "label": "Kiwitt-Cárdenas 2022, Revista Internacional de Andrología",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/35545500/"
+    },
+    {
+      "label": "Endocrine Society guideline 2018",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/29562364/"
+    }
+  ],
+  "tables": [
+    {
+      "caption": "testosterone after a glucose drink or a meal (short tests after an overnight fast)",
+      "note": "Small experimental studies. Gagliano-Jucá 2019 and Van de Velde 2020 measured total testosterone by LC-MS/MS; the Caronia 2013 abstract does not name the method. Gagliano-Jucá 2019: men without prediabetes or diabetes and with normal testosterone; the meal was a liquid meal replacement (58% of energy from carbohydrate). Iranmanesh 2012 measured hormone secretion every 10 minutes and gives no mean levels in the abstract. Dhindsa 2024: men with type 2 diabetes and low testosterone, tested before and after 23 weeks of testosterone injections. 1 nmol/L = 28.84 ng/dL.",
+      "header": [
+        "Study",
+        "Men",
+        "Test",
+        "Total testosterone"
+      ],
+      "rows": [
+        [
+          "Caronia 2013",
+          "74, aged 19 to 74",
+          "75 g glucose drink",
+          "Mean fall 25% (4.2 nmol/L); at 120 minutes 13.7 vs 16.5 nmol/L"
+        ],
+        [
+          "Gagliano-Jucá 2019",
+          "51, median age 69",
+          "75 g glucose drink",
+          "552 to 452 ng/dL at the lowest point (18%)"
+        ],
+        [
+          "Gagliano-Jucá 2019",
+          "9, median age 31",
+          "Liquid mixed meal",
+          "465 to 342 ng/dL at the lowest point (26%)"
+        ],
+        [
+          "Van de Velde 2020",
+          "43",
+          "Solid mixed meal",
+          "15% lower at 60 minutes (free testosterone 17%)"
+        ],
+        [
+          "Iranmanesh 2012",
+          "57, aged 19 to 78",
+          "Glucose vs water, randomized crossover",
+          "Basal and total testosterone secretion lower after glucose"
+        ],
+        [
+          "Dhindsa 2024",
+          "14 with low testosterone and diabetes",
+          "75 g glucose drink before and on testosterone therapy",
+          "11% lower at 60 minutes before therapy; no change on therapy"
+        ]
+      ]
+    },
+    {
+      "caption": "sugar-sweetened drinks and testosterone in surveys of young men (cross-sectional)",
+      "note": "All three surveys asked about usual intake and took one blood sample, so they show associations, not effects. Chen 2018 used 24-hour dietary recalls from NHANES 2011 to 2012 and defined low testosterone as below 231 ng/dL. Nassan 2021 and Kiwitt-Cárdenas 2022 used food frequency questionnaires.",
+      "header": [
+        "Study",
+        "Men",
+        "Finding for testosterone"
+      ],
+      "rows": [
+        [
+          "Chen 2018 (NHANES)",
+          "545 US men aged 20 to 39",
+          "Top vs bottom quarter of sugary drink calories: odds of low testosterone 2.29 times as high"
+        ],
+        [
+          "Nassan 2021",
+          "2,935 Danish men, median age 19",
+          "No association reported in the abstract; the top intake (about 220 ml a day) went with 13.2 million/ml lower sperm concentration"
+        ],
+        [
+          "Kiwitt-Cárdenas 2022",
+          "209 Spanish men aged 18 to 23",
+          "No association; estradiol 9.5% higher in the top quarter"
+        ]
+      ]
+    },
+    {
+      "caption": "odds of low testosterone by sugar-sweetened beverage calories (Chen 2018, 545 US men aged 20 to 39, NHANES 2011 to 2012)",
+      "note": "Adjusted odds ratios with 95% confidence intervals, compared with the lowest quarter; adjusted for age, race, income, serum cotinine, BMI, heavy drinking and physical activity. Low testosterone: below 231 ng/dL, in 59 of the 545 men (9.6%). Only the top quarter differed significantly (p = 0.041). A BMI of 25 or more went with an adjusted odds ratio of 3.68.",
+      "header": [
+        "Sugary drink calories a day",
+        "Adjusted odds ratio",
+        "95% CI"
+      ],
+      "rows": [
+        [
+          "137 kcal or less",
+          "1 (reference)",
+          "–"
+        ],
+        [
+          "138 to 272 kcal",
+          "1.96",
+          "0.84 to 4.59"
+        ],
+        [
+          "273 to 441 kcal",
+          "2.20",
+          "0.56 to 8.70"
+        ],
+        [
+          "442 kcal or more",
+          "2.29",
+          "1.04 to 5.02"
+        ]
+      ]
+    }
+  ],
+  "extras": [],
+  "pills": [
+    {
+      "value": "25%",
+      "label": "lower after a 75 g glucose drink",
+      "source": "Caronia 2013"
+    },
+    {
+      "value": "552 to 452 ng/dL",
+      "label": "lowest point after glucose",
+      "source": "Gagliano-Jucá 2019"
+    },
+    {
+      "value": "15%",
+      "label": "lower 60 minutes after a meal",
+      "source": "Van de Velde 2020"
+    },
+    {
+      "value": "2.29",
+      "label": "odds ratio, most sugary drinks",
+      "source": "Chen 2018"
+    }
+  ]
+}

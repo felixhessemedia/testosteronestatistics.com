@@ -1,0 +1,43 @@
+{
+  "id": "testosterone-aggression-men-women",
+  "page": "/does-testosterone-make-you-aggressive",
+  "type": "groupedBar",
+  "title": "Testosterone and aggression: correlation in men and women",
+  "unit": "",
+  "tableCaption": "correlation between testosterone and aggression in a 2020 meta-analysis",
+  "sourceLine": "Source: Geniole 2020",
+  "series": [
+    {
+      "name": "Men",
+      "points": [
+        {
+          "label": "Resting (baseline) level",
+          "value": 0.071,
+          "cite": "t0r1c2"
+        },
+        {
+          "label": "Change in a contest or provocation",
+          "value": 0.162,
+          "cite": "t0r3c2"
+        }
+      ]
+    },
+    {
+      "name": "Women",
+      "points": [
+        {
+          "label": "Resting (baseline) level",
+          "value": 0.002,
+          "cite": "t0r2c2"
+        },
+        {
+          "label": "Change in a contest or provocation",
+          "value": 0.01,
+          "cite": "t0r4c2"
+        }
+      ]
+    }
+  ],
+  "meta": "Pooled r from a 2020 meta-analysis; 0 means no link, 1 a perfect link; in women not significant",
+  "decimals": 3
+}

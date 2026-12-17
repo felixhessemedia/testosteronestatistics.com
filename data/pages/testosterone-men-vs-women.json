@@ -1,0 +1,171 @@
+{
+  "num": 42,
+  "slug": "/testosterone-men-vs-women",
+  "title": "Testosterone in Men vs Women: The Gap in Numbers",
+  "h1": "Testosterone in Men vs Women",
+  "metaDescription": "Testosterone in men vs women: men's blood levels are about 15-fold higher. One lab lists 270 to 972 ng/dL for men aged 18 to 39, 8 to 50 for women.",
+  "shortAnswer": "Testosterone in men vs women differs so much that the normal ranges of healthy adults do not overlap. Pooled mass spectrometry studies give 7.7 to 29.4 nmol/L (about 222 to 848 ng/dL) for men aged 18 to 40 and 0 to 1.7 nmol/L (up to about 49 ng/dL) for women under 40. After puberty men produce about 20 times as much testosterone as women, and their blood levels are about 15-fold higher.",
+  "plainWords": "Before puberty boys and girls have similar testosterone levels. At puberty the testes start to make about 30 times as much as before, and from then on men's levels stay far above women's at every age. The gap in blood (about 15-fold) is smaller than the gap in production (about 20-fold) because women have more SHBG, the protein that carries testosterone in blood and slows its clearance: in a US survey the mean SHBG was 62.4 nmol/L in women and 34.1 nmol/L in men. Lab ranges show the gap by age. At one hospital lab using mass spectrometry, the range is 270 to 972 ng/dL for men aged 18 to 39 and 8 to 50 ng/dL for women; from age 60 it is 270 to 648 ng/dL for men and 5 to 29 ng/dL for women. Because women's levels are low, the method matters: in 25 women sampled daily, an automated immunoassay read higher than mass spectrometry. Women with polycystic ovary syndrome had levels above the female range but below the male range in a 2019 review.",
+  "faq": [
+    {
+      "q": "How much more testosterone do men have than women?",
+      "a": "About 15 times as much in the blood (15 vs 1 nmol/L as round figures), from about 20 times as much production, according to a 2018 review. In a 2019 review the lower end of the male range was four to five times the upper end of the female range."
+    },
+    {
+      "q": "What is a normal testosterone level for a woman compared with a man?",
+      "a": "At one hospital lab using LC-MS/MS, 8 to 50 ng/dL for women aged 18 to 59 and 270 to 972 ng/dL for men aged 18 to 39. A study of healthy non-obese men aged 19 to 39 with harmonized results found 264 to 916 ng/dL, and in 25 healthy women sampled daily the LC-MS/MS range was 8.7 to 48.7 ng/dL."
+    },
+    {
+      "q": "Do boys and girls differ in testosterone before puberty?",
+      "a": "No. A 2018 review reports no sex difference in circulating testosterone before puberty; at puberty the testes start producing about 30 times as much as before."
+    },
+    {
+      "q": "Why is the gap in blood smaller than the gap in production?",
+      "a": "Women have more SHBG, which binds testosterone and slows its clearance from the blood. In healthy US adults the mean SHBG was 62.4 nmol/L in women and 34.1 nmol/L in men."
+    },
+    {
+      "q": "Can a woman have testosterone in the male range?",
+      "a": "Healthy women did not: the ranges of healthy men and women do not overlap. In a 2019 review, women with polycystic ovary syndrome or congenital adrenal hyperplasia were above the female range but below the male range, while people with some 46,XY differences of sex development had levels in the male range."
+    },
+    {
+      "q": "Does the gap change with age?",
+      "a": "It stays large. At the same lab the range for men falls from 270 to 972 ng/dL at 18 to 39 to 270 to 648 ng/dL from age 60, and the range for women from 8 to 50 ng/dL to 5 to 29 ng/dL."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Handelsman 2018, Endocrine Reviews",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6391653/"
+    },
+    {
+      "label": "Clark 2019, Clinical Endocrinology",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/30136295/"
+    },
+    {
+      "label": "Penn State Health test catalogue",
+      "url": "https://pennstatehealth.org/pathology-test/testosterone-total-lc-msms"
+    },
+    {
+      "label": "Travison 2017",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5460736"
+    },
+    {
+      "label": "Bui 2013, Steroids",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/23127814/"
+    },
+    {
+      "label": "Skiba 2019, JCEM",
+      "url": "https://research.monash.edu/en/publications/androgens-during-the-reproductive-years-whats-normal-for-women/"
+    },
+    {
+      "label": "Wang 2021, JCEM (NHANES)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8571812/"
+    }
+  ],
+  "tables": [
+    {
+      "caption": "normal total testosterone by age, men and women, at one lab using LC-MS/MS (Penn State Health)",
+      "note": "Reference intervals from the lab's test catalogue (Testosterone, Total by LC-MS/MS). For women the range is the same at 18 to 39 and 40 to 59. 1 nmol/L = 28.84 ng/dL.",
+      "header": [
+        "Age",
+        "Men, ng/dL",
+        "Women, ng/dL"
+      ],
+      "rows": [
+        [
+          "18 to 39",
+          "270 to 972",
+          "8 to 50"
+        ],
+        [
+          "40 to 59",
+          "270 to 801",
+          "8 to 50"
+        ],
+        [
+          "60 and older",
+          "270 to 648",
+          "5 to 29"
+        ]
+      ]
+    },
+    {
+      "caption": "testosterone in healthy men and women in reviews and mass spectrometry studies",
+      "note": "Handelsman 2018 pooled 95% reference ranges from 8 LC-MS studies of men aged 18 to 40 and 9 of menstruating women under 40; its authors advise sports bodies. Travison 2017: 2.5th to 97.5th percentile of 1,185 healthy non-obese men aged 19 to 39, harmonized to the CDC standard. Bui 2013: 25 healthy women sampled daily over one cycle. Skiba 2019: 588 women aged 18 to 39 with regular cycles. Conversions to ng/dL in brackets: 1 nmol/L = 28.84 ng/dL.",
+      "header": [
+        "Source",
+        "Men",
+        "Women"
+      ],
+      "rows": [
+        [
+          "Handelsman 2018 (pooled ranges)",
+          "7.7 to 29.4 nmol/L (222 to 848 ng/dL)",
+          "0 to 1.7 nmol/L (0 to 49 ng/dL)"
+        ],
+        [
+          "Clark 2019 (review ranges)",
+          "8.8 to 30.9 nmol/L (254 to 891 ng/dL)",
+          "0.4 to 2.0 nmol/L (12 to 58 ng/dL)"
+        ],
+        [
+          "Travison 2017 and Bui 2013 (ranges, separate studies)",
+          "264 to 916 ng/dL",
+          "8.7 to 48.7 ng/dL"
+        ],
+        [
+          "Travison 2017 and Skiba 2019 (medians, separate studies)",
+          "531 ng/dL (18.4 nmol/L)",
+          "0.34 nmol/L (about 10 ng/dL)"
+        ]
+      ]
+    },
+    {
+      "caption": "SHBG in healthy US men and women aged 20 to 80 (NHANES 2013 to 2016; Wang 2021)",
+      "note": "Reference intervals and means in a healthy sub-cohort. SHBG binds testosterone in blood; higher SHBG in women slows the clearance of testosterone (Handelsman 2018).",
+      "header": [
+        "Group",
+        "Reference interval",
+        "Mean",
+        "People"
+      ],
+      "rows": [
+        [
+          "Men",
+          "12.6 to 92.4 nmol/L",
+          "34.1 nmol/L",
+          "814"
+        ],
+        [
+          "Women",
+          "18.4 to 211.5 nmol/L",
+          "62.4 nmol/L",
+          "661"
+        ]
+      ]
+    }
+  ],
+  "extras": [],
+  "pills": [
+    {
+      "value": "15-fold",
+      "label": "higher in men's blood",
+      "source": "Handelsman 2018"
+    },
+    {
+      "value": "270 to 972 ng/dL",
+      "label": "men 18 to 39, one lab",
+      "source": "Penn State Health"
+    },
+    {
+      "value": "8 to 50 ng/dL",
+      "label": "women 18 to 59, same lab",
+      "source": "Penn State Health"
+    },
+    {
+      "value": "62.4 vs 34.1 nmol/L",
+      "label": "mean SHBG, women vs men",
+      "source": "Wang 2021"
+    }
+  ]
+}

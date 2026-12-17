@@ -55,7 +55,8 @@
                                          "/when-does-testosterone-peak",
                                          "/testosterone-levels-over-time",
                                          "/testosterone-levels-throughout-the-day",
-                                         "/low-testosterone-in-young-men"
+                                         "/low-testosterone-in-young-men",
+                                         "/testosterone-during-menstrual-cycle"
                                      ]
                        },
                        {
@@ -71,7 +72,9 @@
                            "name":  "Comparisons",
                            "pages":  [
                                          "/testosterone-levels-by-country",
-                                         "/testosterone-levels-by-race"
+                                         "/testosterone-levels-by-race",
+                                         "/does-testosterone-make-you-aggressive",
+                                         "/testosterone-men-vs-women"
                                      ]
                        },
                        {
@@ -84,7 +87,10 @@
                                          "/do-testosterone-boosters-work",
                                          "/does-ashwagandha-increase-testosterone",
                                          "/does-creatine-increase-testosterone",
-                                         "/does-testosterone-cause-hair-loss"
+                                         "/does-testosterone-cause-hair-loss",
+                                         "/does-fasting-increase-testosterone",
+                                         "/does-weed-lower-testosterone",
+                                         "/does-sugar-lower-testosterone"
                                      ]
                        },
                        {
@@ -321,6 +327,42 @@
                         "h1":  "Testosterone and Prostate Cancer",
                         "category":  "TRT",
                         "teaser":  "Testosterone and prostate cancer: in TRAVERSE, 0.19% of men on testosterone and 0.12% on placebo had high-grade cancer, not a significant difference."
+                    },
+                    {
+                        "slug":  "/does-fasting-increase-testosterone",
+                        "h1":  "Does Fasting Increase Testosterone?",
+                        "category":  "Lifestyle and supplements",
+                        "teaser":  "Does fasting increase testosterone? In 10 normal-weight men a 56-hour fast cut resting levels from 8.7 to 5.7 µg/L; 16/8 eating lowered them too."
+                    },
+                    {
+                        "slug":  "/does-weed-lower-testosterone",
+                        "h1":  "Does Weed Lower Testosterone?",
+                        "category":  "Lifestyle and supplements",
+                        "teaser":  "Does weed lower testosterone? In 1,577 US men, users and never users had the same level (3.69 vs 3.70 ng/mL); two meta-analyses found no significant gap."
+                    },
+                    {
+                        "slug":  "/does-sugar-lower-testosterone",
+                        "h1":  "Does Sugar Lower Testosterone?",
+                        "category":  "Lifestyle and supplements",
+                        "teaser":  "Does sugar lower testosterone? For an hour or two: a 75 g glucose drink cut mean levels by 25% in 74 men. Surveys of sugary drinks disagree."
+                    },
+                    {
+                        "slug":  "/does-testosterone-make-you-aggressive",
+                        "h1":  "Does Testosterone Make You Aggressive?",
+                        "category":  "Comparisons",
+                        "teaser":  "Does testosterone make you aggressive? Across studies the link was weak (r = 0.054), and trials that raised testosterone found no significant effect."
+                    },
+                    {
+                        "slug":  "/testosterone-during-menstrual-cycle",
+                        "h1":  "Testosterone During the Menstrual Cycle",
+                        "category":  "Age and time",
+                        "teaser":  "Testosterone during the menstrual cycle peaks around ovulation: 22.7 ng/dL at midcycle vs 15.4 ng/dL on days 1 to 5, by LC-MS/MS in 14 women."
+                    },
+                    {
+                        "slug":  "/testosterone-men-vs-women",
+                        "h1":  "Testosterone in Men vs Women",
+                        "category":  "Comparisons",
+                        "teaser":  "Testosterone in men vs women: men\u0027s blood levels are about 15-fold higher. One lab lists 270 to 972 ng/dL for men aged 18 to 39, 8 to 50 for women."
                     }
                 ],
     "pages":  {
@@ -596,7 +638,10 @@
                                                                                        "/do-testosterone-boosters-work",
                                                                                        "/does-ashwagandha-increase-testosterone",
                                                                                        "/does-creatine-increase-testosterone",
-                                                                                       "/does-testosterone-cause-hair-loss"
+                                                                                       "/does-testosterone-cause-hair-loss",
+                                                                                       "/does-fasting-increase-testosterone",
+                                                                                       "/does-weed-lower-testosterone",
+                                                                                       "/does-sugar-lower-testosterone"
                                                                                    ],
                                                                   "firstParagraphLink":  null
                                                               },
@@ -617,7 +662,10 @@
                                                                                 "/do-testosterone-boosters-work",
                                                                                 "/does-ashwagandha-increase-testosterone",
                                                                                 "/does-creatine-increase-testosterone",
-                                                                                "/does-testosterone-cause-hair-loss"
+                                                                                "/does-testosterone-cause-hair-loss",
+                                                                                "/does-fasting-increase-testosterone",
+                                                                                "/does-weed-lower-testosterone",
+                                                                                "/does-sugar-lower-testosterone"
                                                                             ],
                                                            "firstParagraphLink":  null
                                                        },
@@ -638,7 +686,10 @@
                                                                                         "/do-testosterone-boosters-work",
                                                                                         "/does-ashwagandha-increase-testosterone",
                                                                                         "/does-creatine-increase-testosterone",
-                                                                                        "/does-testosterone-cause-hair-loss"
+                                                                                        "/does-testosterone-cause-hair-loss",
+                                                                                        "/does-fasting-increase-testosterone",
+                                                                                        "/does-weed-lower-testosterone",
+                                                                                        "/does-sugar-lower-testosterone"
                                                                                     ],
                                                                    "firstParagraphLink":  null
                                                                },
@@ -659,7 +710,10 @@
                                                                                  "/do-testosterone-boosters-work",
                                                                                  "/does-ashwagandha-increase-testosterone",
                                                                                  "/does-creatine-increase-testosterone",
-                                                                                 "/does-testosterone-cause-hair-loss"
+                                                                                 "/does-testosterone-cause-hair-loss",
+                                                                                 "/does-fasting-increase-testosterone",
+                                                                                 "/does-weed-lower-testosterone",
+                                                                                 "/does-sugar-lower-testosterone"
                                                                              ],
                                                             "firstParagraphLink":  null
                                                         },
@@ -680,7 +734,10 @@
                                                                               "/does-nicotine-lower-testosterone",
                                                                               "/does-ashwagandha-increase-testosterone",
                                                                               "/does-creatine-increase-testosterone",
-                                                                              "/does-testosterone-cause-hair-loss"
+                                                                              "/does-testosterone-cause-hair-loss",
+                                                                              "/does-fasting-increase-testosterone",
+                                                                              "/does-weed-lower-testosterone",
+                                                                              "/does-sugar-lower-testosterone"
                                                                           ],
                                                          "firstParagraphLink":  null
                                                      },
@@ -701,7 +758,10 @@
                                                                                        "/does-nicotine-lower-testosterone",
                                                                                        "/do-testosterone-boosters-work",
                                                                                        "/does-creatine-increase-testosterone",
-                                                                                       "/does-testosterone-cause-hair-loss"
+                                                                                       "/does-testosterone-cause-hair-loss",
+                                                                                       "/does-fasting-increase-testosterone",
+                                                                                       "/does-weed-lower-testosterone",
+                                                                                       "/does-sugar-lower-testosterone"
                                                                                    ],
                                                                   "firstParagraphLink":  null
                                                               },
@@ -722,7 +782,10 @@
                                                                                     "/does-nicotine-lower-testosterone",
                                                                                     "/do-testosterone-boosters-work",
                                                                                     "/does-ashwagandha-increase-testosterone",
-                                                                                    "/does-testosterone-cause-hair-loss"
+                                                                                    "/does-testosterone-cause-hair-loss",
+                                                                                    "/does-fasting-increase-testosterone",
+                                                                                    "/does-weed-lower-testosterone",
+                                                                                    "/does-sugar-lower-testosterone"
                                                                                 ],
                                                                "firstParagraphLink":  null
                                                            },
@@ -743,7 +806,10 @@
                                                                                   "/does-nicotine-lower-testosterone",
                                                                                   "/do-testosterone-boosters-work",
                                                                                   "/does-ashwagandha-increase-testosterone",
-                                                                                  "/does-creatine-increase-testosterone"
+                                                                                  "/does-creatine-increase-testosterone",
+                                                                                  "/does-fasting-increase-testosterone",
+                                                                                  "/does-weed-lower-testosterone",
+                                                                                  "/does-sugar-lower-testosterone"
                                                                               ],
                                                              "firstParagraphLink":  null
                                                          },
@@ -896,6 +962,117 @@
                                                                                  "/does-trt-cause-infertility"
                                                                              ],
                                                             "firstParagraphLink":  null
-                                                        }
+                                                        },
+                  "/does-fasting-increase-testosterone":  {
+                                                              "category":  "Lifestyle and supplements",
+                                                              "related":  [
+                                                                              "/does-working-out-increase-testosterone",
+                                                                              "/does-alcohol-lower-testosterone",
+                                                                              "/total-testosterone",
+                                                                              "/testosterone-levels-throughout-the-day"
+                                                                          ],
+                                                              "calculator":  "/testosterone-calculator",
+                                                              "clusterLinks":  [
+                                                                                   "/does-working-out-increase-testosterone",
+                                                                                   "/does-alcohol-lower-testosterone",
+                                                                                   "/does-masturbation-decrease-testosterone",
+                                                                                   "/does-nicotine-lower-testosterone",
+                                                                                   "/do-testosterone-boosters-work",
+                                                                                   "/does-ashwagandha-increase-testosterone",
+                                                                                   "/does-creatine-increase-testosterone",
+                                                                                   "/does-testosterone-cause-hair-loss",
+                                                                                   "/does-weed-lower-testosterone",
+                                                                                   "/does-sugar-lower-testosterone"
+                                                                               ],
+                                                              "firstParagraphLink":  null
+                                                          },
+                  "/does-weed-lower-testosterone":  {
+                                                        "category":  "Lifestyle and supplements",
+                                                        "related":  [
+                                                                        "/does-nicotine-lower-testosterone",
+                                                                        "/does-alcohol-lower-testosterone",
+                                                                        "/does-fasting-increase-testosterone",
+                                                                        "/does-trt-cause-infertility"
+                                                                    ],
+                                                        "calculator":  "/testosterone-calculator",
+                                                        "clusterLinks":  [
+                                                                             "/does-working-out-increase-testosterone",
+                                                                             "/does-alcohol-lower-testosterone",
+                                                                             "/does-masturbation-decrease-testosterone",
+                                                                             "/does-nicotine-lower-testosterone",
+                                                                             "/do-testosterone-boosters-work",
+                                                                             "/does-ashwagandha-increase-testosterone",
+                                                                             "/does-creatine-increase-testosterone",
+                                                                             "/does-testosterone-cause-hair-loss",
+                                                                             "/does-fasting-increase-testosterone",
+                                                                             "/does-sugar-lower-testosterone"
+                                                                         ],
+                                                        "firstParagraphLink":  null
+                                                    },
+                  "/does-sugar-lower-testosterone":  {
+                                                         "category":  "Lifestyle and supplements",
+                                                         "related":  [
+                                                                         "/does-fasting-increase-testosterone",
+                                                                         "/total-testosterone",
+                                                                         "/does-alcohol-lower-testosterone",
+                                                                         "/testosterone-levels-throughout-the-day"
+                                                                     ],
+                                                         "calculator":  "/testosterone-calculator",
+                                                         "clusterLinks":  [
+                                                                              "/does-working-out-increase-testosterone",
+                                                                              "/does-alcohol-lower-testosterone",
+                                                                              "/does-masturbation-decrease-testosterone",
+                                                                              "/does-nicotine-lower-testosterone",
+                                                                              "/do-testosterone-boosters-work",
+                                                                              "/does-ashwagandha-increase-testosterone",
+                                                                              "/does-creatine-increase-testosterone",
+                                                                              "/does-testosterone-cause-hair-loss",
+                                                                              "/does-fasting-increase-testosterone",
+                                                                              "/does-weed-lower-testosterone"
+                                                                          ],
+                                                         "firstParagraphLink":  null
+                                                     },
+                  "/does-testosterone-make-you-aggressive":  {
+                                                                 "category":  "Comparisons",
+                                                                 "related":  [
+                                                                                 "/high-testosterone-levels",
+                                                                                 "/trt-side-effects",
+                                                                                 "/testosterone-levels-in-women",
+                                                                                 "/low-testosterone-symptoms"
+                                                                             ],
+                                                                 "calculator":  "/testosterone-calculator",
+                                                                 "clusterLinks":  {
+
+                                                                                  },
+                                                                 "firstParagraphLink":  null
+                                                             },
+                  "/testosterone-during-menstrual-cycle":  {
+                                                               "category":  "Age and time",
+                                                               "related":  [
+                                                                               "/testosterone-levels-in-women",
+                                                                               "/testosterone-levels-throughout-the-day",
+                                                                               "/low-testosterone-in-women",
+                                                                               "/high-testosterone-in-women"
+                                                                           ],
+                                                               "calculator":  "/testosterone-calculator",
+                                                               "clusterLinks":  {
+
+                                                                                },
+                                                               "firstParagraphLink":  null
+                                                           },
+                  "/testosterone-men-vs-women":  {
+                                                     "category":  "Comparisons",
+                                                     "related":  [
+                                                                     "/testosterone-levels-in-women",
+                                                                     "/normal-testosterone-levels",
+                                                                     "/shbg-levels",
+                                                                     "/testosterone-during-menstrual-cycle"
+                                                                 ],
+                                                     "calculator":  "/testosterone-calculator",
+                                                     "clusterLinks":  {
+
+                                                                      },
+                                                     "firstParagraphLink":  null
+                                                 }
               }
 }
