@@ -5,7 +5,7 @@
   "title": "Cutoffs for low testosterone in use",
   "unit": "ng/dL",
   "tableCaption": "cutoffs in use",
-  "sourceLine": "Source: AUA guideline 2018, Endocrine Society guideline 2018, Wu 2010, Zhu 2022",
+  "sourceLine": "Source: AUA guideline 2018, Endocrine Society guideline 2018, EAU guideline 2026, Wu 2010, Zhu 2022",
   "series": [
     {
       "name": "Cutoff",
@@ -21,34 +21,39 @@
           "cite": "t0r1c1"
         },
         {
+          "label": "European Association of Urology, 2026",
+          "value": 350,
+          "cite": "t0r2c1"
+        },
+        {
           "label": "European Male Ageing Study, 2010, plus low free testosterone and three symptoms",
           "value": 320,
-          "cite": "t0r2c1"
+          "cite": "t0r3c1"
         },
         {
           "label": "Zhu 2022 proposal, age 20 to 24",
           "value": 409,
-          "cite": "t0r3c1"
+          "cite": "t0r4c1"
         },
         {
           "label": "Zhu 2022 proposal, age 25 to 29",
           "value": 413,
-          "cite": "t0r3c1"
+          "cite": "t0r4c1"
         },
         {
           "label": "Zhu 2022 proposal, age 30 to 34",
           "value": 359,
-          "cite": "t0r3c1"
+          "cite": "t0r4c1"
         },
         {
           "label": "Zhu 2022 proposal, age 35 to 39",
           "value": 352,
-          "cite": "t0r3c1"
+          "cite": "t0r4c1"
         },
         {
           "label": "Zhu 2022 proposal, age 40 to 44",
           "value": 350,
-          "cite": "t0r3c1"
+          "cite": "t0r4c1"
         }
       ]
     }

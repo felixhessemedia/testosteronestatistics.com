@@ -2367,6 +2367,9 @@
         "type":  "Clinical practice guideline",
         "accessed":  "2026-12-17",
         "verified":  "Checked 2026-12-17: full text read (web edition on uroweb.org, chapter 3 Male Hypogonadism, edition presented at the EAU Annual Congress, London 2026): summary of evidence “Total testosterone 12nmol/L (3.5ng/mL) represents a reliable threshold to diagnose LOH” (level of evidence 1a); strong recommendations to “Use 12nmol/L TT (3.5ng/mL) as a reliable threshold to diagnose late-onset hypogonadism (LOH)”, to measure total testosterone in the morning and fasting, and to repeat it on at least two separate occasions when below 12 nmol/L; diagnosis “based on specific signs and symptoms of androgen deficiency, together with consistently low serum testosterone levels” (1a). Second source: Dobs 2022 review (full text, PMC9552794): the EAU and ISSM guidelines use a 350 ng/dL cutoff.",
-        "usedOn":  ["/total-testosterone"]
+        "usedOn":  [
+                       "/total-testosterone",
+                       "/low-testosterone-levels"
+                   ]
     }
 ]

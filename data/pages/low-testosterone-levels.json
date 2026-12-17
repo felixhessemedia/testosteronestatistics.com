@@ -4,12 +4,12 @@
   "title": "What Is Considered Low Testosterone? Cutoffs by Guideline",
   "h1": "What Is Considered Low Testosterone?",
   "metaDescription": "Low testosterone starts below 300 ng/dL (AUA) or 264 ng/dL (Endocrine Society). For men under 45, researchers propose higher cutoffs.",
-  "shortAnswer": "The American Urological Association defines low testosterone as below 300 ng/dL. The Endocrine Society uses 264 ng/dL for certified labs. Both require symptoms and two morning tests.",
+  "shortAnswer": "The American Urological Association defines low testosterone as below 300 ng/dL. The Endocrine Society uses 264 ng/dL for certified labs, the European Association of Urology 350 ng/dL (12 nmol/L). All three require symptoms and repeated morning tests.",
   "plainWords": "A low number alone is not a diagnosis. Guidelines ask for symptoms as well. In severe secondary hypogonadism, for example a level below 150 ng/dL, the diagnostic algorithm calls for a scan of the pituitary gland.",
   "faq": [
     {
       "q": "Is 300 ng/dL low?",
-      "a": "It is exactly at the AUA cutoff and above the Endocrine Society limit of 264 ng/dL."
+      "a": "It is exactly at the AUA cutoff, above the Endocrine Society limit of 264 ng/dL and below the European Association of Urology threshold of 350 ng/dL (12 nmol/L)."
     },
     {
       "q": "What is a dangerously low level?",
@@ -24,6 +24,10 @@
     {
       "label": "Endocrine Society guideline 2018",
       "url": "https://pubmed.ncbi.nlm.nih.gov/29562364/"
+    },
+    {
+      "label": "EAU guideline 2026, Sexual and Reproductive Health",
+      "url": "https://uroweb.org/guidelines/sexual-and-reproductive-health/chapter/male-hypogonadism"
     },
     {
       "label": "Wu 2010, NEJM",
@@ -57,6 +61,11 @@
           "Endocrine Society, 2018",
           "264",
           "Labs calibrated to the CDC standard"
+        ],
+        [
+          "European Association of Urology, 2026",
+          "350 (12 nmol/L)",
+          "Late-onset hypogonadism: symptoms plus consistently low levels, morning fasting tests repeated at least twice"
         ],
         [
           "European Male Ageing Study, 2010",
