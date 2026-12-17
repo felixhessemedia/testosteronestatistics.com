@@ -4,16 +4,16 @@
   "title": "TRT Side Effects: How Often Each One Occurs",
   "h1": "TRT Side Effects",
   "metaDescription": "TRT side effects in trial data: atrial fibrillation in 3.5% vs 2.4% on placebo, fractures 3.5% vs 2.5%; major heart events 7.0% vs 7.3% in TRAVERSE.",
-  "shortAnswer": "TRT side effects are best measured against a placebo group. In TRAVERSE (5,246 men aged 45 to 80 with heart disease or a high risk of it, followed for 33 months on average), major heart events were about as frequent with testosterone gel as with placebo (7.0% vs 7.3%), while atrial fibrillation (3.5% vs 2.4%), acute kidney injury (2.3% vs 1.5%), pulmonary embolism (0.9% vs 0.5%) and fractures (3.5% vs 2.5%) were more common. TRAVERSE was funded by a group of testosterone manufacturers led by AbbVie.",
-  "plainWords": "Testosterone therapy has known, measurable side effects, and many of them also occur in untreated older men, which is why trials with a placebo group give the most reliable rates. In TRAVERSE, testosterone gel did not raise the rate of heart attacks, strokes and heart deaths over about three years in men with heart disease or a high risk of it, but heart rhythm problems, kidney injury, blood clots in the lung and fractures were somewhat more common. Rises in PSA and in red blood cells are the most frequent laboratory findings, which is why the Endocrine Society guideline of 2018 calls for checks of testosterone, hematocrit and prostate cancer risk in the first year. Blood pressure rises slightly on average. The figures come from men treated for diagnosed low testosterone; they say nothing about men who take high doses without a diagnosis.",
+  "shortAnswer": "TRT side effects are best measured against a placebo group. In TRAVERSE (5,204 men aged 45 to 80 with low testosterone and heart disease or a high risk of it, followed for 33 months on average), major heart events were about as frequent with testosterone gel as with placebo (7.0% vs 7.3%), while atrial fibrillation (3.5% vs 2.4%), acute kidney injury (2.3% vs 1.5%), pulmonary embolism (0.9% vs 0.5%) and fractures (3.5% vs 2.5%) were more common. TRAVERSE was funded by a group of testosterone manufacturers led by AbbVie.",
+  "plainWords": "Testosterone therapy has known, measurable side effects, and many of them also occur in untreated older men, which is why trials with a placebo group give the most reliable rates. In TRAVERSE, testosterone gel did not raise the rate of heart attacks, strokes and heart deaths over about three years in men with low testosterone and heart disease or a high risk of it, but heart rhythm problems, kidney injury, blood clots in the lung and fractures were somewhat more common. Rises in PSA and in red blood cells are the most frequent laboratory findings, which is why the Endocrine Society guideline of 2018 calls for checks of testosterone, hematocrit and prostate cancer risk in the first year. Blood pressure rises slightly on average. The figures come from men treated for diagnosed low testosterone; they say nothing about men who take high doses without a diagnosis.",
   "faq": [
     {
       "q": "Does TRT cause heart attacks?",
-      "a": "In TRAVERSE, the largest placebo-controlled trial, major heart events (heart death, nonfatal heart attack or nonfatal stroke) occurred in 7.0% of men on testosterone gel and 7.3% on placebo, hazard ratio 0.96 (95% CI 0.78 to 1.17), which met the trial's noninferiority goal. The men were 45 to 80 years old with heart disease or a high risk of it. A pooled analysis of 17 trials with individual data found cardiovascular events in 7.5% vs 7.2% (odds ratio 1.07, 0.81 to 1.42)."
+      "a": "In TRAVERSE, the largest placebo-controlled trial, major heart events (heart death, nonfatal heart attack or nonfatal stroke) occurred in 7.0% of men on testosterone gel and 7.3% on placebo, hazard ratio 0.96 (95% CI 0.78 to 1.17), which met the trial's noninferiority goal. The men were 45 to 80 years old, had symptoms of low testosterone and two fasting levels below 300 ng/dL, and had heart disease or a high risk of it. A pooled analysis of individual data from 13 trials found cardiovascular or cerebrovascular events in 7.5% vs 7.2% (odds ratio 1.07, 0.81 to 1.42)."
     },
     {
       "q": "What is the most common side effect of TRT?",
-      "a": "In the 182-day placebo-controlled trial of AndroGel 1.62%, a rise in PSA was the most frequent (11.1% of 234 men vs none of 40 on placebo), followed by mood swings (2.6%) and high blood pressure, raised hematocrit or hemoglobin and skin reactions (2.1% each)."
+      "a": "In the 182-day placebo-controlled trial of AndroGel 1.62%, a rise in PSA was the most frequent (11.1% of 234 men vs none of 40 on placebo), followed by mood swings (2.6%) and high blood pressure, raised hematocrit or hemoglobin and contact dermatitis (2.1% each)."
     },
     {
       "q": "Does TRT raise blood pressure?",
@@ -80,8 +80,8 @@
   ],
   "tables": [
     {
-      "caption": "events in TRAVERSE, testosterone gel vs placebo (men aged 45 to 80 with heart disease or a high risk of it, mean follow-up 33 months; AndroGel 1.62% label)",
-      "note": "Share of men with each event, as listed in the FDA label (5,198 men). Major heart events: heart death, nonfatal heart attack or nonfatal stroke; hazard ratio 0.96 (95% CI 0.78 to 1.17), which met the noninferiority margin of 1.5 (Lincoff 2023). Mean treatment about 22 months; about 61% of men stopped the gel or placebo early. Fractures were checked one by one by reviewers; the fracture analysis counted 91 vs 64 men (3.50% vs 2.46%), hazard ratio 1.43 (1.04 to 1.97) (Snyder 2024). TRAVERSE was funded by a group of testosterone manufacturers led by AbbVie (Bhasin 2023).",
+      "caption": "events in TRAVERSE, testosterone gel vs placebo (men aged 45 to 80 with low testosterone and heart disease or a high risk of it, mean follow-up 33 months; AndroGel 1.62% label)",
+      "note": "Share of men with each event, as listed in the FDA label: 5,198 men who received at least one dose of gel or placebo (2,596 vs 2,602). The main report gives 5,246, a count of randomization numbers; the full analysis set of 5,204 men leaves out 20 men who had enrolled more than once (Lincoff 2023; Bhasin 2023). Major heart events: heart death, nonfatal heart attack or nonfatal stroke; hazard ratio 0.96 (95% CI 0.78 to 1.17), which met the noninferiority margin of 1.5 (Lincoff 2023). Mean treatment about 22 months; about 61% of men stopped the gel or placebo early. Fractures were checked one by one by reviewers; the fracture analysis of the 5,204 men counted 91 vs 64 (3.50% vs 2.46%), hazard ratio 1.43 (1.04 to 1.97) (Snyder 2024). TRAVERSE was funded by a group of testosterone manufacturers led by AbbVie (Bhasin 2023).",
       "header": [
         "Event",
         "Testosterone gel",
@@ -168,7 +168,7 @@
     },
     {
       "caption": "rise in 24-hour blood pressure on testosterone, by product (single-arm monitoring studies cited in the FDA labels)",
-      "note": "Average change from the start of treatment, without a placebo group. Products, doses, durations and men differ, so the rows are not a head-to-head comparison. In men already treated for high blood pressure the rise was larger, for example 5.4/3.2 mm Hg with Jatenzo and 3.0/2.2 mm Hg with AndroGel 1.62%. In TRAVERSE, systolic pressure rose 1.0 mm Hg on testosterone and fell 0.5 mm Hg on placebo after 36 months. In February 2025 the FDA added a blood pressure warning to the labels of all testosterone products that did not yet have one.",
+      "note": "Average change from the start of treatment, without a placebo group. Products, doses, durations and men differ, so the rows are not a head-to-head comparison. In men already treated for high blood pressure the rise was larger with most products (not with Xyosted), for example 5.4/3.2 mm Hg with Jatenzo and 3.0/2.2 mm Hg with AndroGel 1.62%. In TRAVERSE, systolic pressure rose 1.0 mm Hg on testosterone and fell 0.5 mm Hg on placebo after 36 months. In February 2025 the FDA added a blood pressure warning to the labels of all testosterone products that did not yet have one.",
       "header": [
         "Product (form)",
         "Measured after",
@@ -256,9 +256,9 @@
       "html": "",
       "items": [
         "The FDA added the TRAVERSE results to all testosterone labels, removed the language on increased heart risk from the boxed warning and kept the limitation of use for low testosterone caused by ageing alone (FDA, 28 February 2025).",
-        "The boxed warning of AndroGel 1.62% now covers only secondary exposure: children and women who touch skin where the gel was applied.",
+        "The boxed warning of AndroGel 1.62% covers only secondary exposure of children who touch skin where the gel was applied; the warnings section also tells women to avoid such contact.",
         "The boxed blood pressure warnings of Xyosted, Jatenzo, Tlando and Kyzatrex were removed in 2025; the blood pressure warning stays in the warnings section of each label.",
-        "The AndroGel 1.62% label states that reduced fertility is observed in some men on testosterone therapy and that testicular atrophy and low sperm counts have been identified during use."
+        "The AndroGel 1.62% label states that reduced fertility is observed in some men on testosterone therapy and that testicular atrophy and low sperm counts have been identified during use; it adds that the impact on fertility may be irreversible."
       ]
     }
   ],

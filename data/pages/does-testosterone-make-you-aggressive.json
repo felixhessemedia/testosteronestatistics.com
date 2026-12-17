@@ -3,9 +3,9 @@
   "slug": "/does-testosterone-make-you-aggressive",
   "title": "Does Testosterone Make You Aggressive? The Correlation Data",
   "h1": "Does Testosterone Make You Aggressive?",
-  "metaDescription": "Does testosterone make you aggressive? Across studies the link was weak (r = 0.054), and trials that raised testosterone found no significant effect.",
-  "shortAnswer": "Does testosterone make you aggressive? Studies find only a weak link. In a 2020 meta-analysis the correlation between testosterone level and aggression was r = 0.054, on a scale where 0 means no link and 1 a perfect one: 0.071 in men and 0.002 in women. Trials that raised testosterone with a drug found no significant effect overall (r = 0.046). Single trials differ: in a trial of 43 men, 600 mg testosterone a week for 10 weeks did not change anger ratings compared with placebo, while in a crossover trial of 56 men testosterone increased aggressive responses in a computer provocation task.",
-  "plainWords": "Researchers measure aggression in three main ways: questionnaires about anger and aggression, filled in by the person or by a partner; computer games that measure how a player responds when provoked; and records of behavior such as crime. They link these to testosterone in three ways: by comparing levels between people, by following how testosterone changes during a contest or provocation, and by giving testosterone or a placebo in a trial. Only trials can show cause and effect. In all three approaches the links were small. Changes in testosterone tracked aggression more closely than the resting level (r = 0.162 in men), and in women neither was linked. In trials the result seems to depend on the person: one found more aggression only in men high in dominance or low in self-control, and in another most men showed minimal psychiatric effects while a few became hypomanic. Men with low testosterone reported less anger and irritability after treatment, in studies without a placebo group.",
+  "metaDescription": "Does testosterone make you aggressive? Across studies the link was weak (r = 0.054); pooled trials that raised testosterone showed no significant effect.",
+  "shortAnswer": "Does testosterone make you aggressive? Studies find only a weak link. In a 2020 meta-analysis the correlation between testosterone level and aggression was r = 0.054, on a scale where 0 means no link and 1 a perfect one: 0.071 in men and 0.002 in women. Trials that raised testosterone with a drug found no significant effect overall (r = 0.046). Single trials differ: in a trial of 43 men, 600 mg testosterone a week for 10 weeks did not change anger ratings compared with placebo, while in a crossover trial of 56 men testosterone increased aggressive responses in a computer provocation task (done by 27 of them) but not scores on an aggression questionnaire.",
+  "plainWords": "Researchers measure aggression in three main ways: questionnaires about anger and aggression, filled in by the person or by a partner; computer games that measure how a player responds when provoked; and records of behavior such as crime. They link these to testosterone in three ways: by comparing levels between people, by following how testosterone changes during a contest or provocation, and by giving testosterone or a placebo in a trial. Only trials can show cause and effect. In all three approaches the links were small. Changes in testosterone tracked aggression more closely than the resting level (r = 0.162 in men), and in women neither link was significant. In trials the result seems to depend on the person: one found more aggression only in men high in dominance or low in self-control, and in another most men showed minimal psychiatric effects while a few became hypomanic. Men with low testosterone reported less anger and irritability after treatment, in studies without a placebo group.",
   "faq": [
     {
       "q": "Is there a correlation between testosterone and aggression?",
@@ -13,7 +13,7 @@
     },
     {
       "q": "Does taking testosterone make men angry?",
-      "a": "In most trials of healthy men it did not. In a trial of 43 men, 600 mg testosterone enanthate a week for 10 weeks changed neither an anger inventory nor ratings by a partner or parent compared with placebo, and in a trial of 30 men, 200 mg a week for 8 weeks did not significantly change self- or partner-reported aggression. A 2021 meta-analysis of 12 trials found a small rise in self-reported aggression only after one outlying trial was left out (g = 0.171), and none in ratings by observers."
+      "a": "In most trials of healthy men it did not. In a trial of 43 men, 600 mg testosterone enanthate a week for 10 weeks changed neither an anger inventory nor ratings by a partner or parent compared with placebo, and in a trial of 30 men, 200 mg a week for 8 weeks did not significantly change self- or partner-reported aggression. A 2021 meta-analysis of 12 trials found a small rise in self-reported aggression only after one outlying trial was left out (g = 0.171), and no significant rise in ratings by observers (3 trials, g = 0.157)."
     },
     {
       "q": "What about roid rage at high doses?",
@@ -153,7 +153,7 @@
           "56, aged 20 to 50",
           "Rising to 600 mg a week for 6 weeks (crossover)",
           "Computer provocation task; mania rating scale; questionnaires",
-          "More aggressive responses in the task (P = .03); manic scores up (P = .002)"
+          "More aggressive responses in the task (P = .03, 27 men); manic scores up (P = .002); aggression questionnaire unchanged (p = .35)"
         ],
         [
           "O'Connor 2002",
@@ -183,7 +183,7 @@
         [
           "Chegeni 2021 (meta-analysis)",
           "12 trials, 562 healthy men",
-          "Self-reported aggression g = 0.171 without one outlying trial (g = 0.081, not significant, with it); observer-reported g = 0.157, not significant"
+          "Self-reported aggression g = 0.171 without one outlying trial (g = 0.081, not significant, with it); observer-reported g = 0.157 in 3 trials, not significant"
         ],
         [
           "Wong 2018 (meta-analysis)",
@@ -247,8 +247,8 @@
       "source": "Geniole 2020"
     },
     {
-      "value": "12 trials",
-      "label": "pooled: no rise in observer ratings",
+      "value": "3 trials",
+      "label": "observer ratings: no significant rise",
       "source": "Chegeni 2021"
     },
     {

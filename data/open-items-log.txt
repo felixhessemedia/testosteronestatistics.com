@@ -102,3 +102,11 @@ Open:
 - Menstrual cycle page: midcycle means differ between LC-MS/MS labs (Rothman 2011: 22.7 ng/dL, Huang 2022: 43.6 ng/dL, Skiba 2019 median across the cycle 0.34 nmol/L); the page names all three. Salmi 2026 used an immunoassay whose detection limit (0.5 nmol/L) is close to women's values; named on the page.
 - Charts: the network chart master rounds column and hbar values to 2 decimals and ignores "decimals"; correlation values (r = 0.002 to 0.162) therefore use the site's groupedBar. The master donut cuts a long first label in its centre with "…"; keep donut labels short.
 - tools/fulltext: author e-mail addresses (14 files) and phone numbers (5 files) scrubbed, including files from earlier waves.
+- 2026-12-17 check pass round 2 (testo-n1 on 6 pages, testo-n2 on 6 pages; every finding verified at the original by a third agent: 24 confirmed, 19 amended, none rejected; 66 text edits, 20 data edits applied). Decisions of the site session: TRAVERSE convention 5,204 (full analysis set) for size, 5,198 (safety set) for event shares, 5,246 named once as randomization numbers; EAU 2026 cutoff 12 nmol/L (350 ng/dL) added to the total-testosterone table and chart with a new source; Gundersen 2015 (28% lower sperm concentration, one study) removed from the weed page's figure cards because the 2027 meta-analysis found no significant difference; it stays in the text with that context. Still open:
+  - /low-testosterone-levels lacks the EAU 12 nmol/L value (page outside this pass).
+  - Clark 2019 erratum (PMID 31441535, DOI 10.1111/cen.14068) not read; it may change the ranges 8.8-30.9 and 0.4-2.0 nmol/L on /testosterone-men-vs-women.
+  - Caronia 2013 full text paywalled: unknown whether its 25% is a mean of individual nadirs or a group mean (page wording no longer depends on it).
+  - Marquardt Filho 2027: DOI 10.1590/S1677-5538.IBJU.2026.0723 still unregistered on 2026-12-17 (doi.org and Crossref 404); recheck before launch.
+  - Geniole 2020 table note (list of aggression measures) unverified, full text not open.
+  - Chegeni 2021: the printed interval for observer ratings (-0.026 to 0.581) is inconsistent with p = .469; never quote it.
+  - Wang 2021 odds ratio uses one 200 ng/dL cutoff for both sexes; kept, the page prints no interval.

@@ -4,7 +4,7 @@
   "type": "groupedBar",
   "title": "TRAVERSE side effects: testosterone gel vs placebo",
   "unit": "%",
-  "tableCaption": "events in TRAVERSE, testosterone gel vs placebo (men aged 45 to 80 with heart disease or a high risk of it, mean follow-up 33 months; AndroGel 1.62% label)",
+  "tableCaption": "events in TRAVERSE, testosterone gel vs placebo (men aged 45 to 80 with low testosterone and heart disease or a high risk of it, mean follow-up 33 months; AndroGel 1.62% label)",
   "sourceLine": "Source: AndroGel 1.62% label",
   "series": [
     {
@@ -78,6 +78,6 @@
       ]
     }
   ],
-  "meta": "Share of men with each event; 5,198 men aged 45 to 80 with heart disease or high risk, about 33 months",
+  "meta": "Share of men with each event; 5,198 men aged 45 to 80 with low testosterone and heart disease or high risk, about 33 months",
   "decimals": 1
 }

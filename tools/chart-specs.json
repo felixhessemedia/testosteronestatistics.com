@@ -1108,7 +1108,7 @@
   "unit": "%",
   "decimals": 1,
   "title": "TRAVERSE side effects: testosterone gel vs placebo",
-  "meta": "Share of men with each event; 5,198 men aged 45 to 80 with heart disease or high risk, about 33 months",
+  "meta": "Share of men with each event; 5,198 men aged 45 to 80 with low testosterone and heart disease or high risk, about 33 months",
   "source": [
    "AndroGel 1.62% label"
   ]
@@ -1282,6 +1282,7 @@
   "type": "hbar",
   "label": 0,
   "labels": [
+   "EAU guideline 2026",
    "EMAS definition (Wu 2010)",
    "AUA guideline 2018",
    "TRAVERSE trial entry",
@@ -1298,6 +1299,7 @@
   "title": "Cutoffs for low total testosterone in guidelines and trials",
   "meta": "Total testosterone below which a level counts as low; EMAS also requires three sexual symptoms",
   "source": [
+   "EAU guideline 2026",
    "Wu 2010",
    "AUA guideline 2018",
    "Lincoff 2023",
@@ -1380,7 +1382,7 @@
   "unit": "%",
   "decimals": 2,
   "title": "Prostate events in TRAVERSE: testosterone gel vs placebo",
-  "meta": "Share of 5,204 men aged 45 to 80 with low testosterone; no difference was statistically significant",
+  "meta": "Share of 5,198 men aged 45 to 80 with low testosterone who took gel or placebo; no difference was statistically significant",
   "source": [
    "Bhasin 2023"
   ]
@@ -1524,7 +1526,7 @@
   "unit": "ng/mL",
   "decimals": 2,
   "title": "Testosterone by time since last marijuana use, US men",
-  "meta": "Adjusted means, NHANES 2011 to 2012, 1,577 men aged 18 to 59; mass spectrometry",
+  "meta": "Adjusted means, NHANES 2011 to 2012, 1,577 men aged 18 to 59; mass spectrometry; trend not significant (p = 0.19)",
   "source": [
    "Thistle 2017"
   ],
@@ -1569,7 +1571,7 @@
   "type": "groupedBar",
   "unit": "ng/dL",
   "title": "Testosterone before and at its lowest after glucose or a meal",
-  "meta": "Mean total testosterone by LC-MS/MS; 51 men drank 75 g glucose, 9 men a liquid meal",
+  "meta": "Before: mean level; after: mean of each man's lowest value; LC-MS/MS; 51 men drank 75 g glucose, 9 men a liquid meal",
   "source": [
    "Gagliano-Jucá 2019"
   ],
@@ -1868,7 +1870,7 @@
   "orient": "h",
   "unit": "nmol/L",
   "title": "Testosterone ranges of healthy men and women in two reviews",
-  "meta": "Based on mass spectrometry studies of adults; the male and female ranges do not overlap",
+  "meta": "Handelsman: mass spectrometry studies; Clark: literature review; the male and female ranges do not overlap",
   "source": [
    "Handelsman 2018",
    "Clark 2019"

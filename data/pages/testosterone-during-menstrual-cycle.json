@@ -5,7 +5,7 @@
   "h1": "Testosterone During the Menstrual Cycle",
   "metaDescription": "Testosterone during the menstrual cycle peaks around ovulation: 22.7 ng/dL at midcycle vs 15.4 ng/dL on days 1 to 5, by LC-MS/MS in 14 women.",
   "shortAnswer": "Testosterone during the menstrual cycle rises toward ovulation and falls slowly afterwards. Measured by mass spectrometry (LC-MS/MS) in 14 healthy women with confirmed ovulation, mean total testosterone was 15.4 ng/dL in the early follicular phase (days 1 to 5), 22.7 ng/dL at midcycle and 18.7 ng/dL in the mid-luteal phase. The rise is small next to day-to-day swings: in 25 women sampled every day, a midcycle peak was not visible in every woman.",
-  "plainWords": "A cycle starts on the first day of bleeding. The follicular phase runs up to ovulation, around the middle of the cycle, and the luteal phase follows it. Testosterone in women is low, so the measuring method matters. Mass spectrometry (LC-MS/MS) is the most accurate; an automated immunoassay read higher in the same women, with a normal range of 14.4 to 57.7 ng/dL against 8.7 to 48.7 ng/dL by LC-MS/MS. Every study here found higher values around ovulation than at the start of the cycle, but the level differs between labs: the midcycle mean was 22.7 ng/dL in one LC-MS/MS study and 43.6 ng/dL in another, and in 588 Australian women measured once each the median across the cycle was 0.34 nmol/L. Free testosterone, the part not bound to proteins, follows the same pattern. Combined birth control pills suppress the hormonal cycle; in a meta-analysis they lowered total testosterone by 0.49 nmol/L and free testosterone by 61%.",
+  "plainWords": "A cycle starts on the first day of bleeding. The follicular phase runs up to ovulation, around the middle of the cycle, and the luteal phase follows it. Testosterone in women is low, so the measuring method matters. Mass spectrometry (LC-MS/MS) is the most accurate; an automated immunoassay read higher in the same women, with a normal range of 14.4 to 57.7 ng/dL against 8.7 to 48.7 ng/dL by LC-MS/MS. Every study here found higher values around ovulation than at the start of the cycle, but the level differs between studies: the midcycle mean was 22.7 ng/dL in one LC-MS/MS study and 43.6 ng/dL in another, and in 588 Australian women measured once each the median across the cycle was 0.34 nmol/L (about 10 ng/dL). Free testosterone, the part not bound to proteins, follows the same pattern. Combined birth control pills suppress the hormonal cycle; in a meta-analysis they lowered total testosterone by 0.49 nmol/L and free testosterone by 61%.",
   "faq": [
     {
       "q": "When is testosterone highest in the menstrual cycle?",
@@ -29,7 +29,7 @@
     },
     {
       "q": "Why do labs give different normal ranges for women?",
-      "a": "Mostly because of the assay. In the same 25 women the range was 8.7 to 48.7 ng/dL by LC-MS/MS and 14.4 to 57.7 ng/dL by an automated immunoassay, which read higher throughout. A hospital lab using LC-MS/MS lists 8 to 50 ng/dL for women aged 18 to 39."
+      "a": "Partly because of the assay; how the reference women are chosen and their age also matter. In the same 25 women the range was 8.7 to 48.7 ng/dL by LC-MS/MS and 14.4 to 57.7 ng/dL by an automated immunoassay, which read higher throughout. A hospital lab using LC-MS/MS lists 8 to 50 ng/dL for women aged 18 to 39."
     }
   ],
   "sources": [

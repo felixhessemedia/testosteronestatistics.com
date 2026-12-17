@@ -9,7 +9,7 @@
   "faq": [
     {
       "q": "Does testosterone therapy cause prostate cancer?",
-      "a": "TRAVERSE, a placebo-controlled trial in 5,204 men, did not show it. Any prostate cancer was diagnosed in 12 of 2,596 men on testosterone (0.46%) and 11 of 2,602 on placebo (0.42%), hazard ratio 1.07 (0.47 to 2.42); high-grade cancer in 0.19% vs 0.12%. The trial excluded men with a PSA above 3.0 ng/mL and was funded by a group of testosterone manufacturers led by AbbVie."
+      "a": "TRAVERSE, a placebo-controlled trial in 5,204 men, did not show it, but there were so few cancers that its authors warn against reading this as a similar risk in both groups. Among the 5,198 men who received at least one dose, any prostate cancer was diagnosed in 12 of 2,596 on testosterone (0.46%) and 11 of 2,602 on placebo (0.42%), hazard ratio 1.07 (0.47 to 2.42); high-grade cancer in 0.19% vs 0.12%. The trial excluded men with a PSA above 3.0 ng/mL and was funded by a group of testosterone manufacturers led by AbbVie."
     },
     {
       "q": "Does testosterone therapy raise PSA?",
@@ -65,7 +65,7 @@
   "tables": [
     {
       "caption": "prostate events in TRAVERSE, testosterone gel vs placebo (5,204 men aged 45 to 80 with low testosterone, 14,304 person-years; Bhasin 2023)",
-      "note": "Hazard ratios with 95% confidence intervals; none of the differences was statistically significant (high-grade cancer P = .51, invasive procedures P = .07). Men with prostate or breast cancer, a PSA above 3.0 ng/mL (above 1.5 ng/mL on a 5-alpha-reductase inhibitor), a prostate nodule or severe urinary symptoms (IPSS above 19) were not enrolled; invasive procedures were operations for benign prostate enlargement; mean PSA at the start 0.92 ng/mL. Mean treatment about 22 months in both groups. Funded by a group of testosterone manufacturers led by AbbVie, with support from Endo, Acerus and Upsher-Smith.",
+      "note": "Shares of the 5,198 men who received at least one dose (2,596 on testosterone, 2,602 on placebo); 5,204 men were in the full analysis set. Hazard ratios with 95% confidence intervals; none of the differences was statistically significant (high-grade cancer P = .51, invasive procedures P = .07). Men with prostate or breast cancer, a PSA above 3.0 ng/mL (above 1.5 ng/mL on a 5-alpha-reductase inhibitor), a prostate nodule or severe urinary symptoms (IPSS above 19) were not enrolled; invasive procedures were operations for benign prostate enlargement; mean PSA at the start 0.92 ng/mL. Mean treatment about 22 months in both groups. Funded by a group of testosterone manufacturers led by AbbVie, with support from Endo, Acerus and Upsher-Smith.",
       "header": [
         "Event",
         "Testosterone gel",

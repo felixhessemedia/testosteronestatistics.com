@@ -5,11 +5,16 @@
   "title": "Cutoffs for low total testosterone in guidelines and trials",
   "unit": "ng/dL",
   "tableCaption": "cutoffs for low total testosterone in guidelines and large trials",
-  "sourceLine": "Source: Wu 2010, AUA guideline 2018, Lincoff 2023, Snyder 2016, Endocrine Society guideline 2018",
+  "sourceLine": "Source: EAU guideline 2026, Wu 2010, AUA guideline 2018, Lincoff 2023, Snyder 2016, Endocrine Society guideline 2018",
   "series": [
     {
       "name": "Low if below",
       "points": [
+        {
+          "label": "EAU guideline 2026",
+          "raw": "350 ng/dL (12 nmol/L)",
+          "value": 350
+        },
         {
           "label": "EMAS definition (Wu 2010)",
           "raw": "320 ng/dL (11 nmol/L)",

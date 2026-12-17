@@ -3,13 +3,13 @@
   "slug": "/does-trt-cause-infertility",
   "title": "Does TRT Cause Infertility? Sperm Counts in Trials",
   "h1": "Does TRT Cause Infertility?",
-  "metaDescription": "Does TRT cause infertility? In a WHO trial 65% of healthy men on testosterone had no sperm within 6 months; in pooled data 90% recovered within a year.",
-  "shortAnswer": "Does TRT cause infertility? It can, mostly for as long as it is taken: testosterone from outside suppresses the hormones that drive sperm production. In a WHO trial of weekly testosterone injections as a male contraceptive, 65% of healthy men had no sperm within six months (cumulative rate). In pooled data from 1,549 men, sperm counts recovered after stopping in 67% within 6 months and 90% within 12 months; the FDA label of AndroGel 1.62% warns that the impact on fertility may be irreversible.",
+  "metaDescription": "Does TRT cause infertility? In a WHO contraceptive trial 65% of healthy men on testosterone had no sperm by 6 months; 90% of such men recovered in a year.",
+  "shortAnswer": "Does TRT cause infertility? It can, mostly for as long as it is taken: testosterone from outside suppresses the hormones that drive sperm production. In a WHO trial of weekly 200 mg testosterone injections as a male contraceptive, 65% of healthy men had no sperm within six months (cumulative rate). In pooled data from 1,549 healthy men in contraception studies, sperm counts recovered after stopping in 67% within 6 months and 90% within 12 months; the FDA label of AndroGel 1.62% warns that the impact on fertility may be irreversible.",
   "plainWords": "Testosterone taken as a medicine works like a brake on the brain's signals to the testes: the hormones LH and FSH fall, testosterone inside the testes drops, and sperm production slows or stops. That is why testosterone was tested as a male contraceptive. Most recovery data come from those trials in healthy men with normal hormone levels; men treated for low testosterone differ from them (they are often older and start with low hormone levels), so their recovery may not follow the same pattern. The Endocrine Society guideline of 2018 recommends against starting testosterone in men planning fertility in the near term, and the AndroGel 1.62% label says the impact on fertility may be irreversible.",
   "faq": [
     {
       "q": "Does TRT make you infertile?",
-      "a": "It can stop sperm production while it is taken. In a WHO trial of 1990, the cumulative share of healthy men on weekly testosterone injections with no sperm in three consecutive samples reached 65% within six months. In most men production returned after stopping, but the FDA label of AndroGel 1.62% warns that the impact on fertility may be irreversible."
+      "a": "It can stop sperm production while it is taken. In a WHO trial of 1990, the cumulative share of healthy men on weekly 200 mg testosterone injections with no sperm in three consecutive samples reached 65% within six months. In most men production returned after stopping, but the FDA label of AndroGel 1.62% warns that the impact on fertility may be irreversible."
     },
     {
       "q": "How long after stopping testosterone does sperm come back?",
@@ -94,7 +94,7 @@
       ]
     },
     {
-      "caption": "results of the WHO contraception trials with weekly testosterone enanthate injections in healthy fertile men (WHO Task Force 1990: 271 men in ten centres; 1996: 399 men in 15 centres)",
+      "caption": "results of the WHO contraception trials with weekly 200 mg testosterone enanthate injections in healthy fertile men (WHO Task Force 1990: 271 men in ten centres; 1996: 399 men in 15 centres)",
       "note": "No sperm (azoospermia) in three consecutive semen samples. The 1990 trial reports a cumulative rate of 65% at 6 months (157 of 271 men reached azoospermia); a later review cites the figure as within 4 months (Patel 2019). The regimen was tested as a contraceptive for healthy men, not as a treatment for low testosterone. In the 1996 trial sperm output recovered after stopping, and fertility was shown in 33 couples.",
       "header": [
         "Finding",

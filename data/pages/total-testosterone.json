@@ -3,9 +3,9 @@
   "slug": "/total-testosterone",
   "title": "Total Testosterone: What the Test Measures, in Numbers",
   "h1": "Total Testosterone",
-  "metaDescription": "Total testosterone: 264 to 916 ng/dL is the normal range of healthy men aged 19 to 39; results read 20% to 25% lower at 4 pm and 25% lower after sugar.",
+  "metaDescription": "Total testosterone: 264 to 916 ng/dL is the normal range of healthy men 19 to 39; results read up to 25% lower at 4 pm and 25% lower after a glucose drink.",
   "shortAnswer": "Total testosterone is all the testosterone in a blood sample, the part bound to proteins and the free part together. In healthy non-obese men aged 19 to 39 the normal range is 264 to 916 ng/dL (median 531 ng/dL), harmonized to the CDC standard. A single result depends on timing and food: in men aged 30 to 40 it was 20% to 25% lower at 4 pm than at 8 am, and a glucose drink lowered it by 25% on average.",
-  "plainWords": "A total testosterone test counts both the testosterone bound to the carrier proteins SHBG and albumin and the unbound, free testosterone. The number moves with the time of day, with food and from one day to the next, so one reading says little on its own; a study of Boston men concluded that one sample is generally not enough to describe a man's level. That is why the Endocrine Society guideline of 2018 asks for fasting morning samples, an accurate assay and a repeat test. US laboratories report ng/dL, European ones nmol/L (1 nmol/L = 28.84 ng/dL), and the cutoff for low differs between guidelines and trials, from 264 to 320 ng/dL.",
+  "plainWords": "A total testosterone test counts both the testosterone bound to the carrier proteins SHBG and albumin and the unbound, free testosterone. The number moves with the time of day, with food and from one day to the next, so one reading says little on its own; a study of Boston men concluded that one sample is generally not enough to describe a man's level. That is why the Endocrine Society guideline of 2018 asks for fasting morning samples, an accurate assay and a repeat test. US laboratories report ng/dL, European ones nmol/L (1 nmol/L = 28.84 ng/dL), and the cutoff for low differs between guidelines and trials, from 264 to 350 ng/dL.",
   "faq": [
     {
       "q": "What is a normal total testosterone level?",
@@ -13,7 +13,7 @@
     },
     {
       "q": "What total testosterone level is low?",
-      "a": "Below 300 ng/dL in the AUA guideline of 2018 and below 264 ng/dL in the Endocrine Society guideline of 2018, which asks for symptoms and a repeat fasting morning test before the diagnosis. The European Male Ageing Study used 11 nmol/L (320 ng/dL) together with three sexual symptoms."
+      "a": "Below 300 ng/dL in the AUA guideline of 2018 and below 264 ng/dL in the Endocrine Society guideline of 2018, which asks for symptoms and a repeat fasting morning test before the diagnosis. The European Association of Urology guideline of 2026 uses 12 nmol/L (350 ng/dL), also together with symptoms and a repeat test. The European Male Ageing Study used 11 nmol/L (320 ng/dL) together with three sexual symptoms."
     },
     {
       "q": "What is the difference between total and free testosterone?",
@@ -84,18 +84,27 @@
     {
       "label": "ARUP reference intervals",
       "url": "https://ltd.aruplab.com/api/ltd/hotline/0081057/1"
+    },
+    {
+      "label": "EAU guideline 2026, Sexual and Reproductive Health",
+      "url": "https://uroweb.org/guidelines/sexual-and-reproductive-health/chapter/male-hypogonadism"
     }
   ],
   "tables": [
     {
       "caption": "cutoffs for low total testosterone in guidelines and large trials",
-      "note": "The European Male Ageing Study cutoff applies together with at least three sexual symptoms and free testosterone below 220 pmol/L (Wu 2010; 11 nmol/L given there as 3.2 ng/mL). The trial values are entry criteria: TRAVERSE required two fasting levels below 300 ng/dL (Lincoff 2023), the Testosterone Trials an average below 275 ng/dL (Snyder 2016). The Endocrine Society value is the lower limit of the harmonized range of Travison 2017. TRAVERSE was funded by a group of testosterone manufacturers led by AbbVie (Bhasin 2023). The Testosterone Trials were funded by the US National Institute on Aging and other National Institutes of Health institutes; AbbVie provided funding and donated the AndroGel and placebo gel.",
+      "note": "The EAU cutoff applies together with signs and symptoms and a total testosterone measured fasting in the morning on at least two occasions (EAU guideline 2026; 12 nmol/L given there as 3.5 ng/mL). The European Male Ageing Study cutoff applies together with at least three sexual symptoms and free testosterone below 220 pmol/L (Wu 2010; 11 nmol/L given there as 3.2 ng/mL). The trial values are entry criteria: TRAVERSE required symptoms and two fasting levels below 300 ng/dL (Lincoff 2023), the Testosterone Trials an average below 275 ng/dL (Snyder 2016). The Endocrine Society value is the lower limit of the harmonized range of Travison 2017. TRAVERSE was funded by a group of testosterone manufacturers led by AbbVie (Bhasin 2023). The Testosterone Trials were funded by the US National Institute on Aging and other National Institutes of Health institutes; AbbVie provided funding and donated the AndroGel and placebo gel.",
       "header": [
         "Guideline or study",
         "Low if below",
         "Population"
       ],
       "rows": [
+        [
+          "EAU guideline 2026",
+          "350 ng/dL (12 nmol/L)",
+          "Adult men (late-onset hypogonadism)"
+        ],
         [
           "European Male Ageing Study definition (Wu 2010)",
           "320 ng/dL (11 nmol/L)",
@@ -125,7 +134,7 @@
     },
     {
       "caption": "how the time of day and a glucose drink change total testosterone (Brambilla 2009; Caronia 2013)",
-      "note": "Brambilla 2009: 66 men aged 30 to 80 from the Boston Area Community Health Survey, three morning and three afternoon visits. Caronia 2013: 74 men aged 19 to 74 who drank 75 g of glucose after fasting, blood taken over 120 minutes; SHBG and LH did not change.",
+      "note": "Brambilla 2009: 66 men aged 30 to 80 from the Boston Area Community Health Survey, three morning and three afternoon visits. Caronia 2013: 74 men aged 19 to 74 who drank 75 g of glucose after fasting, blood taken over 120 minutes; the 25% is the mean decrease reported by the study (4.2 nmol/L), and levels were still lower at 120 minutes (13.7 vs 16.5 nmol/L); SHBG and LH did not change.",
       "header": [
         "Situation",
         "Result"
@@ -229,7 +238,7 @@
     },
     {
       "value": "20% to 25%",
-      "label": "lower at 4 pm than at 8 am",
+      "label": "lower at 4 pm, men 30 to 40",
       "source": "Brambilla 2009"
     },
     {
