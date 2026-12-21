@@ -12,7 +12,7 @@ const DIST = path.join(ROOT, 'dist');
 const DOMAIN = 'https://testosteronestatistics.com';
 // Owner 2026-12-15 (sauna chat): every page carries noindex until testosteronestatistics.com points to this Vercel
 // project, and robots.txt names no sitemap. Set to true once the domain is connected, then build and deploy again.
-const DOMAIN_LIVE = false;
+const DOMAIN_LIVE = true;
 const UPDATED_ISO = '2026-12-17';
 const UPDATED_LONG = '17 December 2026';
 const YEAR = '2026';
