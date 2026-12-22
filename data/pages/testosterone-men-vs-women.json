@@ -42,11 +42,11 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/30136295/"
     },
     {
-      "label": "Penn State Health test catalogue",
+      "label": "Penn State Health test catalog",
       "url": "https://pennstatehealth.org/pathology-test/testosterone-total-lc-msms"
     },
     {
-      "label": "Travison 2017",
+      "label": "Travison 2017, JCEM",
       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5460736"
     },
     {
@@ -65,7 +65,7 @@
   "tables": [
     {
       "caption": "normal total testosterone by age, men and women, at one lab using LC-MS/MS (Penn State Health)",
-      "note": "Reference intervals from the lab's test catalogue (Testosterone, Total by LC-MS/MS). For women the range is the same at 18 to 39 and 40 to 59. 1 nmol/L = 28.84 ng/dL.",
+      "note": "Reference intervals from the lab's test catalog (Testosterone, Total by LC-MS/MS). For women the range is the same at 18 to 39 and 40 to 59. 1 nmol/L = 28.84 ng/dL.",
       "header": [
         "Age",
         "Men, ng/dL",

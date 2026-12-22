@@ -6,11 +6,11 @@
     "metaDescription":  "See where a total testosterone result falls among healthy men aged 19 to 39, compare it with the middle third for your age, and convert ng/dL to nmol/L.",
     "sources":  [
                     {
-                        "label":  "Travison 2017",
+                        "label":  "Travison 2017, JCEM",
                         "url":  "https://pmc.ncbi.nlm.nih.gov/articles/PMC5460736"
                     },
                     {
-                        "label":  "Zhu 2022",
+                        "label":  "Zhu 2022, Journal of Urology",
                         "url":  "https://pubmed.ncbi.nlm.nih.gov/36282060/"
                     }
                 ],

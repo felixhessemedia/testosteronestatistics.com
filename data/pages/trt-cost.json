@@ -31,7 +31,7 @@
   "tables": [
     {
       "caption": "monthly cost without insurance, US price guides 2026",
-      "note": "Prices checked on 15 December 2026 at the price guides listed under Sources. Where the guides differ, the range covers all of them.",
+      "note": "Prices come from the commercial price guides listed under Sources, not from studies, and were checked on 15 December 2026. Where the guides differ, the range covers all of them.",
       "header": [
         "Form",
         "Reported price",
@@ -76,12 +76,7 @@
       ]
     }
   ],
-  "extras": [
-    {
-      "label": "Note",
-      "html": "Prices come from commercial price guides, not from studies, and they disagree with each other. All figures were checked on 15 December 2026; where guides differ, the table gives the range across them."
-    }
-  ],
+  "extras": [],
   "pricesRetrieved": "2026-12-15",
   "pills": [
     {

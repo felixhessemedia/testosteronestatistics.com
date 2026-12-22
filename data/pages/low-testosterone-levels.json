@@ -1,11 +1,12 @@
 {
   "num": 9,
   "slug": "/low-testosterone-levels",
+  "updated": "2026-12-22",
   "title": "What Is Considered Low Testosterone? Cutoffs by Guideline",
   "h1": "What Is Considered Low Testosterone?",
   "metaDescription": "Low testosterone starts below 300 ng/dL (AUA) or 264 ng/dL (Endocrine Society). For men under 45, researchers propose higher cutoffs.",
   "shortAnswer": "The American Urological Association defines low testosterone as below 300 ng/dL. The Endocrine Society uses 264 ng/dL for certified labs, the European Association of Urology 350 ng/dL (12 nmol/L). All three require symptoms and repeated morning tests.",
-  "plainWords": "A low number alone is not a diagnosis. Guidelines ask for symptoms as well. In severe secondary hypogonadism, for example a level below 150 ng/dL, the diagnostic algorithm calls for a scan of the pituitary gland.",
+  "plainWords": "A low number alone is not a diagnosis. Guidelines ask for symptoms as well. In severe secondary hypogonadism, for example a level below 150 ng/dL, the diagnostic algorithm of a 2022 review (Dobs 2022) calls for a scan of the pituitary gland.",
   "faq": [
     {
       "q": "Is 300 ng/dL low?",
@@ -13,7 +14,7 @@
     },
     {
       "q": "What is a dangerously low level?",
-      "a": "A diagnostic algorithm names levels below 150 ng/dL in secondary hypogonadism as a reason for a scan of the pituitary."
+      "a": "A diagnostic algorithm (Dobs 2022) names levels below 150 ng/dL in secondary hypogonadism as a reason for a scan of the pituitary."
     }
   ],
   "sources": [
@@ -34,11 +35,11 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/20554979/"
     },
     {
-      "label": "Zhu 2022",
+      "label": "Zhu 2022, Journal of Urology",
       "url": "https://pubmed.ncbi.nlm.nih.gov/36282060/"
     },
     {
-      "label": "Diagnostic algorithm (PMC9552794)",
+      "label": "Dobs 2022, Int J Gen Med",
       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9552794/figure/f0001"
     }
   ],

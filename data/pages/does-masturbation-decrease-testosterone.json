@@ -1,11 +1,12 @@
 {
   "num": 22,
   "slug": "/does-masturbation-decrease-testosterone",
+  "updated": "2026-12-22",
   "title": "Does Masturbation Decrease Testosterone? The Studies",
   "h1": "Does Masturbation Decrease Testosterone?",
   "metaDescription": "No study shows it. Orgasm did not change testosterone in a lab study of ten men. The viral 45% abstinence claim comes from a retracted 2003 study.",
   "shortAnswer": "No study shows that it does. In a laboratory study of ten men, masturbation to orgasm did not change blood testosterone. The widely shared claim that 7 days of abstinence raises testosterone by 45% comes from a 2003 study of 28 men that was retracted in 2021 because it overlapped with an article published earlier in Chinese.",
-  "plainWords": "The evidence is thin: a handful of small studies, the three in the table with 7 to 28 men each. None shows that masturbation lowers testosterone, and one study of 34 men found higher levels right after it. The 145.7% figure is often misquoted as a 145% increase; it meant 45.7% above baseline, on one day only, and the paper has since been retracted as a duplicate of an earlier Chinese article.",
+  "plainWords": "The evidence is thin: a handful of small studies, the three in the table with 7 to 28 men each. None shows that masturbation lowers testosterone, and one small study (Purvis 1976) found higher levels right after it. The 145.7% figure is often misquoted as a 145% increase; it meant 45.7% above baseline, on one day only, and the paper has since been retracted as a duplicate of an earlier Chinese article.",
   "faq": [
     {
       "q": "Does abstaining raise testosterone?",
@@ -32,6 +33,10 @@
     {
       "label": "Fox 1972, Journal of Endocrinology",
       "url": "https://pubmed.ncbi.nlm.nih.gov/5061159/"
+    },
+    {
+      "label": "Purvis 1976, Journal of Endocrinology",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/135817/"
     }
   ],
   "tables": [

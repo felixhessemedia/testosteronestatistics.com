@@ -8,11 +8,11 @@
   "featured": "531 ng/dL is the median total testosterone of healthy, non-obese men aged 19 to 39. The normal range runs from 264 to 916 ng/dL (2.5th to 97.5th percentile).",
   "sources": [
     {
-      "label": "Travison 2017",
+      "label": "Travison 2017, JCEM",
       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5460736"
     },
     {
-      "label": "Zhu 2022",
+      "label": "Zhu 2022, Journal of Urology",
       "url": "https://pubmed.ncbi.nlm.nih.gov/36282060/"
     },
     {
@@ -24,7 +24,7 @@
       "url": "https://web.archive.org/web/20231014001731/https://www.auanet.org/press-center/studies-highlight-key-relationships-between-lifestyle-sexual-health"
     },
     {
-      "label": "Mulligan 2006",
+      "label": "Mulligan 2006 (HIM study)",
       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1569444"
     },
     {

@@ -1,6 +1,7 @@
 {
   "num": 3,
   "slug": "/average-testosterone-levels",
+  "updated": "2026-12-22",
   "title": "Average Testosterone Levels in Men: What Studies Found",
   "h1": "Average Testosterone Levels in Men",
   "metaDescription": "The average testosterone level for a man under 45 is around 450 to 550 ng/dL in large studies. See how the number changes by study, age and health.",
@@ -13,25 +14,25 @@
     },
     {
       "q": "Is the average falling?",
-      "a": "Yes, in US data: see Testosterone levels over time."
+      "a": "In two large US studies yes, in a third no: see Testosterone levels over time."
     }
   ],
   "sources": [
     {
-      "label": "Zhu 2022",
+      "label": "Zhu 2022, Journal of Urology",
       "url": "https://pubmed.ncbi.nlm.nih.gov/36282060/"
     },
     {
-      "label": "Travison 2017",
+      "label": "Travison 2017, JCEM",
       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5460736"
     },
     {
-      "label": "Platz 2019",
+      "label": "Platz 2019, J Endocr Soc",
       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6735742/"
     },
     {
-      "label": "Bhasin 2011",
-      "url": "https://pmc.ncbi.nlm.nih.gov/articles/3146796"
+      "label": "Bhasin 2011, JCEM",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3146796/"
     }
   ],
   "tables": [

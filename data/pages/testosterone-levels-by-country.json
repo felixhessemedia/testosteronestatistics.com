@@ -18,7 +18,7 @@
       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3050097"
     },
     {
-      "label": "Travison 2017",
+      "label": "Travison 2017, JCEM",
       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5460736"
     }
   ],
@@ -104,8 +104,8 @@
       "source": "Orwoll 2010"
     },
     {
-      "value": null,
-      "label": "after adjustment for body mass index, total testosterone was similar across the groups",
+      "value": "23 vs 25 to 28",
+      "label": "average BMI in Hong Kong and Japan vs the other groups; after adjustment for BMI, total testosterone was similar",
       "source": "Orwoll 2010"
     }
   ]

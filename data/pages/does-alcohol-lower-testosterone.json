@@ -25,7 +25,7 @@
   "tables": [
     {
       "caption": "pooled results of the 2024 meta-analysis, men who drink versus men who do not",
-      "note": "Mean differences as printed in the abstract, which gives no units. 21 studies with 30 trials and 10,199 subjects. The differences showed up in healthy men who drink regularly, not after a single occasion and not in men with a diagnosed alcohol use disorder.",
+      "note": "Mean differences as printed in the abstract, which gives no units. 21 studies with 30 trials and 10,199 subjects.",
       "header": [
         "Measure",
         "Mean difference",

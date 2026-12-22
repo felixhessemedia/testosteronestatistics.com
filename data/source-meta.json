@@ -35,7 +35,18 @@
     "accessed": "2026-12-15",
     "verified": "Checked 2026-12-15: full text read (PMC6735742): medians 5.42, 4.45 and 3.92 ng/mL with 25th–75th percentiles (continuous NHANES, ages 20–39, 40–59, 60+) and 5.99, 4.86, 4.35 ng/mL (NHANES III), Tables 1 and 3 by race (white 5.20/4.38/3.85, Black 6.44/5.83/4.26, Mexican-American 5.45/4.33/3.98 ng/mL), free testosterone 0.12 (0.10–0.14), 0.09 (0.07–0.11) and 0.06 (0.05–0.08) ng/mL."
   },
-  "https://pmc.ncbi.nlm.nih.gov/articles/3146796": {
+  "https://pubmed.ncbi.nlm.nih.gov/17456570/": {
+    "authors": "Rohrmann S, Nelson WG, Rifai N, et al.",
+    "year": "2007",
+    "title": "Serum estrogen, but not testosterone, levels differ between black and white men in a nationally representative sample of Americans",
+    "container": "J Clin Endocrinol Metab 92(7):2519-25",
+    "doi": "10.1210/jc.2007-0028",
+    "pmid": "17456570",
+    "type": "Cross-sectional analysis of NHANES III (1988–1991), 1,413 men aged 20 and older",
+    "accessed": "2026-12-22",
+    "verified": "Checked 2026-12-22: abstract (PubMed): men who attended the morning examination session (674 non-Hispanic white, 363 non-Hispanic Black, 376 Mexican-American); geometric means 5.11, 5.29 and 5.48 ng/mL, adjusted for age, percent body fat, alcohol, smoking and activity; no significant difference between Black and white men, higher in Mexican-American than in white men (P < 0.05). Full text not read. Same survey as in Platz 2019."
+  },
+  "https://pmc.ncbi.nlm.nih.gov/articles/PMC3146796/": {
     "authors": "Bhasin S, Pencina M, Jasuja GK, et al.",
     "year": "2011",
     "title": "Reference ranges for testosterone in men generated using liquid chromatography tandem mass spectrometry in a community-based sample of healthy nonobese young men in the Framingham Heart Study and applied to three geographically distinct cohorts",
@@ -58,6 +69,17 @@
     "type": "Structured review of 50 testosterone booster supplements",
     "accessed": "2026-12-16",
     "verified": "Checked 2026-12-16: full text read (PMC6920068): the first 50 products of a Google search, 90% claimed to boost testosterone, 24.8% of the ingredients had data showing an increase, no data for 61.5%; 8.3 ingredients per product. Table 2 counts components in 45 supplements (zinc in 29, vitamin B6 in 20, vitamin B12 in 7). The percentages of the RDA (1,291% for vitamin B12, 807.6% for B6, 272% for zinc) are the median dose among the products that contain the nutrient (Table 4), not the median of all products."
+  },
+  "https://pubmed.ncbi.nlm.nih.gov/37697053/": {
+    "authors": "Morgado A, Tsampoukas G, Sokolakis I, et al.",
+    "year": "2024",
+    "title": "Do \"testosterone boosters\" really increase serum total testosterone? A systematic review",
+    "container": "Int J Impot Res 36(4):348-364",
+    "doi": "10.1038/s41443-023-00763-9",
+    "pmid": "37697053",
+    "type": "Systematic review of 52 studies",
+    "accessed": "2026-12-22",
+    "verified": "Checked 2026-12-22: abstract (PubMed): 52 studies on 27 proposed testosterone boosters in athletes, healthy men, infertile men and men with late-onset hypogonadism; most fail to increase total testosterone; a few are rated effective or possibly effective in single groups. Full text not read."
   },
   "https://pubmed.ncbi.nlm.nih.gov/37705506/": {
     "authors": "Santi D, Cignarelli A, Baldi M, et al.",
@@ -204,6 +226,17 @@
     "accessed": "2026-12-15",
     "verified": "Checked 2026-12-15: publisher summary read via Crossref: masturbation had no significant effect on plasma testosterone in seven subjects; the coitus part studied one man. PubMed lists no abstract; the publisher site blocks automated access, full text not read."
   },
+  "https://pubmed.ncbi.nlm.nih.gov/135817/": {
+    "authors": "Purvis K, Landgren BM, Cekan Z, Diczfalusy E",
+    "year": "1976",
+    "title": "Endocrine effects of masturbation in men",
+    "container": "J Endocrinol 70(3):439-44",
+    "doi": "10.1677/joe.0.0700439",
+    "pmid": "135817",
+    "type": "Small before-and-after study with a control condition",
+    "accessed": "2026-12-22",
+    "verified": "Checked 2026-12-22: abstract (PubMed): in young, healthy men the blood levels of all steroid hormones measured, testosterone among them, were higher after masturbation and unchanged in a control run without the act; LH did not change. The abstract does not give the number of men. Full text not read."
+  },
   "https://hub.hku.hk/handle/10722/249739": {
     "authors": "Zhao J, Leung JYY, Lin SL, Mary Schooling C",
     "year": "2016",
@@ -309,13 +342,13 @@
     "authors": "Kelsey TW, Li LQ, Mitchell RT, Whelan A, Anderson RA, Wallace WH",
     "year": "2014",
     "title": "A validated age-related normative model for male total testosterone shows increasing variance but no decline after age 40 years",
-    "container": "PLoS One 9(10):e109346",
+    "container": "PLoS One 9(10):e109346 (corrected version; correction 2015: PLoS One 10(2):e0117674)",
     "doi": "10.1371/journal.pone.0109346",
     "pmid": "25295520",
     "pmcid": "PMC4190174",
     "type": "Model of 13 studies of healthy males (normative curve)",
     "accessed": "2026-12-16",
-    "verified": "Checked 2026-12-16: abstract (PubMed): peak at an average age of 19 of 15.4 nmol/L (95% range 7.2–31.1), 13.0 nmol/L (6.6–25.3) at age 40, no evidence of a further fall in the mean after 40 but a growing spread. Full text (PMC4190174): about 98% of circulating testosterone is bound to plasma proteins and 2% circulates freely (introduction, citing a textbook source); further figures cited on the site checked there on 2026-12-15."
+    "verified": "Checked 2026-12-16: abstract (PubMed): peak at an average age of 19 of 15.4 nmol/L (95% range 7.2–31.1), 13.0 nmol/L (6.6–25.3) at age 40, no evidence of a further fall in the mean after 40 but a growing spread. Full text (PMC4190174): about 98% of circulating testosterone is bound to plasma proteins and 2% circulates freely (introduction, citing a textbook source); further figures cited on the site checked there on 2026-12-15. Checked 2026-12-22: the correction of 6 February 2015 (10.1371/journal.pone.0117674) replaced Table 3 and Figure 5; the values cited here match the corrected table."
   },
   "https://pubmed.ncbi.nlm.nih.gov/29562364/": {
     "authors": "Bhasin S, Brito JP, Cunningham GR, et al.",
@@ -470,22 +503,22 @@
     "authors": "Penn State Health",
     "year": "2026",
     "title": "Testosterone, Total by LC-MS/MS",
-    "container": "Penn State Health pathology test catalogue (no date given; accessed 15 December 2026)",
+    "container": "Penn State Health pathology test catalog (no date given; accessed 15 December 2026)",
     "type": "Laboratory reference intervals",
     "accessed": "2026-12-16",
     "verified": "Checked 2026-12-16: page read: female reference intervals 8–50 ng/dL at 18–39 and 40–59 years, 5–29 ng/dL from 60 years; male 270–972 ng/dL at 18–39, 270–801 at 40–59 and 270–648 from 60 years."
   },
   "https://pmc.ncbi.nlm.nih.gov/articles/PMC6966696/": {
     "authors": "Cohen J, Nassau DE, Patel P, Ramasamy R",
-    "year": "2019",
+    "year": "2020",
     "title": "Low Testosterone in Adolescents & Young Adults",
-    "container": "Front Endocrinol (Lausanne) 10:916",
+    "container": "Front Endocrinol (Lausanne) 10:916 (corrected version; corrigendum 2020: 11:449)",
     "doi": "10.3389/fendo.2019.00916",
     "pmid": "32063884",
     "pmcid": "PMC6966696",
     "type": "Narrative review",
     "accessed": "2026-12-15",
-    "verified": "Checked 2026-12-15: abstract (PubMed 32063884; full text PMC6966696): cited for the causes of low testosterone in young men; no figure taken from it."
+    "verified": "Checked 2026-12-15: abstract (PubMed 32063884; full text PMC6966696): cited for the causes of low testosterone in young men; no figure taken from it. Checked 2026-12-22: published on 10 January 2020 in the 2019 volume; the corrigendum of 14 July 2020 (10.3389/fendo.2020.00449) only adds a conflict of interest (one author is an investigator for Aytu Biosciences, the maker of the testosterone nasal gel Natesto)."
   },
   "https://pubmed.ncbi.nlm.nih.gov/20554979/": {
     "authors": "Wu FC, Tajar A, Beynon JM, et al.",
@@ -508,7 +541,7 @@
     "pmcid": "PMC9552794",
     "type": "Review with diagnostic algorithm",
     "accessed": "2026-12-15",
-    "verified": "Checked 2026-12-15: full text read (PMC9552794): AUA cutoff 300 ng/dL, Endocrine Society 264 ng/dL (9.2 nmol/L); the EAU and ISSM guidelines use a 350 ng/dL cutoff (re-read 2026-12-16)."
+    "verified": "Checked 2026-12-15: full text read (PMC9552794): AUA cutoff 300 ng/dL, Endocrine Society 264 ng/dL (9.2 nmol/L); the EAU and ISSM guidelines use a 350 ng/dL cutoff (re-read 2026-12-16). Checked 2026-12-22 (full text): a footnote to Figure 1 calls for pituitary imaging in severe secondary hypogonadism, for example below 150 ng/dL."
   },
   "https://pubmed.ncbi.nlm.nih.gov/17698901": {
     "authors": "Araujo AB, Esche GR, Kupelian V, et al.",
@@ -565,7 +598,7 @@
     "pmid": "17062768",
     "type": "Cohort study (Massachusetts Male Aging Study, three waves 1987–2004)",
     "accessed": "2026-12-15",
-    "verified": "Checked 2026-12-15: abstract (PubMed): 1,532 men aged 45–79; age-independent decline at population level; prospective cohort with a baseline and two follow-ups (1,374, 906 and 489 men), so the medians of the three waves come from the same men as they aged. The rates (0.4% cross-sectional, 1.6% longitudinal, 1.2% per year age-matched) and medians 501, 435 and 391 ng/dL come from the full text as reported by Healio; full text not read (publisher blocks automated access). 1.6% per year within men also in Feldman 2002 (abstract, same cohort)."
+    "verified": "Checked 2026-12-15: abstract (PubMed): 1,532 men aged 45–79; age-independent decline at population level; prospective cohort with a baseline and two follow-ups (1,374, 906 and 489 men), so the medians of the three waves come from the same men as they aged. The rates (0.4% cross-sectional, 1.6% longitudinal, 1.2% per year age-matched) and medians 501, 435 and 391 ng/dL come from the full text as reported by Healio; full text not read (publisher blocks automated access). 1.6% per year within men also in Feldman 2002 (abstract, same cohort). Checked 2026-12-22, abstract (PubMed): observed changes in health and lifestyle, smoking and obesity among them, did not appear to explain the decline."
   },
   "https://www.healio.com/news/endocrinology/20120325/generational-decline-in-testosterone-levels-observed": {
     "authors": "Kalvaitis K",
@@ -605,7 +638,7 @@
     "pmid": "12780747",
     "type": "Cross-sectional study of 24-hour profiles",
     "accessed": "2026-12-15",
-    "verified": "Checked 2026-12-15: abstract (PubMed): fall from peak to lowest point over 24 hours of at least 43%. Full text not read."
+    "verified": "Checked 2026-12-15: abstract (PubMed): fall from peak to lowest point over 24 hours of at least 43%. Checked 2026-12-22: the abstract names no clock time for the lowest point. Full text not read."
   },
   "https://pmc.ncbi.nlm.nih.gov/articles/PMC4501456": {
     "authors": "Long N, Nguyen L, Stevermer J",
@@ -628,7 +661,18 @@
     "pmcid": "PMC3188848",
     "type": "Review (two of the six authors were employees of Bayer Pharma)",
     "accessed": "2026-12-15",
-    "verified": "Checked 2026-12-15: abstract (PubMed): onset times of testosterone effects (from 3 weeks to 12 months and longer) as cited on the site. Checked 2026-12-16: full text (PMC3188848), funding statement: F Saad and L Zafalon are employees of Bayer Pharma; A Aversa received grants from Bayer Pharma and Lilly; L Gooren received compensation for lecturing from Bayer Pharma."
+    "verified": "Checked 2026-12-15: abstract (PubMed): onset times of testosterone effects (from 3 weeks to 12 months and longer) as cited on the site. Checked 2026-12-16: full text (PMC3188848), funding statement: F Saad and L Zafalon are employees of Bayer Pharma; A Aversa received grants from Bayer Pharma and Lilly; L Gooren received compensation for lecturing from Bayer Pharma. Checked 2026-12-22 (full text): for blood sugar control the review names the start of the effect, not a time of the maximum."
+  },
+  "https://pubmed.ncbi.nlm.nih.gov/15126525/": {
+    "authors": "Wang C, Cunningham G, Dobs A, et al.",
+    "year": "2004",
+    "title": "Long-term testosterone gel (AndroGel) treatment maintains beneficial effects on sexual function and mood, lean and fat mass, and bone mineral density in hypogonadal men",
+    "container": "J Clin Endocrinol Metab 89(5):2085-98",
+    "doi": "10.1210/jc.2003-032006",
+    "pmid": "15126525",
+    "type": "Long-term treatment study without a placebo group",
+    "accessed": "2026-12-22",
+    "verified": "Checked 2026-12-22: abstract (PubMed): 163 men with low testosterone enrolled, 123 evaluable for efficacy, 5 to 10 g of testosterone gel 1% a day for up to 42 months; sexual function and mood improved rapidly and stayed improved; lean mass rose and fat mass fell; bone density rose gradually; muscle strength did not rise significantly; hematocrit and hemoglobin rose. Full text not read."
   },
   "https://coveredusa.org/en/drug/testosterone-replacement-cost": {
     "authors": "Posner J",
@@ -1020,7 +1064,7 @@
     "container": "J Urol 187(3):973-8",
     "doi": "10.1016/j.juro.2011.10.137",
     "pmid": "22264467",
-    "type": "Survey of practising urologists (American Urological Association members)",
+    "type": "Survey of practicing urologists (American Urological Association members)",
     "accessed": "2026-12-17",
     "verified": "Checked 2026-12-17: abstract (PubMed): 7,745 AUA members surveyed July–November 2010, 387 participated (5%); two-thirds used empirical medical therapy for idiopathic infertility; 25% of respondents would treat infertile men with testosterone while the patient actively pursued pregnancy. Full text not read. No second source found; the page names the 5% response rate."
   },
@@ -1195,7 +1239,7 @@
     "pmcid": "PMC3569090",
     "type": "Cross-sectional comparison of three groups of men (24 each)",
     "accessed": "2026-12-17",
-    "verified": "Checked 2026-12-17: full text read (PMC3569090): 24 men (mean age 51.5) practising calorie restriction with adequate nutrition for 7.4 years on average, 24 endurance runners and 24 sedentary men on Western diets; Table 2: total testosterone 12.0 ± 5.3, 18.8 ± 3.6 and 17.6 ± 6.3 nmol/L; SHBG higher in the calorie restriction group; testosterone by enzyme immunoassay. Single cross-sectional study; no independent second source for these values, the page names the design and the group sizes."
+    "verified": "Checked 2026-12-17: full text read (PMC3569090): 24 men (mean age 51.5) practicing calorie restriction with adequate nutrition for 7.4 years on average, 24 endurance runners and 24 sedentary men on Western diets; Table 2: total testosterone 12.0 ± 5.3, 18.8 ± 3.6 and 17.6 ± 6.3 nmol/L; SHBG higher in the calorie restriction group; testosterone by enzyme immunoassay. Single cross-sectional study; no independent second source for these values, the page names the design and the group sizes."
   },
   "https://pubmed.ncbi.nlm.nih.gov/23482592/": {
     "authors": "Corona G, Rastrelli G, Monami M, et al.",
@@ -1246,7 +1290,7 @@
     "authors": "Marquardt N Filho, Felkl OR, Veiga DM, et al.",
     "year": "2027",
     "title": "Exploring the Association Between Cannabis Use and Male Reproductive Parameters: A Systematic Review and Meta-Analysis",
-    "container": "Int Braz J Urol 53(1):e20260723",
+    "container": "Int Braz J Urol 53(1):e20260723 (issue dated January–February 2027)",
     "pmid": "43012629",
     "type": "Systematic review and meta-analysis (PROSPERO CRD420251132635)",
     "accessed": "2026-12-17",
@@ -1421,7 +1465,7 @@
     "pmid": "8855834",
     "type": "Randomized double-blind placebo-controlled trial (43 men, 10 weeks)",
     "accessed": "2026-12-17",
-    "verified": "Checked 2026-12-17: abstract (PubMed): 43 eugonadal men aged 19 to 40, randomized to placebo or 600 mg testosterone enanthate a week, with or without strength training, for 10 weeks; Multi-Dimensional Anger Inventory (5 subdomains), Mood Inventory and an Observer Mood Inventory filled in by a spouse, partner or parent; no differences between placebo and testosterone in any anger subdomain, no significant changes in mood ratings. US public funding (NIH). Full text not read. Second source: Chegeni 2021 (full text) lists the trial (40 analysed) with no effect on any anger subscale."
+    "verified": "Checked 2026-12-17: abstract (PubMed): 43 eugonadal men aged 19 to 40, randomized to placebo or 600 mg testosterone enanthate a week, with or without strength training, for 10 weeks; Multi-Dimensional Anger Inventory (5 subdomains), Mood Inventory and an Observer Mood Inventory filled in by a spouse, partner or parent; no differences between placebo and testosterone in any anger subdomain, no significant changes in mood ratings. US public funding (NIH). Full text not read. Second source: Chegeni 2021 (full text) lists the trial (40 analyzed) with no effect on any anger subscale."
   },
   "https://pubmed.ncbi.nlm.nih.gov/10665615/": {
     "authors": "Pope HG Jr, Kouri EM, Hudson JI",
@@ -1443,7 +1487,7 @@
     "pmid": "27524498",
     "type": "Randomized double-blind placebo-controlled trial (121 men, single dose)",
     "accessed": "2026-12-17",
-    "verified": "Checked 2026-12-17: abstract (PubMed): 121 healthy men given testosterone or placebo, then a decision-making game that measures aggression after provocation; testosterone alone did not change aggressive behavior; it increased aggression only in men high in trait dominance or low in trait self-control, within 60 minutes. Full text not read. Second source: Chegeni 2021 (full text) lists 114 men analysed, one 150 mg dose of testosterone gel, PSAP, no overall effect (p = .11). Note: Geniole and Carré are authors of both this trial and the 2020 meta-analysis."
+    "verified": "Checked 2026-12-17: abstract (PubMed): 121 healthy men given testosterone or placebo, then a decision-making game that measures aggression after provocation; testosterone alone did not change aggressive behavior; it increased aggression only in men high in trait dominance or low in trait self-control, within 60 minutes. Full text not read. Second source: Chegeni 2021 (full text) lists 114 men analyzed, one 150 mg dose of testosterone gel, PSAP, no overall effect (p = .11). Note: Geniole and Carré are authors of both this trial and the 2020 meta-analysis."
   },
   "https://pubmed.ncbi.nlm.nih.gov/12062320/": {
     "authors": "O'Connor DB, Archer J, Hair WM, Wu FC",
@@ -1561,12 +1605,12 @@
     "authors": "Clark RV, Wald JA, Swerdloff RS, et al.",
     "year": "2019",
     "title": "Large divergence in testosterone concentrations between men and women: Frame of reference for elite athletes in sex-specific competition in sports, a narrative review",
-    "container": "Clin Endocrinol (Oxf) 90(1):15-22",
+    "container": "Clin Endocrinol (Oxf) 90(1):15-22 (erratum 2019: 91(3):471-473)",
     "doi": "10.1111/cen.13840",
     "pmid": "30136295",
     "type": "Narrative review",
     "accessed": "2026-12-17",
-    "verified": "Checked 2026-12-17: abstract (PubMed): in healthy men and women testosterone had a clear bimodal distribution, the lower end of the male range four- to fivefold higher than the upper end of the female range (men 8.8–30.9 nmol/L, women 0.4–2.0 nmol/L); women with polycystic ovary syndrome or congenital adrenal hyperplasia were above the female range but below the male range; people with 46,XY differences of sex development (5-alpha reductase type 2 deficiency, androgen insensitivity) had levels in the male range. Funding not stated in the abstract (PubMed: non-US government support). Full text not read. Second source: Handelsman 2018 (full text) pooled 7.7–29.4 nmol/L (men) and 0–1.7 nmol/L (women)."
+    "verified": "Checked 2026-12-17: abstract (PubMed): in healthy men and women testosterone had a clear bimodal distribution, the lower end of the male range four- to fivefold higher than the upper end of the female range (men 8.8–30.9 nmol/L, women 0.4–2.0 nmol/L); women with polycystic ovary syndrome or congenital adrenal hyperplasia were above the female range but below the male range; people with 46,XY differences of sex development (5-alpha reductase type 2 deficiency, androgen insensitivity) had levels in the male range. Funding not stated in the abstract (PubMed: non-US government support). Full text not read. Second source: Handelsman 2018 (full text) pooled 7.7–29.4 nmol/L (men) and 0–1.7 nmol/L (women). Checked 2026-12-22: an erratum (10.1111/cen.14068) concerns Table 2, Figure 1 and the reference list; its full text could not be opened, the ranges cited here are those of the abstract."
   },
   "https://uroweb.org/guidelines/sexual-and-reproductive-health/chapter/male-hypogonadism": {
     "authors": "Salonia A, Minhas S, Boeri L, et al. (EAU Sexual and Reproductive Health Guidelines Panel)",
