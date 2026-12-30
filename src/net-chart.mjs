@@ -27,6 +27,8 @@
 // Version 3.3 (2026-12-30, testosterone; same owner rule): grid lines leave out every number and every text with a halo (p.grid). Before, the
 //   line ran up to the letters on both sides and showed between them. Charts without a scale are unchanged. The large
 //   last number of a trend moves up or down until the curve is clear of it.
+// Version 3.4 (2026-12-30, sleep; same owner rule): the material of a bar fades out before its 95% interval, so the line of the interval stands
+//   on plain ground and no star, leaf or plate lies under it. Bars without lo / hi are unchanged.
 // Unchanged: data fields, chart types (column | bar | line | donut), exports, 1200×600, note, ref, refLabel, decimals, muted, color.
 //
 // Rules that came with earlier versions and still hold
@@ -269,7 +271,8 @@ function picture(site, w, h) {
     },
     // Bar from the zero line at (x, y), `len` long, `th` thick. dir: r | l | u | d; x, y: corner at the zero line with the smaller coordinates.
     // tone: a (accent), p (largest value), m (comparison), or a colour as #rrggbb. both: rounded at both ends (a span that does not start at zero).
-    bar(x, y, len, th, tone = 'a', dir = 'r', both = false) {
+    // quiet: distance from the zero line at which the interval starts; the material ends before it.
+    bar(x, y, len, th, tone = 'a', dir = 'r', both = false, quiet = null) {
       len = Math.max(len, 1.5);
       const r = Math.min(th * 0.24, 13, len / 2), d = `M${both ? n1(r) : 0} 0H${n1(len - r)}Q${n1(len)} 0 ${n1(len)} ${n1(r)}V${n1(th - r)}Q${n1(len)} ${n1(th)} ${n1(len - r)} ${n1(th)}${both ? `H${n1(r)}Q0 ${n1(th)} 0 ${n1(th - r)}V${n1(r)}Q0 0 ${n1(r)} 0Z` : 'H0Z'}`;
       const tr = dir === 'r' ? `translate(${n1(x)} ${n1(y)})` : dir === 'l' ? `translate(${n1(x)} ${n1(y)}) scale(-1 1)` : dir === 'u' ? `translate(${n1(x)} ${n1(y)}) rotate(-90)` : `translate(${n1(x + th)} ${n1(y)}) rotate(90)`;
@@ -277,12 +280,18 @@ function picture(site, w, h) {
       p.used.add(tone);
       let over = '';
       if (th >= 9) {
-        if (TEXTURE[tex]) { const up = UPRIGHT.has(tex) && 'ud'.includes(dir); p[up ? 'upright' : 'texture'] = Math.max(p[up ? 'upright' : 'texture'] || 0, th); over = `<path d="${d}" fill="url(#${up ? 'y' : 'x'})"${tone === 'm' ? ' opacity=".6"' : ''}/>`; }
+        if (TEXTURE[tex]) { const up = UPRIGHT.has(tex) && 'ud'.includes(dir); p[up ? 'upright' : 'texture'] = Math.max(p[up ? 'upright' : 'texture'] || 0, th); const k = w > 600 ? 1 : 0.6, end = quiet == null ? len : quiet - 12 * k; if (end >= len || end > 14 * k) over = `<path d="${d}" fill="url(#${up ? 'y' : 'x'})"${tone === 'm' ? ' opacity=".6"' : ''}${end < len ? ` mask="url(#${p.fade(end, 34 * k, th)})"` : ''}/>`; }
         if (len > r * 2 + 8) over += `<rect x="${n1(Math.max(3, r * 0.5))}" y="${n1(th * 0.1)}" width="${n1(len - r - Math.max(3, r * 0.5))}" height="${n1(Math.max(1.4, th * 0.09))}" rx="${n1(Math.max(0.7, th * 0.045))}" fill="#fff" fill-opacity=".34"/>`;
       }
       const glow = tone === 'p' && len > 6 ? `<path d="${d}" fill="${t.accent}" fill-opacity=".5" filter="url(#g)"/>` : '';
       if (glow) p.used.add('glow');
       return p.add(`<g transform="${tr}">${glow}<path d="${d}" fill="${base}"/>${over}</g>`);
+    },
+    // Mask that lets the material of a bar run out over `soft` before `end`.
+    fade(end, soft, th) {
+      const id = 'f' + (p.fades = (p.fades || 0) + 1);
+      p.defs += `<linearGradient id="${id}g" gradientUnits="userSpaceOnUse" x1="${n1(Math.max(0, end - soft))}" y1="0" x2="${n1(end)}" y2="0"><stop offset="0" stop-color="#fff"/><stop offset="1" stop-color="#000"/></linearGradient><mask id="${id}" maskUnits="userSpaceOnUse" x="0" y="0" width="${n1(end)}" height="${n1(th)}"><path d="M0 0H${n1(end)}V${n1(th)}H0Z" fill="url(#${id}g)"/></mask>`;
+      return id;
     },
     // 95% interval as a line with end marks across the bar (optional lo / hi of a row).
     interval(a, b, mid, th, vertical) {
@@ -340,6 +349,9 @@ const aside = (x, w, neg, rx, gap) => {
 // Vertical reference line from y1 to y2 that leaves out the bands [from, to] in which a label crosses it.
 const refLine = (p, x, y1, y2, cuts) => { for (const [a, b] of cuts) { if (a - y1 > 4) p.line(x, y1, x, a, 'refl'); y1 = Math.max(y1, b); } if (y2 - y1 > 4) p.line(x, y1, x, y2, 'refl'); return p; };
 
+// Distance from the zero line z to the near end of the interval of a row, along the bar; back: the bar runs to smaller coordinates.
+const startOf = (d, at, z, back) => (d.lo == null || d.hi == null ? null : Math.max(0, Math.min(...[at(d.lo), at(d.hi)].map((v) => (back ? z - v : v - z)))));
+
 // Horizontal bars in the box x0..x1, top..end. Zero stands on the left; when every value is negative the scale is mirrored (a longer bar
 // is a larger decrease, the number keeps its minus); with both signs zero lies inside. stack: label above the bar, else on the left.
 function hbars(p, chart, { x0, x1, top, end, stack, ls, th, vs, pitch, col = 0, two, gapL = 20, lineH = 1.18, refPx = 17, bare, unitTop }) {
@@ -355,7 +367,7 @@ function hbars(p, chart, { x0, x1, top, end, stack, ls, th, vs, pitch, col = 0, 
     if (stack && rx != null && x0 + tw(lab, ls) + 8 > rx) cuts.push([y0 + ls * 0.1, y0 + ls * 1.32]);
     if (stack) p.text(x0, y0 + ls * 0.98, lab, { size: ls, w: 500, fill: tones[i] === 'm' ? 'ink2' : 'ink', cls: 'axislabel', halo: ref != null, late: ref != null });
     else { const l = wrap(lab, ls, col, two ? 2 : 1); p.lines(x0, mid + ls * 0.35 - ((l.length - 1) * ls * lineH) / 2, l, ls * lineH, { size: ls, fill: tones[i] === 'm' ? 'ink2' : 'ink', cls: 'axislabel' }); }
-    if (d.value != null) p.bar(z, by, len, th, tones[i], neg ? 'l' : 'r');
+    if (d.value != null) p.bar(z, by, len, th, tones[i], neg ? 'l' : 'r', false, startOf(d, (q) => X(val(q)), z, neg));
     let end1 = X(v);
     if (d.lo != null && d.hi != null) { const e = [X(val(d.lo)), X(val(d.hi))].sort((m, n) => m - n); p.interval(e[0], e[1], mid, th); end1 = neg ? Math.min(end1, e[0]) : Math.max(end1, e[1]); }
     p.value(aside(neg ? end1 - pad : end1 + pad, partsW(q[i], vs), neg, rx, pad), mid + vs * 0.355, q[i], vs, { a: neg ? 'end' : undefined, fill: tones[i] === 'm' ? 'ink2' : 'ink', halo: ref != null, late: ref != null });
@@ -405,7 +417,7 @@ function columns(p, chart, { x0, x1, top, end, vmax, vmin, lsteps, small = 1 }) 
   const nums = [], show = new Set(); if (sparse) for (const i of [n - 1, data.findIndex((d) => (d.value ?? 0) === Math.max(...data.map((e) => e.value ?? 0))), 0]) { const w = partsW(parts(data[i].value, chart.unit, chart.decimals, bare), vs), c = clamp(x0 + slot * (i + 0.5), x0 + w / 2, x1 - w / 2 + 4); if (!show.has(i) && free(c, w) && clear(i, c, w)) { show.add(i); shown.push([c - w / 2, c + w / 2]); } }
   data.forEach((d, i) => {
     const cx = x0 + slot * (i + 0.5), v = d.value ?? 0, len = Math.abs(Y(v) - z), neg = v < 0, s = parts(d.value, chart.unit, chart.decimals, bare);
-    if (d.value != null) p.bar(cx - bw / 2, z, len, bw, tones[i], neg ? 'd' : 'u');
+    if (d.value != null) p.bar(cx - bw / 2, z, len, bw, tones[i], neg ? 'd' : 'u', false, startOf(d, Y, z, !neg));
     let ey = Y(v);
     if (d.lo != null && d.hi != null) { p.interval(Y(d.hi), Y(d.lo), cx, bw, true); ey = neg ? Math.max(ey, Y(d.lo)) : Math.min(ey, Y(d.hi)); }
     if (!sparse || show.has(i)) {
@@ -589,7 +601,7 @@ function phoneBars(p, chart, { x0, x1, top, rows, th, ls, vs }) {
     y = p.lines(x0, y + ls, rows[i], ls * 1.26, { size: ls, fill: tones[i] === 'm' ? 'ink2' : 'ink', cls: 'axislabel', halo: ref != null || lo < 0, late: ref != null || lo < 0 }) + 7;
     if (!i) first = y;
     const v = val(d.value ?? 0), neg = v < 0, len = Math.abs(X(v) - z), mid = y + th / 2; let e = X(v);
-    if (d.value != null) p.bar(z, y, len, th, tones[i], neg ? 'l' : 'r');
+    if (d.value != null) p.bar(z, y, len, th, tones[i], neg ? 'l' : 'r', false, startOf(d, (q) => X(val(q)), z, neg));
     if (d.lo != null && d.hi != null) { const s = [X(val(d.lo)), X(val(d.hi))].sort((a, b) => a - b); p.interval(s[0], s[1], mid, th); e = neg ? Math.min(e, s[0]) : Math.max(e, s[1]); }
     p.value(aside(neg ? e - 8 : e + 8, partsW(q[i], vs), neg, ref != null ? rx : null, 8), mid + vs * 0.355, q[i], vs, { a: neg ? 'end' : undefined, fill: tones[i] === 'm' ? 'ink2' : 'ink', halo: ref != null, late: ref != null });
     y += th + 13;

@@ -7,7 +7,7 @@ Online unter https://testosteronestatistics.com. **Jeder Commit auf `main` geht 
 
 Der fertige und geprüfte Stand liegt auf dem Zweig `korrektur-2026-12-23`.
 
-1. **Übernehmen:** auf GitHub „Compare & pull request“ für diesen Zweig, dann „Merge“. Vercel baut und prüft von selbst.
+1. **Übernehmen:** auf GitHub „Compare & pull request“ für diesen Zweig, dann „Merge“. Vercel baut und prüft von selbst. Den Zweig danach bitte nicht löschen: Er bleibt der eine Arbeitszweig dieser Site.
 2. **Commit-Status ansehen:** grüner Haken = online. Rotes Kreuz mit „Deployment rate limited“: Vercel nimmt im jetzigen Tarif nur 100 Deploys am Tag für alle Sites zusammen an. Dann etwa eine Viertelstunde später in Vercel „Redeploy“ drücken, sonst bleibt die alte Fassung online.
 3. **Kurz nachsehen:** `/testosterone-calculator` mit 531 ng/dL und SHBG 40 muss 99.9 pg/mL zeigen.
 
