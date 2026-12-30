@@ -32,6 +32,7 @@ Es braucht nur Node, keine Pakete.
 | `node tools/check.mjs --production` | Links, Titel, Quellen, Schema und Sitemap prüfen |
 | `node tools/calculator-test.mjs` | Rechner prüfen, auch gegen die Beispiele auf der Seite |
 | `node tools/serve.mjs` | Vorschau auf Port 4321 |
+| `tools/function-test.js` | im Browser: Menü, Suche, Knöpfe und Downloads auf allen Seiten testen (Anleitung im Kopf der Datei) |
 
 **Eine Zahl ändern:** in `data/pages/<seite>.json` (Text, Tabelle, Kennzahl), bei einem Diagramm mit festen Punkten auch in `tools/chart-specs.json`, den Prüfvermerk der Quelle in `data/source-meta.json` ergänzen, eine Zeile in `data/updates.json`, dann die ersten fünf Befehle der Reihe nach.
 

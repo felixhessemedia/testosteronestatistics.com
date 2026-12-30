@@ -54,7 +54,7 @@
 .rail-calc b{display:block;margin-bottom:2px}
 .rail-calc small{color:var(--ink-2);font-size:12.5px;line-height:1.4;display:block}
 .rail-ad{display:block;margin-top:16px;padding:16px;border:1px dashed var(--line-strong);border-radius:14px;text-decoration:none;text-align:center}
-.rail-ad small{display:block;font-family:var(--font-mono);font-size:10.5px;text-transform:uppercase;letter-spacing:.08em;color:var(--ink-3);margin-bottom:4px}
+.rail-ad small{display:block;font-family:var(--font-mono);font-size:11px;text-transform:uppercase;letter-spacing:.08em;color:var(--ink-3);margin-bottom:4px}
 .rail-ad b{color:var(--ink-2);font-weight:600;font-size:13px}
 .rail-thumb img{width:100%;height:100%;object-fit:cover;object-position:top}
 
@@ -313,6 +313,9 @@ main [id],[id].home-block{scroll-margin-top:88px}
    page (<picture> in .feat-thumb, from vitamin-b12) kept the frame at 2:1, so only a strip from the middle of the drawing showed. The frame now
    takes the height of the drawing. The label of the kind of evidence is left out there: the first line of the drawing says the same. */
 @media (max-width:700px){.feat-thumb:has(picture){aspect-ratio:auto}.feat-thumb:has(picture) img{height:auto}.feat-thumb:has(picture) .lib-kind{display:none}}
+/* 2026-12-30 glp-1 (owner rule of that day: nothing cut off): the titles in the right-hand column ended in "…" after two lines (46 different
+   titles on glp-1 alone); they may take up to four lines now, about the height of the small picture beside them. */
+.rail-text b{-webkit-line-clamp:4}
 /* === end data polish === */
 /* chart at the top of a page: caption on the left, both buttons in one row beside it; on phones both centered under the caption */
 .hero-chart-wrap[data-chart-pills]:has(>.chart-pill.is-zoom){grid-template-columns:minmax(0,1fr) auto auto;column-gap:10px}
@@ -328,7 +331,14 @@ main:focus{outline:none}
 body.shell-collapsed .shell-side a{padding-block:0}
 @media (max-width:1000px){body.shell-collapsed .shell-side a{white-space:normal;line-height:1.35;padding-block:8px}}
 /* long key figures ("21.26 to 16.86") stay on one line on phones */
-@media (max-width:480px){.stat-pill .stat-pill-value.is-long{font-size:15px}.stat-pill .stat-pill-value.is-xlong{font-size:13px}}
+@media (max-width:480px){.stat-pill .stat-pill-value.is-long{font-size:15px}.stat-pill .stat-pill-value.is-xlong{font-size:13px}.stat-pill-value:is(.is-long,.is-xlong) .stat-unit{font-size:11.5px}}
+/* a unit that does not fit beside its number starts the next line at the left edge */
+.stat-pill-value:has(>.stat-unit){display:flex;flex-wrap:wrap;align-items:baseline;column-gap:.2em}
+.stat-pill-value>.stat-unit{margin-left:0}
+/* links in the footer, the breadcrumb and the home headings: at least 24 px high to tap, the text stays where it is */
+.fv4-list a{display:inline-block;padding-block:3px;margin-block:-3px}
+.fv4-legal a,.home-top a{padding-block:3px;margin-block:-3px}
+.hero-meta-pill [data-crumbs] a{padding:6px 3px;margin:-6px -3px}
 .data-table caption.table-cap{padding:13px 14px;font-size:.95rem;background:var(--bg-2);border-bottom:1px solid var(--line)}
 .data-table caption.table-cap::before{content:"";display:inline-block;width:8px;height:8px;border-radius:2px;background:var(--accent);margin-inline-end:9px;vertical-align:1px}
 .hero-chart-wrap img{border-radius:12px}
@@ -343,7 +353,7 @@ body.shell-collapsed .shell-side a{padding-block:0}
 /* home topic tiles on phones: no arrow, so long topic names ("Comparisons") are not split mid-word (2026-12-15) */
 @media (max-width:420px){.hero-topics a>svg:last-child{display:none}}
 /* key figures with their source (2026-12-15): source line in mono under the label, as on the reference stat cards */
-.stat-pill-source{display:block;margin-top:auto;padding-top:7px;font-family:var(--font-mono);font-size:10.5px;line-height:1.35;color:var(--ink-3);letter-spacing:0}
+.stat-pill-source{display:block;margin-top:auto;padding-top:7px;font-family:var(--font-mono);font-size:11px;line-height:1.35;color:color-mix(in srgb,var(--ink-3) 55%,var(--ink-2));letter-spacing:0}
 .stat-pill{justify-content:flex-start}
 /* home featured card (2026-12-15): key-figure values on one line (DESIGN-SYSTEM data checklist item 7): two columns on desktop, one on phones */
 .feat .stat-pills{grid-template-columns:repeat(auto-fit,minmax(min(100%,236px),1fr))}
