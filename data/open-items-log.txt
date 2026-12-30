@@ -110,3 +110,22 @@ Open:
   - Geniole 2020 table note (list of aggression measures) unverified, full text not open.
   - Chegeni 2021: the printed interval for observer ratings (-0.026 to 0.581) is inconsistent with p = .469; never quote it.
   - Wang 2021 odds ratio uses one 200 ng/dL cutoff for both sexes; kept, the page prints no interval.
+
+== 2026-12-23 to 2026-12-30, correction round (visual, functional, facts; owner order) ==
+Closed:
+- free testosterone: the calculator now works it out (equation of Vermeulen 1999; constants 1 x 10^9 L/mol for SHBG and 3.6 x 10^4 L/mol for albumin from the methods of Sato 2017, second source Kim 2015). Tested with tools/calculator-test.mjs, including the example printed on the page.
+- one conversion factor on the whole site: 1 nmol/L = 28.84 ng/dL. Two converted limits on /high-testosterone-levels corrected (897 and 730 ng/dL).
+- errata read, no cited value changes: Clark 2019 (10.1111/cen.14068), Platz 2019 (10.1210/jendso/bvz021), Sato 2017 (10.1093/hropen/hox005), WHO Task Force 1996 (Fertil Steril 65(6):1267), Kelsey 2014 (10.1371/journal.pone.0117674), Cohen 2020 (10.3389/fendo.2020.00449).
+- Nassan 2021: full text read (PMC8600659), testosterone +0.7 nmol/L (95% CI -0.2 to 1.5), no significant difference; the page says so.
+- Labcorp SHBG: data/sources.json is now generated from data/source-meta.json (tools/build-sources.mjs), so the two can no longer differ.
+- tools/build-site-config.ps1, clean.ps1 and convert.ps1 removed: the first would have overwritten data edited by hand and still named the three adult domains.
+- charts: network kit version 3.3, evidence label above the title, 95% intervals where the study gives them, own drawings for phones, estimates as dots with their interval. No grid line runs behind a number (p.grid in the kit); the timeline carries its words in two columns beside the lanes.
+- topic picture on the home page (src/infographic/), figures with source in IG_FIGURES (build.mjs).
+- keyword work stopped until 2027-01-01: no Ahrefs queries (owner 2026-12-23).
+Open:
+- Santi 2024: the abstract gives the mean differences without units, so there is no chart and no unit on /does-alcohol-lower-testosterone. Take them from the full text.
+- Marquardt Filho 2027: the DOI is still not registered (checked 2026-12-23); the entry links to PubMed. Run ../_network/tools/source-link-check.mjs again and add it when it resolves.
+- Sinha-Hikim 1998: the erratum listed by PubMed (J Clin Endocrinol Metab 83(8):2959) could not be opened; named in the check note.
+- 83 of 157 sources were read as an abstract only; each check note says so. Read the full texts when they are open.
+- four links refuse automated checks and open in a browser: Monash, OUP (Neven 2026), HKU and web.archive.org.
+- /does-ashwagandha-increase-testosterone: the ashwagandha and testosterone-boosters sites plan the same keyword (note in data/keyword-plan.json); the owner decides which site keeps it.

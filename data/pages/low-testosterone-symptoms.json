@@ -113,7 +113,7 @@
       ]
     },
     {
-      "caption": "late-onset hypogonadism by body weight and age in the European Male Ageing Study (men aged 40 to 79 in eight European centres)",
+      "caption": "late-onset hypogonadism by body weight and age in the European Male Ageing Study (men aged 40 to 79 in eight European centers)",
       "note": "Late-onset hypogonadism as defined by Wu 2010: at least three sexual symptoms plus total testosterone below 11 nmol/L (3.2 ng/mL) and free testosterone below 220 pmol/L (64 pg/mL). Shares as reported in the review by Huhtaniemi 2014 (full text); the overall 2.1% is also in the EMAS follow-up analysis of 2012. All men aged 40 to 49 with the diagnosis were overweight.",
       "header": [
         "Group",
@@ -151,7 +151,7 @@
   "pills": [
     {
       "value": "9 of 32",
-      "label": "symptoms tracked testosterone",
+      "label": "symptoms tracked testosterone, European men 40 to 79",
       "source": "Huhtaniemi 2014"
     },
     {
@@ -161,12 +161,12 @@
     },
     {
       "value": "28% to 40%",
-      "label": "sexual symptoms at any level",
+      "label": "sexual symptoms at any level, European men 40 to 79",
       "source": "Huhtaniemi 2014"
     },
     {
       "value": "5.6%",
-      "label": "symptoms plus low levels",
+      "label": "symptoms plus low levels, Boston men 30 to 79",
       "source": "Araujo 2007"
     }
   ]

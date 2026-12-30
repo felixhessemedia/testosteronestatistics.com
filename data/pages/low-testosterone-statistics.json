@@ -3,9 +3,9 @@
   "slug": "/low-testosterone-statistics",
   "title": "Low Testosterone Statistics: How Common Is Low T?",
   "h1": "Low Testosterone Statistics",
-  "metaDescription": "Between 2% and 39% of men had low testosterone in major studies, depending on the definition and on who was tested. See the prevalence by study, age and criteria.",
+  "metaDescription": "Between 2% and 39% of men had low testosterone in major studies, depending on the definition and who was tested. See prevalence by study, age and criteria.",
   "shortAnswer": "It depends on the definition. Counting a blood level below 300 ng/dL or current testosterone treatment, 38.7% of men aged 45 and older in US primary care were classed as hypogonadal; among the men not on treatment it was 36.3%. Counting low levels plus symptoms, the figure is 5.6% of men aged 30 to 79 in a Boston community survey and 2.1% of European men aged 40 to 79.",
-  "plainWords": "Many men have a low number on a blood test. Far fewer have a low number and symptoms, which is what doctors call hypogonadism. The 38.7% figure comes from men who were already visiting a doctor, so it is higher than in the general population. It also counts men already on testosterone treatment, and the study was run on behalf of the drug company Solvay Pharmaceuticals. Among the men not on treatment, the odds of a low level were 2.4 times higher with obesity, 2.1 times with diabetes and 1.8 times with high blood pressure. The authors extrapolated their rate to 13.8 million US men aged 45 and older who visit a primary care doctor.",
+  "plainWords": "Many men have a low number on a blood test. Far fewer have a low number and symptoms, which is what doctors call hypogonadism. The 38.7% figure comes from men who were already visiting a doctor, so it may not apply to the general population. It also counts men already on testosterone treatment, and the study was run on behalf of the drug company Solvay Pharmaceuticals. Among the men not on treatment, the odds of a low level were 2.4 times higher with obesity, 2.1 times with diabetes and 1.8 times with high blood pressure. The authors extrapolated their rate to 13.8 million US men aged 45 and older who visit a primary care doctor, based on 2003 census data.",
   "sources": [
     {
       "label": "Mulligan 2006 (HIM study)",
@@ -22,6 +22,14 @@
     {
       "label": "EMAS follow-up analysis, 2012",
       "url": "https://pubmed.ncbi.nlm.nih.gov/22419720/"
+    },
+    {
+      "label": "Harman 2001, JCEM (BLSA)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/11158037/"
+    },
+    {
+      "label": "Lokeshwar 2020",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/32081788/"
     }
   ],
   "tables": [
@@ -60,23 +68,42 @@
   "pills": [
     {
       "value": "13.8 million",
-      "label": "US men aged 45 and older who visit a primary care doctor, estimated to be hypogonadal by the study's definition",
+      "label": "US men 45 and older in primary care estimated to be hypogonadal by the study's definition (2003 census data)",
       "source": "Mulligan 2006"
     },
     {
       "value": "2.4 times",
-      "label": "higher odds with obesity",
+      "label": "higher odds of low testosterone with obesity",
       "source": "Mulligan 2006"
     },
     {
       "value": "2.1 times",
-      "label": "with diabetes",
+      "label": "higher odds with diabetes",
       "source": "Mulligan 2006"
     },
     {
       "value": "1.8 times",
-      "label": "with high blood pressure",
+      "label": "higher odds with high blood pressure",
       "source": "Mulligan 2006"
     }
-  ]
+  ],
+  "faq": [
+    {
+      "q": "What percentage of men have low testosterone?",
+      "a": "Between 2.1% and 38.7% in the studies on this page. Counting a blood level below 300 ng/dL or testosterone treatment, it is 38.7% of men aged 45 and older in US primary care. Counting low levels together with symptoms, it is 5.6% of men aged 30 to 79 in the Boston area and 2.1% of European men aged 40 to 79."
+    },
+    {
+      "q": "How common is low testosterone after 60?",
+      "a": "In the Baltimore Longitudinal Study of Aging, which measured stored blood samples of 890 men, about 20% of men over 60, 30% over 70 and 50% over 80 had low total testosterone."
+    },
+    {
+      "q": "How common is low testosterone in young men?",
+      "a": "There is no solid figure. The abstract of a US study names 20% for adolescent and young adult men without giving the definition or the data behind it: see <a href=\"/low-testosterone-in-young-men\">low testosterone in young men</a>."
+    },
+    {
+      "q": "Why do the numbers differ so much?",
+      "a": "Because the studies count different things. The highest figure counts one low blood level or current treatment in men who were visiting a doctor. The lowest ones ask for low levels and symptoms in men drawn from the general population."
+    }
+  ],
+  "ogText": "2.1% to 38.7% of men, depending on the definition and on who was tested."
 }

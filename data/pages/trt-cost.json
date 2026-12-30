@@ -5,7 +5,7 @@
   "h1": "How Much Does TRT Cost?",
   "metaDescription": "TRT costs from about 30 dollars a month for generic injections to over 1,000 dollars for brand products. See prices with and without insurance.",
   "shortAnswer": "Generic testosterone injections are the cheapest form, at roughly 30 to 80 dollars a month at pharmacy cash prices. Brand gels, nasal gel and capsules cost several hundred to more than 1,000 dollars a month; pellets cost 800 to 1,800 dollars per insertion, every 3 to 6 months.",
-  "plainWords": "The medicine itself can be cheap; doctor visits and blood tests add to the bill. With insurance, copays for generic injections are typically 15 to 50 dollars a month. Insurers often want proof of low testosterone first: in Medicare Part D, 49% of men filling testosterone prescriptions were subject to prior authorization in 2016, up from 21% in 2012.",
+  "plainWords": "The medicine itself can be cheap; doctor visits and blood tests add to the bill. With insurance, copays for generic injections are typically 15 to 50 dollars a month. Insurers often want proof of low testosterone first: in Medicare Part D, 49% of men aged 50 and older filling testosterone prescriptions were subject to prior authorization in 2016, up from 21% in 2012.",
   "sources": [
     {
       "label": "CoveredUSA",
@@ -31,7 +31,7 @@
   "tables": [
     {
       "caption": "monthly cost without insurance, US price guides 2026",
-      "note": "Prices come from the commercial price guides listed under Sources, not from studies, and were checked on 15 December 2026. Where the guides differ, the range covers all of them.",
+      "note": "Prices come from the commercial price guides listed under Sources, not from studies, and were checked on 15 December 2026, the brand gel price on 23 December 2026. Where the guides differ, the range covers all of them.",
       "header": [
         "Form",
         "Reported price",
@@ -50,8 +50,8 @@
         ],
         [
           "Brand gel (AndroGel and similar)",
-          "400 to 700 dollars",
-          "Haute Living cost guide"
+          "400 to over 1,100 dollars",
+          "Haute Living cost guide; CoveredUSA"
         ],
         [
           "Nasal gel (Natesto)",
@@ -85,9 +85,9 @@
       "source": "CoveredUSA; MedSwitcher"
     },
     {
-      "value": "400 to 700 dollars",
+      "value": "400 to over 1,100 dollars",
       "label": "a month for brand gels",
-      "source": "Haute Living"
+      "source": "Haute Living; CoveredUSA"
     },
     {
       "value": "400 to over 1,000 dollars",
@@ -98,6 +98,24 @@
       "value": "149 to 289 dollars",
       "label": "a month at all-inclusive telehealth clinics",
       "source": "MedSwitcher"
+    }
+  ],
+  "faq": [
+    {
+      "q": "How much does TRT cost per month?",
+      "a": "Without insurance, price guides for 2026 give 30 to 80 dollars for generic injections, 41 to 150 dollars for generic gel, 400 to over 1,100 dollars for brand gels and 400 to over 1,000 dollars for oral capsules. All-inclusive telehealth clinics charge 149 to 289 dollars."
+    },
+    {
+      "q": "Is TRT covered by insurance?",
+      "a": "Plans can cover it, but many ask for proof of low testosterone first. Copays for generic injections are typically 15 to 50 dollars a month. In Medicare Part D, 49% of men aged 50 and older filling testosterone prescriptions were subject to prior authorization in 2016."
+    },
+    {
+      "q": "What is the cheapest form of TRT?",
+      "a": "Generic injections, at 30 to 80 dollars a month without insurance, followed by generic gel at 41 to 150 dollars."
+    },
+    {
+      "q": "How much do testosterone pellets cost?",
+      "a": "800 to 1,800 dollars per insertion. The pellets are replaced every 3 to 6 months."
     }
   ]
 }

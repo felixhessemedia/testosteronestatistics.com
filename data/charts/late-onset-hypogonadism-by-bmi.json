@@ -4,7 +4,7 @@
   "type": "column",
   "title": "Late-onset hypogonadism by body weight, men 40 to 79",
   "unit": "%",
-  "tableCaption": "late-onset hypogonadism by body weight and age in the European Male Ageing Study (men aged 40 to 79 in eight European centres)",
+  "tableCaption": "late-onset hypogonadism by body weight and age in the European Male Ageing Study (men aged 40 to 79 in eight European centers)",
   "sourceLine": "Source: Huhtaniemi 2014",
   "series": [
     {
@@ -28,6 +28,7 @@
       ]
     }
   ],
+  "kind": "European cohort study",
   "meta": "European Male Ageing Study; three sexual symptoms plus low testosterone",
   "decimals": 1
 }

@@ -5,7 +5,7 @@
   "h1": "Does Sugar Lower Testosterone?",
   "metaDescription": "Does sugar lower testosterone? Briefly: a 75 g glucose drink cut mean levels by 25% in 74 men, still lower at 2 hours. Surveys of sugary drinks disagree.",
   "shortAnswer": "Does sugar lower testosterone? For at least two hours in most tests, yes. In 74 men a 75 g glucose drink lowered mean total testosterone by 25% (4.2 nmol/L), and after 120 minutes it was still below the start (13.7 vs 16.5 nmol/L). In 51 men measured by mass spectrometry, the average fall was largest 60 minutes after the drink (11.5%), and each man's lowest value averaged 452 ng/dL against 552 ng/dL before. Whether a sugary diet lowers testosterone in the long run is less clear: in a US survey of 545 men aged 20 to 39, those drinking the most sugar-sweetened beverages had 2.29 times the odds of low testosterone (below 231 ng/dL) of those drinking the least, but a survey cannot show cause and effect.",
-  "plainWords": "Two kinds of evidence answer this question. Short tests give men a sweet drink or a meal after an overnight fast and measure testosterone every 10 to 30 minutes: these are small experiments, one of them a randomized crossover comparison of glucose with water. Each found a fall, largest after about an hour where the timing was reported; a liquid meal and a solid meal lowered testosterone too, so the drop is not specific to sugar. In 14 men with type 2 diabetes already on testosterone injections the drop did not occur. This is why guidelines ask for testosterone tests in the morning before eating. The second kind of evidence is surveys of what men usually eat and drink. In the US survey, the top quarter of sugary drink calories (442 kcal a day or more) went with more low testosterone readings; the second and third quarters did not differ significantly from the lowest. A survey of young Spanish men found no link between sugary drinks and testosterone; a larger Danish survey reported lower sperm counts in the men who drank the most; its abstract mentions no testosterone difference.",
+  "plainWords": "Two kinds of evidence answer this question. Short tests give men a sweet drink or a meal after an overnight fast and measure testosterone every 10 to 30 minutes: these are small experiments, one of them a randomized crossover comparison of glucose with water. Each found a fall, largest after about an hour where the timing was reported; a liquid meal and a solid meal lowered testosterone too, so the drop is not specific to sugar. In 14 men with type 2 diabetes already on testosterone injections the drop did not occur. This is why guidelines ask for testosterone tests in the morning before eating. The second kind of evidence is surveys of what men eat and drink. In the US survey, the top quarter of sugary drink calories (442 kcal a day or more) went with more low testosterone readings; the second and third quarters did not differ significantly from the lowest. A survey of young Spanish men found no link between sugary drinks and testosterone; a larger Danish survey found lower sperm counts in the men who drank the most, but no significant difference in testosterone.",
   "faq": [
     {
       "q": "How much does sugar lower testosterone?",
@@ -21,7 +21,7 @@
     },
     {
       "q": "Do sugary drinks cause low testosterone?",
-      "a": "That has not been shown. In 545 US men aged 20 to 39, the top quarter of sugary drink calories had 2.29 times the odds of testosterone below 231 ng/dL compared with the bottom quarter, after adjustment for weight and other factors. The survey measured both at one time; a Spanish survey of young men found no link with testosterone, and the abstract of a Danish one mentions none."
+      "a": "That has not been shown. In 545 US men aged 20 to 39, the top quarter of sugary drink calories had 2.29 times the odds of testosterone below 231 ng/dL compared with the bottom quarter, after adjustment for weight and other factors. The survey measured both at one time; surveys of young men in Spain and Denmark found no significant link with testosterone."
     },
     {
       "q": "Is it the sugar or the meal?",
@@ -117,7 +117,7 @@
     },
     {
       "caption": "sugar-sweetened drinks and testosterone in surveys of young men (cross-sectional)",
-      "note": "All three surveys asked about usual intake and took one blood sample, so they show associations, not effects. Chen 2018 used 24-hour dietary recalls from NHANES 2011 to 2012 and defined low testosterone as below 231 ng/dL. Nassan 2021 and Kiwitt-Cárdenas 2022 used food frequency questionnaires.",
+      "note": "All three surveys asked about intake and took one blood sample, so they show associations, not effects. Chen 2018 used one 24-hour dietary recall (day 1) from NHANES 2011 to 2012 and defined low testosterone as below 231 ng/dL. Nassan 2021 and Kiwitt-Cárdenas 2022 used food frequency questionnaires.",
       "header": [
         "Study",
         "Men",
@@ -132,12 +132,12 @@
         [
           "Nassan 2021",
           "2,935 Danish men, median age 19",
-          "No association reported in the abstract; the top intake (about 220 ml a day) went with 13.2 million/ml lower sperm concentration"
+          "No significant difference (top intake vs none +0.7 nmol/L, 95% CI −0.2 to 1.5, p for trend 0.15); the top intake (about 220 mL a day) went with 13.2 million/mL lower sperm concentration"
         ],
         [
           "Kiwitt-Cárdenas 2022",
           "209 Spanish men aged 18 to 23",
-          "No association; estradiol 9.5% higher in the top quarter (95% CI -3.5 to 22.5, p for trend 0.047)"
+          "No association; estradiol 9.5% higher in the top quarter (95% CI −3.5 to 22.5, p for trend 0.047)"
         ]
       ]
     },
@@ -192,7 +192,7 @@
     },
     {
       "value": "2.29",
-      "label": "odds ratio, most sugary drinks",
+      "label": "odds ratio for low testosterone, most sugary drinks",
       "source": "Chen 2018"
     }
   ]

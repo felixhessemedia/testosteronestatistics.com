@@ -6,7 +6,7 @@
   "h1": "Low Testosterone in Young Men",
   "metaDescription": "Low testosterone in young men: the US average at ages 15 to 39 fell from 605 to 451 ng/dL between 1999 and 2016. See cutoffs by age and linked conditions.",
   "shortAnswer": "Average testosterone in US men aged 15 to 39 fell from 605 to 451 ng/dL between 1999 and 2016; the authors name differing assays as a limitation. The study behind these figures cites a prevalence of testosterone deficiency of 20% in this age group, without giving the definition or the data behind it.",
-  "plainWords": "Higher body weight goes with lower testosterone. A review also links diabetes and the use of anabolic steroids or illicit drugs to low levels, and says a congenital cause should always be considered in young men. Young men with low testosterone more often report low energy than the sexual symptoms typical in older men. Because the standard 300 ng/dL cutoff was developed in older men, a young man can be low for his age while still above 300.",
+  "plainWords": "Higher body weight goes with lower testosterone. A review also links diabetes and the use of anabolic steroids or illicit drugs to low levels, and says a congenital cause should always be considered in young men. Young men with low testosterone more often report low energy than the sexual symptoms typical in older men. Because the standard 300 ng/dL cutoff was developed in older men, a young man can be low for his age while still above 300. The age-specific cutoffs in the table are a proposal from one study (Zhu 2022); the Endocrine Society, in a statement of July 2026, keeps one definition of the diagnosis for men of any age.",
   "faq": [
     {
       "q": "What is low for a man in his 20s?",
@@ -33,6 +33,10 @@
     {
       "label": "AUA press release 2020",
       "url": "https://web.archive.org/web/20231014001731/https://www.auanet.org/press-center/studies-highlight-key-relationships-between-lifestyle-sexual-health"
+    },
+    {
+      "label": "Endocrine Society statement 2026",
+      "url": "https://www.endocrine.org/news-and-advocacy/news-room/2026/statement-on-testosterone-replacement-therapy"
     }
   ],
   "tables": [
@@ -92,7 +96,7 @@
   "pills": [
     {
       "value": "minus 25%",
-      "label": "in mean level, 1999 to 2016",
+      "label": "in mean level, US men 15 to 39, 1999 to 2016",
       "source": "Lokeshwar 2020; AUA press release 2020"
     },
     {
@@ -102,7 +106,7 @@
     },
     {
       "value": "665 to 529 ng/dL",
-      "label": "decline even in men with normal BMI",
+      "label": "mean in men with normal BMI, 1999 to 2016",
       "source": "Lokeshwar 2020; AUA press release 2020"
     },
     {

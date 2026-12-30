@@ -3,9 +3,9 @@
   "slug": "/does-ashwagandha-increase-testosterone",
   "title": "Does Ashwagandha Increase Testosterone? Trial Results",
   "h1": "Does Ashwagandha Increase Testosterone?",
-  "metaDescription": "In two placebo-controlled trials, ashwagandha raised testosterone by about 15% to 18% over 8 weeks. The trials were small.",
+  "metaDescription": "In three small placebo-controlled trials testosterone rose more on ashwagandha than on placebo in 8 weeks, in one of them from 403 to 475 ng/dL.",
   "shortAnswer": "In small trials, yes. Over 8 weeks, ashwagandha raised testosterone by 14.7% more than placebo in one trial and from 403 to 475 ng/dL in another.",
-  "plainWords": "The rise is real in these trials but modest, and all values stayed inside the normal range. In the Lopresti trial the men did not feel different: fatigue, vigor and sexual well-being improved over time, with no statistically significant difference from placebo. The trials had 43 to 57 men each and lasted 8 weeks. The Lopresti trial was funded by the maker of its extract, and the other two used an extract supplied by its manufacturer.",
+  "plainWords": "The rise is real in these trials but modest, and the average blood levels stayed inside the normal range. In the Lopresti trial the men did not feel different: fatigue, vigor and sexual well-being improved over time, with no statistically significant difference from placebo. Each trial enrolled 50 to 57 men and gave the extract for 8 weeks. The Lopresti trial was funded by the maker of its extract, and the other two used an extract supplied by its manufacturer. The 2022 trial lists Shri Kartikeya Pharma as its funder, and two of its authors received a fee from that company to recruit volunteers.",
   "sources": [
     {
       "label": "Lopresti 2019, American Journal of Men's Health",
@@ -33,7 +33,7 @@
       "rows": [
         [
           "Lopresti 2019",
-          "43 completed; overweight, aged 40 to 70",
+          "57 (43 completed), overweight, aged 40 to 70",
           "Extract with 21 mg withanolide glycosides a day, 8 weeks",
           "14.7% greater increase than placebo (saliva test)"
         ],
@@ -45,8 +45,8 @@
         ],
         [
           "Wankhede 2015",
-          "57 aged 18 to 50, with strength training",
-          "8 weeks",
+          "57 aged 18 to 50 (50 completed), with strength training",
+          "300 mg root extract twice a day, 8 weeks",
           "Rise of 96.2 ng/dL versus 18.0 ng/dL with placebo (a secondary measure)"
         ]
       ]
@@ -61,7 +61,7 @@
     },
     {
       "value": "403 to 475 ng/dL",
-      "label": "300 mg twice a day for 8 weeks, 2022 trial",
+      "label": "50 men with low sexual desire, 300 mg twice a day for 8 weeks (2022 trial)",
       "source": "Health Science Reports trial, 2022"
     },
     {
@@ -70,9 +70,23 @@
       "source": "Health Science Reports trial, 2022"
     },
     {
-      "value": "43 to 57",
-      "label": "men per trial",
+      "value": "50 to 57",
+      "label": "men enrolled per trial",
       "source": "Lopresti 2019; Health Science Reports trial, 2022; Wankhede 2015"
+    }
+  ],
+  "faq": [
+    {
+      "q": "How much does ashwagandha increase testosterone?",
+      "a": "In the three trials on this page, each over 8 weeks: by 14.7% more than placebo in saliva (Lopresti 2019), from 403 to 475 ng/dL in blood against 416 to 421 ng/dL on placebo (2022 trial), and by 96.2 ng/dL against 18.0 ng/dL on placebo in men doing strength training (Wankhede 2015)."
+    },
+    {
+      "q": "How much ashwagandha did the trials use?",
+      "a": "Two trials gave 300 mg of a root extract twice a day. The third gave an extract with 21 mg of withanolide glycosides a day. All three measured testosterone after 8 weeks."
+    },
+    {
+      "q": "Does ashwagandha raise testosterone in women?",
+      "a": "The trials on this page tested men only, so they give no answer for women."
     }
   ]
 }

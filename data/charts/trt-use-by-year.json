@@ -48,5 +48,7 @@
       ]
     }
   ],
-  "meta": "Share of insured US men aged 30 and older using testosterone"
+  "kind": "Insurance claims",
+  "meta": "Share of insured US men aged 30 and older using testosterone",
+  "decimals": 2
 }

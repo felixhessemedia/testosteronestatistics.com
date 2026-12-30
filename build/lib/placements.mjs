@@ -14,7 +14,7 @@
 // to the site files between markers by the adopt tool).
 import { readFileSync, existsSync } from 'node:fs';
 
-export const PLACEMENTS_VERSION = '2026-12-16';
+export const PLACEMENTS_VERSION = '2026-12-23';
 
 const esc = (s) => String(s ?? '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
 // Network icons of the share buttons, as in the share bar of onlyfansstatistics.com (checked there on 2026-12-16): 14 px, in the
@@ -97,9 +97,9 @@ export function advertiseHTML(site) {
     ? `<p>Book and pay online: <a href="${esc(P.bookingUrl)}" rel="noopener">${esc(P.bookingUrl.replace(/^https?:\/\//, ''))}</a>. The placement goes live on the start date you choose.</p>`
     : `<p>Send the placement, your brand name, one line of text, the link and the month you want via the <a href="/contact">contact page</a>. You get a confirmation with the price and the start date.</p>`;
   return `<p>Two places on ${esc(nameOf(site))} can be booked by the month. Both appear on every page and are clearly marked as sponsored.</p>
-<div class="data-table-wrap"><table class="data-table"><caption>Placements on ${esc(nameOf(site))}</caption><thead><tr><th>Placement</th><th>Where it appears</th><th>Places</th><th>Price</th></tr></thead><tbody>
-<tr><td>Top placement</td><td>Your brand, one line and a link directly under the header, on every page</td><td>${cap('top')}</td><td>${cell('top')}</td></tr>
-<tr><td>Partner link</td><td>Your brand, a short note and a link in the partner block of the footer, on every page</td><td>${cap('footer')}</td><td>${cell('footer')}</td></tr>
+<div class="data-table-wrap"><table class="data-table"><caption class="tbl-cap">Placements on ${esc(nameOf(site))}</caption><thead><tr><th scope="col">Placement</th><th scope="col">Where it appears</th><th scope="col" class="num">Places</th><th scope="col">Price</th></tr></thead><tbody>
+<tr><th scope="row">Top placement</th><td class="tx">Your brand, one line and a link directly under the header, on every page</td><td class="num">${cap('top')}</td><td>${cell('top')}</td></tr>
+<tr><th scope="row">Partner link</th><td class="tx">Your brand, a short note and a link in the partner block of the footer, on every page</td><td class="num">${cap('footer')}</td><td>${cell('footer')}</td></tr>
 </tbody></table></div>
 <h2>Rules</h2><ul>
 <li>Every placement carries the label “Sponsored”. Its link opens in a new tab and is marked rel="sponsored".</li>

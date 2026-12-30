@@ -11,19 +11,19 @@
       "name": "97.5th percentile",
       "points": [
         {
-          "label": "Healthy men 19 to 39",
+          "label": "Healthy non-obese men 19 to 39",
           "raw": "916",
           "value": 916
         },
         {
           "label": "Age 19 (model of 13 studies)",
-          "raw": "896",
-          "value": 896
+          "raw": "897",
+          "value": 897
         },
         {
           "label": "Age 40 (model of 13 studies)",
-          "raw": "729",
-          "value": 729
+          "raw": "730",
+          "value": 730
         },
         {
           "label": "Healthy men in their 40s",
@@ -38,5 +38,6 @@
       ]
     }
   ],
+  "kind": "Three studies compared",
   "meta": "97.5th percentile by study and age"
 }

@@ -1,36 +1,107 @@
 {
-    "num":  7,
-    "slug":  "/testosterone-calculator",
-    "title":  "Testosterone Calculator: Percentile Check and Unit Converter",
-    "h1":  "Testosterone Calculator",
-    "metaDescription":  "See where a total testosterone result falls among healthy men aged 19 to 39, compare it with the middle third for your age, and convert ng/dL to nmol/L.",
-    "sources":  [
-                    {
-                        "label":  "Travison 2017, JCEM",
-                        "url":  "https://pmc.ncbi.nlm.nih.gov/articles/PMC5460736"
-                    },
-                    {
-                        "label":  "Zhu 2022, Journal of Urology",
-                        "url":  "https://pubmed.ncbi.nlm.nih.gov/36282060/"
-                    }
-                ],
-    "tables":  [
-
-               ],
-    "extras":  [
-                   {
-                       "label":  "Three tools on one page",
-                       "html":  "",
-                       "items":  [
-                                     "Free testosterone: inputs total testosterone, SHBG, albumin (default 4.3 g/dL). Output: calculated free testosterone in pg/mL and as a percentage. Formula: Vermeulen, Verdonck and Kaufman, J Clin Endocrinol Metab 1999;84:3666–3672, doi 10.1210/jcem.84.10.6079",
-                                     "Percentile: inputs age and total testosterone. Output: position against the Travison 2017 percentiles (264, 303, 531, 852, 916 ng/dL) and, for ages 20 to 44, against the Zhu 2022 age group range.",
-                                     "Unit converter: ng/dL, ng/mL and nmol/L. 1 ng/dL = 0.0347 nmol/L; 1 ng/mL = 100 ng/dL."
-                                 ]
-                   },
-                   {
-                       "label":  "Note under the tool",
-                       "html":  "Information only, not medical advice. A single test is not a diagnosis; guidelines ask for two morning measurements. The percentiles apply to lab methods calibrated to the CDC reference method; results from other methods can differ."
-                   }
-               ],
-    "freeTEnabled":  false
+  "num": 7,
+  "slug": "/testosterone-calculator",
+  "title": "Free Testosterone Calculator: Bioavailable T and Percentile",
+  "h1": "Free Testosterone Calculator",
+  "metaDescription": "Free testosterone calculator: free and bioavailable testosterone from total testosterone, SHBG and albumin, plus percentile and unit converter.",
+  "shortAnswer": "This free testosterone calculator works out free and bioavailable testosterone from three lab values: total testosterone, SHBG and albumin. It uses the formula of Vermeulen and colleagues (1999). Two more tools compare a total testosterone result with healthy men and convert ng/dL, ng/mL and nmol/L.",
+  "plainWords": "Most testosterone in the blood is bound to two proteins: tightly to SHBG and loosely to albumin. Free testosterone is the small part that is not bound. Bioavailable testosterone is the free part plus the part bound to albumin. The more SHBG there is, the less free testosterone the same total gives, as the table shows. The result is an estimate: in a comparison of five equations with the reference method, at least 25% of samples deviated unacceptably, whichever equation was used (Hackbarth 2011), and in pregnancy the formula reads too low. A cutoff only fits values from the same method. Typical values by age are on <a href=\"/free-testosterone-levels\">free testosterone levels</a>, ranges for the carrier protein on <a href=\"/shbg-levels\">SHBG levels</a>.",
+  "faq": [
+    {
+      "q": "How is free testosterone calculated?",
+      "a": "From total testosterone, SHBG and albumin with the law of mass action. The formula of Vermeulen and colleagues (1999) uses binding constants of 1 × 10⁹ L/mol for SHBG and 3.6 × 10⁴ L/mol for albumin. In their comparison the calculated values were almost identical to equilibrium dialysis, the reference method, except in pregnancy."
+    },
+    {
+      "q": "Can I calculate free testosterone without SHBG?",
+      "a": "No, the formula needs the SHBG value. With the same total testosterone of 531 ng/dL, an SHBG of 20 nmol/L gives 144.4 pg/mL of free testosterone and an SHBG of 60 nmol/L gives 74.7 pg/mL. Albumin matters less: without a result, 4.3 g/dL is the usual assumption."
+    },
+    {
+      "q": "What is bioavailable testosterone?",
+      "a": "Free testosterone plus the part loosely bound to albumin; only the testosterone bound to SHBG is left out. With total testosterone of 531 ng/dL, SHBG of 40 nmol/L and albumin of 4.3 g/dL the formula gives 234 ng/dL, 44% of the total."
+    },
+    {
+      "q": "What free testosterone level is low?",
+      "a": "The European Male Ageing Study, which used the same formula, counted free testosterone below 220 pmol/L (64 pg/mL) as low in men aged 40 to 79, together with total testosterone below 11 nmol/L (320 ng/dL) and at least three sexual symptoms. Labs and studies that use other methods have other limits."
+    },
+    {
+      "q": "How do you convert ng/dL to nmol/L?",
+      "a": "Divide by 28.84: 300 ng/dL is 10.4 nmol/L. To get ng/dL from nmol/L, multiply by 28.84. A value in ng/mL times 100 gives ng/dL."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Travison 2017, JCEM",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5460736"
+    },
+    {
+      "label": "Zhu 2022, Journal of Urology",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/36282060/"
+    },
+    {
+      "label": "Vermeulen 1999, JCEM",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/10523012/"
+    },
+    {
+      "label": "Hackbarth 2011, Steroids",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/20816687/"
+    },
+    {
+      "label": "Wu 2010, NEJM",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/20554979/"
+    },
+    {
+      "label": "Sato 2017, Human Reproduction Open",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6276698/"
+    },
+    {
+      "label": "Wang 2021, JCEM (NHANES)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8571812/"
+    }
+  ],
+  "tables": [
+    {
+      "caption": "worked examples: what SHBG does to free testosterone at the same total testosterone of 531 ng/dL (the median of healthy men aged 19 to 39)",
+      "note": "Calculated with the formula of this calculator (albumin 4.3 g/dL), not measured. The four SHBG values lie inside the reference range of healthy US men, 12.6 to 92.4 nmol/L (Wang 2021).",
+      "header": [
+        "SHBG",
+        "Free testosterone (pg/mL)",
+        "Free share of total",
+        "Bioavailable (ng/dL)",
+        "Bioavailable share of total"
+      ],
+      "rows": [
+        [
+          "20 nmol/L",
+          "144.4",
+          "2.72%",
+          "339",
+          "64%"
+        ],
+        [
+          "40 nmol/L",
+          "99.9",
+          "1.88%",
+          "234",
+          "44%"
+        ],
+        [
+          "60 nmol/L",
+          "74.7",
+          "1.41%",
+          "175",
+          "33%"
+        ],
+        [
+          "80 nmol/L",
+          "59.1",
+          "1.11%",
+          "139",
+          "26%"
+        ]
+      ]
+    }
+  ],
+  "extras": [],
+  "ogText": "Free and bioavailable testosterone from total testosterone, SHBG and albumin, plus percentile and unit converter.",
+  "thumb": "Free T, percentile, units"
 }

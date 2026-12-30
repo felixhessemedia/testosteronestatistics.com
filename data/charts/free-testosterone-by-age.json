@@ -34,6 +34,7 @@
       ]
     }
   ],
+  "kind": "US national survey",
   "meta": "NHANES 1999 to 2004",
   "markerName": "Median"
 }

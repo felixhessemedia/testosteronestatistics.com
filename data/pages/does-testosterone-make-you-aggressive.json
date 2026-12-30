@@ -13,7 +13,7 @@
     },
     {
       "q": "Does taking testosterone make men angry?",
-      "a": "In most trials of healthy men it did not. In a trial of 43 men, 600 mg testosterone enanthate a week for 10 weeks changed neither an anger inventory nor ratings by a partner or parent compared with placebo, and in a trial of 30 men, 200 mg a week for 8 weeks did not significantly change self- or partner-reported aggression. A 2021 meta-analysis of 12 trials found a small rise in self-reported aggression only after one outlying trial was left out (g = 0.171), and no significant rise in ratings by observers (3 trials, g = 0.157)."
+      "a": "In most trials of healthy men it did not. In a trial of 43 men, 600 mg testosterone enanthate a week for 10 weeks changed neither an anger inventory nor ratings by a partner or parent compared with placebo, and in a trial of 30 men, 200 mg a week for 8 weeks did not significantly change self- or partner-reported aggression. A 2021 meta-analysis of 12 trials found a small rise in self-reported aggression after one outlying trial was left out (g = 0.171), and no significant rise in ratings by observers (3 trials, g = 0.157)."
     },
     {
       "q": "What about roid rage at high doses?",
@@ -21,7 +21,7 @@
     },
     {
       "q": "Do men with low testosterone get angrier?",
-      "a": "In 51 men with low testosterone, ratings of anger and irritability fell during 60 days of treatment (P = 0.0045 and P = 0.0009), and 8 men with low testosterone reported less anger and tension on treatment. Neither study had a placebo group, so part of the change may have other causes."
+      "a": "In 51 men with low testosterone, ratings of anger and irritability fell during 60 days of treatment (p = 0.0045 and p = 0.0009), and 8 men with low testosterone reported less anger and tension on treatment. Neither study had a placebo group, so part of the change may have other causes."
     },
     {
       "q": "Do offenders have more testosterone?",
@@ -100,7 +100,7 @@
         [
           "Baseline testosterone",
           "Women",
-          "0.002 (-0.041 to 0.044)",
+          "0.002 (−0.041 to 0.044)",
           "No"
         ],
         [
@@ -112,13 +112,13 @@
         [
           "Change in testosterone",
           "Women",
-          "0.010 (-0.090 to 0.109)",
+          "0.010 (−0.090 to 0.109)",
           "No"
         ],
         [
           "Testosterone raised in trials",
           "All",
-          "0.046 (-0.015 to 0.108)",
+          "0.046 (−0.015 to 0.108)",
           "No"
         ]
       ]
@@ -153,7 +153,7 @@
           "56, aged 20 to 50",
           "Rising to 600 mg a week for 6 weeks (crossover)",
           "Computer provocation task; mania rating scale; questionnaires",
-          "More aggressive responses in the task (P = .03, 27 men); manic scores up (P = .002); aggression questionnaire unchanged (p = .35)"
+          "More aggressive responses in the task (p = 0.03, 27 men); manic scores up (p = 0.002); aggression questionnaire unchanged (p = 0.35)"
         ],
         [
           "O'Connor 2002",
@@ -198,7 +198,7 @@
         [
           "Wang 1996",
           "51 men with low testosterone, 60 days of treatment",
-          "Anger (P = 0.0045) and irritability (P = 0.0009) fell compared with before treatment"
+          "Anger (p = 0.0045) and irritability (p = 0.0009) fell compared with before treatment"
         ],
         [
           "O'Connor 2002",
@@ -253,7 +253,7 @@
     },
     {
       "value": "4%",
-      "label": "markedly hypomanic on 600 mg a week",
+      "label": "of 50 men on 600 mg a week, markedly hypomanic",
       "source": "Pope 2000"
     }
   ]

@@ -10,7 +10,7 @@
   "faq": [
     {
       "q": "Does smoking weed lower testosterone?",
-      "a": "Not on average in the large studies. In 1,577 US men the adjusted mean was 3.69 ng/mL in men who had ever used marijuana and 3.70 ng/mL in men who never had. A meta-analysis of 9 studies found a standardized difference of -0.139 that was not significant, and a later meta-analysis with hormone data from 21,066 men found no difference in testosterone, FSH or LH."
+      "a": "Not on average in the large studies. In 1,577 US men the adjusted mean was 3.69 ng/mL in men who had ever used marijuana and 3.70 ng/mL in men who never had. A meta-analysis of 9 studies found a standardized difference of −0.139 that was not significant, and a later meta-analysis with hormone data from 21,066 men found no difference in testosterone, FSH or LH."
     },
     {
       "q": "Does weed raise testosterone?",
@@ -146,7 +146,7 @@
         [
           "Davis 2025 (claims database)",
           "29,442 men with a cannabis abuse or dependence diagnosis, 29,442 matched men",
-          "Low testosterone diagnosed within 3 months to 1 year: 0.2% vs 0.1% (risk ratio 2.19); not significant at 3 to 5 years"
+          "Low testosterone diagnosed within 3 months to 1 year: 0.2% vs 0.1% (risk ratio 2.19); not significant in men under 40, nor at 3 to 5 years"
         ]
       ]
     },
@@ -162,7 +162,7 @@
         [
           "Belladelli 2021",
           "9 studies, hormone data from 4,787 men",
-          "Standardized mean difference -0.139 (95% CI -0.413 to 0.134), not significant"
+          "Standardized mean difference −0.139 (95% CI −0.413 to 0.134), not significant"
         ],
         [
           "Marquardt Filho 2027",

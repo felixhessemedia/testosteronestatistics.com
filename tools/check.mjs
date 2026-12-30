@@ -37,7 +37,7 @@ for (const f of files) {
   if (s.length - 1 > 50) warn.push(`${s}: slug over 50 chars`);
   if (h.includes('class="faq-item"') && !h.includes('"FAQPage"')) errs.push(`${s}: FAQ without FAQPage schema`);
   if ((h.match(/<table/g) || []).length !== (h.match(/<caption/g) || []).length) errs.push(`${s}: table without caption`);
-  for (const [, src] of h.matchAll(/src="(\/[^"?]*)/g)) if (!src.startsWith('/_vercel') && !fs.existsSync(path.join(D, src))) errs.push(`${s}: missing src ${src}`);
+  for (const [, src] of h.matchAll(/src(?:set)?="(\/[^"? ]*)/g)) if (!src.startsWith('/_vercel') && !fs.existsSync(path.join(D, src))) errs.push(`${s}: missing src ${src}`);
 }
 // key figures (pills) and data rule (CLAUDE.md §4): every number in a pill must stand in the page's own text,
 // every statistics page has a chart, a key-figure group and a table (exceptions need a reason in exceptions below)
@@ -66,6 +66,8 @@ for (const [t, l] of Object.entries(titles)) if (l.length > 1) errs.push(`duplic
 for (const [m, l] of Object.entries(metas)) if (l.length > 1) errs.push(`duplicate meta: ${l}`);
 // linking rules
 const home = fs.readFileSync(path.join(D, 'index.html'), 'utf8');
+// the topic picture stays out when one of its figures no longer equals the data (the build names the figure)
+if (fs.existsSync('src/infographic/picture.json') && !home.includes('id="infographic"')) errs.push('/: topic picture not shown, draw it again: node ../_network/infographic/render.mjs testosterone, then copy the files to src/infographic/');
 // expected: every page file in data/pages (home included) plus /sources and the five legal pages
 const EXPECTED = pageData.length + 6;
 const indexable = files.length - noindex.size; if (indexable !== EXPECTED) errs.push(`expected ${EXPECTED} indexable pages, got ${indexable}`);

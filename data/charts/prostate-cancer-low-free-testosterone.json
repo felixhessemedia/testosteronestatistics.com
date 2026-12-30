@@ -1,7 +1,7 @@
 {
   "id": "prostate-cancer-low-free-testosterone",
   "page": "/testosterone-and-prostate-cancer",
-  "type": "hbar",
+  "type": "forest",
   "title": "Prostate cancer odds in men with the lowest free testosterone",
   "unit": "",
   "tableCaption": "natural testosterone levels and later prostate cancer in pooled cohort studies (Roddam 2008: 18 studies, 3,886 cases; Watts 2018: 20 studies, 6,933 cases)",
@@ -13,21 +13,32 @@
         {
           "label": "Any prostate cancer",
           "value": 0.77,
+          "lo": 0.69,
+          "hi": 0.86,
           "cite": "t2r1c1"
         },
         {
           "label": "Low-grade cancer",
           "value": 0.76,
+          "lo": 0.67,
+          "hi": 0.88,
           "cite": "t2r2c1"
         },
         {
-          "label": "High-grade cancer (not significant)",
+          "label": "High-grade cancer",
           "value": 1.56,
+          "lo": 0.95,
+          "hi": 2.57,
           "cite": "t2r3c1"
         }
       ]
     }
   ],
-  "meta": "Odds ratio vs men with higher levels (1 = no difference); 20 cohort studies, 6,933 cases",
-  "decimals": 2
+  "kind": "Pooled analysis of 20 studies",
+  "meta": "Odds ratio vs men with higher levels; 20 cohort studies, 6,933 cases",
+  "note": "Dot: estimate. Line: 95% confidence interval. Open dot: the interval includes no difference, so the result is not statistically significant.",
+  "decimals": 2,
+  "ref": 1,
+  "refLabel": "1 = no difference",
+  "log": true
 }

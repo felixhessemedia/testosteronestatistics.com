@@ -5,7 +5,7 @@
 .brand-name b{color:var(--accent)}
 
 /* hero meta + short answer */
-.meta-src{font-family:var(--font-mono);font-size:12px;color:var(--ink-3);padding-inline-start:10px;margin-inline-start:10px;border-inline-start:1px solid var(--line-strong)}
+.meta-src{display:inline-flex;align-items:center;flex:none;white-space:nowrap;font-family:var(--font-mono);font-size:12px;color:var(--ink-3);padding-inline:10px 14px;margin-inline-start:10px;border-inline-start:1px solid var(--line-strong)}
 .short-answer{background:linear-gradient(135deg,rgba(255,138,61,0.08),rgba(255,138,61,0.02));border:1px solid var(--line-strong);border-inline-start:3px solid var(--accent);border-radius:var(--radius);padding:16px 20px;margin:14px 0 18px;max-width:900px}
 .short-answer p{margin:0;color:var(--ink);font-size:1.05rem;line-height:1.6}
 .short-answer .sa-label{font-family:var(--font-mono);font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--accent);margin-bottom:6px}
@@ -77,15 +77,15 @@
 .feat-h{font-size:1.05rem!important;line-height:1.45}
 
 /* calculator */
-.calc-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:16px;margin:0 0 12px}
+.calc-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:16px;margin:0 0 12px}
 .calc-card{background:var(--bg-2);border:1px solid var(--line-strong);border-radius:var(--radius-lg);padding:20px}
 .calc-card h2{margin:0 0 6px;font-size:1.15rem;border:none;padding:0}
 .calc-intro{color:var(--ink-3);font-size:.88rem;margin:0 0 14px}
-.calc-row{display:grid;gap:6px;margin-bottom:12px}
+.calc-row{display:grid;grid-template-columns:minmax(0,1fr);gap:6px;margin-bottom:12px}
 .calc-row label{font-size:13px;color:var(--ink-2);font-weight:600}
 .calc-unit{display:flex;gap:8px}
 .calc-card input,.calc-card select{background:var(--bg);color:var(--ink);border:1px solid var(--line-strong);border-radius:10px;padding:10px 12px;font:inherit;min-width:0}
-.calc-card input{flex:1}
+.calc-card input{flex:1;width:100%;box-sizing:border-box}
 .calc-card input:focus,.calc-card select:focus{outline:2px solid var(--accent);outline-offset:1px}
 .calc-out{margin-top:8px;padding:14px 16px;border-radius:12px;background:var(--bg);border:1px solid var(--line)}
 .calc-out p{margin:0 0 8px}
@@ -104,6 +104,21 @@
 .shell-results a b{font-weight:600}
 .shell-results a small{color:var(--ink-3)}
 .hero-topics .tt b{white-space:normal;overflow:visible;text-overflow:clip}
+/* no text ends in "…": tiles, source cards, key figures and related pages show their full text at every width */
+.stat-pills .stat-pill-label{display:block;-webkit-line-clamp:none;overflow:visible}
+.hero-topics .tt small{display:block;-webkit-line-clamp:none;overflow:visible}
+@media (max-width:350px){.hero-topics{grid-template-columns:minmax(0,1fr)}}
+/* three tiles in a row beside the featured card: without the arrow the longest word ("Testosterone") fits on one line */
+@media (min-width:1101px) and (max-width:1439px){.hero-topics a>svg:last-child{display:none}.hero-topics a{padding-inline:10px;gap:9px}}
+@media (min-width:1101px) and (max-width:1239px){.hero-topics .tt b{font-size:13px}.hero-topics svg:first-child{flex-basis:16px;width:16px;height:16px}}
+/* phones: featured chart in its phone drawing; info bar without the stray line before the number of sources */
+@media (max-width:700px){.feat-thumb{aspect-ratio:auto}.feat-thumb img{height:auto}}
+@media (max-width:600px){.hero-meta-pill .meta-src{margin:0;padding:6px 12px 7px;border-inline-start:0;border-top:1px solid var(--line)}}
+/* row headings (th scope=row): the look of the other cells, not of the column heads */
+.data-table tbody th[scope=row]{background:transparent;color:var(--ink);font-family:inherit;font-size:inherit;font-weight:600;letter-spacing:0;text-transform:none}
+.brand-hero-in .cite-txt small{white-space:normal;overflow:visible;text-overflow:clip;line-height:1.35;margin-top:2px}
+.brand-hero-in .cite-txt b{display:block;-webkit-line-clamp:none}
+.watch-rail .rail-text b,.rail-item .rail-text b{-webkit-line-clamp:4}
 .thumb-ph .thumb-ic svg{width:34px;height:34px}
 /* framework additions: visible table caption, update log, network list */
 .data-table caption.table-cap{caption-side:top;text-align:left;font-size:1rem;font-weight:700;color:var(--ink);padding:0 0 10px}
@@ -169,7 +184,8 @@
 .kwp .tag.on{color:var(--good);border-color:rgba(74,222,128,.35);background:rgba(74,222,128,.08)}
 /* reference pass 2 (2026-12-14, berberine): figure lists on one line, mono table heads, calmer figure links in tables */
 .ks-list li{grid-template-columns:minmax(150px,290px) minmax(0,1fr) auto;align-items:center}
-.ks-list strong{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;letter-spacing:-.01em}
+/* 2026-12-30 berberine: a figure too long for its column wraps instead of ending in an ellipsis (berberine, ginger, nmn had 4 such) */
+.ks-list strong{white-space:normal;text-wrap:balance;letter-spacing:-.01em;line-height:1.25}
 @media (max-width:640px){.ks-list li{grid-template-columns:minmax(0,1fr)}.ks-list strong{white-space:normal}}
 .data-table thead th{font-family:var(--font-mono);text-transform:uppercase;color:var(--ink-2)}
 .data-table td a.stat-ref,.data-table td .stat-ref{text-decoration-thickness:1px;text-underline-offset:4px;text-decoration-color:color-mix(in srgb,var(--accent) 40%,transparent)}
@@ -200,7 +216,119 @@
    Up to 480 px labels show their full text; pills of a row keep equal height (grid stretch), the value stays on top. Wider: unchanged. */
 @media (max-width:480px){.stat-pill-label{display:block;-webkit-line-clamp:none;overflow:visible;height:auto;max-height:none}}
 .hero-chart-caption{max-width:76ch;margin-inline:auto;text-wrap:balance;line-height:1.5}
+/* 2026-12-22 testosterone-boosters (owner order: data display at the aesthetic level of the reference): short pill labels in the
+   look of the reference. Measured on onlyfansstatistics.com/de/verdienst: 5 pills in one row (167 px each, gap 8 px), pill 9px 14px,
+   about 58 px high, label 10.5 px/600 uppercase with .5 px tracking in the muted ink, 10 to 16 characters. Opt-in and backward
+   compatible: the template sets .stat-pills--short only when every pill of the row has a short label (stats field `pill`, value
+   `pillValue`; see testosterone-booster-statistics/tools/pill-labels.mjs); rows with long labels keep the tiles above. From 900 px
+   the pills share one row whatever their number; from 641 to 899 px the 3 + 2 / 2 x 2 rules above apply; phones two columns. */
+.stat-pills--short>.stat-pill{padding:9px 14px 10px}
+.stat-pills--short .stat-pill-label{text-transform:uppercase;letter-spacing:.5px;font-size:10.5px;font-weight:600;line-height:1.45;color:var(--ink-3);margin-top:4px;-webkit-line-clamp:2}
+@media (min-width:900px){.stat-pills.stat-pills--short{grid-template-columns:none;grid-auto-flow:column;grid-auto-columns:minmax(0,1fr)}.stat-pills.stat-pills--short>.stat-pill{grid-column:auto!important}}
+@media (max-width:480px){.stat-pills--short .stat-pill-label{-webkit-line-clamp:none}}
+/* 2026-12-23 magnesium: on phones every table with 3+ columns scrolls sideways, but its text columns shrank to about 80 px, so rows stood
+   up to 25 lines high. Text columns (class tx on the cells, set by the template: a cell over 40 characters) keep 168 px. Measured on
+   82 tables at 375 px: 24% less height in total, the longest 40 to 45%, 16% more width, no table scrolls that did not before. */
+@media (max-width:640px){.data-table .tx{min-width:168px}}
+/* 2026-12-23 magnesium: from 1281 to about 1550 px the content column is only 600 to 860 px wide (right column of 380 px). Tables with 5+
+   columns squeezed their text columns to one or two words per line there, and some scrolled: unbreakable source keys set the width. In boxes
+   of that width the keys may wrap at their hyphens and tables with 5 to 7 columns are set closer. Measured on 84 tables, too wide at
+   1366 / 1440 / 1536 px: 15 / 11 / 4 before, 6 / 1 / 0 after, 9 to 13% less height; phones and wider boxes are unchanged. */
+@container (min-width:600px) and (max-width:860px){.data-table td a.src-ref{white-space:normal}.data-table:has(thead th:nth-child(5)):not(:has(thead th:nth-child(8))) :is(th,td){padding-inline:10px}.data-table:has(thead th:nth-child(5)):not(:has(thead th:nth-child(8))) :is(td,tbody th){font-size:.86rem}}
+/* 2026-12-30 omega-3: the same for tables with 8 and more columns in boxes of 700 to 880 px (1440 px with the side menu open, 1024 px with it
+   closed). Measured on 30 views of 15 pages with the menu open: 30 tables too wide before (up to 152 px, the source column was hidden), 9 after
+   (at most 66 px). Wider boxes and phones are unchanged. */
+@container (min-width:700px) and (max-width:880px){.data-table:has(thead th:nth-child(8)) :is(th,td){padding-inline:6px}.data-table:has(thead th:nth-child(8)) thead th{letter-spacing:.02em;font-size:.68rem}.data-table:has(thead th:nth-child(8)) :is(td,tbody th){font-size:.8rem}.data-table:has(thead th:nth-child(8)) td a.src-ref{font-size:.69rem}.data-table:has(thead th:nth-child(9)) :is(th,td){padding-inline:5px}}
+/* 2026-12-23 magnesium: phones show their own drawing of a chart (chartSVGPhone, <picture>), at most 480 px wide. The enlarged view has a
+   close button, fits the screen on computers and scrolls on phones. Printouts get dark text on white (it was light grey on white). */
+@media (max-width:700px){.chart-block picture{display:block}.chart-svg{max-width:480px;margin-inline:auto}}
+/* Hero chart on phones: the phone drawing in full height. 2026-12-30 testosterone-boosters (owner rule of that day: nothing cut off, nothing
+   covered): until then a drawing taller than 460 units was cut at 380 px and faded out (30 of 30 pages measured at 390 px) and the zoom button
+   lay on names, numbers or the source line (29 of 30). The button now stands with the caption under the drawing, on every width; class is-cut
+   of the template has no effect any more. */
+@media (max-width:700px){.hero-chart-wrap picture{display:block}.hero-chart-wrap picture img{max-height:none;max-width:480px;margin-inline:auto}}
+.hero-chart-wrap>.chart-pill.is-zoom{position:static;display:flex;width:max-content;margin:10px auto 2px;padding:0 14px 0 12px;gap:8px;pointer-events:auto;cursor:zoom-in}
+.hero-chart-wrap>.chart-pill.is-zoom span{display:inline}
+@media (min-width:701px){.hero-chart-wrap:has(>.chart-pill.is-zoom){display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;column-gap:16px}.hero-chart-wrap>:is(picture,img){grid-column:1/-1;min-width:0}.hero-chart-wrap>.hero-chart-caption{margin-inline:0;text-align:start}.hero-chart-wrap>.chart-pill.is-zoom{margin:8px 0 0}}
+/* Wide tables on phones: the row name stays in view while the columns scroll; a fade at the edge shows that more columns follow. */
+.data-table-wrap.has-more{-webkit-mask-image:linear-gradient(to right,#000 calc(100% - 26px),rgba(0,0,0,.18));mask-image:linear-gradient(to right,#000 calc(100% - 26px),rgba(0,0,0,.18))}
+.data-table-wrap:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+@media (max-width:700px){
+  .data-table:has(thead th:nth-child(4)):has(tbody th[scope=row]) :is(thead th:first-child,tbody th[scope=row]){position:sticky;left:0;z-index:2;max-width:138px;overflow-wrap:break-word;border-inline-end:1px solid var(--line)}
+  .data-table:has(thead th:nth-child(4)):has(tbody th[scope=row]) tbody th[scope=row]{background:var(--bg-2)}
+  .data-table:has(thead th:nth-child(4)):has(tbody th[scope=row]) tbody tr:nth-child(even) th[scope=row]{background:color-mix(in srgb,#fff 2%,var(--bg-2))}
+  /* 2026-12-30 zinc: a long source key in the row name ("[BENABDALLAH-2023]") ran over the next column; it breaks at its hyphen now */
+  .data-table:has(thead th:nth-child(4)):has(tbody th[scope=row]) tbody th[scope=row] .src-ref{white-space:normal}
+}
+/* Jump targets outside the article body stop below the fixed header (they ended under it); small labels a little larger and brighter. */
+main [id],[id].home-block{scroll-margin-top:88px}
+/* 2026-12-30 omega-3: a click on a source key or figure marks its entry in the source list */
+.sources-list li:target{background:color-mix(in srgb,var(--accent) 9%,transparent);box-shadow:inset 3px 0 0 var(--accent);border-radius:6px;padding-inline:14px 10px}
+.lib-calc span{color:var(--ink-2)}.rail-thumb .lib-calc span{font-size:10.5px}
+.sources-list .src-type{font-size:11.5px;letter-spacing:.03em;margin-inline-start:0}
+.author-box .ab-eyebrow{font-size:11px;line-height:1.5}.author-box .ab-name{font-size:18px;line-height:1.35}.author-box .ab-text{font-size:14px;line-height:1.6}.author-box .ab-links{font-size:13px}
+.ab-avatar .brand-mark,.ab-avatar svg{width:30px;height:30px}.ab-mark{background:var(--bg-3);border:1px solid var(--line-strong);color:var(--accent)}
+.lightbox{display:flex;overflow:auto;overscroll-behavior:contain}
+.lightbox img{display:block;margin:auto}
+.lightbox-x{position:fixed;top:12px;inset-inline-end:12px;z-index:1;width:44px;height:44px;padding:0;border:1px solid var(--line-strong);border-radius:50%;background:var(--bg-3);color:var(--ink);font:400 26px/1 var(--font-body);cursor:pointer}
+.lightbox-x:hover{border-color:var(--accent);color:var(--accent)}
+@media (max-width:700px){.lightbox{padding:68px 12px 20px}.lightbox img{width:100%;max-width:480px;max-height:none}}
+.cite-out small{display:block;margin-top:6px;color:var(--good);font-size:.74rem}
+@media print{
+  :root{--bg:#fff;--bg-2:#fff;--bg-3:#f3f5f8;--line:#cfd6e0;--line-strong:#98a4b5;--ink:#111;--ink-2:#222;--ink-3:#48525f;--accent:#0f4c5c;--accent-2:#0f4c5c;--accent-deep:#0f4c5c;--good:#14532d;--warn:#6b4300;--bad:#8b1a1a}
+  html,body{background:#fff!important;color:#111!important}
+  .pl-top,.pl-foot,.chart-pill,.chart-dl,.chart-data,.cite-block,.lightbox,.skip{display:none!important}
+  .hero-meta-pill,.hero-meta-pill *,.hero-chart-wrap{background:none!important}
+  .data-table-wrap{overflow:visible!important;-webkit-mask-image:none!important;mask-image:none!important}
+  .data-table-wrap,.chart-block,.stat-card,figure{break-inside:avoid}
+  .chart-svg,.hero-chart-wrap img{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+}
+/* 2026-12-23 glp-1: the date under a chart card had no style (16 px, white, louder than the description) */
+.lib-info time{display:block;margin-top:4px;font-size:12px;line-height:1.4;color:var(--ink-3)}
+/* 2026-12-23 glp-1: descenders (g, p, y) in the topic tiles of the home page were cut: line height 1.2 with overflow hidden.
+   2026-12-30: on phones the names ended in "…" ("Dose & products" at 375 px); they wrap now, nothing is cut. */
+.hero-topics .tt b,.hero-topics .tt small{line-height:1.4}
+@media (max-width:640px){.hero-topics .tt b,.hero-topics .tt small{white-space:normal;text-wrap:balance;line-height:1.3}}
+/* 2026-12-23 protein-powder: the evidence label on the featured chart of the home page covered the note and source line of the chart */
+.feat-thumb .lib-kind{inset-inline:auto 10px;bottom:auto;top:10px}
+/* 2026-12-30: library cards: the kind of evidence stands in its own strip under the small picture and covers nothing (owner rule of that day).
+   Replaces two rules of the same day, a tab on the right (protein-powder) and one on the left (omega-3), that together stretched the label
+   over the whole width. */
+.lib-thumb:has(> .lib-kind){aspect-ratio:auto}.lib-thumb:has(> .lib-kind) img{height:auto;aspect-ratio:2/1}
+.lib-thumb .lib-kind{position:static;display:block;padding:4px 10px 5px;border-radius:0;line-height:1.35;background:none;border-top:1px solid var(--line)}
+/* 2026-12-23 vitamin-b12: (1) short figures in tables (up to 14 characters: "below 133", "18.0–20.3") stay on one line, class nb set by the
+   template; (2) units keep their spelling where labels are set in capitals (pmol/L, not PMOL/L), class u set by the template;
+   (3) line above the chart library when a tag chip led there (site.js) */
+.data-table .nb{white-space:nowrap}
+.data-table th .u,.stat-pill-label .u{text-transform:none}
+.lib-note{margin:0 0 16px;color:var(--ink-2);font-size:15px}.lib-note a{color:var(--accent)}
+/* 2026-12-23 sleep (owner order: every chart as good as the topic picture of the home page; chart master version 3): a chart brings its own ground
+   in the colour of the topic, so its frame is only a fine line in the accent, and the large chart at the top of a page has round corners too. */
+.chart-svg{background:none;border-color:color-mix(in srgb,var(--accent) 24%,var(--line))}
+.hero-chart-wrap img{border-radius:12px}
+/* 2026-12-30 mental-health (owner rule of that day: nothing covered): between 761 and 1280 px the label "12 min left" lay on the last tab of
+   the bar "On this page". The bar keeps that corner free; from 1281 px the label stands over the right-hand column. */
+@media (min-width:761px) and (max-width:1280px){.toc-bar{padding-inline-end:108px}}
+/* 2026-12-30 shilajit (owner rule of that day: nothing cut off): templates that send phones the narrow drawing of the featured chart on the home
+   page (<picture> in .feat-thumb, from vitamin-b12) kept the frame at 2:1, so only a strip from the middle of the drawing showed. The frame now
+   takes the height of the drawing. The label of the kind of evidence is left out there: the first line of the drawing says the same. */
+@media (max-width:700px){.feat-thumb:has(picture){aspect-ratio:auto}.feat-thumb:has(picture) img{height:auto}.feat-thumb:has(picture) .lib-kind{display:none}}
 /* === end data polish === */
+/* chart at the top of a page: caption on the left, both buttons in one row beside it; on phones both centered under the caption */
+.hero-chart-wrap[data-chart-pills]:has(>.chart-pill.is-zoom){grid-template-columns:minmax(0,1fr) auto auto;column-gap:10px}
+.hero-chart-wrap[data-chart-pills]>.chart-embed-cta{grid-column:2}
+.hero-chart-wrap[data-chart-pills]>.chart-pill.is-zoom{grid-column:3;margin:8px 0 0}
+@media (max-width:700px){.hero-chart-wrap[data-chart-pills]:has(>.chart-pill.is-zoom){grid-template-columns:minmax(0,1fr) auto auto minmax(0,1fr)}.hero-chart-wrap[data-chart-pills]>.hero-chart-caption{grid-column:1/-1;margin-inline:auto}}
+/* keyboard and screen readers: jump over the menu */
+.skip-link{position:absolute;left:-9999px;top:8px;z-index:120;padding:10px 16px;border-radius:8px;background:var(--accent);color:var(--bg);font-weight:700;text-decoration:none}
+.skip-link:focus{left:12px}
+main:focus{outline:none}
+/* long page names in the menu wrap instead of being cut off at the edge (240 px wide) */
+.shell-side a{white-space:normal;line-height:1.35;padding-block:8px;box-sizing:border-box}
+body.shell-collapsed .shell-side a{padding-block:0}
+@media (max-width:1000px){body.shell-collapsed .shell-side a{white-space:normal;line-height:1.35;padding-block:8px}}
+/* long key figures ("21.26 to 16.86") stay on one line on phones */
+@media (max-width:480px){.stat-pill .stat-pill-value.is-long{font-size:15px}.stat-pill .stat-pill-value.is-xlong{font-size:13px}}
 .data-table caption.table-cap{padding:13px 14px;font-size:.95rem;background:var(--bg-2);border-bottom:1px solid var(--line)}
 .data-table caption.table-cap::before{content:"";display:inline-block;width:8px;height:8px;border-radius:2px;background:var(--accent);margin-inline-end:9px;vertical-align:1px}
 .hero-chart-wrap img{border-radius:12px}
@@ -257,3 +385,71 @@
 @media (max-width:640px){.pl-list{padding:8px 16px;gap:6px 18px}.pl-list a{font-size:13px}}
 @media print{.pl-top,.pl-foot{display:none!important}}
 /* placements:end */
+
+/* infographic:start (master _network/blocks/infographic.css, 2026-12-23): topic picture at the top of the homepage; uses only the network tokens */
+.brand-hero.has-ig{grid-template-columns:minmax(0,.6fr) minmax(0,1fr);gap:36px;align-items:start;padding-top:28px}
+.brand-hero.has-ig h1{font-size:clamp(32px,3.4vw,46px)}
+.brand-hero.has-ig .hero-topics{grid-template-columns:repeat(2,minmax(0,1fr))}
+.hero-ig{min-width:0}
+.ig{margin:0}
+.ig-img{display:block;width:100%;height:auto;border-radius:18px;border:1px solid var(--line);background:var(--bg-2);box-shadow:0 24px 60px rgba(0,0,0,.38);cursor:zoom-in;transition:border-color .2s}
+.ig-img:hover,.ig-img:focus-visible{border-color:var(--accent)}
+.ig-bar{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin-top:14px}
+.ig-bar [hidden]{display:none}
+.ig-bar .share-bar{padding:0;gap:6px;margin-inline-start:auto;flex-wrap:nowrap}
+.ig-bar .share-bar-label{font-size:13px;color:var(--ink-3);font-weight:600}
+.ig-bar .share-bar-btn{justify-content:center;width:34px;min-height:34px;padding:0;border-radius:50%}
+.ig-bar .share-bar-btn svg{width:15px;height:15px}
+.ig-bar .share-bar-btn>span{position:absolute;width:1px;height:1px;margin:-1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.ig-src{margin-top:12px;border:1px solid var(--line);border-radius:12px;background:var(--bg-2);font-size:14px;color:var(--ink-2)}
+.ig-src summary{padding:11px 16px;cursor:pointer;font-weight:600;color:var(--ink-2)}
+.ig-src summary:hover{color:var(--ink)}
+.ig-src ul{margin:0;padding:2px 16px 12px 16px;list-style:none;display:grid;gap:8px}
+.ig-src li{padding-top:8px;border-top:1px solid var(--line);line-height:1.45;overflow-wrap:anywhere}
+.ig-src b{color:var(--ink);font-family:var(--font-mono);margin-inline-end:4px}
+.ig-src small{color:var(--ink-3)}
+.ig-src p{margin:0;padding:0 16px 14px;line-height:1.5}
+.ig-feat{display:flex;align-items:center;gap:12px;margin-top:12px;padding:12px 16px;border:1px solid var(--line);border-radius:12px;background:var(--bg-2);color:var(--ink);text-decoration:none;font-size:15px;line-height:1.35;transition:border-color .2s}
+.ig-feat:hover{border-color:var(--accent);color:var(--ink);text-decoration:none}
+.ig-feat span{flex:none;font-size:12px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--accent)}
+.ig-feat b{flex:1;min-width:0;font-weight:600}
+.ig-feat i{flex:none;font-style:normal;color:var(--accent)}
+@media (max-width:1100px){
+  /* One column: headline, text and buttons first, then the picture, then the topics. */
+  .brand-hero.has-ig{display:flex;flex-direction:column;align-items:stretch;gap:0}
+  .brand-hero.has-ig .brand-hero-in{display:contents}
+  .brand-hero.has-ig .hero-ig{order:1;margin-top:22px}
+  .brand-hero.has-ig .hero-topics{order:2;margin-top:24px;grid-template-columns:repeat(3,minmax(0,1fr))}
+  .brand-hero.has-ig .cite-strip{order:3}
+}
+@media (max-width:760px){
+  .ig-img{border-radius:14px}
+  .ig-bar .wa-btn{flex:1 1 auto;justify-content:center;padding:0 11px;gap:6px}
+  .ig-bar .share-bar{margin-inline-start:0;flex-wrap:wrap}
+  .ig-bar [data-ig-share]:not([hidden])~.share-bar{display:none} /* the share sheet of the phone offers the same */
+  .ig-bar .share-bar-btn{width:40px;min-height:40px}
+  .brand-hero.has-ig .hero-topics{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .ig-feat{flex-wrap:wrap;gap:4px 12px}
+  .ig-feat span{flex-basis:100%}
+}
+@media print{.ig-bar,.ig-feat{display:none!important}.ig-img{box-shadow:none}}
+/* infographic:end */
+/* topic picture on this site: the older base styles would take the block apart on phones and indent its share row */
+.brand-hero.has-ig .hero-ig{display:block}
+body .shell-main .ig-bar .share-bar{padding:0;margin-inline-start:auto}
+body .ig-bar .share-bar .share-bar-btn{width:34px;min-height:34px;padding:0}
+@media (max-width:760px){body .ig-bar .share-bar .share-bar-btn{width:40px;min-height:40px}}
+.brand-hero .ig-src p{margin:0;max-width:none;font-size:14px;color:var(--ink-3)}
+.brand-hero .eyebrow{line-height:1.5}.eyebrow .nb{white-space:nowrap}
+.brand-hero .cite-strip .cite-h{max-width:none}
+/* an odd number of tiles in two columns: the last one (calculator) takes the whole row */
+@media (min-width:1101px),(max-width:760px){.brand-hero.has-ig .hero-topics>a:last-child:nth-child(odd){grid-column:1/-1}}
+/* headings of the home blocks as on the other sites of the network */
+.home-top h2{margin:0;font-size:22px}
+/* key figures below the picture, one column of topic tiles on the narrowest phones */
+.key-lead{margin:0 0 14px;max-width:90ch;font-size:17px;line-height:1.55;color:var(--ink-2)}
+.key-src{color:var(--ink-3);font-size:14px;white-space:nowrap}
+.ig-src small a{color:var(--ink-2)}
+@media (max-width:350px){.brand-hero.has-ig .hero-topics{grid-template-columns:minmax(0,1fr)}}
+/* library cards without a chart: the figure keeps its place above the label (the network rule puts the label under the picture) */
+.lib-thumb:has(> .lib-kind) > .thumb-ph{position:relative;inset:auto;aspect-ratio:2/1}

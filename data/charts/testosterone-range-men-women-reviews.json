@@ -37,6 +37,8 @@
       ]
     }
   ],
+  "kind": "Two reviews compared",
   "meta": "Handelsman: mass spectrometry studies; Clark: literature review; the male and female ranges do not overlap",
-  "orient": "h"
+  "orient": "h",
+  "decimals": 1
 }

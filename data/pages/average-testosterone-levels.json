@@ -62,7 +62,7 @@
         ],
         [
           "Platz 2019",
-          "Lean, never-smoking, healthy US men 20 to 39",
+          "Lean, never-smoking, healthy US men 20 to 39, 1999 to 2004",
           "626 (median)"
         ],
         [
@@ -92,7 +92,7 @@
     },
     {
       "value": "626 ng/dL",
-      "label": "median, lean, never-smoking, healthy men 20 to 39",
+      "label": "median, lean, never-smoking, healthy US men 20 to 39, 1999 to 2004",
       "source": "Platz 2019"
     }
   ]

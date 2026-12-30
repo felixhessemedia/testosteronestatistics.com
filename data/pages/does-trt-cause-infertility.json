@@ -3,7 +3,7 @@
   "slug": "/does-trt-cause-infertility",
   "title": "Does TRT Cause Infertility? Sperm Counts in Trials",
   "h1": "Does TRT Cause Infertility?",
-  "metaDescription": "Does TRT cause infertility? In a WHO contraceptive trial 65% of healthy men on testosterone had no sperm by 6 months; 90% of such men recovered in a year.",
+  "metaDescription": "Does TRT cause infertility? In a WHO trial 65% of healthy men on testosterone had no sperm by 6 months; in pooled trials 90% recovered in a year.",
   "shortAnswer": "Does TRT cause infertility? It can, mostly for as long as it is taken: testosterone from outside suppresses the hormones that drive sperm production. In a WHO trial of weekly 200 mg testosterone injections as a male contraceptive, 65% of healthy men had no sperm within six months (cumulative rate). In pooled data from 1,549 healthy men in contraception studies, sperm counts recovered after stopping in 67% within 6 months and 90% within 12 months; the FDA label of AndroGel 1.62% warns that the impact on fertility may be irreversible.",
   "plainWords": "Testosterone taken as a medicine works like a brake on the brain's signals to the testes: the hormones LH and FSH fall, testosterone inside the testes drops, and sperm production slows or stops. That is why testosterone was tested as a male contraceptive. Most recovery data come from those trials in healthy men with normal hormone levels; men treated for low testosterone differ from them (they are often older and start with low hormone levels), so their recovery may not follow the same pattern. The Endocrine Society guideline of 2018 recommends against starting testosterone in men planning fertility in the near term, and the AndroGel 1.62% label says the impact on fertility may be irreversible.",
   "faq": [
@@ -13,7 +13,7 @@
     },
     {
       "q": "How long after stopping testosterone does sperm come back?",
-      "a": "In pooled data from 30 contraception studies (1,549 men), the median time to a sperm concentration of 20 million/mL was 3.4 months. 67% had recovered within 6 months, 90% within 12, 96% within 16 and 100% within 24 months. Recovery was slower after longer treatment and with longer-acting preparations."
+      "a": "In pooled data from 30 contraception studies (1,549 healthy men), the median time to a sperm concentration of 20 million/mL was 3.4 months. 67% had recovered within 6 months, 90% within 12, 96% within 16 and 100% within 24 months. Recovery was slower after longer treatment and with longer-acting preparations. The men had normal hormone levels at the start; a review notes that they may recover more readily than men with low testosterone."
     },
     {
       "q": "Can a partner get pregnant while a man takes testosterone?",
@@ -25,7 +25,7 @@
     },
     {
       "q": "Do doctors give testosterone to men trying to conceive?",
-      "a": "Some said they would. In a 2010 survey of American Urological Association members, 25% of the 387 urologists who replied would treat infertile men with testosterone while they were trying for a pregnancy; only 5% of those asked replied, so the share is uncertain."
+      "a": "Some said they would. In a 2010 survey of American Urological Association members, 25% of the 387 urologists who replied would treat infertile men with testosterone while they were trying for a pregnancy, which the authors called a concern because testosterone is known for its contraceptive potential; only 5% of those asked replied, so the share is uncertain."
     }
   ],
   "sources": [
@@ -69,7 +69,7 @@
   "tables": [
     {
       "caption": "recovery of sperm production after stopping hormonal male contraception (Liu 2006, individual data of 1,549 healthy men aged 18 to 51 in 30 studies, 1990 to 2005)",
-      "note": "Share of men whose sperm concentration had returned to 20 million/mL, a common threshold for fertility; 95% confidence intervals 61% to 72% at 6 months, 85% to 93% at 12 months and 92% to 98% at 16 months. Treatment was testosterone alone or with a progestin. Median time to recovery: 3.4 months to 20 million/mL, 3.0 months to 10 million/mL and 2.5 months to 3 million/mL. Recovery was faster in older men, men of Asian origin, after shorter treatment and with shorter-acting preparations. The same 67%, 90%, 96% and 100% are cited by the reviews of McBride 2016 and Desai 2022.",
+      "note": "Share of men whose sperm concentration had returned to 20 million/mL, a common threshold for fertility; 95% confidence intervals 61% to 72% at 6 months, 85% to 93% at 12 months and 92% to 98% at 16 months. Treatment was testosterone alone or with a progestin. Median time to recovery: 3.4 months to 20 million/mL, 3.0 months to 10 million/mL and 2.5 months to 3 million/mL. Recovery was faster in older men, men of Asian origin, after shorter treatment and with shorter-acting preparations. The same 67%, 90%, 96% and 100% are cited by the review of McBride 2016; Desai 2022 cites the 67%, 90% and 100%.",
       "header": [
         "Time after stopping",
         "Share of men recovered"
@@ -94,7 +94,7 @@
       ]
     },
     {
-      "caption": "results of the WHO contraception trials with weekly 200 mg testosterone enanthate injections in healthy fertile men (WHO Task Force 1990: 271 men in ten centres; 1996: 399 men in 15 centres)",
+      "caption": "results of the WHO contraception trials with weekly 200 mg testosterone enanthate injections in healthy fertile men (WHO Task Force 1990: 271 men in ten centers; 1996: 399 men in 15 centers)",
       "note": "No sperm (azoospermia) in three consecutive semen samples. The 1990 trial reports a cumulative rate of 65% at 6 months (157 of 271 men reached azoospermia); a later review cites the figure as within 4 months (Patel 2019). The regimen was tested as a contraceptive for healthy men, not as a treatment for low testosterone. In the 1996 trial sperm output recovered after stopping, and fertility was shown in 33 couples.",
       "header": [
         "Finding",
@@ -136,22 +136,22 @@
   "pills": [
     {
       "value": "65%",
-      "label": "no sperm within 6 months",
+      "label": "no sperm within 6 months, healthy men",
       "source": "WHO Task Force 1990"
     },
     {
       "value": "120 days",
-      "label": "average time to zero sperm",
+      "label": "average time to zero sperm, healthy men",
       "source": "WHO Task Force 1990"
     },
     {
       "value": "3.4 months",
-      "label": "median time to recovery",
+      "label": "median time to recovery, healthy men",
       "source": "Liu 2006"
     },
     {
       "value": "90%",
-      "label": "recovered within 12 months",
+      "label": "recovered within 12 months, healthy men",
       "source": "Liu 2006"
     }
   ]

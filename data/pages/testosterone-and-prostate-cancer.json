@@ -5,7 +5,7 @@
   "h1": "Testosterone and Prostate Cancer",
   "metaDescription": "Testosterone and prostate cancer: in TRAVERSE, 0.19% of men on testosterone and 0.12% on placebo had high-grade cancer, not a significant difference.",
   "shortAnswer": "Testosterone and prostate cancer have an unusual relationship: advanced prostate cancer is treated by lowering testosterone to castration levels, yet raising low testosterone has not shown a clear rise in prostate cancer in trials. In TRAVERSE (5,204 men aged 45 to 80 with low testosterone, heart disease or a high risk of it, and a PSA of 3.0 ng/mL or less), high-grade prostate cancer was diagnosed in 0.19% of men on testosterone gel and 0.12% on placebo, a difference that was not statistically significant. TRAVERSE was funded by a group of testosterone manufacturers led by AbbVie.",
-  "plainWords": "Advanced prostate cancer is treated by cutting testosterone to castration levels, and the TRAVERSE authors write that concern about prostate risk heavily influences decisions about testosterone therapy. Treating men who have low testosterone is a different situation: a placebo-controlled trial in 5,204 such men (TRAVERSE) found few prostate cancers in either group, with no significant difference. The numbers are small, though, and the confidence interval for high-grade cancer is wide (0.39 to 6.77), so a modest increase cannot be ruled out; men with a raised PSA or a prostate nodule were not included. Pooled cohort studies of natural levels give a mixed picture: 18 studies found no association with testosterone, while a larger pooling of 20 studies found a lower risk in men in the lowest tenth of free testosterone than in men with higher levels, possibly partly because their PSA is lower and fewer cancers are detected. The Endocrine Society guideline of 2018 recommends against starting testosterone in men with prostate cancer, or with a PSA above 4 ng/mL (above 3 ng/mL in men at increased risk) without further urological evaluation, and calls for a check of prostate cancer risk in the first year of treatment.",
+  "plainWords": "Advanced prostate cancer is treated by cutting testosterone to castration levels, and the TRAVERSE authors write that concern about prostate risk heavily influences decisions about testosterone therapy. Treating men who have low testosterone is a different situation: a placebo-controlled trial in 5,204 such men (TRAVERSE) found few prostate cancers in either group, with no significant difference. The numbers are small, though, and the confidence interval for high-grade cancer is wide (0.39 to 6.77), so an increase cannot be ruled out; men with a raised PSA or a prostate nodule were not included. Pooled cohort studies of natural levels give a mixed picture: 18 studies found no association with testosterone, while a larger pooling of 20 studies found a lower risk in men in the lowest tenth of free testosterone than in men with higher levels, possibly partly because their PSA is lower and fewer cancers are detected. The Endocrine Society guideline of 2018 recommends against starting testosterone in men with prostate cancer, or with a PSA above 4 ng/mL (above 3 ng/mL in men at increased risk) without further urological evaluation, and calls for a check of prostate cancer risk in the first year of treatment.",
   "faq": [
     {
       "q": "Does testosterone therapy cause prostate cancer?",
@@ -21,11 +21,15 @@
     },
     {
       "q": "What testosterone level counts as castration?",
-      "a": "Traditionally 50 ng/dL or less, a value from measurement methods of the late 1960s. A study of 35 men after surgical removal of the testes found a median of 15 ng/dL and proposed below 20 ng/dL; in a 2023 study of 120 castrated patients, four routine immunoassays read falsely above 20 ng/dL in 4.2% to 29.2%, depending on the assay."
+      "a": "Traditionally 50 ng/dL or less, a value from measurement methods of the late 1960s that regulators and clinical trials in prostate cancer still use. The European Association of Urology guideline of 2026 names below 20 ng/dL as the preferred target. A study of 35 men after surgical removal of the testes found a median of 15 ng/dL and proposed below 20 ng/dL; in a 2023 study of 120 castrated patients, four routine immunoassays read falsely above 20 ng/dL in 4.2% to 29.2%, depending on the assay."
     },
     {
       "q": "Can low testosterone hide prostate cancer?",
       "a": "A small 1996 study biopsied 77 men with low testosterone, normal PSA (4.0 ng/mL or less) and a normal rectal exam and found cancer in 11 (14%), all Gleason 6 or 7. It had no comparison group, so it shows that cancer occurs in such men, not that it is more common."
+    },
+    {
+      "q": "What does the FDA say about testosterone and prostate cancer?",
+      "a": "In June 2026 it asked the makers of testosterone products to change their labels: the ban on use in men with known or suspected prostate cancer would be limited to metastatic disease. It said that trials and population studies have not generally shown a higher risk of prostate cancer, but that important uncertainties remain because the disease can take years to develop. Nine labels read on 23 December 2026 still ruled out use in men with known or suspected prostate cancer."
     }
   ],
   "sources": [
@@ -60,12 +64,20 @@
     {
       "label": "Endocrine Society guideline 2018",
       "url": "https://pubmed.ncbi.nlm.nih.gov/29562364/"
+    },
+    {
+      "label": "HHS 2026, requested label updates",
+      "url": "https://www.hhs.gov/press-room/fda-requests-updates-testosterone-therapy-labeling.html"
+    },
+    {
+      "label": "EAU guideline 2026, Prostate Cancer",
+      "url": "https://uroweb.org/guidelines/prostate-cancer/chapter/treatment"
     }
   ],
   "tables": [
     {
       "caption": "prostate events in TRAVERSE, testosterone gel vs placebo (5,204 men aged 45 to 80 with low testosterone, 14,304 person-years; Bhasin 2023)",
-      "note": "Shares of the 5,198 men who received at least one dose (2,596 on testosterone, 2,602 on placebo); 5,204 men were in the full analysis set. Hazard ratios with 95% confidence intervals; none of the differences was statistically significant (high-grade cancer P = .51, invasive procedures P = .07). Men with prostate or breast cancer, a PSA above 3.0 ng/mL (above 1.5 ng/mL on a 5-alpha-reductase inhibitor), a prostate nodule or severe urinary symptoms (IPSS above 19) were not enrolled; invasive procedures were operations for benign prostate enlargement; mean PSA at the start 0.92 ng/mL. Mean treatment about 22 months in both groups. Funded by a group of testosterone manufacturers led by AbbVie, with support from Endo, Acerus and Upsher-Smith.",
+      "note": "Shares of the 5,198 men who received at least one dose (2,596 on testosterone, 2,602 on placebo); 5,204 men were in the full analysis set. Hazard ratios with 95% confidence intervals; none of the differences was statistically significant (high-grade cancer p = 0.51, invasive procedures p = 0.07). Men with prostate or breast cancer, a PSA above 3.0 ng/mL (above 1.5 ng/mL on a 5-alpha-reductase inhibitor), a prostate nodule or severe urinary symptoms (IPSS above 19) were not enrolled; invasive procedures were operations for benign prostate enlargement; mean PSA at the start 0.92 ng/mL. Mean treatment about 22 months in both groups. Funded by a group of testosterone manufacturers led by AbbVie, with support from Endo, Acerus and Upsher-Smith.",
       "header": [
         "Event",
         "Testosterone gel",
@@ -192,7 +204,7 @@
   "pills": [
     {
       "value": "0.19% vs 0.12%",
-      "label": "high-grade cancer vs placebo",
+      "label": "high-grade cancer vs placebo, not significant",
       "source": "Bhasin 2023"
     },
     {
@@ -202,7 +214,7 @@
     },
     {
       "value": "0.77",
-      "label": "odds ratio in the lowest tenth",
+      "label": "odds ratio, lowest tenth of free testosterone",
       "source": "Watts 2018"
     },
     {
@@ -210,5 +222,6 @@
       "label": "castration level proposed in 2000",
       "source": "Oefelein 2000"
     }
-  ]
+  ],
+  "ogText": "Trials have not shown a clear rise in prostate cancer when low testosterone is treated. Long-term data are missing."
 }

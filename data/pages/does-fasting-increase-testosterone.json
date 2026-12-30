@@ -4,7 +4,7 @@
   "title": "Does Fasting Increase Testosterone? What Studies Measured",
   "h1": "Does Fasting Increase Testosterone?",
   "metaDescription": "Does fasting increase testosterone? In 10 normal-weight men a 56-hour fast cut resting levels from 8.7 to 5.7 µg/L; 16/8 eating cut them in trained men.",
-  "shortAnswer": "Does fasting increase testosterone? Not at rest, in the studies that measured it. In 10 normal-weight men, 48 more hours without food after an overnight fast lowered resting testosterone from 8.7 to 5.7 µg/L (870 to 570 ng/dL). In a trial of daily 16/8 eating in 34 resistance-trained men, total testosterone fell from 21.26 to 16.86 nmol/L in 8 weeks with the eating window and did not change with normal meal times. The often quoted 180% rise is the response to a GnRH injection after a 56-hour fast in 8 lean men, not a change in resting levels.",
+  "shortAnswer": "Does fasting increase testosterone? Not at rest in most studies that measured it. In 10 normal-weight men, 48 more hours without food after an overnight fast lowered resting testosterone from 8.7 to 5.7 µg/L (870 to 570 ng/dL). In a trial of daily 16/8 eating in 34 resistance-trained men, total testosterone fell from 21.26 to 16.86 nmol/L in 8 weeks with the eating window and did not change with normal meal times. The often quoted 180% rise is the response to a GnRH injection after a 56-hour fast in 8 lean men, not a change in resting levels.",
   "plainWords": "Fasting means different things in these studies: a total fast of two to ten days, a daily eating window of 8 hours (16/8 time-restricted eating), the month of Ramadan, or years of eating less (calorie restriction). In lean men, a short total fast lowered resting testosterone and LH, the pituitary hormone that drives it; small doses of glucose during the fast prevented the fall. In men with obesity a 10-day fast also lowered testosterone, even with up to 45 g of carbohydrate a day. A 2022 review found four trials of time-restricted eating in men (two of them report on the same trial, at 8 weeks and 12 months), all in lean, physically active young men: total or free testosterone fell in each, in one by only 1%, as in its comparison group, while muscle mass and strength did not suffer; the trials were small and measured hormones as secondary outcomes. Fasting does raise growth hormone: in six men a 5-day fast increased 24-hour integrated growth hormone from 2.82 to 8.75 µg·min/mL. For men with obesity, losing weight is linked to higher testosterone: a meta-analysis of 24 studies found increases after low-calorie diets and after bariatric surgery, larger with more weight lost.",
   "faq": [
     {
@@ -17,7 +17,7 @@
     },
     {
       "q": "Does fasting increase growth hormone?",
-      "a": "In the study that measured it, yes. In six men, a 5-day fast raised the number of growth hormone pulses from 5.8 to 9.9 a day and 24-hour integrated growth hormone from 2.82 to 8.75 µg·min/mL, while somatomedin C (IGF-1) fell from 1.31 to 0.77 U/mL between day 1 and day 5."
+      "a": "In two studies that measured it, yes. In nine normal men, a two-day fast raised growth hormone production over 24 hours fivefold. In six men, a 5-day fast raised the number of growth hormone pulses from 5.8 to 9.9 a day and 24-hour integrated growth hormone from 2.82 to 8.75 µg·min/mL, while somatomedin C (IGF-1) fell from 1.31 to 0.77 U/mL between day 1 and day 5."
     },
     {
       "q": "Does Ramadan fasting change testosterone?",
@@ -72,6 +72,10 @@
     {
       "label": "Corona 2013, European Journal of Endocrinology",
       "url": "https://pubmed.ncbi.nlm.nih.gov/23482592/"
+    },
+    {
+      "label": "Hartman 1992, JCEM",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/1548337/"
     }
   ],
   "tables": [
@@ -173,7 +177,7 @@
     },
     {
       "caption": "growth hormone in six men on a fed day and during a 5-day fast (Ho 1988)",
-      "note": "24-hour blood sampling in six healthy men. The study did not report testosterone.",
+      "note": "24-hour blood sampling in six healthy men. The abstract does not report testosterone.",
       "header": [
         "Measure",
         "Fed day",
@@ -202,12 +206,12 @@
   "pills": [
     {
       "value": "8.7 to 5.7 µg/L",
-      "label": "resting level, 56-hour fast",
+      "label": "resting level, 10 men, 56-hour fast",
       "source": "Röjdmark 1987"
     },
     {
       "value": "21.26 to 16.86 nmol/L",
-      "label": "8 weeks of 16/8 eating",
+      "label": "8 weeks of 16/8 in resistance-trained men",
       "source": "Moro 2016"
     },
     {

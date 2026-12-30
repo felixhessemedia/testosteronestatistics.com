@@ -3,9 +3,10 @@
 // Output: dist/ (one .html per URL, served with cleanUrls on Vercel)
 import fs from 'node:fs';
 import path from 'node:path';
-import { renderChart } from './src/chart.mjs';
-import { chartSVG } from './src/net-chart.mjs'; // network master, copy of _network/blocks/chart.mjs
+import { renderChart, renderPhone } from './src/chart.mjs';
+import { chartSVG, chartSVGPhone } from './src/net-chart.mjs'; // network master, copy of _network/blocks/chart.mjs
 import { shareBar, topBand, footerSponsors, advertiseHTML } from './build/lib/placements.mjs'; // network master _network/blocks/placements.mjs (owner rule 2026-12-15)
+import { loadInfographics, homeInfographic, infographicLd } from './build/lib/infographic.mjs'; // network master _network/blocks/infographic.mjs (owner order 2026-12-23)
 
 const ROOT = path.dirname(new URL(import.meta.url).pathname.replace(/^\/([A-Za-z]:)/, '$1'));
 const DIST = path.join(ROOT, 'dist');
@@ -13,7 +14,7 @@ const DOMAIN = 'https://testosteronestatistics.com';
 // Owner 2026-12-15 (sauna chat): every page carries noindex until testosteronestatistics.com points to this Vercel
 // project, and robots.txt names no sitemap. Set to true once the domain is connected, then build and deploy again.
 const DOMAIN_LIVE = true;
-const UPDATED_ISO = '2026-12-17'; // last round over all pages; a page corrected later carries its own "updated" date in its data file
+const UPDATED_ISO = '2026-12-30'; // last round over all pages; a page corrected later carries its own "updated" date in its data file
 const YEAR = '2026';
 const ADVICE = 'Information only, not medical advice.';
 
@@ -54,13 +55,19 @@ const drafts = PRODUCTION ? [] : plan.pages.filter((k) => k.status === 'planned'
 const LICENSE ='https://creativecommons.org/licenses/by-sa/4.0/';
 const REUSE = `Charts and data are licensed under <a href="${LICENSE}" target="_blank" rel="license noopener">CC BY-SA 4.0</a> with a link back to the source page.`; // terms: /terms and /legal-notice in src/legal.json
 // charts: column, horizontal bar (hbar) and donut from the network master; range, groupedBar, line, timeline from src/chart.mjs
-const CHART_SITE = { domain: 'testosteronestatistics.com', brand: { accent: '#ff8a3d', license: { url: LICENSE, name: 'CC BY-SA 4.0' } } };
+// word and markPath: material of the bars (gel drops), site mark beside the address
+const CHART_SITE = { domain: 'testosteronestatistics.com', brand: { accent: '#ff8a3d', word: ['testosterone', 'statistics'], watermark: false, markPath: '<rect x="2" y="2" width="28" height="28" rx="7.5"/><path d="M8.500 21l5-6 4.500 3.500 5.500-7.500"/>', license: { url: LICENSE, name: 'CC BY-SA 4.0' } } };
 const NET_TYPE = { column: 'column', hbar: 'bar', donut: 'donut' };
 function chartSvg(c) {
-  if (!NET_TYPE[c.type]) return renderChart(c, CHART_SITE);
-  const data = c.series[0].points.map((p) => ({ label: p.label, value: p.value, ...(p.muted ? { muted: true } : {}) }));
-  return chartSVG({ type: NET_TYPE[c.type], title: c.title, subtitle: c.meta || '', unit: c.unit, page: c.page, note: c.note, data }, CHART_SITE, c.sourceLine);
+  return NET_TYPE[c.type] ? chartSVG(netChart(c), CHART_SITE, c.sourceLine) : renderChart(c, CHART_SITE);
 }
+function netChart(c) {
+  const data = c.series[0].points.map((p) => ({ label: p.label, value: p.value, ...(p.lo != null ? { lo: p.lo, hi: p.hi } : {}), ...(p.muted ? { muted: true } : {}) }));
+  return { type: NET_TYPE[c.type], title: c.title, subtitle: c.meta || '', unit: c.unit === 'dollars' ? '$' : c.unit, page: c.page, note: c.note, kind: c.kind, decimals: c.decimals, ref: c.ref, refLabel: c.refLabel, data };
+}
+// drawing for phones (400 px wide), shown through <picture>; the pages need its size
+for (const c of charts) c.phone = NET_TYPE[c.type] ? chartSVGPhone(netChart(c), CHART_SITE, c.sourceLine) : renderPhone(c, CHART_SITE);
+const forPhones = (c, img) => `<picture><source media="(max-width:700px)" srcset="/assets/charts/m/${c.id}.svg" width="${c.phone.w}" height="${c.phone.h}">${img}</picture>`;
 
 const esc = (s) => String(s ?? '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
 const stripTags = (s) => String(s ?? '').replace(/<[^>]+>/g, '').replace(/&amp;/g, '&').replace(/&quot;/g, '"').replace(/&lt;/g, '<').replace(/&gt;/g, '>');
@@ -80,6 +87,7 @@ const ICON = {
   prevalence: '<circle cx="9" cy="8" r="3"/><circle cx="17" cy="9" r="2.5"/><path d="M3 20c0-3.3 2.7-6 6-6s6 2.7 6 6M15 20c0-2.5 1.5-4.5 4-5"/>',
   compare: '<path d="M4 7h13l-3-3M20 17H7l3 3"/>',
   lifestyle: '<path d="M6.5 6.5l11 11M4 10l6-6M14 20l6-6M2 12l2 2M20 10l2 2"/>',
+  effects: '<path d="M2 12h4l3-8 5 16 3-8h5"/>',
   trt: '<path d="M18 2l4 4M17 7l-9 9-3 1 1-3 9-9M14 4l6 6"/>',
   about: '<circle cx="12" cy="12" r="9"/><path d="M12 11v6M12 7.5v.5"/>',
   contact: '<rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/>',
@@ -89,24 +97,33 @@ const ICON = {
   arrow: '<path d="M5 12h14M13 6l6 6-6 6"/>',
   ext: '<path d="M14 4h6v6M20 4l-9 9M18 14v6H4V6h6"/>',
 };
-const CAT_ICON = { 'Levels and ranges': 'levels', 'Check your level': 'check', 'Age and time': 'age', Prevalence: 'prevalence', Comparisons: 'compare', 'Lifestyle and supplements': 'lifestyle', TRT: 'trt' };
-const icon = (n) => `<svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${ICON[n]}</svg>`;
+const CAT_ICON = { 'Levels and ranges': 'levels', 'Check your level': 'check', 'Age and time': 'age', Prevalence: 'prevalence', Comparisons: 'compare', 'Effects of testosterone': 'effects', 'Lifestyle and supplements': 'lifestyle', TRT: 'trt' };
+const icon = (n, cls = '') => `<svg${cls ? ` class="${cls}"` : ''} viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${ICON[n]}</svg>`;
 const LOGO = `<svg class="brand-mark" viewBox="0 0 32 32" width="30" height="30" aria-hidden="true"><rect width="32" height="32" rx="8" fill="var(--accent)"/><path d="M7 22l6-7 5 4 7-9" fill="none" stroke="#0a1424" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>`;
 const BRAND = `<a class="brand" href="/" aria-label="testosteronestatistics.com">${LOGO}<span class="brand-name">testosterone<b>statistics</b></span></a>`;
 
 // Home topic descriptions (approved mockup)
 const TOPIC_DESC = {
-  'Levels and ranges': 'Average, normal and free testosterone, for men and women',
-  'Check your level': 'Calculator, percentiles, what counts as low or high',
-  'Age and time': 'Peak age, daily rhythm and the decline across generations',
-  Prevalence: 'How common low and high testosterone are',
-  Comparisons: 'By country and by race or ethnicity',
-  'Lifestyle and supplements': 'Exercise, alcohol, nicotine, boosters: what trials measured',
-  TRT: 'Prescriptions, cost and results over time',
+  'Levels and ranges': 'Average, normal and free levels',
+  'Check your level': 'What counts as low or high',
+  'Age and time': 'Peak age, daily rhythm, trends',
+  Prevalence: 'How common low and high levels are',
+  Comparisons: 'By country, race and sex',
+  'Effects of testosterone': 'Hair loss and aggression',
+  'Lifestyle and supplements': 'Exercise, alcohol, supplements',
+  TRT: 'Use, cost, effects and risks',
 };
 
 // ---------- layout ----------
+// social preview images: src/og/<page>.png, made by node _network/tools/og-images.mjs (adapter build/lib/data.mjs)
+const OG_DIR = path.join(ROOT, 'src/og');
+const ogImage = (canonical) => {
+  const name = canonical ? canonical.replace(DOMAIN, '').replace(/^\//, '') || 'index' : 'index';
+  const file = [name, 'index'].find((n) => fs.existsSync(path.join(OG_DIR, n + '.png')));
+  return file ? `${DOMAIN}/assets/og/${file}.png` : '';
+};
 function head({ title, desc, canonical = '', schema = [], noindex = false }) {
+  const og = ogImage(canonical);
   return `<!doctype html>
 <html lang="en">
 <head>
@@ -120,7 +137,7 @@ ${canonical ? `<link rel="canonical" href="${canonical}">\n` : ''}${noindex ? '<
 <meta property="og:site_name" content="Testosterone Statistics">
 <meta property="og:title" content="${esc(title)}">
 <meta property="og:description" content="${esc(desc)}">
-${canonical ? `<meta property="og:url" content="${canonical}">\n` : ''}<meta name="twitter:card" content="summary_large_image">
+${canonical ? `<meta property="og:url" content="${canonical}">\n` : ''}${og ? `<meta property="og:image" content="${og}">\n<meta property="og:image:width" content="1200">\n<meta property="og:image:height" content="630">\n<meta property="og:image:alt" content="${esc(title)}">\n<meta name="twitter:image" content="${og}">\n` : ''}<meta name="twitter:card" content="summary_large_image">
 <link rel="alternate" type="application/rss+xml" title="Testosterone Statistics updates" href="/feed.xml">
 <link rel="stylesheet" href="/assets/base.css?v=${SITE_UPDATED}">
 <link rel="stylesheet" href="/assets/site.css?v=${SITE_UPDATED}">
@@ -176,13 +193,16 @@ ${footerSponsors(site)}
 
 function shell({ current, main, rail = '', updated = SITE_UPDATED }) {
   return `<body class="shell-collapsed">
+<a class="skip-link" href="#main">Skip to content</a>
 ${header()}
 <div class="shell">
 ${sidebar(current)}
 <div class="shell-main">
 ${topBand(site)}
+<main id="main">
 ${rail ? `<div class="watch"><div class="watch-col">${main}</div>${rail}</div>` : main}
 ${shareBar(site, urlOf(current || '/'), bySlug[current]?.h1 || 'Testosterone Statistics', { copy: urlOf(current || '/') })}
+</main>
 ${footer(updated)}
 </div>
 </div>
@@ -205,20 +225,32 @@ const crumbSchema = (items) => ({ '@context': 'https://schema.org', '@type': 'Br
 
 // ---------- shared blocks ----------
 // key-figure value: number in the big mono face, trailing unit words small (network master rule .stat-unit, berberine 2026-12-15)
-const pillValue = (v) => { const m = /^(.*[\d%])\s+([A-Za-z][A-Za-z/ ]*)$/.exec(v); return m ? `${esc(m[1])}<span class="stat-unit"> ${esc(m[2])}</span>` : esc(v); };
+const PILL_UNIT = /^(.*[\d%])\s+([A-Za-zµ][A-Za-zµ/ ]*)$/;
+const pillValue = (v) => { const m = PILL_UNIT.exec(v); return m ? `${esc(m[1])}<span class="stat-unit"> ${esc(m[2])}</span>` : esc(v); };
+// size step for long figures on phones, measured on the number without its unit
+const pillSize = (v) => { const m = PILL_UNIT.exec(v), n = (m ? m[1] : v).length; return n > 15 ? ' is-xlong' : n > 12 ? ' is-long' : ''; };
 function pillsHtml(pills, { sources = true } = {}) {
   if (!pills?.length) return '';
-  return `<div class="stat-pills" role="list">${pills.map((p) => `<div class="stat-pill${p.value ? '' : ' stat-pill-text'}" role="listitem">${p.value ? `<span class="stat-pill-value">${pillValue(p.value)}</span>` : ''}<span class="stat-pill-label">${p.label}</span>${sources && p.source ? `<span class="stat-pill-source">${esc(p.source.replace(/; /g, ' · '))}</span>` : ''}</div>`).join('')}</div>`;
+  return `<div class="stat-pills" role="list">${pills.map((p) => `<div class="stat-pill${p.value ? '' : ' stat-pill-text'}" role="listitem">${p.value ? `<span class="stat-pill-value${pillSize(p.value)}">${pillValue(p.value)}</span>` : ''}<span class="stat-pill-label">${p.label}</span>${sources && p.source ? `<span class="stat-pill-source">${esc(p.source.replace(/; /g, ' · '))}</span>` : ''}</div>`).join('')}</div>`;
 }
 
+// headers are set in capitals; units keep their spelling ("pg/mL", never "PG/ML"): class u of the network polish block
+const UNIT = /(?<![\w/&])(?:(?:[munpkdcµ]?(?:g|L|mol)|IU|kcal|mm|cm)\/(?:[munpkdcµ]?(?:g|L|mol)|day|week|min|h|m²)(?:\/(?:day|week|min|h))?|mcg(?:\/(?:mL|dL|L|g|kg|day|week))?|[mnpkµ]g|[mnpµ]mol|[md]L|mm Hg|(?<=\d )[gL])(?![\w/])/g;
+const keepUnits = (html) => html.replace(UNIT, '<span class="u">$&</span>');
+// "0.11 ng/mL (0.07 to 0.15)": a line may break before the bracket, never inside it
+const keepTogether = (html) => html.replace(/\([^()<>]{3,24}\)/g, '<span class="nb">$&</span>');
 function tableHtml(t, num) {
   const isNum = (s) => /^[\s\-–~<>]*(about |minus )?\d/.test(stripTags(s));
-  const numCols = t.header.map((_, i) => t.rows.length && t.rows.every((r) => !r[i] || isNum(r[i])) && i > 0);
+  const long = (s) => stripTags(s || '').trim().length > 40;
+  const numCols = t.header.map((_, i) => t.rows.length && t.rows.every((r) => !r[i] || (isNum(r[i]) && !long(r[i]))) && i > 0);
+  // text columns (3+ columns, a cell over 40 characters, also one that starts with a figure) keep a minimum width on phones: .tx in the network polish block
+  const txCols = t.header.map((_, i) => t.header.length > 2 && !numCols[i] && t.rows.some((r) => long(r[i])));
+  const cls = (i, c) => (numCols[i] ? ` class="num${c != null && stripTags(c).trim().length <= (t.header.length < 5 ? 20 : 14) ? ' nb' : ''}"` : txCols[i] ? ' class="tx"' : '');
   // caption class tbl-cap: the network polish block keeps it in view on phones (sticky, max-width 100cqi)
   const cap = num ? `Table ${num}: ${esc(t.caption)}` : esc(t.caption.charAt(0).toUpperCase() + t.caption.slice(1));
   return `<div class="data-table-wrap"><table class="data-table"><caption class="table-cap tbl-cap">${cap}</caption>
-<thead><tr>${t.header.map((h, i) => `<th scope="col"${numCols[i] ? ' class="num"' : ''}>${h}</th>`).join('')}</tr></thead>
-<tbody>${t.rows.map((r) => `<tr>${r.map((c, i) => `<td${numCols[i] ? ' class="num"' : ''}>${c || '—'}</td>`).join('')}</tr>`).join('')}</tbody></table></div>${t.note ? `<p class="table-note">${t.note}</p>` : ''}`;
+<thead><tr>${t.header.map((h, i) => `<th scope="col"${cls(i)}>${keepUnits(h)}</th>`).join('')}</tr></thead>
+<tbody>${t.rows.map((r) => `<tr>${r.map((c, i) => (i ? `<td${cls(i, c || '—')}>${numCols[i] ? keepTogether(c || '—') : c || '—'}</td>` : `<th scope="row"${cls(0)}>${c || '—'}</th>`)).join('')}</tr>`).join('')}</tbody></table></div>${t.note ? `<p class="table-note">${t.note}</p>` : ''}`;
 }
 
 const MONTHS = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'];
@@ -253,36 +285,37 @@ function faqHtml(faq) {
 // ---------- charts: markup as on the reference (hero figure, chart block with zoom pill, downloads, embed) ----------
 const ZOOM = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" aria-hidden="true"><circle cx="10.5" cy="10.5" r="7"/><path d="M21 21l-5.2-5.2"/><path d="M10.5 7.5v6M7.5 10.5h6"/></svg>';
 const SHARE = '<svg viewBox="0 0 24 24" width="15" height="15" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="m8.6 13.5 6.8 4"/><path d="m15.4 6.5-6.8 4"/></svg>';
-const fmtV = (v, d) => (v == null ? '' : Number(v).toLocaleString('en-US', { minimumFractionDigits: d ?? 0, maximumFractionDigits: d ?? 2 }));
+const fmtV = (v, d) => (v == null ? '' : v === 0 ? '0' : Number(v).toLocaleString('en-US', { minimumFractionDigits: d ?? 0, maximumFractionDigits: d ?? 2 }).replace(/^-/, '−'));
 const unitSfx = (u) => (u === '%' ? '%' : u === 'dollars' ? ' dollars' : u ? ' ' + u : '');
 // one value as text: "about 50%", "409 to 558 ng/dL", "30 to 50 dollars"
 const valText = (p, u, d) => (p.value != null ? `${p.approx ? 'about ' : ''}${fmtV(p.value, d)}${unitSfx(u)}`
-  : p.low != null ? `${p.approx ? 'about ' : ''}${p.low === p.high ? fmtV(p.low, d) : `${fmtV(p.low, d)} to ${fmtV(p.high, d)}`}${unitSfx(u)}` : '');
+  : p.low != null ? `${p.approx ? 'about ' : ''}${p.low === p.high ? fmtV(p.low, d) : `${fmtV(p.low, d)} to ${p.over ? 'over ' : ''}${fmtV(p.high, d)}`}${unitSfx(u)}` : '');
 function altOf(c) {
   const pt = (p) => (c.type === 'timeline' ? `${p.label}: first change ${p.start.text}, maximum ${(p.end?.text || 'not stated').replace(/^[A-Z]/, (x) => x.toLowerCase())}`
-    : `${p.label} ${valText(p, c.unit, c.decimals)}${p.marker != null ? ` (${(c.markerName || '').toLowerCase()} ${p.markerApprox ? 'about ' : ''}${fmtV(p.marker, c.decimals)})` : ''}`);
+    : `${p.label} ${valText(p, c.unit, c.decimals)}${p.lo != null ? ` (95% interval ${fmtV(p.lo, c.decimals)} to ${fmtV(p.hi, c.decimals)})` : ''}${p.marker != null ? ` (${(c.markerName || '').toLowerCase()} ${p.markerApprox ? 'about ' : ''}${fmtV(p.marker, c.decimals)})` : ''}`);
   const most = Math.max(...c.series.map((s) => s.points.length));
   const text = (n) => `${c.title}. ${c.series.map((s) => (c.series.length > 1 ? s.name + ': ' : '') + s.points.slice(0, n).map(pt).join(', ')).join('; ')}${n < most ? '; more values in the data table' : ''}.`;
   let n = most; while (n > 1 && text(n).length > 700) n--; // a longer text ends after a complete value, never in mid-word
   return text(n);
 }
+const hasCI = (s) => s.points.some((p) => p.lo != null);
 function chartTable(c) {
   const pts = c.series[0].points;
   const head = c.type === 'timeline' ? ['Effect', 'First change', 'Maximum effect']
-    : [pts.every((p) => /^(1[89]|20)\d\d$/.test(p.label)) ? 'Year' : 'Group', ...c.series.map((s) => s.name), ...(c.markerName ? [c.markerName] : [])];
+    : [pts.every((p) => /^(1[89]|20)\d\d$/.test(p.label)) ? 'Year' : 'Group', ...c.series.flatMap((s) => (hasCI(s) ? [s.name, c.series.length > 1 ? `${s.name}, 95% interval` : '95% interval'] : [s.name])), ...(c.markerName ? [c.markerName] : [])];
   const rows = pts.map((p, i) => (c.type === 'timeline' ? [p.label, p.start?.text || 'Not stated', p.end?.text || 'Not stated']
-    : [p.label, ...c.series.map((s) => valText(s.points[i], c.unit, c.decimals)), ...(c.markerName ? [p.marker != null ? `${p.markerApprox ? 'about ' : ''}${fmtV(p.marker, c.decimals)}${unitSfx(c.unit)}` : '—'] : [])]));
-  return `<div class="data-table-wrap"><table class="data-table"><caption class="visually-hidden">${esc(c.title)}</caption><thead><tr>${head.map((h, i) => `<th scope="col"${i ? ' class="num"' : ''}>${esc(h)}</th>`).join('')}</tr></thead><tbody>${rows.map((r) => `<tr>${r.map((v, i) => (i ? `<td class="num">${esc(v)}</td>` : `<th scope="row">${esc(v)}</th>`)).join('')}</tr>`).join('')}</tbody></table></div>`;
+    : [p.label, ...c.series.flatMap((s) => (hasCI(s) ? [valText(s.points[i], c.unit, c.decimals), s.points[i].lo != null ? `${fmtV(s.points[i].lo, c.decimals)} to ${fmtV(s.points[i].hi, c.decimals)}` : '—'] : [valText(s.points[i], c.unit, c.decimals)])), ...(c.markerName ? [p.marker != null ? `${p.markerApprox ? 'about ' : ''}${fmtV(p.marker, c.decimals)}${unitSfx(c.unit)}` : '—'] : [])]));
+  return `<div class="data-table-wrap"><table class="data-table"><caption class="visually-hidden">${esc(c.title)}</caption><thead><tr>${head.map((h, i) => `<th scope="col"${i ? ' class="num"' : ''}>${keepUnits(esc(h))}</th>`).join('')}</tr></thead><tbody>${rows.map((r) => `<tr>${r.map((v, i) => (i ? `<td class="num">${esc(v)}</td>` : `<th scope="row">${esc(v)}</th>`)).join('')}</tr>`).join('')}</tbody></table></div>`;
 }
 const embedCode = (c) => `<a href="${urlOf(c.page)}"><img src="${DOMAIN}/assets/charts/${c.id}.svg" alt="${esc(c.title)}" width="600" height="300"></a><br>Chart: <a href="${urlOf(c.page)}">testosteronestatistics.com</a>, CC BY-SA 4.0`;
 const downloads = (c, sep) => ['json', 'csv', 'svg'].map((x) => `<a href="/assets/charts/${c.id}.${x}" download>${x.toUpperCase()}</a>`).join(sep);
 const embedBtn = (c) => `<div class="chart-embed-cta"><button type="button" class="ofs-embed" data-copy="${esc(embedCode(c))}" aria-label="Copy embed code: ${esc(c.title)}">${SHARE}<span>Embed</span></button></div>`;
 function heroFigure(c) {
-  return `<figure data-chart-pills class="hero-chart-wrap"><img src="/assets/charts/${c.id}.svg" alt="${esc(altOf(c))}" loading="eager" fetchpriority="high" decoding="async" width="1200" height="600"><figcaption class="hero-chart-caption">${esc(c.title)} · ${esc(c.sourceLine)} · ${downloads(c, ' · ')}</figcaption>${embedBtn(c)}<span class="chart-pill is-zoom" aria-hidden="true">${ZOOM}<span>Click to zoom</span></span></figure>`;
+  return `<figure data-chart-pills class="hero-chart-wrap">${forPhones(c, `<img src="/assets/charts/${c.id}.svg" alt="${esc(altOf(c))}" loading="eager" fetchpriority="high" decoding="async" width="1200" height="600">`)}<figcaption class="hero-chart-caption">${[esc(c.title), esc(c.sourceLine), downloads(c, '\u00a0· ')].join('\u00a0· ')}</figcaption>${embedBtn(c)}<span class="chart-pill is-zoom" role="button" tabindex="0" aria-label="Click to zoom: ${esc(c.title)}">${ZOOM}<span>Click to zoom</span></span></figure>`;
 }
 function chartBlock(c) {
-  return `<div data-chart-pills class="chart-block" id="chart-${c.id}"><div class="chart-head"><div><h3 class="chart-title">${esc(c.title)}</h3>${c.meta ? `<span class="chart-meta">${esc(c.meta)}</span>` : ''}</div><span class="chart-pill is-zoom" role="button" tabindex="0" aria-label="Click to zoom">${ZOOM}<span>Click to zoom</span></span></div>
-<img class="chart-svg" src="/assets/charts/${c.id}.svg" alt="${esc(altOf(c))}" loading="lazy" decoding="async" width="1200" height="600">
+  return `<div data-chart-pills class="chart-block" id="chart-${c.id}"><div class="chart-head"><div><h3 class="chart-title">${esc(c.title)}</h3>${c.meta ? `<span class="chart-meta">${esc(c.meta)}</span>` : ''}</div><span class="chart-pill is-zoom" role="button" tabindex="0" aria-label="Click to zoom: ${esc(c.title)}">${ZOOM}<span>Click to zoom</span></span></div>
+${forPhones(c, `<img class="chart-svg" src="/assets/charts/${c.id}.svg" alt="${esc(altOf(c))}" loading="lazy" decoding="async" width="1200" height="600">`)}
 <div class="chart-foot"><span>${esc(c.sourceLine)}</span><span class="chart-dl">${downloads(c, '')}</span></div>${embedBtn(c)}
 <details class="chart-data"><summary>Show data table</summary>${chartTable(c)}</details></div>`;
 }
@@ -291,14 +324,14 @@ function thumbFor(slug) {
   const c = chartsByPage[slug]?.[0];
   if (c) return `<img src="/assets/charts/${c.id}.svg" alt="" loading="lazy" width="600" height="300">`;
   const p = bySlug[slug];
-  const v = p.pills?.find((x) => x.value)?.value;
+  const v = p.thumb || p.pills?.find((x) => x.value)?.value;
   return `<span class="thumb-ph"><span class="thumb-ic">${icon(CAT_ICON[catOf(slug)] || 'calc')}</span>${v ? `<b>${esc(v)}</b>` : ''}</span>`;
 }
 
 function railHtml(slug) {
   const cfg = site.pages[slug];
   const items = (cfg?.related || []).map((s) => `<a class="rail-item" href="${s}"><span class="rail-thumb">${thumbFor(s)}</span><span class="rail-text"><b>${esc(bySlug[s].h1)}</b><small>${esc(catOf(s))}</small></span></a>`).join('\n');
-  const calcTeaser = slug === '/testosterone-calculator' ? '' : `<a class="rail-calc" href="/testosterone-calculator"><span class="rail-calc-ic">${icon('calc')}</span><span><b>Testosterone calculator</b><small>Percentile for your result and a ng/dL, ng/mL and nmol/L converter</small></span></a>`;
+  const calcTeaser = slug === '/testosterone-calculator' ? '' : `<a class="rail-calc" href="/testosterone-calculator"><span class="rail-calc-ic">${icon('calc')}</span><span><b>Testosterone calculator</b><small>Free testosterone, percentile for your result and unit converter</small></span></a>`;
   return `<aside class="rail" aria-label="Related statistics">
 ${calcTeaser}
 <p class="rail-h">Related statistics</p>
@@ -311,6 +344,9 @@ function networkHtml() {
   return `<h2 id="network">More from the statistics network</h2><ul class="fv4-plist net-list">${network.map((n) => `<li><a href="${n.url}/" target="_blank" rel="noopener">${icon('ext')}<span><b>${esc(n.name)}</b><small>${esc(n.cluster)}</small></span></a></li>`).join('')}</ul>`;
 }
 
+// citation box for journalists (network standard, texts made in src/assets/site.js so the access date is the reader's day)
+const pageCiteHtml = (p) => `<div class="cite-block" data-title="${esc(p.h1)}" data-updated="${updatedOf(p)}" data-url="${urlOf(p.slug)}"><h3>Cite this page</h3><div class="cite-buttons"><button class="cite-btn" type="button" data-style="APA">APA</button><button class="cite-btn" type="button" data-style="MLA">MLA</button><button class="cite-btn" type="button" data-style="Chicago">Chicago</button><button class="cite-btn" type="button" data-style="Link">Link</button></div><div class="cite-out" aria-live="polite"></div></div>`;
+
 // ---------- stat page ----------
 function statPage(p) {
   const cfg = site.pages[p.slug] || {};
@@ -319,7 +355,7 @@ function statPage(p) {
   const nSrc = p.sources?.length || 0;
   const firstLink = cfg.firstParagraphLink ? `<p class="first-link">Values for every age group: <a href="${cfg.firstParagraphLink}">${esc(bySlug[cfg.firstParagraphLink].h1)}</a>.</p>` : '';
   const hero = `<section class="hero hero-v2"><div class="container">
-<div class="hero-meta-row"><span class="hero-meta-pill"><span class="meta-eyebrow" role="navigation" aria-label="Breadcrumb"><span class="crumb-back" aria-hidden="true">←</span><a href="/">Home</a><span class="crumb-sep" aria-hidden="true">›</span><a href="/#c-${slugId(cat)}">${esc(cat)}</a></span><span class="meta-upd"><span class="pulse-dot" aria-hidden="true"></span><span class="meta-label">Last updated:</span><span class="meta-date">${longDate(updatedOf(p))}</span></span><span class="meta-src">${nSrc} source${nSrc === 1 ? '' : 's'}</span></span></div>
+<div class="hero-meta-row"><span class="hero-meta-pill"><span class="meta-eyebrow" data-crumbs role="navigation" aria-label="Breadcrumb"><span class="crumb-back" aria-hidden="true">←</span><a href="/">Home</a><span class="crumb-sep" aria-hidden="true">›</span><a href="/#c-${slugId(cat)}">${esc(cat)}</a></span><span class="meta-upd"><span class="pulse-dot" aria-hidden="true"></span><span class="meta-label">Last updated:</span><span class="meta-date">${longDate(updatedOf(p))}</span></span><span class="meta-src">${nSrc} source${nSrc === 1 ? '' : 's'}</span></span></div>
 <h1>${esc(p.h1)}</h1>
 ${p.shortAnswer ? `<div class="short-answer"><p class="sa-label">The short answer</p><p>${p.shortAnswer}</p></div>` : ''}
 ${firstLink}
@@ -347,12 +383,12 @@ ${pageCharts.length || p.pills?.length ? `<div class="hero-grid">${pageCharts[0]
   if (p.plainWords) { toc.push(['plain-words', 'In plain words']); body += `<h2 id="plain-words">In plain words</h2><p>${p.plainWords}</p>`; }
   if (p.faq?.length) { toc.push(['questions', 'Questions people ask']); body += faqHtml(p.faq); }
   if (cfg.clusterLinks?.length) {
-    const title = cat === 'TRT' ? 'More on TRT' : 'More on lifestyle and supplements';
+    const title = { TRT: 'More on TRT', 'Effects of testosterone': 'More on the effects of testosterone' }[cat] || 'More on lifestyle and supplements';
     body += `<h2 id="more">${title}</h2><div class="chip-links">${cfg.clusterLinks.map((s) => `<a class="wa-btn" href="${s}">${esc(bySlug[s].h1)}</a>`).join('')}</div>`;
   }
   if (network.length) body += networkHtml();
   toc.push(['sources', 'Sources']);
-  body += `<h2 id="sources">Sources</h2>${sourcesHtml(p.sources || [])}<p class="med-note"><strong>${ADVICE}</strong> The figures describe groups of people in studies. Talk to a doctor about your own results.</p>`;
+  body += `<h2 id="sources">Sources</h2>${sourcesHtml(p.sources || [])}<p class="med-note"><strong>${ADVICE}</strong> The figures describe groups of people in studies. Talk to a doctor about your own results.</p>${pageCiteHtml(p)}`;
 
   const tocHtml = `<nav class="toc-row" aria-label="On this page"><span class="toc-h">On this page</span>${toc.map(([id, t]) => `<a href="#${id}">${t}</a>`).join('')}</nav>`;
   const main = `${hero}
@@ -365,7 +401,7 @@ ${body}
   const schema = [
     { '@context': 'https://schema.org', '@type': 'Article', headline: p.h1, description: p.metaDescription, dateModified: updatedOf(p), datePublished: publishedOf(p), mainEntityOfPage: urlOf(p.slug), publisher: ORG_REF, author: ORG_REF,
       ...(p.sources?.length ? { citation: p.sources.filter((x) => x.url).map((x) => { const m = SRC_META[x.url] || {}; return { '@type': 'CreativeWork', name: m.title || x.label, url: x.url, ...(m.year ? { datePublished: m.year } : {}), ...(m.doi ? { identifier: 'https://doi.org/' + m.doi } : m.pmid ? { identifier: 'https://pubmed.ncbi.nlm.nih.gov/' + m.pmid + '/' } : {}) }; }) } : {}),
-      ...(pageCharts.length ? { image: pageCharts.map((c) => DOMAIN + '/assets/charts/' + c.id + '.svg') } : {}) },
+      image: [ogImage(urlOf(p.slug)), ...pageCharts.map((c) => DOMAIN + '/assets/charts/' + c.id + '.svg')].filter(Boolean) },
     ...pageCharts.map((c) => ({ '@context': 'https://schema.org', '@type': 'ImageObject', contentUrl: DOMAIN + '/assets/charts/' + c.id + '.svg', name: c.title, description: c.title + '. ' + c.sourceLine, license: LICENSE, acquireLicensePage: DOMAIN + '/terms', creditText: 'testosteronestatistics.com', creator: ORG_REF, copyrightNotice: 'Felix Hesse Media' })),
     ...(p.faq?.length ? [{ '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: p.faq.map((q) => ({ '@type': 'Question', name: stripTags(q.q), acceptedAnswer: { '@type': 'Answer', text: stripTags(q.a) } })) }] : []),
     crumbSchema([['Home', DOMAIN + '/'], [cat, DOMAIN + '/#c-' + slugId(cat)], [p.h1, urlOf(p.slug)]]),
@@ -379,7 +415,7 @@ const kwMeta = (k) => `${fmtN(k.volume)} searches per month · KD ${k.kd ?? '–
 function draftPage(k) {
   const ph = (t) => `<p class="draft-ph">[${t}]</p>`;
   const main = `<section class="hero hero-v2"><div class="container">
-<div class="hero-meta-row"><span class="hero-meta-pill"><span class="meta-eyebrow" role="navigation" aria-label="Breadcrumb"><span class="crumb-back" aria-hidden="true">←</span><a href="/">Home</a><span class="crumb-sep" aria-hidden="true">›</span><a href="/#c-${slugId(k.category)}">${esc(k.category)}</a></span><span class="draft-badge">Draft · planned page</span></span></div>
+<div class="hero-meta-row"><span class="hero-meta-pill"><span class="meta-eyebrow" data-crumbs role="navigation" aria-label="Breadcrumb"><span class="crumb-back" aria-hidden="true">←</span><a href="/">Home</a><span class="crumb-sep" aria-hidden="true">›</span><a href="/#c-${slugId(k.category)}">${esc(k.category)}</a></span><span class="draft-badge">Draft · planned page</span></span></div>
 <h1>${esc(k.h1)}</h1>
 <div class="short-answer"><p class="sa-label">The short answer</p>${ph('Direct answer with the key figure and its source')}</div>
 <div class="stat-pills" role="list">${[1, 2, 3, 4].map((i) => `<div class="stat-pill" role="listitem"><span class="stat-pill-value">[–]</span><span class="stat-pill-label">[Key stat ${i}]</span></div>`).join('')}</div>
@@ -416,16 +452,24 @@ function planPage() {
 // ---------- calculator (page 7) ----------
 function calculatorHtml() {
   return `<div class="calc-grid" id="calc">
+<section class="calc-card" aria-labelledby="calc-ft-h">
+<h2 id="calc-ft-h">Free and bioavailable testosterone</h2>
+<p class="calc-intro">Calculates both from total testosterone, SHBG and albumin with the formula of Vermeulen and colleagues (1999). No albumin result? Leave 4.3 g/dL.</p>
+<div class="calc-row"><label for="ft-t">Total testosterone</label><div class="calc-unit"><input id="ft-t" type="number" inputmode="decimal" min="0" step="any" placeholder="e.g. 531"><select id="ft-unit" aria-label="Unit of total testosterone"><option>ng/dL</option><option>ng/mL</option><option>nmol/L</option></select></div></div>
+<div class="calc-row"><label for="ft-shbg">SHBG (nmol/L)</label><input id="ft-shbg" type="number" inputmode="decimal" min="0" step="any" placeholder="e.g. 40"></div>
+<div class="calc-row"><label for="ft-alb">Albumin</label><div class="calc-unit"><input id="ft-alb" type="number" inputmode="decimal" min="0" step="any" value="4.3"><select id="ft-alb-unit" aria-label="Unit of albumin"><option>g/dL</option><option>g/L</option></select></div></div>
+<div class="calc-out" id="ft-out" aria-live="polite"><p class="calc-empty">Enter total testosterone and SHBG.</p></div>
+</section>
 <section class="calc-card" aria-labelledby="calc-pct-h">
 <h2 id="calc-pct-h">Percentile for your result</h2>
-<p class="calc-intro">Compares a total testosterone result with the Travison 2017 percentiles for healthy, non-obese men aged 19 to 39 and, for ages 20 to 44, with the middle third of US men in your age group (Zhu 2022, morning samples).</p>
+<p class="calc-intro">Compares a total testosterone result with the Travison 2017 percentiles for healthy, non-obese men aged 19 to 39 and, for ages 20 to 44, with the middle third of US men in your age group (Zhu 2022, morning samples). The comparison is for men; ranges for women are on <a href="/testosterone-levels-in-women">testosterone levels in women</a>.</p>
 <div class="calc-row"><label for="pct-age">Age</label><input id="pct-age" type="number" inputmode="numeric" min="18" max="100" placeholder="e.g. 32"></div>
 <div class="calc-row"><label for="pct-t">Total testosterone</label><div class="calc-unit"><input id="pct-t" type="number" inputmode="decimal" min="0" step="any" placeholder="e.g. 450"><select id="pct-unit" aria-label="Unit"><option>ng/dL</option><option>ng/mL</option><option>nmol/L</option></select></div></div>
 <div class="calc-out" id="pct-out" aria-live="polite"><p class="calc-empty">Enter your age and result.</p></div>
 </section>
 <section class="calc-card" aria-labelledby="calc-conv-h">
 <h2 id="calc-conv-h">Unit converter</h2>
-<p class="calc-intro">1 ng/dL = 0.0347 nmol/L; 1 ng/mL = 100 ng/dL.</p>
+<p class="calc-intro">1 nmol/L = 28.84 ng/dL; 1 ng/mL = 100 ng/dL.</p>
 <div class="calc-row"><label for="conv-v">Value</label><div class="calc-unit"><input id="conv-v" type="number" inputmode="decimal" min="0" step="any" placeholder="e.g. 531"><select id="conv-unit" aria-label="Unit"><option>ng/dL</option><option>ng/mL</option><option>nmol/L</option></select></div></div>
 <div class="calc-out" id="conv-out" aria-live="polite"><p class="calc-empty">Enter a value.</p></div>
 </section>
@@ -434,41 +478,84 @@ function calculatorHtml() {
 <script type="module" src="/assets/calc-ui.js?v=${SITE_UPDATED}"></script>`;
 }
 
+// ---------- topic picture of the home page ----------
+// Drawn by _network/infographic/specs/testosterone.mjs, files in src/infographic/. loadInfographics() compares every figure of the
+// picture with data/charts: after a correction the picture stays out (the featured statistic takes its place) until it is drawn again.
+const chartValues = (c) => c.series.flatMap((s) => s.points.flatMap((p) => {
+  const l = (c.series.length > 1 ? s.name + ', ' : '') + p.label;
+  return p.value != null ? [{ label: l, value: p.value }] : [{ label: l + ', low', value: p.low }, { label: l + ', high', value: p.high }];
+}));
+const IG = { site: { ...CHART_SITE, lang: 'en' }, chartById: Object.fromEntries(charts.map((c) => [c.id, { data: chartValues(c) }])), infographics: {} };
+// The same figures in words, for everyone who cannot read the picture or wants to check a source: ids in the picture file, text
+// before and after the value, source, page. The values themselves come from the picture file.
+const IG_FIGURES = [
+  { of: 'testosterone-percentiles', page: '/normal-testosterone-levels', source: 'Travison 2017', rows: [
+    [['2.5th percentile', '97.5th percentile'], 'normal range of healthy, non-obese men aged 19 to 39 (2.5th to 97.5th percentile)'],
+    [['50th percentile'], 'median of these men'], [['5th percentile'], '5th percentile of these men'], [['95th percentile'], '95th percentile of these men']] },
+  { of: 'testosterone-by-age-zhu', page: '/testosterone-levels-by-age', source: 'Zhu 2022', rows: ['20 to 24', '25 to 29', '30 to 34', '35 to 39', '40 to 44'].map((a) => [[a + ', low', a + ', high'], `middle third of US men aged ${a}, 2011 to 2016`]) },
+  { of: 'testosterone-range-men-women-by-age', page: '/testosterone-men-vs-women', source: 'Penn State Health', rows: [[['Women, 18 to 39, low', 'Women, 18 to 39, high'], 'lab range for women aged 18 to 39']] },
+  { of: 'testosterone-decline-over-time', page: '/testosterone-levels-over-time', source: 'Lokeshwar 2020', rows: [
+    [['First measurement, Men 15 to 39, mean, 1999 vs 2016'], 'mean of US men aged 15 to 39, 1999 to 2000'],
+    [['Last measurement, Men 15 to 39, mean, 1999 vs 2016'], 'mean of US men aged 15 to 39, 2015 to 2016; the lab method changed in between']] },
+  { of: 'testosterone-time-of-day', page: '/testosterone-levels-throughout-the-day', source: 'Welliver 2014', rows: [
+    [['7 am, low'], 'mean at 7 am, clinic patients under 45', 'about '], [['2 pm, low', '2 pm, high'], 'mean at 2 pm, same patients']] },
+  { of: 'low-testosterone-prevalence', page: '/low-testosterone-statistics', source: 'Araujo 2007', rows: [[['Boston Area Community Health Survey, 2007'], 'of men in Boston aged 30 to 79 had low testosterone together with symptoms']] },
+];
+function igFigures(pic) {
+  const open = new Set(pic.figures.map((f) => f.id));
+  const li = IG_FIGURES.flatMap((g) => g.rows.map(([labels, text, before = '']) => {
+    const f = labels.map((l) => { const id = g.of + '#' + l; open.delete(id); return pic.figures.find((x) => x.id === id); });
+    if (f.some((x) => !x)) throw new Error(`topic picture: "${g.of}: ${labels.join(', ')}" is not in src/infographic/picture.json; correct IG_FIGURES in build.mjs`);
+    return `<li><b>${before}${f.map((x) => fmtV(x.v)).join(' to ')}${unitSfx(f[0].unit)}</b> ${esc(text)} <small>${esc(g.source)} · <a href="${g.page}">${esc(bySlug[g.page].h1)}</a></small></li>`;
+  }));
+  if (open.size) throw new Error(`topic picture: no text in IG_FIGURES (build.mjs) for ${[...open].join('; ')}`);
+  return `<ul>${li.join('')}</ul>${pic.note ? `<p>${esc(pic.note)}</p>` : ''}`;
+}
+function igBlock(pic) {
+  const html = homeInfographic(IG, bySlug['/normal-testosterone-levels']), re = /(<details class="ig-src"><summary>[^<]*<\/summary>)[\s\S]*?(<\/details>)/;
+  if (!re.test(html)) throw new Error('topic picture: list of figures not found in the network block');
+  return html.replace(re, (m, a, b) => a + igFigures(pic) + b);
+}
+
 // ---------- home ----------
 function homePage() {
   const p = bySlug['/'];
   const libPages = pages.filter((x) => x.num >= 2);
   const featChart = charts.find((c) => c.id === 'testosterone-percentiles');
-  const topics = site.categories.map((c) => `<a href="#c-${slugId(c.name)}" title="${esc(TOPIC_DESC[c.name])}">${icon(CAT_ICON[c.name])}<span class="tt"><b>${esc(c.name)}</b><small>${esc(TOPIC_DESC[c.name])}</small></span>${icon('arrow')}</a>`).join('')
-    + `<a href="/testosterone-calculator" title="Percentile for your result, ng/dL to nmol/L">${icon('calc')}<span class="tt"><b>Testosterone calculator</b><small>Percentile for your result, ng/dL to nmol/L</small></span>${icon('arrow')}</a>`;
+  const topics = site.categories.map((c) => `<a href="#c-${slugId(c.name)}" title="${esc(TOPIC_DESC[c.name])}">${icon(CAT_ICON[c.name])}<span class="tt"><b>${esc(c.name)}</b><small>${esc(TOPIC_DESC[c.name])}</small></span>${icon('arrow', 'topic-go')}</a>`).join('')
+    + `<a href="/testosterone-calculator" title="Free testosterone, percentile for your result and unit converter">${icon('calc')}<span class="tt"><b>Testosterone calculator</b><small>Free T, percentile, units</small></span>${icon('arrow', 'topic-go')}</a>`;
   const primary = [
-    ['TR', 'Travison 2017', 'J Clin Endocrinol Metab, 2017 · Harmonized reference ranges, 9,054 men', 'https://doi.org/10.1210/jc.2016-2935'],
-    ['ZH', 'Zhu 2022', 'Journal of Urology, 2022 · Age-specific cutoffs, men aged 20 to 44', 'https://doi.org/10.1097/JU.0000000000002928'],
-    ['LO', 'Lokeshwar 2020', 'European Urology Focus, 2020 · Decline in young US men, 1999 to 2016', 'https://pubmed.ncbi.nlm.nih.gov/32081788/'],
-    ['MU', 'Mulligan 2006', 'HIM study · 2,162 US men 45 and older, primary care', 'https://pmc.ncbi.nlm.nih.gov/articles/PMC1569444'],
+    ['TR', 'Travison 2017', 'Harmonized reference ranges, 9,054 men · J Clin Endocrinol Metab', 'https://doi.org/10.1210/jc.2016-2935'],
+    ['ZH', 'Zhu 2022', 'Age-specific cutoffs, men aged 20 to 44 · Journal of Urology', 'https://doi.org/10.1097/JU.0000000000002928'],
+    ['LO', 'Lokeshwar 2020', 'Decline in young US men, 1999 to 2016 · European Urology Focus', 'https://pubmed.ncbi.nlm.nih.gov/32081788/'],
+    ['MU', 'Mulligan 2006', 'HIM study, 2,162 US men 45 and older · Int J Clin Pract', 'https://pmc.ncbi.nlm.nih.gov/articles/PMC1569444'],
   ];
   const chips = [['All', libPages.length]].concat(site.categories.map((c) => [c.name, c.pages.length]));
   const cards = libPages.map((x) => `<a class="lib-card" href="${x.slug}" data-k="${esc(catOf(x.slug))}"><span class="lib-thumb">${thumbFor(x.slug)}<span class="lib-kind">${esc(catOf(x.slug))}</span></span><span class="lib-info"><h3 class="card-h">${esc(x.h1)}</h3><small>${esc(x.metaDescription)}</small></span></a>`).join('');
   const catSections = site.categories.map((c) => `<div class="cat-anchor" id="c-${slugId(c.name)}"></div>`).join('');
   const how = [
     ['Measured, not guessed', 'Figures come from blood tests in peer-reviewed studies, national health surveys, health records and insurance claims, not from online polls. Prices come from dated price guides.'],
-    ['Every figure is cited', 'Each statistic names its source, listed with authors, year, journal, DOI or PubMed number and a note on how it was checked. Sample size, age group and year are stated next to the number.'],
+    ['Every figure is cited', 'Each statistic names its source, listed with authors, year, journal, DOI or PubMed number and a note on how it was checked. Sample size, age group and year of each figure are given on its page, in the text, the tables or the source list.'],
     ['Free to reuse', REUSE],
   ];
-  const main = `<section class="brand-hero"><div class="brand-hero-in"><div class="hero-copy">
-<span class="eyebrow">Independent data hub · updated ${longDate(SITE_UPDATED)}</span>
+  const pic = IG.infographics.home; // false after a corrected figure: then the featured statistic stands here, as before
+  const main = `<section class="brand-hero${pic ? ' has-ig' : ''}"><div class="brand-hero-in"><div class="hero-copy">
+<span class="eyebrow">Independent data hub · <span class="nb">updated ${longDate(SITE_UPDATED)}</span></span>
 <h1>${esc(p.h1)}</h1>
 <p>${p.tagline}</p>
 <div class="brand-cta"><a class="wa-btn primary" href="#library">Browse all ${libPages.length} statistics</a><a class="wa-btn" href="/testosterone-calculator">Testosterone calculator</a></div></div>
 <nav class="hero-topics" aria-label="Explore by topic">${topics}</nav>
-<section class="cite-strip" aria-labelledby="h-primary"><p class="cite-h" id="h-primary">Primary sources</p><ul>${primary.map(([m, n, s, u]) => `<li><a href="${u}" target="_blank" rel="noopener"><span class="cite-mono" aria-hidden="true">${m}</span><span class="cite-txt"><b>${n}</b><small>${esc(s)}</small></span>${icon('ext')}</a></li>`).join('')}</ul></section>
+<section class="cite-strip" aria-labelledby="h-primary"><p class="cite-h" id="h-primary">Primary sources</p><ul>${primary.map(([m, n, s, u]) => `<li><a href="${u}" target="_blank" rel="noopener"><span class="cite-mono" aria-hidden="true">${m}</span><span class="cite-txt"><b>${n}</b><small>${esc(s)}</small></span>${icon('ext', 'cite-arrow')}</a></li>`).join('')}</ul></section>
 </div>
-<div class="hero-side"><a class="feat" href="/normal-testosterone-levels" aria-label="Featured statistic"><span class="feat-thumb"><img src="/assets/charts/${featChart.id}.svg" alt="${esc(featChart.title)}" width="1200" height="600" fetchpriority="high"></span>
+${pic ? igBlock(pic) : `<div class="hero-side"><a class="feat" href="/normal-testosterone-levels" aria-label="Featured statistic"><span class="feat-thumb">${forPhones(featChart, `<img src="/assets/charts/${featChart.id}.svg" alt="${esc(altOf(featChart))}" width="1200" height="600" fetchpriority="high">`)}</span>
 <span class="feat-info"><span class="feat-kicker">Featured statistic</span><h2 class="feat-h">${p.featured}</h2>
 ${pillsHtml(p.pills, { sources: false })}
-<small>Source: ${[...new Set(['Travison 2017', ...p.pills.flatMap((x) => (x.source || '').split('; ').filter(Boolean))])].join(' · ')}</small></span></a></div>
+<small>Source: ${[...new Set(['Travison 2017', ...p.pills.flatMap((x) => (x.source || '').split('; ').filter(Boolean))])].join(' · ')}</small></span></a></div>`}
 </section>
-<section class="home-block" id="library" aria-labelledby="h-lib">${catSections}<div class="home-top"><h2 id="h-lib">Testosterone stats and research: statistics library</h2><span class="lib-count"><span id="lib-shown">${libPages.length}</span> of ${libPages.length} statistics</span></div>
+${pic ? `<section class="home-block" aria-labelledby="h-key"><div class="home-top"><h2 id="h-key">Key testosterone statistics</h2></div>
+<p class="key-lead">${p.featured} <span class="key-src">Travison 2017</span></p>
+${pillsHtml(p.pills)}</section>
+` : ''}<section class="home-block" id="library" aria-labelledby="h-lib">${catSections}<div class="home-top"><h2 id="h-lib">Testosterone stats and research: statistics library</h2><span class="lib-count"><span id="lib-shown">${libPages.length}</span> of ${libPages.length} statistics</span></div>
 <div class="lib-bar"><div class="lib-chips" role="group" aria-label="Filter statistics by topic">${chips.map(([k, n], i) => `<button type="button" class="lib-chip" aria-pressed="${i === 0}" data-k="${esc(k)}">${esc(k)}<span class="c">${n}</span></button>`).join('')}</div></div>
 <div class="lib-grid">${cards}</div></section>
 ${drafts.length ? `<section class="home-block" aria-labelledby="h-plan"><div class="home-top"><h2 id="h-plan">Planned statistics</h2><a href="/keyword-plan">Keyword plan →</a></div>
@@ -482,13 +569,14 @@ ${drafts.length ? `<section class="home-block" aria-labelledby="h-plan"><div cla
     { '@context': 'https://schema.org', ...WEBSITE, keywords: 'testosterone statistics, testosterone stats, testosterone research, testosterone data', publisher: ORG_REF },
     { '@context': 'https://schema.org', ...ORG },
   ];
+  if (pic) schema.push({ ...infographicLd(IG), creator: ORG_REF });
   return head({ title: p.title, desc: p.metaDescription, canonical: DOMAIN + '/', schema }) + '\n' + shell({ current: '/', main: `<div class="home">${main}</div>` });
 }
 
 // ---------- simple pages ----------
 function simplePage({ slug, title, desc, h1, lead, body, noindex = false, updated }) {
   const date = updatedOf({ updated });
-  const main = `<section class="hero hero-v2"><div class="container"><div class="hero-meta-row"><span class="hero-meta-pill"><span class="meta-eyebrow" role="navigation" aria-label="Breadcrumb"><span class="crumb-back" aria-hidden="true">←</span><a href="/">Home</a></span><span class="meta-upd"><span class="meta-label">Last updated:</span><span class="meta-date">${longDate(date)}</span></span></span></div><h1>${esc(h1)}</h1>${lead ? `<p class="hero-tagline">${lead}</p>` : ''}</div></section>
+  const main = `<section class="hero hero-v2"><div class="container"><div class="hero-meta-row"><span class="hero-meta-pill"><span class="meta-eyebrow" data-crumbs role="navigation" aria-label="Breadcrumb"><span class="crumb-back" aria-hidden="true">←</span><a href="/">Home</a></span><span class="meta-upd"><span class="meta-label">Last updated:</span><span class="meta-date">${longDate(date)}</span></span></span></div><h1>${esc(h1)}</h1>${lead ? `<p class="hero-tagline">${lead}</p>` : ''}</div></section>
 <section class="section"><div class="container"><div class="article"><div class="article-body legal">${body}</div></div></div></section>`;
   const page = { '@context': 'https://schema.org', '@type': PAGE_TYPE[slug] || 'WebPage', name: h1, description: desc, url: urlOf(slug), inLanguage: 'en', dateModified: date, isPartOf: WEBSITE, publisher: ORG_REF };
   return head({ title, desc, canonical: urlOf(slug), noindex, schema: [page, crumbSchema([['Home', DOMAIN + '/'], [h1, urlOf(slug)]])] }) + '\n' + shell({ current: slug, main, updated: date });
@@ -506,30 +594,32 @@ function sourcesPage() {
     for (const s of c.pages) for (const src of bySlug[s].sources || []) if (src.url && !urls.has(src.url)) { urls.add(src.url); list.push(src); }
     return `<h2 id="s-${slugId(c.name)}">${esc(c.name)}</h2>${sourcesHtml(list)}`;
   }).join('');
-  const body = `<p>Every number on this site is tied to a source listed on its page: a study, survey, guideline or official notice, or for prices a dated price guide. This page collects all ${allSources.length} sources in one place, grouped by topic. Values are given in ng/dL; 1 ng/dL = 0.0347 nmol/L.</p>
-<h2>How the numbers are made</h2><ul><li><strong>Measured, not guessed.</strong> Figures come from blood tests in peer-reviewed studies, national health surveys, health records and insurance claims, not from online polls. Prices come from dated price guides.</li><li><strong>Every figure is cited.</strong> Each statistic names its source. The lists give authors, year, title, journal or publisher, DOI or PubMed number, study type and the date the source was accessed. Sample size, age group and year are stated next to the number.</li><li><strong>Checked by hand.</strong> Each source carries a note on what was checked (full text, abstract or web page) and when. Where only an abstract or a summary was available, the note says so. Retracted studies are marked and cited only to explain where a claim comes from.</li><li><strong>Free to reuse.</strong> ${REUSE}</li></ul>
+  const body = `<p>Every number on this site is tied to a source listed on its page: a study, survey, guideline or official notice, or for prices a dated price guide. This page collects all ${allSources.length} sources in one place, grouped by topic. Values are given in ng/dL or, where a study used it, in nmol/L; 1 nmol/L = 28.84 ng/dL.</p>
+<h2>How the numbers are made</h2><ul><li><strong>Measured, not guessed.</strong> Figures come from blood tests in peer-reviewed studies, national health surveys, health records and insurance claims, not from online polls. Prices come from dated price guides.</li><li><strong>Every figure is cited.</strong> Each statistic names its source. The lists give authors, year, title, journal or publisher, DOI or PubMed number, study type and the date the source was accessed. Sample size, age group and year of each figure are given on its page, in the text, the tables or the source list.</li><li><strong>Checked by hand.</strong> Each source carries a note on what was checked (full text, abstract or web page) and when. Where only an abstract or a summary was available, the note says so. Retracted studies are marked and cited only to explain where a claim comes from.</li><li><strong>Free to reuse.</strong> ${REUSE}</li></ul>
 ${byCat}<p class="med-note"><strong>${ADVICE}</strong></p>`;
-  return simplePage({ slug: '/sources', title: 'Sources and Methodology | Testosterone Statistics', desc: `All ${allSources.length} studies, surveys and guidelines behind the figures on testosteronestatistics.com, grouped by topic.`, h1: 'Sources and methodology', lead: 'Where every number on this site comes from.', body, updated: SITE_UPDATED });
+  return simplePage({ slug: '/sources', title: 'Sources and Methodology | Testosterone Statistics', desc: `All ${allSources.length} sources behind the figures on testosteronestatistics.com: studies, surveys, guidelines and dated price guides, grouped by topic.`, h1: 'Sources and methodology', lead: 'Where every number on this site comes from.', body, updated: SITE_UPDATED });
 }
 
 // ---------- write ----------
 fs.rmSync(DIST, { recursive: true, force: true });
-fs.mkdirSync(path.join(DIST, 'assets/charts'), { recursive: true });
+fs.mkdirSync(path.join(DIST, 'assets/charts/m'), { recursive: true });
+if (fs.existsSync(OG_DIR)) { fs.mkdirSync(path.join(DIST, 'assets/og'), { recursive: true }); for (const f of fs.readdirSync(OG_DIR)) if (f.endsWith('.png')) fs.copyFileSync(path.join(OG_DIR, f), path.join(DIST, 'assets/og', f)); }
 const out = (slug, html) => fs.writeFileSync(path.join(DIST, slug === '/' ? 'index.html' : slug.slice(1) + '.html'), html);
 
+IG.infographics = loadInfographics(ROOT, IG, (f, data) => { const to = path.join(DIST, f); fs.mkdirSync(path.dirname(to), { recursive: true }); fs.writeFileSync(to, data); });
 out('/', homePage());
 for (const p of pages.filter((x) => x.num >= 2)) out(p.slug, statPage(p));
 out('/sources', sourcesPage());
 for (const l of LEGAL) out(l.slug, simplePage(l));
 out('/404', notFoundPage());
 // Booking page of the paid placements (owner rule 2026-12-15); noindex, so the page count of tools/check.mjs stays 36
-out('/advertise', simplePage({ slug: '/advertise', title: 'Advertise on Testosterone Statistics', desc: 'Book the top placement or a partner link in the footer by the month. Every placement is labelled as sponsored.', h1: 'Advertise', lead: 'Placements, rules and how to book.', body: advertiseHTML({ brand: { name: 'Testosterone Statistics' } }), noindex: true }));
+out('/advertise', simplePage({ slug: '/advertise', title: 'Advertise on Testosterone Statistics', desc: 'Book the top placement or a partner link in the footer by the month. Every placement is labeled as sponsored.', h1: 'Advertise', lead: 'Placements, rules and how to book.', body: advertiseHTML({ brand: { name: 'Testosterone Statistics' } }), noindex: true }));
 for (const k of drafts) out(k.slug, draftPage(k));
 if (!PRODUCTION) out('/keyword-plan', planPage());
 
-for (const c of charts) fs.writeFileSync(path.join(DIST, 'assets/charts', c.id + '.svg'), chartSvg(c));
+for (const c of charts) { fs.writeFileSync(path.join(DIST, 'assets/charts', c.id + '.svg'), chartSvg(c)); fs.writeFileSync(path.join(DIST, 'assets/charts/m', c.id + '.svg'), c.phone.svg); }
 // chart data as JSON (internal fields cite/raw/muted left out)
-for (const c of charts) fs.writeFileSync(path.join(DIST, 'assets/charts', c.id + '.json'), JSON.stringify({ id: c.id, title: c.title, description: c.meta || '', unit: c.unit, source: c.sourceLine.replace(/^Source: /, ''), page: urlOf(c.page), license: LICENSE, credit: 'testosteronestatistics.com', ...(c.markerName ? { markerName: c.markerName } : {}), ...(c.note ? { note: c.note } : {}), series: c.series.map((s) => ({ name: s.name, points: s.points.map(({ cite, raw, muted, ...pt }) => pt) })) }, null, 2) + '\n');
+for (const c of charts) fs.writeFileSync(path.join(DIST, 'assets/charts', c.id + '.json'), JSON.stringify({ id: c.id, title: c.title, description: c.meta || '', unit: c.unit, source: c.sourceLine.replace(/^Source: /, ''), page: urlOf(c.page), license: LICENSE, credit: 'testosteronestatistics.com', ...(c.markerName ? { markerName: c.markerName } : {}), ...(c.note ? { note: c.note } : {}), series: c.series.map((s) => ({ name: s.name, points: s.points.map(({ cite, raw, muted, lo, hi, ...pt }) => (lo != null ? { ...pt, ci95: [lo, hi] } : pt)) })) }, null, 2) + '\n');
 // stylesheets go out without comments: the source files carry work notes that are not meant for the public. Quoted strings stay as they are.
 const cssPublic = (css) => css.replace(/("(?:\\[\s\S]|[^"\\])*"|'(?:\\[\s\S]|[^'\\])*')|\/\*[\s\S]*?\*\//g, (m, str) => str || '').replace(/(\r?\n)\s*\n/g, '$1').trimStart();
 for (const f of fs.readdirSync(path.join(ROOT, 'src/assets'))) {
@@ -538,20 +628,26 @@ for (const f of fs.readdirSync(path.join(ROOT, 'src/assets'))) {
 }
 fs.writeFileSync(path.join(DIST, 'favicon.svg'), LOGO.replace('class="brand-mark" ', 'xmlns="http://www.w3.org/2000/svg" ').replace('var(--accent)', '#ff8a3d'));
 
-// search index + calculator data for the browser
-fs.writeFileSync(path.join(DIST, 'assets/search.json'), JSON.stringify(pages.filter((x) => x.num >= 2).map((x) => ({ u: x.slug, t: x.h1, c: catOf(x.slug) }))));
+// search index + calculator data for the browser. k = the page's key terms (title, description, questions, table titles,
+// key figures and row names), so a search for "pellets" or "DHT" finds the page that covers it.
+const searchTerms = (p) => {
+  const parts = [p.title, p.metaDescription, ...(p.faq || []).map((q) => q.q), ...(p.pills || []).map((x) => x.label), ...(p.tables || []).flatMap((t) => [t.caption, ...(t.rows || []).map((r) => r[0])])];
+  const words = stripTags(parts.filter(Boolean).join(' ')).toLowerCase().replace(/&[a-z#0-9]+;/g, ' ').split(/[^a-z0-9µ/.-]+/).filter((w) => w.length > 2);
+  return [...new Set(words)].join(' ');
+};
+fs.writeFileSync(path.join(DIST, 'assets/search.json'), JSON.stringify(pages.filter((x) => x.num >= 2).map((x) => ({ u: x.slug, t: x.h1, c: catOf(x.slug), k: searchTerms(x) }))));
 
 // chart data as CSV
 const csvCell = (v) => (/[",\n]/.test(String(v ?? '')) ? '"' + String(v).replace(/"/g, '""') + '"' : String(v ?? ''));
 for (const c of charts) {
-  const rows = [['series', 'label', 'value', 'low', 'high', 'marker', 'first_change', 'maximum_effect', 'approximate', 'unit', 'source']];
-  for (const sr of c.series) for (const pt of sr.points) rows.push([sr.name, pt.label, pt.value ?? '', pt.low ?? '', pt.high ?? '', pt.marker ?? '', pt.start?.text ?? '', pt.end?.text ?? '', pt.approx ? 'yes' : '', c.unit, c.sourceLine.replace(/^Source: /, '')]);
+  const rows = [['series', 'label', 'value', 'low', 'high', 'ci95_low', 'ci95_high', 'marker', 'first_change', 'maximum_effect', 'approximate', 'unit', 'source']];
+  for (const sr of c.series) for (const pt of sr.points) rows.push([sr.name, pt.label, pt.value ?? '', pt.low ?? '', pt.high ?? '', pt.lo ?? '', pt.hi ?? '', pt.marker ?? '', pt.start?.text ?? '', pt.end?.text ?? '', pt.approx ? 'yes' : '', c.unit, c.sourceLine.replace(/^Source: /, '')]);
   fs.writeFileSync(path.join(DIST, 'assets/charts', c.id + '.csv'), rows.map((r) => r.map(csvCell).join(',')).join('\n') + '\n');
 }
 // update feed + llms.txt
 const rfc = (d) => new Date(d + 'T00:00:00Z').toUTCString();
 fs.writeFileSync(path.join(DIST, 'feed.xml'), `<?xml version="1.0" encoding="UTF-8"?>\n<rss version="2.0"><channel><title>Testosterone Statistics updates</title><link>${DOMAIN}/</link><description>${esc(bySlug['/'].metaDescription)}</description><language>en</language><lastBuildDate>${rfc(updates[0].date)}</lastBuildDate>\n${updates.slice(0, 30).map((u) => `<item><title>${esc(u.title)}</title><link>${urlOf(u.href || '/')}</link><guid isPermaLink="false">${esc(u.date + ':' + (u.href || u.title))}</guid><pubDate>${rfc(u.date)}</pubDate><description>${esc(u.text || '')}</description></item>`).join('\n')}\n</channel></rss>\n`);
-fs.writeFileSync(path.join(DIST, 'llms.txt'), `# Testosterone Statistics (testosteronestatistics.com)\n\n> ${bySlug['/'].metaDescription}\n\n## About\n\nIndependent data hub published by Felix Hesse Media. Every figure names its source: a study, survey, guideline or official notice, or for prices a dated price guide. ${ADVICE}\n\n## Pages\n\n${pages.filter((x) => x.num >= 2).map((x) => `- [${x.h1}](${urlOf(x.slug)}): ${x.metaDescription}`).join('\n')}\n\n## Data\n\n- All sources: ${DOMAIN}/sources\n- Charts as SVG and CSV: ${DOMAIN}/assets/charts/<chart-id>.svg and .csv\n- Update feed: ${DOMAIN}/feed.xml\n- Sitemap: ${DOMAIN}/sitemap.xml\n\n## Citation\n\nCite as: testosteronestatistics.com (${YEAR}). Page title. URL. Please also cite the primary source named on the page.\n`);
+fs.writeFileSync(path.join(DIST, 'llms.txt'), `# Testosterone Statistics (testosteronestatistics.com)\n\n> ${bySlug['/'].metaDescription}\n\n## About\n\nIndependent data hub published by Felix Hesse Media. Every figure names its source: a study, survey, guideline or official notice, or for prices a dated price guide. ${ADVICE}\n\n## Pages\n\n${pages.filter((x) => x.num >= 2).map((x) => `- [${x.h1}](${urlOf(x.slug)}): ${x.metaDescription}`).join('\n')}\n\n## Data\n\n- All sources: ${DOMAIN}/sources\n- Charts as SVG and CSV: ${DOMAIN}/assets/charts/<chart-id>.svg and .csv\n${IG.infographics.home ? `- Infographic: ${DOMAIN}/assets/infographic/home.png\n` : ''}- Update feed: ${DOMAIN}/feed.xml\n- Sitemap: ${DOMAIN}/sitemap.xml\n\n## Citation\n\nCite as: testosteronestatistics.com (${YEAR}). Page title. URL. Please also cite the primary source named on the page.\n`);
 
 // sitemap + robots
 const urls = [['/', SITE_UPDATED], ...pages.filter((x) => x.num >= 2).map((x) => [x.slug, updatedOf(x)]), ['/sources', SITE_UPDATED], ...LEGAL.map((l) => [l.slug, updatedOf(l)])];

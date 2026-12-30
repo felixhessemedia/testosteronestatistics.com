@@ -5,7 +5,10 @@
 //   point spec:  { series: [{ name, points: [{ label, value | low+high | start+end, marker?, from }] }] }
 //                every number of a point must occur in the cell or text field named by `from`:
 //                "t<table>r<row>c<col>" or a page field (shortAnswer, plainWords, pills, faq, extras).
-// Optional: labels (display labels, same order as the rows), meta (chart sub line), note, alsoOn (more pages),
+// 95% intervals: table spec `ci: { col, factor? }` (cell "0.84 to 4.59" or "0.11 (0.07 to 0.15)", factor for another unit), point spec `ci: true`
+// (interval in the cited cell) or `ci: { col, factor?, optional? }` (another column of the same row). They are drawn as a line on the bar and stand in the data table, the JSON and the CSV.
+// Optional: labels (display labels, same order as the rows), kind (evidence label above the title), ref + refLabel (reference line),
+//           ordered (series are steps of one scale, e.g. age groups), decimals, meta (chart sub line), note, alsoOn (more pages),
 //           source (names that must be listed on the page or in the table caption).
 // Usage: node tools/build-charts.mjs   (exit code 1 on any check failure; nothing is written then)
 import fs from 'node:fs';
@@ -25,6 +28,14 @@ function parseCell(raw) {
   m = s.match(new RegExp(NUM));
   if (m) { const v = num(m[1]); return { low: v, high: v, value: v, raw: s }; }
   return null;
+}
+
+// "0.11 ng/mL (−0.01 to 0.21)", "0.84 to 4.59", "11.1% to 19.7%" -> [lo, hi]
+function parseCI(raw, factor = 1) {
+  const S = '(minus |[-−])?(\\d[\\d,]*(?:\\.\\d+)?)%?', m = strip(raw).match(new RegExp(`${S}\\s+to\\s+${S}`));
+  if (!m) return null;
+  const v = (sign, n) => +((sign ? -1 : 1) * num(n) * factor).toPrecision(12);
+  return [v(m[1], m[2]), v(m[3], m[4])];
 }
 
 // Text a point cites: one table cell or one page field.
@@ -59,6 +70,10 @@ for (const c of specs) {
       for (const v of nums) if (!has(text, v)) errors.push(`${c.id}: "${p.label}" ${v} not in ${p.from} ("${text.slice(0, 90)}")`);
       for (const k of ['start', 'end']) if (p[k] && !text.includes(p[k].text)) errors.push(`${c.id}: "${p.label}" ${k} "${p[k].text}" not in ${p.from}`);
       const { from, ...rest } = p;
+      if (c.ci) { // in the cited cell, or in column ci.col of the same row
+        const cell = c.ci.col != null ? from.replace(/c\d+$/, 'c' + c.ci.col) : from, e = parseCI(cited(page, cell), c.ci.factor);
+        if (e) [rest.lo, rest.hi] = e; else if (!c.ci.optional) errors.push(`${c.id}: "${p.label}" has no interval in ${cell}`);
+      }
       return { ...rest, cite: from };
     }) }));
   } else {
@@ -72,6 +87,8 @@ for (const c of specs) {
         const pt = { label: c.labels?.[i] ?? labels[i], raw: v.raw };
         if (c.type === 'range') { pt.low = v.low; pt.high = v.high; } else pt.value = v.low;
         if (/^(about|approximately|around|~)/i.test(v.raw)) pt.approx = true;
+        if (c.ci) { const e = parseCI(r[c.ci.col], c.ci.factor); if (e) [pt.lo, pt.hi] = e; else if (!c.ci.optional) errors.push(`${c.id}: no interval in "${strip(r[c.ci.col])}"`); }
+        if (c.muted?.includes(pt.label)) pt.muted = true;
         if (c.marker) pt.marker = parseCell(r[c.marker.col])?.low;
         points.push(pt);
       });
@@ -88,7 +105,11 @@ for (const c of specs) {
     for (const s of src) if (!otherSrc.includes(s)) errors.push(`${c.id}: source "${s}" not on page ${p} (alsoOn)`);
   }
   const o = { id: c.id, page: page.slug, type: c.type, title: c.title, unit: c.unit, tableCaption: t?.caption ?? null, sourceLine: 'Source: ' + src.join(', '), series };
-  for (const k of ['meta', 'note', 'markerName', 'orient', 'decimals']) if (c[k] != null) o[k] = c[k];
+  // a value outside its own interval means the wrong cell or a sign that was lost
+  for (const s of series) for (const p of s.points) if (p.lo != null && !(p.lo <= p.value && p.value <= p.hi)) errors.push(`${c.id}: "${p.label}" ${p.value} is outside ${p.lo} to ${p.hi}`);
+  if (c.type === 'forest' && (c.ref == null || !c.refLabel || c.series.length !== 1)) errors.push(`${c.id}: a forest chart needs ref, refLabel and one series`);
+  if (!c.kind) errors.push(`${c.id}: no kind (evidence label)`);
+  for (const k of ['kind', 'meta', 'note', 'markerName', 'orient', 'decimals', 'ref', 'refLabel', 'ordered', 'log']) if (c[k] != null) o[k] = c[k];
   if (c.marker) o.markerName = c.marker.name;
   if (c.alsoOn) o.alsoOn = c.alsoOn.map((p) => '/' + p);
   out.push(o);

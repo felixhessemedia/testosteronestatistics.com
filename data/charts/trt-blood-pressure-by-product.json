@@ -68,6 +68,7 @@
       ]
     }
   ],
+  "kind": "FDA drug labels",
   "meta": "Average change from baseline in single-arm studies cited in FDA labels; not a head-to-head comparison",
   "decimals": 1
 }

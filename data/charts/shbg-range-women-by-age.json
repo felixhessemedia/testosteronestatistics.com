@@ -43,6 +43,7 @@
       ]
     }
   ],
+  "kind": "US national survey",
   "meta": "Reference intervals, NHANES 2013 to 2016; women on sex hormones not included",
   "decimals": 1
 }

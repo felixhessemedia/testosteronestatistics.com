@@ -1,7 +1,7 @@
 // Local preview server for dist/ with clean URLs (mirrors vercel.json cleanUrls)
 import http from 'node:http'; import fs from 'node:fs'; import path from 'node:path';
 const root = path.resolve(process.argv[2] || 'dist'); const port = +(process.argv[3] || 4321);
-const types = { '.html': 'text/html; charset=utf-8', '.css': 'text/css', '.js': 'text/javascript', '.mjs': 'text/javascript', '.json': 'application/json', '.svg': 'image/svg+xml', '.xml': 'application/xml', '.txt': 'text/plain' };
+const types = { '.html': 'text/html; charset=utf-8', '.css': 'text/css', '.js': 'text/javascript', '.mjs': 'text/javascript', '.json': 'application/json', '.svg': 'image/svg+xml', '.xml': 'application/xml', '.txt': 'text/plain', '.csv': 'text/csv; charset=utf-8', '.png': 'image/png', '.webp': 'image/webp' };
 http.createServer((req, res) => {
   let p = decodeURIComponent(req.url.split('?')[0]);
   let f = path.join(root, p);

@@ -13,40 +13,56 @@
         {
           "label": "Hong Kong",
           "value": 529,
+          "lo": 515,
+          "hi": 538,
           "cite": "t0r0c1"
         },
         {
           "label": "Japan",
           "value": 520,
+          "lo": 497,
+          "hi": 538,
           "cite": "t0r1c1"
         },
         {
           "label": "US, Black men",
           "value": 471,
+          "lo": 445,
+          "hi": 493,
           "cite": "t0r2c1"
         },
         {
           "label": "Sweden",
           "value": 454,
+          "lo": 445,
+          "hi": 462,
           "cite": "t0r3c1"
         },
         {
           "label": "US, white men",
           "value": 454,
+          "lo": 437,
+          "hi": 471,
           "cite": "t0r4c1"
         },
         {
           "label": "Tobago",
           "value": 454,
+          "lo": 437,
+          "hi": 467,
           "cite": "t0r5c1"
         },
         {
           "label": "US, Asian men",
           "value": 441,
+          "lo": 412,
+          "hi": 467,
           "cite": "t0r6c1"
         }
       ]
     }
   ],
-  "meta": "Age-adjusted mean total testosterone, one mass-spectrometry method"
+  "kind": "Five cohorts compared",
+  "meta": "Age-adjusted mean total testosterone, one mass-spectrometry method",
+  "note": "Line on each bar: 95% confidence interval."
 }

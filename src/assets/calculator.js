@@ -1,8 +1,9 @@
 // Calculator logic for /testosterone-calculator. Theme-neutral, no DOM.
 // All numbers come from the content doc (pages 2, 4 and 7). No interpolation, no estimates.
 
-// Page 7: 1 ng/dL = 0.0347 nmol/L; 1 ng/mL = 100 ng/dL.
-export const NMOL_PER_NGDL = 0.0347;
+// 1 nmol/L = 28.84 ng/dL (molar mass 288.4 g/mol), the factor used on every page of the site; 1 ng/mL = 100 ng/dL.
+export const NGDL_PER_NMOL = 28.84;
+export const NMOL_PER_NGDL = 1 / NGDL_PER_NMOL;
 export const NGDL_PER_NGML = 100;
 
 export function convert(value, from) {
@@ -62,7 +63,28 @@ export function ageGroupPosition(age, totalNgdl) {
   return { group: `${g.from} to ${g.to}`, low: g.low, high: g.high, position };
 }
 
-// Free testosterone (Vermeulen 1999, doi 10.1210/jcem.84.10.6079).
-// Disabled: binding constants must be copied from the original paper and checked before go-live.
-export const FREE_T_ENABLED = false;
-export const VERMEULEN_CONSTANTS = null; // { kaSHBG, kaAlbumin } from the paper, once verified
+// Free and bioavailable testosterone: Vermeulen, Verdonck and Kaufman 1999 (doi 10.1210/jcem.84.10.6079), law of mass action.
+// Constants verified 2026-12-23 in two later studies that used the formula and state them: SHBG 1 x 10^9 L/mol and
+// albumin 3.6 x 10^4 L/mol (Kim 2015, PMC4825316; Sato 2017, PMC6276698, which also names the fixed albumin of 43 g/L).
+// Albumin 69,000 g/mol as in the published laboratory implementation (PMC5545775). Test: node tools/calculator-test.mjs
+export const VERMEULEN = {
+  kShbg: 1e9, kAlbumin: 3.6e4, albuminMolar: 69000, albuminDefault: 4.3,
+  source: { label: 'Vermeulen 1999', url: 'https://pubmed.ncbi.nlm.nih.gov/10523012/' },
+  accuracy: { label: 'Hackbarth 2011', url: 'https://pubmed.ncbi.nlm.nih.gov/20816687/' },
+};
+// Comparison value. A cutoff only fits results of the same formula: the European Male Ageing Study (Wu 2010) calculated free
+// testosterone with the formula of Vermeulen. Bhasin 2011 (median 134 pg/mL) used other methods and must not be compared here.
+export const EMAS_2010 = { source: { label: 'Wu 2010', url: 'https://pubmed.ncbi.nlm.nih.gov/20554979/' }, pmolL: 220, pgml: 64, totalNmolL: 11, totalNgdl: 320 };
+
+// totalNgdl in ng/dL, shbg in nmol/L, albumin in g/dL. Returns null for missing or impossible values.
+export function freeTestosterone(totalNgdl, shbg, albumin = VERMEULEN.albuminDefault) {
+  const tt = Number(totalNgdl) * NMOL_PER_NGDL, s = Number(shbg), alb = Number(albumin);
+  if (![tt, s, alb].every(Number.isFinite) || tt <= 0 || s <= 0 || alb <= 0) return null;
+  const n = 1 + VERMEULEN.kAlbumin * (alb * 10) / VERMEULEN.albuminMolar; // free plus albumin-bound per unit of free
+  const k = VERMEULEN.kShbg * 1e-9; // per nmol/L
+  const b = n + k * (s - tt);
+  const ft = (Math.sqrt(b * b + 4 * k * n * tt) - b) / (2 * k * n); // nmol/L
+  const bio = ft * n;
+  return { nmolL: ft, pmolL: ft * 1000, ngdl: ft / NMOL_PER_NGDL, pgml: ft / NMOL_PER_NGDL * 10, percent: ft / tt * 100,
+    bioNmolL: bio, bioNgdl: bio / NMOL_PER_NGDL, bioPercent: bio / tt * 100 };
+}

@@ -26,7 +26,7 @@
           "cite": "t0r2c1"
         },
         {
-          "label": "European Male Ageing Study, 2010, plus low free testosterone and three symptoms",
+          "label": "European Male Ageing Study, 2010, with low free testosterone, 3+ sexual symptoms",
           "value": 320,
           "cite": "t0r3c1"
         },
@@ -58,5 +58,6 @@
       ]
     }
   ],
+  "kind": "Guidelines and studies",
   "meta": "Guideline cutoffs and the age-specific cutoffs proposed in 2022"
 }

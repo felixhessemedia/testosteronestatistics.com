@@ -54,5 +54,6 @@
       ]
     }
   ],
+  "kind": "Lab reference ranges",
   "meta": "Reference intervals by LC-MS/MS at one US hospital lab; the ranges do not overlap"
 }

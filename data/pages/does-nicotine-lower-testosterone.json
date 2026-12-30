@@ -6,14 +6,31 @@
   "metaDescription": "Smokers have slightly higher testosterone than non-smokers: 1.53 nmol/L more across 22 studies. Here is what that does and does not mean.",
   "shortAnswer": "The data point the other way. Across 22 studies with 13,317 men, smokers had higher total testosterone than non-smokers, by 1.53 nmol/L on average (about 44 ng/dL).",
   "plainWords": "These studies are about cigarette smoking, not nicotine alone, and they only show a link. In the Chinese study, former smokers had levels similar to men who never smoked (15.06 vs 14.73 nmol/L); a one-time survey cannot show what happens after quitting. Despite the higher number, smokers in the Chinese study reported more symptoms of low testosterone, and the link between smoking and testosterone weakened with age.",
-  "faq": [],
+  "faq": [
+    {
+      "q": "Does smoking increase testosterone?",
+      "a": "Smokers have higher levels, but that does not prove that smoking raises them. In 22 studies with 13,317 men, smokers averaged 1.53 nmol/L (about 44 ng/dL) more than non-smokers. One possible reason named by the authors is cotinine, which the body makes from nicotine and which slows the breakdown of testosterone."
+    },
+    {
+      "q": "What happens to testosterone after quitting smoking?",
+      "a": "The studies here cannot show it, because they did not follow men as they quit. In the Chinese study former smokers had 15.06 nmol/L, close to the 14.73 nmol/L of men who never smoked and below the 15.74 nmol/L of current smokers."
+    },
+    {
+      "q": "Does vaping lower testosterone?",
+      "a": "These studies measured cigarette smokers, not people who vape. The authors of the 2016 analysis ask for research on e-cigarettes and nicotine replacement, because both also raise cotinine."
+    },
+    {
+      "q": "Does smoking change testosterone in women?",
+      "a": "No clear link was found. In 6 studies with 6,089 women, smokers had 0.11 nmol/L more testosterone, and the confidence interval includes zero (−0.08 to 0.30)."
+    }
+  ],
   "sources": [
     {
       "label": "Zhao 2016, Preventive Medicine",
       "url": "https://hub.hku.hk/handle/10722/249739"
     },
     {
-      "label": "Chinese multi-centre study",
+      "label": "Chinese multi-center study",
       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7950239"
     }
   ],
@@ -23,19 +40,24 @@
       "note": "",
       "header": [
         "Study",
-        "Men",
+        "People",
         "Result"
       ],
       "rows": [
         [
           "Zhao 2016, meta-analysis of 22 studies",
-          "13,317",
+          "13,317 men",
           "Smokers 1.53 nmol/L higher"
         ],
         [
-          "Chinese multi-centre study, 2013 to 2016",
-          "5,965 aged 40 to 79",
+          "Chinese multi-center study, 2013 to 2016",
+          "5,965 men aged 40 to 79",
           "Current smokers 15.74 nmol/L, never smokers 14.73 nmol/L"
+        ],
+        [
+          "Zhao 2016, 6 studies of women",
+          "6,089 women",
+          "No clear link: 0.11 nmol/L higher in smokers (95% CI −0.08 to 0.30)"
         ]
       ]
     }
@@ -55,12 +77,13 @@
     {
       "value": "15.74 nmol/L",
       "label": "current smokers, 5,965 men aged 40 to 79",
-      "source": "Chinese multi-centre study"
+      "source": "Chinese multi-center study"
     },
     {
       "value": "14.73 nmol/L",
       "label": "never smokers, same study",
-      "source": "Chinese multi-centre study"
+      "source": "Chinese multi-center study"
     }
-  ]
+  ],
+  "ogStat": "does-nicotine-lower-testosterone-2"
 }

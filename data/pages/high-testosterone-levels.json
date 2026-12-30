@@ -3,10 +3,19 @@
   "slug": "/high-testosterone-levels",
   "title": "High Testosterone Levels in Men: Where the Range Ends",
   "h1": "High Testosterone Levels in Men",
-  "metaDescription": "The upper limit of normal testosterone is 916 ng/dL in healthy young men. Only 1 in 40 scores higher. See the top of the range by age.",
-  "shortAnswer": "In healthy, non-obese men aged 19 to 39, 95% score below 852 ng/dL and 97.5% below 916 ng/dL. At the peak age of 19, the 97.5th percentile is 31.1 nmol/L, about 896 ng/dL.",
+  "metaDescription": "The upper limit of normal testosterone is 916 ng/dL in healthy, non-obese men aged 19 to 39. Only 1 in 40 scores higher. See the top of the range by age.",
+  "shortAnswer": "In healthy, non-obese men aged 19 to 39, 95% score below 852 ng/dL and 97.5% below 916 ng/dL. At the peak age of 19, the 97.5th percentile is 31.1 nmol/L, about 897 ng/dL.",
   "plainWords": "High testosterone in a healthy man is simply the top end of the normal spread. The upper limit falls from 31.1 nmol/L at age 19 to 25.3 nmol/L at 40 in one model; after 40 the average no longer falls clearly, but the spread between men gets wider.",
-  "faq": [],
+  "faq": [
+    {
+      "q": "Is 1,000 ng/dL of testosterone too high?",
+      "a": "It is above the harmonized normal range for healthy, non-obese men aged 19 to 39, which ends at 916 ng/dL; about 1 in 40 of these men scores higher. Labs set their own limits: the US lab ARUP counts up to 1,080 ng/dL as normal for men aged 18 to 39."
+    },
+    {
+      "q": "What is the upper limit of normal testosterone by age?",
+      "a": "For healthy, non-obese men aged 19 to 39 it is 916 ng/dL. In the Massachusetts Male Aging Study the 97.5th percentile of healthy men was 914 ng/dL in their 40s, 876 in their 50s, 859 in their 60s and 818 in their 70s."
+    }
+  ],
   "sources": [
     {
       "label": "Travison 2017, JCEM",
@@ -19,6 +28,10 @@
     {
       "label": "Mohr 2005, Clinical Endocrinology (MMAS)",
       "url": "https://pubmed.ncbi.nlm.nih.gov/15638872/"
+    },
+    {
+      "label": "ARUP reference intervals",
+      "url": "https://ltd.aruplab.com/api/ltd/hotline/0081057/1"
     }
   ],
   "tables": [
@@ -32,18 +45,18 @@
       ],
       "rows": [
         [
-          "Healthy men 19 to 39",
+          "Healthy non-obese men 19 to 39",
           "916",
           "Travison 2017"
         ],
         [
           "Age 19 (model of 13 studies)",
-          "896",
+          "897",
           "Kelsey 2014"
         ],
         [
           "Age 40 (model of 13 studies)",
-          "729",
+          "730",
           "Kelsey 2014"
         ],
         [
@@ -63,7 +76,7 @@
   "pills": [
     {
       "value": "916 ng/dL",
-      "label": "97.5th percentile, healthy men 19 to 39",
+      "label": "97.5th percentile, healthy non-obese men 19 to 39",
       "source": "Travison 2017"
     },
     {
@@ -72,7 +85,7 @@
       "source": "Travison 2017"
     },
     {
-      "value": "896 ng/dL",
+      "value": "897 ng/dL",
       "label": "97.5th percentile at age 19 (31.1 nmol/L)",
       "source": "Kelsey 2014"
     },

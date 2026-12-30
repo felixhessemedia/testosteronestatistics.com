@@ -59,13 +59,28 @@
     },
     {
       "value": "808%",
-      "label": "of vitamin B6: median dose in the 20 of 45 products that contain it",
+      "label": "of the daily allowance of vitamin B6: median dose in the 20 of 45 products that contain it",
       "source": "Clemesha 2020"
     },
     {
       "value": "272%",
-      "label": "of zinc: median dose in the 29 of 45 products that contain it",
+      "label": "of the daily allowance of zinc: median dose in the 29 of 45 products that contain it",
       "source": "Clemesha 2020"
     }
-  ]
+  ],
+  "faq": [
+    {
+      "q": "Which testosterone boosters actually work?",
+      "a": "Few have evidence behind them. A 2024 systematic review of 52 studies on 27 proposed boosters found that most do not raise total testosterone. It rated HMB (β-hydroxy β-methylbutyrate) and betaine as effective in male athletes, and <a href=\"/does-ashwagandha-increase-testosterone\">ashwagandha</a> and Eurycoma longifolia (tongkat ali) as possibly effective in healthy men. For men whose testosterone has fallen with age, it rated Eurycoma longifolia, a purified shilajit extract and a blend of pomegranate rind and cacao seed extracts as possibly effective."
+    },
+    {
+      "q": "What is in a testosterone booster?",
+      "a": "Vitamins, minerals and herbs, 8.3 ingredients per product on average. Of 45 products whose contents were counted, 29 contained zinc, 20 vitamin B6 and 7 vitamin B12, at median doses of 272%, 808% and 1,291% of the daily allowance."
+    },
+    {
+      "q": "Are testosterone boosters safe?",
+      "a": "The 2020 study did not test safety, but it compared the doses on the labels with official limits: 13 of the 50 products reached or exceeded the US upper intake limit for zinc, vitamin B3 or magnesium. For 10.1% of the ingredients there were data showing a decrease in testosterone."
+    }
+  ],
+  "ogText": "90% of 50 products claim to raise testosterone. Only 24.8% of their ingredients have data showing an increase."
 }

@@ -5,7 +5,7 @@
   "h1": "TRT Side Effects",
   "metaDescription": "TRT side effects in trial data: atrial fibrillation in 3.5% vs 2.4% on placebo, fractures 3.5% vs 2.5%; major heart events 7.0% vs 7.3% in TRAVERSE.",
   "shortAnswer": "TRT side effects are best measured against a placebo group. In TRAVERSE (5,204 men aged 45 to 80 with low testosterone and heart disease or a high risk of it, followed for 33 months on average), major heart events were about as frequent with testosterone gel as with placebo (7.0% vs 7.3%), while atrial fibrillation (3.5% vs 2.4%), acute kidney injury (2.3% vs 1.5%), pulmonary embolism (0.9% vs 0.5%) and fractures (3.5% vs 2.5%) were more common. TRAVERSE was funded by a group of testosterone manufacturers led by AbbVie.",
-  "plainWords": "Testosterone therapy has known, measurable side effects, and many of them also occur in untreated older men, which is why trials with a placebo group give the most reliable rates. In TRAVERSE, testosterone gel did not raise the rate of heart attacks, strokes and heart deaths over about three years in men with low testosterone and heart disease or a high risk of it, but heart rhythm problems, kidney injury, blood clots in the lung and fractures were somewhat more common. Rises in PSA and in red blood cells are the most frequent laboratory findings, which is why the Endocrine Society guideline of 2018 calls for checks of testosterone, hematocrit and prostate cancer risk in the first year. Blood pressure rises slightly on average. The figures come from men treated for diagnosed low testosterone; they say nothing about men who take high doses without a diagnosis.",
+  "plainWords": "Testosterone therapy has known, measurable side effects, and many of them also occur in untreated older men, which is why trials with a placebo group give the most reliable rates. In TRAVERSE, testosterone gel did not raise the rate of heart attacks, strokes and heart deaths over about three years in men with low testosterone and heart disease or a high risk of it, but heart rhythm problems, kidney injury, blood clots in the lung and fractures were somewhat more common. Rises in PSA and in red blood cells are the most frequent laboratory findings, which is why the Endocrine Society guideline of 2018 calls for checks of testosterone, hematocrit and prostate cancer risk in the first year. Blood pressure rises slightly on average. The figures come from men treated for diagnosed low testosterone; they say nothing about men who take high doses without a diagnosis. The Endocrine Society, in a statement of July 2026, says that long-term safety, including for prostate cancer, has not been established.",
   "faq": [
     {
       "q": "Does TRT cause heart attacks?",
@@ -76,6 +76,14 @@
     {
       "label": "Endocrine Society guideline 2018",
       "url": "https://pubmed.ncbi.nlm.nih.gov/29562364/"
+    },
+    {
+      "label": "HHS 2026, requested label updates",
+      "url": "https://www.hhs.gov/press-room/fda-requests-updates-testosterone-therapy-labeling.html"
+    },
+    {
+      "label": "Endocrine Society statement 2026",
+      "url": "https://www.endocrine.org/news-and-advocacy/news-room/2026/statement-on-testosterone-replacement-therapy"
     }
   ],
   "tables": [
@@ -210,7 +218,7 @@
     },
     {
       "caption": "events in the first year of the Testosterone Trials (790 men aged 65 and older with low testosterone; number of men, 394 per group)",
-      "note": "The authors saw no pattern of increased risk but wrote that the trials were too small to exclude anything other than a large increase. The Testosterone Trials were funded by the US National Institute on Aging and other National Institutes of Health institutes; AbbVie provided funding and donated the AndroGel and placebo gel.",
+      "note": "For cardiovascular events the authors saw no pattern of increased risk but wrote that the trials were too small to exclude anything other than a large increase. The Testosterone Trials were funded by the US National Institute on Aging and other National Institutes of Health institutes; AbbVie provided funding and donated the AndroGel and placebo gel.",
       "header": [
         "Event in the first year",
         "Testosterone",
@@ -255,7 +263,8 @@
       "label": "What the FDA labels say since 2025",
       "html": "",
       "items": [
-        "The FDA added the TRAVERSE results to all testosterone labels, removed the language on increased heart risk from the boxed warning and kept the limitation of use for low testosterone caused by ageing alone (FDA, 28 February 2025).",
+        "The FDA added the TRAVERSE results to all testosterone labels, removed the language on increased heart risk from the boxed warning and kept the limitation of use for low testosterone caused by aging alone (FDA, 28 February 2025).",
+        "In June 2026 the FDA asked the makers for more changes: remove that limitation of use, restrict the prostate cancer contraindication to metastatic disease and revise the warning on benign prostate enlargement (HHS, 18 June 2026). Nine testosterone labels read on 23 December 2026 still had the earlier wording.",
         "The boxed warning of AndroGel 1.62% covers only secondary exposure of children who touch skin where the gel was applied; the warnings section also tells women to avoid such contact.",
         "The boxed blood pressure warnings of Xyosted, Jatenzo, Tlando and Kyzatrex were removed in 2025; the blood pressure warning stays in the warnings section of each label.",
         "The AndroGel 1.62% label states that reduced fertility is observed in some men on testosterone therapy and that testicular atrophy and low sperm counts have been identified during use; it adds that the impact on fertility may be irreversible."
@@ -265,12 +274,12 @@
   "pills": [
     {
       "value": "7.0% vs 7.3%",
-      "label": "major heart events vs placebo",
+      "label": "major heart events vs placebo, men at heart risk",
       "source": "Lincoff 2023"
     },
     {
       "value": "3.5% vs 2.4%",
-      "label": "atrial fibrillation vs placebo",
+      "label": "atrial fibrillation vs placebo, men at heart risk",
       "source": "AndroGel 1.62% label"
     },
     {

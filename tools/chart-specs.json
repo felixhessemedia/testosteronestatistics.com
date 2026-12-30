@@ -16,7 +16,8 @@
   "meta": "Middle third of US men in each age group",
   "source": [
    "Zhu 2022"
-  ]
+  ],
+  "kind": "US national survey"
  },
  {
   "id": "testosterone-by-age-mmas",
@@ -35,7 +36,8 @@
   "meta": "Massachusetts Male Aging Study, 1987 to 2004, 2.5th to 97.5th percentile",
   "source": [
    "Mohr 2005"
-  ]
+  ],
+  "kind": "Cohort study"
  },
  {
   "id": "testosterone-median-by-age",
@@ -54,7 +56,8 @@
   "meta": "Median total testosterone by immunoassay, NHANES 1999 to 2004",
   "source": [
    "Platz 2019"
-  ]
+  ],
+  "kind": "US national survey"
  },
  {
   "id": "average-testosterone-studies",
@@ -68,8 +71,8 @@
   "labels": [
    "Zhu 2022, US men 20 to 44 (mean)",
    "Travison 2017, healthy non-obese men 19 to 39",
-   "Platz 2019, all US men 20 to 39",
-   "Platz 2019, lean, never-smoking, healthy men 20 to 39",
+   "Platz 2019, all US men 20 to 39, 1999 to 2004",
+   "Platz 2019, lean, healthy never-smokers 20 to 39, 1999 to 2004",
    "Bhasin 2011, Framingham men 19 to 40, before CDC calibration"
   ],
   "series": [
@@ -86,7 +89,8 @@
    "Travison 2017",
    "Platz 2019",
    "Bhasin 2011"
-  ]
+  ],
+  "kind": "Four studies compared"
  },
  {
   "id": "testosterone-percentiles",
@@ -115,7 +119,8 @@
   ],
   "alsoOn": [
    "what-is-a-good-testosterone-level"
-  ]
+  ],
+  "kind": "Pooled cohort data"
  },
  {
   "id": "women-reference-ranges",
@@ -142,7 +147,8 @@
   ],
   "alsoOn": [
    "low-testosterone-in-women"
-  ]
+  ],
+  "kind": "Lab reference ranges"
  },
  {
   "id": "free-testosterone-by-age",
@@ -165,7 +171,8 @@
   "meta": "NHANES 1999 to 2004",
   "source": [
    "Platz 2019"
-  ]
+  ],
+  "kind": "US national survey"
  },
  {
   "id": "top-of-normal-range",
@@ -186,7 +193,8 @@
    "Travison 2017",
    "Kelsey 2014",
    "MMAS"
-  ]
+  ],
+  "kind": "Three studies compared"
  },
  {
   "id": "testosterone-time-of-day",
@@ -206,7 +214,8 @@
   "source": [
    "Welliver 2014",
    "NEJM Journal Watch"
-  ]
+  ],
+  "kind": "Review of clinic records"
  },
  {
   "id": "low-testosterone-prevalence",
@@ -226,8 +235,9 @@
   "source": [
    "Mulligan 2006",
    "Araujo 2007",
-   "Wu 2010"
-  ]
+   "EMAS follow-up analysis, 2012"
+  ],
+  "kind": "Three studies compared"
  },
  {
   "id": "testosterone-women-symptoms",
@@ -246,6 +256,35 @@
   "meta": "Total testosterone by symptom group, reproductive-age women seen at one endocrinology clinic",
   "source": [
    "Ayala 1999"
+  ],
+  "kind": "Clinical study",
+  "decimals": 1
+ },
+ {
+  "id": "pcos-by-who-region",
+  "page": "high-testosterone-in-women",
+  "table": 1,
+  "type": "hbar",
+  "label": 0,
+  "series": [
+   {
+    "name": "Women with PCOS",
+    "col": 1
+   }
+  ],
+  "unit": "%",
+  "title": "Women with PCOS by world region",
+  "meta": "Adult women, Rotterdam criteria, 92 pooled studies; no data from Africa",
+  "source": [
+   "Neven 2026"
+  ],
+  "kind": "Meta-analysis",
+  "ci": {
+   "col": 2
+  },
+  "note": "Line on each bar: 95% confidence interval.",
+  "muted": [
+   "All regions together"
   ]
  },
  {
@@ -273,7 +312,9 @@
   "meta": "NHANES 1999 to 2004",
   "source": [
    "Platz 2019"
-  ]
+  ],
+  "kind": "US national survey",
+  "ordered": true
  },
  {
   "id": "testosterone-by-race-lean",
@@ -300,7 +341,9 @@
   "meta": "Same survey, lean, healthy men",
   "source": [
    "Platz 2019"
-  ]
+  ],
+  "kind": "US national survey",
+  "ordered": true
  },
  {
   "id": "booster-ingredient-evidence",
@@ -317,7 +360,10 @@
   "unit": "%",
   "title": "Published evidence for 109 testosterone booster ingredients",
   "meta": "Share of ingredients by what the published data show; an ingredient can fall in more than one group",
-  "source": ["Clemesha 2020"]
+  "source": [
+   "Clemesha 2020"
+  ],
+  "kind": "Review of 50 supplements"
  },
  {
   "id": "trt-use-by-year",
@@ -340,7 +386,9 @@
   "meta": "Share of insured US men aged 30 and older using testosterone",
   "source": [
    "Baillargeon 2018"
-  ]
+  ],
+  "kind": "Insurance claims",
+  "decimals": 2
  },
  {
   "id": "testosterone-decline-over-time",
@@ -408,7 +456,8 @@
      }
     ]
    }
-  ]
+  ],
+  "kind": "Three studies compared"
  },
  {
   "id": "testosterone-peak-age",
@@ -443,7 +492,8 @@
     ]
    }
   ],
-  "decimals": 1
+  "decimals": 1,
+  "kind": "Model of 13 studies"
  },
  {
   "id": "low-testosterone-cutoffs",
@@ -480,7 +530,7 @@
       "from": "t0r2c1"
      },
      {
-      "label": "European Male Ageing Study, 2010, plus low free testosterone and three symptoms",
+      "label": "European Male Ageing Study, 2010, with low free testosterone, 3+ sexual symptoms",
       "value": 320,
       "from": "t0r3c1"
      },
@@ -511,7 +561,8 @@
      }
     ]
    }
-  ]
+  ],
+  "kind": "Guidelines and studies"
  },
  {
   "id": "trt-effects-timeline",
@@ -618,7 +669,8 @@
     ]
    }
   ],
-  "note": "Time axis on a log scale. Rows without a maximum show only the first change."
+  "note": "Time axis on a log scale. Rows without a maximum show only the first change.",
+  "kind": "Review of studies"
  },
  {
   "id": "trt-cost-by-form",
@@ -665,19 +717,23 @@
      {
       "label": "Brand gel (AndroGel and similar)",
       "low": 400,
-      "high": 700,
-      "from": "t0r2c1"
+      "high": 1100,
+      "from": "t0r2c1",
+      "over": true
      },
      {
-      "label": "Oral capsules (Jatenzo), up to over 1,000",
+      "label": "Oral capsules (Jatenzo)",
       "low": 400,
       "high": 1000,
-      "from": "t0r4c1"
+      "from": "t0r4c1",
+      "over": true
      }
     ]
    }
   ],
-  "orient": "h"
+  "orient": "h",
+  "kind": "Price guides",
+  "note": "+ means the guides name prices above this amount."
  },
  {
   "id": "ashwagandha-trial-2022",
@@ -722,7 +778,8 @@
      }
     ]
    }
-  ]
+  ],
+  "kind": "Randomized trial"
  },
  {
   "id": "creatine-studies",
@@ -751,7 +808,8 @@
      }
     ]
    }
-  ]
+  ],
+  "kind": "Review of studies"
  },
  {
   "id": "masturbation-study-sizes",
@@ -788,7 +846,8 @@
      }
     ]
    }
-  ]
+  ],
+  "kind": "Three studies compared"
  },
  {
   "id": "smokers-testosterone",
@@ -797,9 +856,9 @@
   "type": "column",
   "unit": "nmol/L",
   "title": "Total testosterone in current and never smokers",
-  "meta": "Chinese multi-centre study, 5,965 men aged 40 to 79",
+  "meta": "Chinese multi-center study, 5,965 men aged 40 to 79",
   "source": [
-   "Chinese multi-centre study"
+   "Chinese multi-center study"
   ],
   "series": [
    {
@@ -818,7 +877,8 @@
      }
     ]
    }
-  ]
+  ],
+  "kind": "Cross-sectional study"
  },
  {
   "id": "hair-loss-by-age",
@@ -860,7 +920,8 @@
      }
     ]
    }
-  ]
+  ],
+  "kind": "Medical reference and population study"
  },
  {
   "id": "young-men-cutoffs",
@@ -899,7 +960,8 @@
      }
     ]
    }
-  ]
+  ],
+  "kind": "US national survey"
  },
  {
   "id": "testosterone-by-country",
@@ -953,7 +1015,13 @@
      }
     ]
    }
-  ]
+  ],
+  "kind": "Five cohorts compared",
+  "ci": {
+   "col": 2,
+   "factor": 100
+  },
+  "note": "Line on each bar: 95% confidence interval."
  },
  {
   "id": "low-t-symptoms-boston",
@@ -978,7 +1046,8 @@
   "meta": "Share of a random sample of 1,475 men, whatever their testosterone level",
   "source": [
    "Araujo 2007"
-  ]
+  ],
+  "kind": "Population survey"
  },
  {
   "id": "low-t-symptom-thresholds",
@@ -997,7 +1066,8 @@
   "meta": "434 andrology patients aged 50 to 86; converted from nmol/L (1 nmol/L = 28.84 ng/dL)",
   "source": [
    "Zitzmann 2006"
-  ]
+  ],
+  "kind": "Study of clinic patients"
  },
  {
   "id": "late-onset-hypogonadism-by-bmi",
@@ -1032,7 +1102,8 @@
   "meta": "European Male Ageing Study; three sexual symptoms plus low testosterone",
   "source": [
    "Huhtaniemi 2014"
-  ]
+  ],
+  "kind": "European cohort study"
  },
  {
   "id": "trt-side-effects-traverse",
@@ -1117,7 +1188,8 @@
   "meta": "Share of men with each event; 5,198 men aged 45 to 80 with low testosterone and heart disease or high risk, about 33 months",
   "source": [
    "AndroGel 1.62% label"
-  ]
+  ],
+  "kind": "Randomized trial"
  },
  {
   "id": "trt-blood-pressure-by-product",
@@ -1152,7 +1224,8 @@
    "Xyosted (injection)",
    "AndroGel 1.62% (gel)",
    "Kyzatrex (oral)"
-  ]
+  ],
+  "kind": "FDA drug labels"
  },
  {
   "id": "shbg-range-men-by-age",
@@ -1202,7 +1275,8 @@
   "meta": "Reference intervals (about 2.5th to 97.5th percentile), NHANES 2013 to 2016",
   "source": [
    "Wang 2021"
-  ]
+  ],
+  "kind": "US national survey"
  },
  {
   "id": "shbg-range-women-by-age",
@@ -1252,7 +1326,8 @@
   "meta": "Reference intervals, NHANES 2013 to 2016; women on sex hormones not included",
   "source": [
    "Wang 2021"
-  ]
+  ],
+  "kind": "US national survey"
  },
  {
   "id": "shbg-rise-on-the-pill",
@@ -1279,7 +1354,8 @@
   "meta": "Mean change from before treatment; 39 studies, 1,430 healthy women on the pill",
   "source": [
    "Zimmerman 2014"
-  ]
+  ],
+  "kind": "Meta-analysis"
  },
  {
   "id": "total-testosterone-cutoffs",
@@ -1311,7 +1387,8 @@
    "Lincoff 2023",
    "Snyder 2016",
    "Endocrine Society guideline 2018"
-  ]
+  ],
+  "kind": "Guidelines and trials"
  },
  {
   "id": "testosterone-after-glucose",
@@ -1341,7 +1418,8 @@
   "meta": "Mean of 74 men aged 19 to 74; SHBG and LH did not change",
   "source": [
    "Caronia 2013"
-  ]
+  ],
+  "kind": "Clinical study"
  },
  {
   "id": "sperm-recovery-after-testosterone",
@@ -1360,7 +1438,8 @@
   "meta": "Recovery to 20 million/mL; 1,549 healthy men in 30 male contraception studies, 1990 to 2005",
   "source": [
    "Liu 2006"
-  ]
+  ],
+  "kind": "Pooled analysis of 30 studies"
  },
  {
   "id": "traverse-prostate-events",
@@ -1391,13 +1470,14 @@
   "meta": "Share of 5,198 men aged 45 to 80 with low testosterone who took gel or placebo; no difference was statistically significant",
   "source": [
    "Bhasin 2023"
-  ]
+  ],
+  "kind": "Randomized trial"
  },
  {
   "id": "traverse-psa-difference",
   "page": "testosterone-and-prostate-cancer",
   "table": 1,
-  "type": "column",
+  "type": "forest",
   "label": 0,
   "series": [
    {
@@ -1408,16 +1488,23 @@
   "unit": "ng/mL",
   "decimals": 2,
   "title": "Extra PSA rise on testosterone vs placebo, by months",
-  "meta": "TRAVERSE; estimated difference between the groups, significant only at 3 and 12 months",
+  "meta": "TRAVERSE; estimated difference between the testosterone and placebo groups",
   "source": [
    "Bhasin 2023"
-  ]
+  ],
+  "kind": "Randomized trial",
+  "ci": {
+   "col": 1
+  },
+  "note": "Dot: estimate. Line: 95% confidence interval. Open dot: the interval includes no difference, so the result is not statistically significant.",
+  "ref": 0,
+  "refLabel": "0 = no difference"
  },
  {
   "id": "prostate-cancer-low-free-testosterone",
   "page": "testosterone-and-prostate-cancer",
   "table": 2,
-  "type": "hbar",
+  "type": "forest",
   "series": [
    {
     "name": "Odds ratio",
@@ -1433,7 +1520,7 @@
       "from": "t2r2c1"
      },
      {
-      "label": "High-grade cancer (not significant)",
+      "label": "High-grade cancer",
       "value": 1.56,
       "from": "t2r3c1"
      }
@@ -1443,10 +1530,16 @@
   "unit": "",
   "decimals": 2,
   "title": "Prostate cancer odds in men with the lowest free testosterone",
-  "meta": "Odds ratio vs men with higher levels (1 = no difference); 20 cohort studies, 6,933 cases",
+  "meta": "Odds ratio vs men with higher levels; 20 cohort studies, 6,933 cases",
   "source": [
    "Watts 2018"
-  ]
+  ],
+  "kind": "Pooled analysis of 20 studies",
+  "ci": true,
+  "ref": 1,
+  "refLabel": "1 = no difference",
+  "note": "Dot: estimate. Line: 95% confidence interval. Open dot: the interval includes no difference, so the result is not statistically significant.",
+  "log": true
  },
  {
   "id": "fasting-16-8-trial-testosterone",
@@ -1491,7 +1584,9 @@
      }
     ]
    }
-  ]
+  ],
+  "kind": "Randomized trial",
+  "decimals": 2
  },
  {
   "id": "fasting-56-hours-testosterone",
@@ -1522,7 +1617,8 @@
      }
     ]
    }
-  ]
+  ],
+  "kind": "Experimental study"
  },
  {
   "id": "weed-testosterone-by-last-use",
@@ -1568,7 +1664,8 @@
      }
     ]
    }
-  ]
+  ],
+  "kind": "US national survey"
  },
  {
   "id": "sugar-glucose-meal-testosterone",
@@ -1613,17 +1710,18 @@
      }
     ]
    }
-  ]
+  ],
+  "kind": "Experimental study"
  },
  {
   "id": "sugary-drinks-low-testosterone-odds",
   "page": "does-sugar-lower-testosterone",
   "table": 2,
-  "type": "column",
+  "type": "forest",
   "unit": "",
   "decimals": 2,
   "title": "Odds of low testosterone by sugary drink calories a day",
-  "meta": "Adjusted odds ratio vs lowest quarter; 545 US men aged 20 to 39; only the top quarter is significant",
+  "meta": "Adjusted odds ratio vs the lowest quarter; 545 US men aged 20 to 39",
   "source": [
    "Chen 2018"
   ],
@@ -1654,52 +1752,71 @@
      }
     ]
    }
-  ]
+  ],
+  "kind": "US national survey",
+  "ci": {
+   "col": 2,
+   "optional": true
+  },
+  "ref": 1,
+  "refLabel": "1 = no difference",
+  "note": "Dot: estimate. Line: 95% confidence interval. Open dot: the interval includes no difference, so the result is not statistically significant.",
+  "log": true
  },
  {
   "id": "testosterone-aggression-men-women",
   "page": "does-testosterone-make-you-aggressive",
   "table": 0,
-  "type": "groupedBar",
+  "type": "forest",
   "unit": "",
   "decimals": 3,
   "title": "Testosterone and aggression: correlation in men and women",
-  "meta": "Pooled r from a 2020 meta-analysis; 0 means no link, 1 a perfect link; in women not significant",
+  "meta": "Pooled correlations from a 2020 meta-analysis; 0 means no link, 1 a perfect link",
   "source": [
    "Geniole 2020"
   ],
   "series": [
    {
-    "name": "Men",
+    "name": "Correlation (r)",
     "points": [
      {
-      "label": "Resting (baseline) level",
+      "label": "Resting level, all",
+      "value": 0.054,
+      "from": "t0r0c2"
+     },
+     {
+      "label": "Resting level, men",
       "value": 0.071,
       "from": "t0r1c2"
      },
      {
-      "label": "Change in a contest or provocation",
-      "value": 0.162,
-      "from": "t0r3c2"
-     }
-    ]
-   },
-   {
-    "name": "Women",
-    "points": [
-     {
-      "label": "Resting (baseline) level",
+      "label": "Resting level, women",
       "value": 0.002,
       "from": "t0r2c2"
      },
      {
-      "label": "Change in a contest or provocation",
+      "label": "Change in level, men",
+      "value": 0.162,
+      "from": "t0r3c2"
+     },
+     {
+      "label": "Change in level, women",
       "value": 0.01,
       "from": "t0r4c2"
+     },
+     {
+      "label": "Testosterone given in trials, all",
+      "value": 0.046,
+      "from": "t0r5c2"
      }
     ]
    }
-  ]
+  ],
+  "kind": "Meta-analysis",
+  "ci": true,
+  "note": "Dot: estimate. Line: 95% confidence interval. Open dot: the interval includes 0, so the link is not statistically significant.",
+  "ref": 0,
+  "refLabel": "0 = no link"
  },
  {
   "id": "testosterone-mania-ratings-600mg",
@@ -1733,7 +1850,8 @@
      }
     ]
    }
-  ]
+  ],
+  "kind": "Randomized trial"
  },
  {
   "id": "menstrual-cycle-testosterone-by-phase",
@@ -1767,7 +1885,8 @@
      }
     ]
    }
-  ]
+  ],
+  "kind": "Clinical study"
  },
  {
   "id": "women-testosterone-range-by-assay",
@@ -1806,7 +1925,8 @@
      }
     ]
    }
-  ]
+  ],
+  "kind": "Lab methods compared"
  },
  {
   "id": "testosterone-range-men-women-by-age",
@@ -1866,7 +1986,8 @@
      }
     ]
    }
-  ]
+  ],
+  "kind": "Lab reference ranges"
  },
  {
   "id": "testosterone-range-men-women-reviews",
@@ -1911,6 +2032,8 @@
      }
     ]
    }
-  ]
+  ],
+  "kind": "Two reviews compared",
+  "decimals": 1
  }
 ]

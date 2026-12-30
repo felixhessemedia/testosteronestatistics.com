@@ -5,7 +5,7 @@
   "h1": "Does Alcohol Lower Testosterone?",
   "metaDescription": "Regular drinking is linked to lower testosterone in a meta-analysis of 21 studies and 10,199 men. A small amount can briefly raise it.",
   "shortAnswer": "Yes, regular drinking is linked to lower testosterone. A 2024 meta-analysis of 21 studies with 10,199 men found significantly lower total and free testosterone in men who drink than in men who do not.",
-  "plainWords": "Dose matters. A low to moderate amount of alcohol can raise testosterone for a short time. A large amount lowers it, and heavy drinking over years is linked to lower levels. In the meta-analysis the lower levels showed up in healthy men who drink regularly, not after a single occasion and not in men with a diagnosed alcohol use disorder. The exact way alcohol disturbs hormone production is not fully understood.",
+  "plainWords": "In the short term, dose matters: a low to moderate amount of alcohol can raise testosterone briefly, a large amount lowers it. Heavy drinking over years is linked to lower levels. In the meta-analysis the lower levels showed up in healthy men who drink regularly, not after a single occasion and not in men with a diagnosed alcohol use disorder, and they did not depend on the amount of alcohol. The exact way alcohol disturbs hormone production is not fully understood.",
   "faq": [
     {
       "q": "Does one drink lower testosterone?",
@@ -83,5 +83,7 @@
       "label": "men",
       "source": "Santi 2024"
     }
-  ]
+  ],
+  "ogText": "Regular drinking is linked to lower testosterone: 21 studies with 10,199 men, pooled in 2024.",
+  "thumb": "21 studies"
 }

@@ -3,7 +3,7 @@
   "slug": "/total-testosterone",
   "title": "Total Testosterone: What the Test Measures, in Numbers",
   "h1": "Total Testosterone",
-  "metaDescription": "Total testosterone: 264 to 916 ng/dL is the normal range of healthy men 19 to 39; results read up to 25% lower at 4 pm and 25% lower after a glucose drink.",
+  "metaDescription": "Total testosterone: 264 to 916 ng/dL is normal in healthy, non-obese men 19 to 39. Results read up to 25% lower at 4 pm and 25% lower after glucose.",
   "shortAnswer": "Total testosterone is all the testosterone in a blood sample, the part bound to proteins and the free part together. In healthy non-obese men aged 19 to 39 the normal range is 264 to 916 ng/dL (median 531 ng/dL), harmonized to the CDC standard. A single result depends on timing and food: in men aged 30 to 40 it was 20% to 25% lower at 4 pm than at 8 am, and a glucose drink lowered it by 25% on average.",
   "plainWords": "A total testosterone test counts both the testosterone bound to the carrier proteins SHBG and albumin and the unbound, free testosterone. The number moves with the time of day, with food and from one day to the next, so one reading says little on its own; a study of Boston men concluded that one sample is generally not enough to describe a man's level. That is why the Endocrine Society guideline of 2018 asks for fasting morning samples, an accurate assay and a repeat test. US laboratories report ng/dL, European ones nmol/L (1 nmol/L = 28.84 ng/dL), and the cutoff for low differs between guidelines and trials, from 264 to 350 ng/dL.",
   "faq": [
@@ -108,7 +108,7 @@
         [
           "European Male Ageing Study definition (Wu 2010)",
           "320 ng/dL (11 nmol/L)",
-          "Men 40 to 79 in eight European centres"
+          "Men 40 to 79 in eight European centers"
         ],
         [
           "AUA guideline 2018",
@@ -233,7 +233,7 @@
   "pills": [
     {
       "value": "264 to 916 ng/dL",
-      "label": "normal range, men 19 to 39",
+      "label": "normal range, healthy non-obese men 19 to 39",
       "source": "Travison 2017"
     },
     {
@@ -248,7 +248,7 @@
     },
     {
       "value": "542 ng/dL",
-      "label": "median, US men 20 to 39",
+      "label": "median, US men 20 to 39, 1999 to 2004",
       "source": "Platz 2019"
     }
   ]

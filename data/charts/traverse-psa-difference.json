@@ -1,7 +1,7 @@
 {
   "id": "traverse-psa-difference",
   "page": "/testosterone-and-prostate-cancer",
-  "type": "column",
+  "type": "forest",
   "title": "Extra PSA rise on testosterone vs placebo, by months",
   "unit": "ng/mL",
   "tableCaption": "extra rise in PSA on testosterone compared with placebo in TRAVERSE, by time on treatment (Bhasin 2023)",
@@ -13,31 +13,45 @@
         {
           "label": "3 months",
           "raw": "0.11 ng/mL (0.07 to 0.15)",
-          "value": 0.11
+          "value": 0.11,
+          "lo": 0.07,
+          "hi": 0.15
         },
         {
           "label": "12 months",
           "raw": "0.15 ng/mL (0.08 to 0.21)",
-          "value": 0.15
+          "value": 0.15,
+          "lo": 0.08,
+          "hi": 0.21
         },
         {
           "label": "24 months",
           "raw": "0.11 ng/mL (−0.01 to 0.21)",
-          "value": 0.11
+          "value": 0.11,
+          "lo": -0.01,
+          "hi": 0.21
         },
         {
           "label": "36 months",
           "raw": "0.01 ng/mL (−0.09 to 0.10)",
-          "value": 0.01
+          "value": 0.01,
+          "lo": -0.09,
+          "hi": 0.1
         },
         {
           "label": "48 months",
           "raw": "0.09 ng/mL (−0.04 to 0.22)",
-          "value": 0.09
+          "value": 0.09,
+          "lo": -0.04,
+          "hi": 0.22
         }
       ]
     }
   ],
-  "meta": "TRAVERSE; estimated difference between the groups, significant only at 3 and 12 months",
-  "decimals": 2
+  "kind": "Randomized trial",
+  "meta": "TRAVERSE; estimated difference between the testosterone and placebo groups",
+  "note": "Dot: estimate. Line: 95% confidence interval. Open dot: the interval includes no difference, so the result is not statistically significant.",
+  "decimals": 2,
+  "ref": 0,
+  "refLabel": "0 = no difference"
 }

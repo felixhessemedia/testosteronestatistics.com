@@ -21,12 +21,12 @@
           "value": 531
         },
         {
-          "label": "Platz 2019, all US men 20 to 39",
+          "label": "Platz 2019, all US men 20 to 39, 1999 to 2004",
           "raw": "542 (median)",
           "value": 542
         },
         {
-          "label": "Platz 2019, lean, never-smoking, healthy men 20 to 39",
+          "label": "Platz 2019, lean, healthy never-smokers 20 to 39, 1999 to 2004",
           "raw": "626 (median)",
           "value": 626
         },
@@ -38,5 +38,6 @@
       ]
     }
   ],
+  "kind": "Four studies compared",
   "meta": "Median total testosterone unless marked as mean"
 }

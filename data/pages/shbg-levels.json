@@ -4,7 +4,7 @@
   "title": "SHBG Levels: Normal Range by Age and Sex",
   "h1": "SHBG Levels",
   "metaDescription": "SHBG levels by age and sex: 12.6 to 92.4 nmol/L in healthy US men and 18.4 to 211.5 nmol/L in women (NHANES). SHBG rises with age and on the pill.",
-  "shortAnswer": "SHBG levels in healthy US adults ranged from 12.6 to 92.4 nmol/L in men and from 18.4 to 211.5 nmol/L in women (NHANES 2013 to 2016). In men the level rises with age: the mean was 30.2 nmol/L at 20 to 29 and 55.9 nmol/L at 60 to 80. By the limits of the same study, 3.3% of US men and 2.7% of US women aged 20 and older have low SHBG.",
+  "shortAnswer": "Normal SHBG levels in healthy US adults run from 12.6 to 92.4 nmol/L in men and from 18.4 to 211.5 nmol/L in women (reference ranges, NHANES 2013 to 2016). In men the level rises with age: the mean was 30.2 nmol/L at 20 to 29 and 55.9 nmol/L at 60 to 80. By the limits of the same study, 3.3% of US men and 2.7% of US women aged 20 and older have low SHBG.",
   "plainWords": "SHBG (sex hormone-binding globulin) is a protein made by the liver that binds sex hormones such as testosterone in the blood. Testosterone bound to SHBG is held tightly, so the SHBG level shapes how much free testosterone a given total level means. Women have higher SHBG than men (median 62.2 vs 38.9 nmol/L in NHANES), the contraceptive pill raises it strongly, and in men it rises with age, while excess weight and diabetes go with low values. That is why the Endocrine Society guideline of 2018 adds a free testosterone measurement or calculation when a condition alters SHBG.",
   "faq": [
     {
@@ -238,12 +238,12 @@
   "pills": [
     {
       "value": "12.6 to 92.4 nmol/L",
-      "label": "range, healthy US men",
+      "label": "reference range, healthy US men",
       "source": "Wang 2021"
     },
     {
       "value": "18.4 to 211.5 nmol/L",
-      "label": "range, healthy US women",
+      "label": "reference range, healthy US women",
       "source": "Wang 2021"
     },
     {

@@ -4,13 +4,13 @@
   "updated": "2026-12-22",
   "title": "When Does Testosterone Peak? Age and Decline in Numbers",
   "h1": "When Does Testosterone Peak?",
-  "metaDescription": "Testosterone peaks at about age 19, at an average of 15.4 nmol/L (444 ng/dL). See how fast it falls afterwards.",
+  "metaDescription": "In men, testosterone peaks at about age 19, at an average of 15.4 nmol/L (444 ng/dL). See how fast it falls afterwards.",
   "shortAnswer": "Total testosterone peaks at an average age of 19, at 15.4 nmol/L (about 444 ng/dL). By age 40 the average is 13.0 nmol/L (about 375 ng/dL). This comes from a model built on 13 studies of healthy males.",
-  "plainWords": "The steepest drop happens between 19 and 40. After 40, the model found no further fall in the average for healthy men, but the spread between men grows. Studies that follow the same men for years find a faster decline than studies that compare age groups at one point in time, which the authors of one such study suggest may partly reflect new illness with age.",
+  "plainWords": "In the model of 13 studies, the average falls slowly between 19 and 40. After 40 it found no further fall in the average for healthy men, but the spread between men grows. Studies that follow the same men for years find a faster decline than studies that compare age groups at one point in time, which the authors of one such study suggest may partly reflect new illness with age. A later analysis of the same Boston-area men also found that levels fell by 1.2% per year over calendar time, independent of age, which changes in health and lifestyle did not explain.",
   "faq": [
     {
       "q": "When does testosterone start to decline?",
-      "a": "In healthy men, from about age 20."
+      "a": "In a model of 13 studies of healthy males, from about age 20. In US survey data from 2011 to 2016, men aged 25 to 29 had the highest average."
     },
     {
       "q": "Do all older men have low testosterone?",
@@ -69,12 +69,12 @@
           "Zhu 2022"
         ],
         [
-          "Comparing men of different ages",
+          "Comparing men of different ages (Boston-area men 40 and older)",
           "minus 0.4% to 0.8% per year",
           "Travison 2007 (Healio summary); Feldman 2002"
         ],
         [
-          "Following the same men over time",
+          "Following the same men over time (same cohort)",
           "minus 1.6% per year",
           "Travison 2007 (Healio summary); Feldman 2002"
         ]

@@ -5,7 +5,7 @@
   "title": "Total testosterone in current and never smokers",
   "unit": "nmol/L",
   "tableCaption": "smokers versus non-smokers",
-  "sourceLine": "Source: Chinese multi-centre study",
+  "sourceLine": "Source: Chinese multi-center study",
   "series": [
     {
       "name": "Total testosterone",
@@ -24,5 +24,6 @@
       ]
     }
   ],
-  "meta": "Chinese multi-centre study, 5,965 men aged 40 to 79"
+  "kind": "Cross-sectional study",
+  "meta": "Chinese multi-center study, 5,965 men aged 40 to 79"
 }

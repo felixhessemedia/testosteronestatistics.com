@@ -1,43 +1,64 @@
 {
   "id": "testosterone-aggression-men-women",
   "page": "/does-testosterone-make-you-aggressive",
-  "type": "groupedBar",
+  "type": "forest",
   "title": "Testosterone and aggression: correlation in men and women",
   "unit": "",
   "tableCaption": "correlation between testosterone and aggression in a 2020 meta-analysis",
   "sourceLine": "Source: Geniole 2020",
   "series": [
     {
-      "name": "Men",
+      "name": "Correlation (r)",
       "points": [
         {
-          "label": "Resting (baseline) level",
+          "label": "Resting level, all",
+          "value": 0.054,
+          "lo": 0.028,
+          "hi": 0.08,
+          "cite": "t0r0c2"
+        },
+        {
+          "label": "Resting level, men",
           "value": 0.071,
+          "lo": 0.041,
+          "hi": 0.101,
           "cite": "t0r1c2"
         },
         {
-          "label": "Change in a contest or provocation",
-          "value": 0.162,
-          "cite": "t0r3c2"
-        }
-      ]
-    },
-    {
-      "name": "Women",
-      "points": [
-        {
-          "label": "Resting (baseline) level",
+          "label": "Resting level, women",
           "value": 0.002,
+          "lo": -0.041,
+          "hi": 0.044,
           "cite": "t0r2c2"
         },
         {
-          "label": "Change in a contest or provocation",
+          "label": "Change in level, men",
+          "value": 0.162,
+          "lo": 0.076,
+          "hi": 0.246,
+          "cite": "t0r3c2"
+        },
+        {
+          "label": "Change in level, women",
           "value": 0.01,
+          "lo": -0.09,
+          "hi": 0.109,
           "cite": "t0r4c2"
+        },
+        {
+          "label": "Testosterone given in trials, all",
+          "value": 0.046,
+          "lo": -0.015,
+          "hi": 0.108,
+          "cite": "t0r5c2"
         }
       ]
     }
   ],
-  "meta": "Pooled r from a 2020 meta-analysis; 0 means no link, 1 a perfect link; in women not significant",
-  "decimals": 3
+  "kind": "Meta-analysis",
+  "meta": "Pooled correlations from a 2020 meta-analysis; 0 means no link, 1 a perfect link",
+  "note": "Dot: estimate. Line: 95% confidence interval. Open dot: the interval includes 0, so the link is not statistically significant.",
+  "decimals": 3,
+  "ref": 0,
+  "refLabel": "0 = no link"
 }

@@ -5,7 +5,7 @@
   "h1": "High Testosterone in Women",
   "metaDescription": "PCOS, the main cause of high testosterone in women, affects about 12% of adult women worldwide. Up to 70% of cases are undiagnosed.",
   "shortAnswer": "Polycystic ovary syndrome (PCOS) is the condition most often behind high testosterone in women. A 2026 meta-analysis put its global prevalence in adult women at 12.1% with the Rotterdam criteria and 7.9% with the stricter NIH criteria. The WHO estimates that up to 70% of affected women are undiagnosed.",
-  "plainWords": "High androgen levels, shown by a blood test or by signs such as excess hair growth, are one of the three features used to diagnose PCOS. Most experts hold that a total testosterone above 50 ng/dL often goes with signs such as acne or excess hair growth, even though many commercial lab ranges go up to 90 ng/dL.",
+  "plainWords": "High androgen levels, shown by a blood test or by signs such as excess hair growth, are one of the three features used to diagnose PCOS. Most experts hold that a total testosterone above 50 ng/dL often goes with signs such as acne or excess hair growth, even though, as of 2011, many commercial lab ranges went up to 90 ng/dL.",
   "sources": [
     {
       "label": "Neven 2026, Human Reproduction Update",
@@ -54,6 +54,47 @@
           "49.0"
         ]
       ]
+    },
+    {
+      "caption": "polycystic ovary syndrome (PCOS) in adult women by world region (Neven 2026, meta-analysis, Rotterdam criteria)",
+      "note": "Regions of the World Health Organization (WHO). The meta-analysis pooled 92 studies with 157,181 participants and found no data from Africa. The difference between regions was statistically significant (p = 0.022), but the ranges overlap, the single studies differ widely, and the authors rate the certainty of the evidence as very low to low.",
+      "header": [
+        "Region",
+        "Women with PCOS",
+        "95% confidence interval"
+      ],
+      "rows": [
+        [
+          "Eastern Mediterranean",
+          "15.1%",
+          "11.1% to 19.7%"
+        ],
+        [
+          "South-East Asia",
+          "14.3%",
+          "5.8% to 25.9%"
+        ],
+        [
+          "Europe",
+          "11.7%",
+          "5.1% to 20.3%"
+        ],
+        [
+          "The Americas",
+          "10.5%",
+          "3.0% to 21.7%"
+        ],
+        [
+          "Western Pacific",
+          "9.1%",
+          "6.2% to 12.5%"
+        ],
+        [
+          "All regions together",
+          "12.1%",
+          "9.8% to 14.8%"
+        ]
+      ]
     }
   ],
   "extras": [],
@@ -75,8 +116,22 @@
     },
     {
       "value": "49.0 ng/dL",
-      "label": "mean in women with moderate to severe excess hair growth",
+      "label": "mean in women with moderate to severe excess hair growth, one clinic",
       "source": "Ayala 1999"
+    }
+  ],
+  "faq": [
+    {
+      "q": "What causes high testosterone in women?",
+      "a": "Mostly polycystic ovary syndrome (PCOS). Among 873 women with signs of androgen excess seen at one US clinic, 82.0% had PCOS, 4.7% excess hair growth without a known cause, 1.6% nonclassic congenital adrenal hyperplasia, an inherited disorder, and 0.2% an androgen-producing tumor."
+    },
+    {
+      "q": "What testosterone level is high for a woman?",
+      "a": "Most experts hold that a total testosterone above 50 ng/dL often goes with signs such as acne or excess hair growth. Lab ranges for women before menopause end at 50 to 55 ng/dL: see <a href=\"/testosterone-levels-in-women\">testosterone levels in women</a>."
+    },
+    {
+      "q": "How common is PCOS?",
+      "a": "A 2026 meta-analysis puts it at 12.1% of adult women with the Rotterdam criteria and 7.9% with the stricter NIH criteria. By region the figures run from 9.1% in the Western Pacific to 15.1% in the Eastern Mediterranean region; there were no data from Africa."
     }
   ]
 }

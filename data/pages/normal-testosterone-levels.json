@@ -5,7 +5,7 @@
   "h1": "Normal Testosterone Levels",
   "metaDescription": "The normal testosterone range for healthy young men is 264 to 916 ng/dL (9.2 to 31.8 nmol/L). See the percentiles, the units and how labs differ.",
   "shortAnswer": "The harmonized normal range for healthy, non-obese men aged 19 to 39 is 264 to 916 ng/dL, or 9.2 to 31.8 nmol/L. It comes from 1,185 such men in two of the four US and European cohorts of the study (9,054 men in all), with all lab methods calibrated to a CDC reference.",
-  "plainWords": "Normal means where 95 out of 100 healthy young men land. Your lab report may show a different range, such as 270 to 972 or 300 to 1,080 ng/dL, because each lab sets its own. The Endocrine Society uses 264 ng/dL as the lower limit for labs that are CDC certified. The American Urological Association uses 300 ng/dL. Both ask for two morning tests before a diagnosis.",
+  "plainWords": "Normal means where 95 out of 100 healthy young men land. Your lab report may show a different range, such as 270 to 972 or 300 to 1,080 ng/dL, because each lab sets its own. The Endocrine Society's 2018 guideline uses 264 ng/dL as the lower limit for labs that are CDC certified; its statement of July 2026 names a common clinical threshold near 300 ng/dL. The American Urological Association uses 300 ng/dL. Both ask for two morning tests before a diagnosis.",
   "faq": [
     {
       "q": "What is normal in ng/mL?",
@@ -40,6 +40,10 @@
     {
       "label": "ARUP reference intervals",
       "url": "https://ltd.aruplab.com/api/ltd/hotline/0081057/1"
+    },
+    {
+      "label": "Endocrine Society statement 2026",
+      "url": "https://www.endocrine.org/news-and-advocacy/news-room/2026/statement-on-testosterone-replacement-therapy"
     }
   ],
   "tables": [
@@ -89,7 +93,7 @@
     },
     {
       "value": "531 ng/dL",
-      "label": "median (50th percentile)",
+      "label": "median (50th percentile), healthy non-obese men 19 to 39",
       "source": "Travison 2017"
     },
     {

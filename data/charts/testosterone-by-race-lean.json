@@ -68,5 +68,7 @@
       ]
     }
   ],
-  "meta": "Same survey, lean, healthy men"
+  "kind": "US national survey",
+  "meta": "Same survey, lean, healthy men",
+  "ordered": true
 }

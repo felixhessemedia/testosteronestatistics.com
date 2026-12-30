@@ -39,5 +39,7 @@
       ]
     }
   ],
-  "meta": "Randomized trial, 34 resistance-trained men with the same calories and training"
+  "kind": "Randomized trial",
+  "meta": "Randomized trial, 34 resistance-trained men with the same calories and training",
+  "decimals": 2
 }

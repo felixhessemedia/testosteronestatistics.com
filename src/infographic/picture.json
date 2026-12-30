@@ -1,0 +1,281 @@
+{
+ "key": "testosterone",
+ "title": "Normal testosterone runs from 264 to 916 ng/dL",
+ "alt": "Infographic: in healthy, non-obese men aged 19 to 39, 95 of 100 have a testosterone level between 264 and 916 ng/dL, half are below 531. The lab range for women aged 18 to 39 is 8 to 50 ng/dL. The average of U.S. men aged 15 to 39 fell from 605 to 451 ng/dL between 1999–2000 and 2015–2016.",
+ "made": "2026-12-30",
+ "domain": "testosteronestatistics.com",
+ "sizes": {
+  "home": [
+   1440,
+   1200
+  ],
+  "phone": [
+   1080,
+   1350
+  ]
+ },
+ "note": "Travison 2017 gives five percentiles. The position of the drops between them is interpolated, that of the outermost drops extrapolated.",
+ "figures": [
+  {
+   "id": "testosterone-percentiles#2.5th percentile",
+   "v": 264,
+   "unit": "ng/dL",
+   "label": "Testosterone percentiles, healthy non-obese men 19 to 39: 2.5th percentile",
+   "source": "Travison 2017",
+   "sources": [
+    "Travison 2017"
+   ],
+   "page": "/normal-testosterone-levels"
+  },
+  {
+   "id": "testosterone-percentiles#5th percentile",
+   "v": 303,
+   "unit": "ng/dL",
+   "label": "Testosterone percentiles, healthy non-obese men 19 to 39: 5th percentile",
+   "source": "Travison 2017",
+   "sources": [
+    "Travison 2017"
+   ],
+   "page": "/normal-testosterone-levels"
+  },
+  {
+   "id": "testosterone-percentiles#50th percentile",
+   "v": 531,
+   "unit": "ng/dL",
+   "label": "Testosterone percentiles, healthy non-obese men 19 to 39: 50th percentile",
+   "source": "Travison 2017",
+   "sources": [
+    "Travison 2017"
+   ],
+   "page": "/normal-testosterone-levels"
+  },
+  {
+   "id": "testosterone-percentiles#95th percentile",
+   "v": 852,
+   "unit": "ng/dL",
+   "label": "Testosterone percentiles, healthy non-obese men 19 to 39: 95th percentile",
+   "source": "Travison 2017",
+   "sources": [
+    "Travison 2017"
+   ],
+   "page": "/normal-testosterone-levels"
+  },
+  {
+   "id": "testosterone-percentiles#97.5th percentile",
+   "v": 916,
+   "unit": "ng/dL",
+   "label": "Testosterone percentiles, healthy non-obese men 19 to 39: 97.5th percentile",
+   "source": "Travison 2017",
+   "sources": [
+    "Travison 2017"
+   ],
+   "page": "/normal-testosterone-levels"
+  },
+  {
+   "id": "testosterone-by-age-zhu#20 to 24, low",
+   "v": 409,
+   "unit": "ng/dL",
+   "label": "Typical testosterone range by age, men 20 to 44: 20 to 24, low",
+   "source": "Zhu 2022",
+   "sources": [
+    "Zhu 2022"
+   ],
+   "page": "/testosterone-levels-by-age"
+  },
+  {
+   "id": "testosterone-by-age-zhu#20 to 24, high",
+   "v": 558,
+   "unit": "ng/dL",
+   "label": "Typical testosterone range by age, men 20 to 44: 20 to 24, high",
+   "source": "Zhu 2022",
+   "sources": [
+    "Zhu 2022"
+   ],
+   "page": "/testosterone-levels-by-age"
+  },
+  {
+   "id": "testosterone-by-age-zhu#25 to 29, low",
+   "v": 413,
+   "unit": "ng/dL",
+   "label": "Typical testosterone range by age, men 20 to 44: 25 to 29, low",
+   "source": "Zhu 2022",
+   "sources": [
+    "Zhu 2022"
+   ],
+   "page": "/testosterone-levels-by-age"
+  },
+  {
+   "id": "testosterone-by-age-zhu#25 to 29, high",
+   "v": 575,
+   "unit": "ng/dL",
+   "label": "Typical testosterone range by age, men 20 to 44: 25 to 29, high",
+   "source": "Zhu 2022",
+   "sources": [
+    "Zhu 2022"
+   ],
+   "page": "/testosterone-levels-by-age"
+  },
+  {
+   "id": "testosterone-by-age-zhu#30 to 34, low",
+   "v": 359,
+   "unit": "ng/dL",
+   "label": "Typical testosterone range by age, men 20 to 44: 30 to 34, low",
+   "source": "Zhu 2022",
+   "sources": [
+    "Zhu 2022"
+   ],
+   "page": "/testosterone-levels-by-age"
+  },
+  {
+   "id": "testosterone-by-age-zhu#30 to 34, high",
+   "v": 498,
+   "unit": "ng/dL",
+   "label": "Typical testosterone range by age, men 20 to 44: 30 to 34, high",
+   "source": "Zhu 2022",
+   "sources": [
+    "Zhu 2022"
+   ],
+   "page": "/testosterone-levels-by-age"
+  },
+  {
+   "id": "testosterone-by-age-zhu#35 to 39, low",
+   "v": 352,
+   "unit": "ng/dL",
+   "label": "Typical testosterone range by age, men 20 to 44: 35 to 39, low",
+   "source": "Zhu 2022",
+   "sources": [
+    "Zhu 2022"
+   ],
+   "page": "/testosterone-levels-by-age"
+  },
+  {
+   "id": "testosterone-by-age-zhu#35 to 39, high",
+   "v": 478,
+   "unit": "ng/dL",
+   "label": "Typical testosterone range by age, men 20 to 44: 35 to 39, high",
+   "source": "Zhu 2022",
+   "sources": [
+    "Zhu 2022"
+   ],
+   "page": "/testosterone-levels-by-age"
+  },
+  {
+   "id": "testosterone-by-age-zhu#40 to 44, low",
+   "v": 350,
+   "unit": "ng/dL",
+   "label": "Typical testosterone range by age, men 20 to 44: 40 to 44, low",
+   "source": "Zhu 2022",
+   "sources": [
+    "Zhu 2022"
+   ],
+   "page": "/testosterone-levels-by-age"
+  },
+  {
+   "id": "testosterone-by-age-zhu#40 to 44, high",
+   "v": 473,
+   "unit": "ng/dL",
+   "label": "Typical testosterone range by age, men 20 to 44: 40 to 44, high",
+   "source": "Zhu 2022",
+   "sources": [
+    "Zhu 2022"
+   ],
+   "page": "/testosterone-levels-by-age"
+  },
+  {
+   "id": "testosterone-range-men-women-by-age#Women, 18 to 39, low",
+   "v": 8,
+   "unit": "ng/dL",
+   "label": "Normal testosterone range by age, men vs women: Women, 18 to 39, low",
+   "source": "Penn State Health",
+   "sources": [
+    "Penn State Health"
+   ],
+   "page": "/testosterone-men-vs-women"
+  },
+  {
+   "id": "testosterone-range-men-women-by-age#Women, 18 to 39, high",
+   "v": 50,
+   "unit": "ng/dL",
+   "label": "Normal testosterone range by age, men vs women: Women, 18 to 39, high",
+   "source": "Penn State Health",
+   "sources": [
+    "Penn State Health"
+   ],
+   "page": "/testosterone-men-vs-women"
+  },
+  {
+   "id": "testosterone-time-of-day#7 am, low",
+   "v": 600,
+   "unit": "ng/dL",
+   "label": "Mean testosterone by time of blood draw, men under 45: 7 am, low",
+   "source": "Welliver 2014, NEJM Journal Watch",
+   "sources": [
+    "Welliver 2014, NEJM Journal Watch"
+   ],
+   "page": "/testosterone-levels-throughout-the-day"
+  },
+  {
+   "id": "testosterone-time-of-day#2 pm, low",
+   "v": 400,
+   "unit": "ng/dL",
+   "label": "Mean testosterone by time of blood draw, men under 45: 2 pm, low",
+   "source": "Welliver 2014, NEJM Journal Watch",
+   "sources": [
+    "Welliver 2014, NEJM Journal Watch"
+   ],
+   "page": "/testosterone-levels-throughout-the-day"
+  },
+  {
+   "id": "testosterone-time-of-day#2 pm, high",
+   "v": 450,
+   "unit": "ng/dL",
+   "label": "Mean testosterone by time of blood draw, men under 45: 2 pm, high",
+   "source": "Welliver 2014, NEJM Journal Watch",
+   "sources": [
+    "Welliver 2014, NEJM Journal Watch"
+   ],
+   "page": "/testosterone-levels-throughout-the-day"
+  },
+  {
+   "id": "testosterone-decline-over-time#First measurement, Men 15 to 39, mean, 1999 vs 2016",
+   "v": 605,
+   "unit": "ng/dL",
+   "label": "Testosterone in US men, first and last measurement: First measurement, Men 15 to 39, mean, 1999 vs 2016",
+   "source": "Lokeshwar 2020, AUA press release 2020, Travison 2007, Platz 2019",
+   "sources": [
+    "Lokeshwar 2020, AUA press release 2020, Travison 2007, Platz 2019"
+   ],
+   "page": "/testosterone-levels-over-time"
+  },
+  {
+   "id": "testosterone-decline-over-time#Last measurement, Men 15 to 39, mean, 1999 vs 2016",
+   "v": 451,
+   "unit": "ng/dL",
+   "label": "Testosterone in US men, first and last measurement: Last measurement, Men 15 to 39, mean, 1999 vs 2016",
+   "source": "Lokeshwar 2020, AUA press release 2020, Travison 2007, Platz 2019",
+   "sources": [
+    "Lokeshwar 2020, AUA press release 2020, Travison 2007, Platz 2019"
+   ],
+   "page": "/testosterone-levels-over-time"
+  },
+  {
+   "id": "low-testosterone-prevalence#Boston Area Community Health Survey, 2007",
+   "v": 5.6,
+   "unit": "%",
+   "label": "Prevalence of low testosterone by study: Boston Area Community Health Survey, 2007",
+   "source": "Mulligan 2006, Araujo 2007, EMAS follow-up analysis, 2012",
+   "sources": [
+    "Mulligan 2006, Araujo 2007, EMAS follow-up analysis, 2012"
+   ],
+   "page": "/low-testosterone-statistics"
+  }
+ ],
+ "sources": [
+  "Travison 2017",
+  "Zhu 2022",
+  "Penn State Health",
+  "Welliver 2014, NEJM Journal Watch",
+  "Lokeshwar 2020, AUA press release 2020, Travison 2007, Platz 2019",
+  "Mulligan 2006, Araujo 2007, EMAS follow-up analysis, 2012"
+ ]
+}

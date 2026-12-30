@@ -3,7 +3,7 @@
   "slug": "/testosterone-levels-by-country",
   "title": "Testosterone Levels by Country: What Was Actually Measured",
   "h1": "Testosterone Levels by Country",
-  "metaDescription": "Only one large study measured testosterone the same way in several countries. Older men in Hong Kong and Japan scored 16% higher.",
+  "metaDescription": "Few studies measured testosterone the same way across countries. Older men in Hong Kong and Japan scored 16% higher than in Sweden, Tobago and the US.",
   "shortAnswer": "No measured ranking of all countries exists. The largest like-for-like comparison tested 5,003 men aged 65 and older in 5 countries with the same lab method. Men in Hong Kong and Japan had age-adjusted total testosterone 16% higher than men in Sweden, Tobago and the United States.",
   "plainWords": "Country lists found online usually mix studies that used different lab tests, ages and times of day. When four US and European cohorts were calibrated to one CDC reference method, much of the apparent difference between them came from the lab method. Asian men living in the United States did not show the higher levels seen in Hong Kong and Japan.",
   "faq": [
@@ -90,17 +90,17 @@
   "pills": [
     {
       "value": "5,003",
-      "label": "men",
+      "label": "men aged 65 and older",
       "source": "Orwoll 2010"
     },
     {
       "value": "5",
-      "label": "countries",
+      "label": "countries, one lab method",
       "source": "Orwoll 2010"
     },
     {
       "value": "16%",
-      "label": "higher in Hong Kong and Japan",
+      "label": "higher in Hong Kong and Japan than in Sweden, Tobago and the US, men 65 and older",
       "source": "Orwoll 2010"
     },
     {
@@ -108,5 +108,6 @@
       "label": "average BMI in Hong Kong and Japan vs the other groups; after adjustment for BMI, total testosterone was similar",
       "source": "Orwoll 2010"
     }
-  ]
+  ],
+  "ogText": "Five countries, one lab method: men 65 and older in Hong Kong and Japan scored 16% higher than in Sweden, Tobago and the US."
 }

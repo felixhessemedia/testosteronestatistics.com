@@ -6,7 +6,20 @@
   "metaDescription": "About 50% of white men have pattern hair loss by 50 and 80% by 70. Blood testosterone levels do not predict who goes bald.",
   "shortAnswer": "Not by its level in the blood. A German population study of 373 men found no significant link between measured sex hormones and hair loss. Balding depends on how sensitive hair follicles are to androgens, and about 80% of the tendency to bald is inherited.",
   "plainWords": "Testosterone is turned into DHT in the body, and DHT shrinks hair follicles in men who carry the genes for it. Men with more testosterone are not more likely to go bald. The medicine finasteride works by blocking the enzyme that makes DHT.",
-  "faq": [],
+  "faq": [
+    {
+      "q": "Does high testosterone cause baldness?",
+      "a": "Not by its level in the blood. In a German population study of 373 men, neither total nor free testosterone was significantly linked to hair loss. What counts is how strongly the hair follicles react to DHT, the hormone the body makes from testosterone, and that is largely inherited."
+    },
+    {
+      "q": "How common is male pattern hair loss?",
+      "a": "About 50% of white men have it by age 50 and about 80% by 70. In a random sample of 1,390 Australian men, 31% of those aged 40 to 55 and 53% of those aged 65 to 69 had crown or full baldness."
+    },
+    {
+      "q": "Does testosterone therapy cause hair loss?",
+      "a": "The AndroGel labels list hair loss among the reported side effects. In a 180-day trial of AndroGel 1% it was reported as possibly related to the gel in 1% of 77 men on 50 mg a day, none of 40 men on 75 mg and 1% of 78 men on 100 mg. The trial compared the gel with a testosterone patch, not with a placebo."
+    }
+  ],
   "sources": [
     {
       "label": "JAMA Dermatology cohort study (SHIP-TREND)",
@@ -23,6 +36,10 @@
     {
       "label": "Severi 2003, British Journal of Dermatology (Australian study of 1,390 men)",
       "url": "https://pubmed.ncbi.nlm.nih.gov/14674898/"
+    },
+    {
+      "label": "AndroGel 1% label (DailyMed)",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=f4e8fc4e-d6ba-2783-e053-2a95a90a7ae7"
     }
   ],
   "tables": [

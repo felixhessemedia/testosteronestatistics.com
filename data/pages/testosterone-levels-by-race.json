@@ -4,9 +4,9 @@
   "updated": "2026-12-22",
   "title": "Testosterone Levels by Race and Ethnicity (US Data)",
   "h1": "Testosterone Levels by Race and Ethnicity",
-  "metaDescription": "Median testosterone by race and age in US national data. The groups are closest at 60 and older; lean, healthy men score higher in most groups.",
+  "metaDescription": "Median testosterone by race and age, US national data 1999 to 2004. The groups are closest at 60 and older; lean, healthy men score higher in most groups.",
   "shortAnswer": "In US national data from 1999 to 2004, non-Hispanic Black men aged 20 to 39 had a median of 644 ng/dL, Mexican-American men 545 ng/dL and non-Hispanic white men 520 ng/dL. By age 60 and older the medians were close: 426, 398 and 385 ng/dL.",
-  "plainWords": "Health and body weight also move the numbers: lean men without these health conditions generally scored above the median for their group, though not in every age band. In the earlier survey from 1988 to 1991 the groups were much closer, with medians of 604 (white), 623 (Black) and 584 ng/dL (Mexican-American) at ages 20 to 39. A second analysis of that survey (Rohrmann 2007; 1,413 men aged 20 and older, adjusted for age, body fat, alcohol, smoking and activity) put the averages at 511 (white), 529 (Black) and 548 ng/dL (Mexican-American). Estimated free testosterone differed less: at ages 20 to 39 in 1999 to 2004, medians were 0.12 to 0.14 ng/mL across the three groups.",
+  "plainWords": "Health and body weight also move the numbers: lean men (BMI under 25, waist under 102 cm) without diabetes, heart attack, heart failure, stroke or cancer generally scored above the median for their group, though not in every age band. In the earlier survey from 1988 to 1991 the groups were much closer, with medians of 604 (white), 623 (Black) and 584 ng/dL (Mexican-American) at ages 20 to 39. A second analysis of that survey (Rohrmann 2007; 1,413 men aged 20 and older, adjusted for age, body fat, alcohol, smoking and activity) put the averages at 511 (white), 529 (Black) and 548 ng/dL (Mexican-American); the difference between Black and white men was not significant, while Mexican-American men had significantly higher levels. Estimated free testosterone differed less: at ages 20 to 39 in 1999 to 2004, medians were 0.12 to 0.14 ng/mL across the three groups.",
   "sources": [
     {
       "label": "Platz 2019, J Endocr Soc",
@@ -15,6 +15,10 @@
     {
       "label": "Rohrmann 2007, JCEM",
       "url": "https://pubmed.ncbi.nlm.nih.gov/17456570/"
+    },
+    {
+      "label": "Orwoll 2010, JCEM",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3050097"
     }
   ],
   "tables": [
@@ -100,6 +104,20 @@
       "value": "385 to 426 ng/dL",
       "label": "medians of all three groups at 60 and older",
       "source": "Platz 2019"
+    }
+  ],
+  "faq": [
+    {
+      "q": "Which race has the highest testosterone?",
+      "a": "It depends on the survey. In US data from 1999 to 2004, non-Hispanic Black men had the highest medians at every age: 644 ng/dL at 20 to 39, 583 at 40 to 59 and 426 at 60 and older. In the survey of 1988 to 1991 the adjusted average was highest in Mexican-American men, at 548 ng/dL."
+    },
+    {
+      "q": "Do Black men have more testosterone than white men?",
+      "a": "In one US survey the median was higher, 644 against 520 ng/dL at ages 20 to 39 (1999 to 2004). In the survey before it the adjusted averages, 529 and 511 ng/dL, did not differ significantly. By age 60 and older the medians were 426 and 385 ng/dL."
+    },
+    {
+      "q": "What about Asian men?",
+      "a": "These two surveys give no separate figure. In a study of men aged 65 and older, Asian men in the US had an age-adjusted average of 441 ng/dL, against 454 ng/dL for white and 471 ng/dL for Black men, while men in Hong Kong and Japan had 529 and 520 ng/dL: see <a href=\"/testosterone-levels-by-country\">testosterone levels by country</a>."
     }
   ]
 }

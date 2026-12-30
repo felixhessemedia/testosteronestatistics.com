@@ -43,6 +43,7 @@
       ]
     }
   ],
+  "kind": "US national survey",
   "meta": "Reference intervals (about 2.5th to 97.5th percentile), NHANES 2013 to 2016",
   "decimals": 1
 }

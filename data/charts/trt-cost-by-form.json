@@ -37,18 +37,22 @@
         {
           "label": "Brand gel (AndroGel and similar)",
           "low": 400,
-          "high": 700,
+          "high": 1100,
+          "over": true,
           "cite": "t0r2c1"
         },
         {
-          "label": "Oral capsules (Jatenzo), up to over 1,000",
+          "label": "Oral capsules (Jatenzo)",
           "low": 400,
           "high": 1000,
+          "over": true,
           "cite": "t0r4c1"
         }
       ]
     }
   ],
+  "kind": "Price guides",
   "meta": "Reported prices in US dollars, price guides 2026; pellets are priced per insertion and not shown",
+  "note": "+ means the guides name prices above this amount.",
   "orient": "h"
 }

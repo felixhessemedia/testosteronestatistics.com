@@ -235,7 +235,8 @@
         "bioavailable testosterone",
         "testosterone ng/dl to nmol/l"
       ],
-      "note": "Best opening on the site: KD 9, CPC 2.50 USD, plus testosterone calculator (1,000) and bioavailable testosterone (1,600). Needs the free-testosterone tool, which is off until the Vermeulen constants are verified."
+      "note": "Best opening on the site: KD 9, CPC 2.50 USD, plus testosterone calculator (1,000) and bioavailable testosterone (1,600). Since 2026-12-23 the page has the free-testosterone tool (formula of Vermeulen 1999, constants verified in two later studies), a worked-example table and an FAQ; title and H1 carry the keyword.",
+      "dataHeading": "Bioavailable and free testosterone at different SHBG levels"
     },
     {
       "slug": "/what-is-a-good-testosterone-level",
@@ -684,7 +685,7 @@
       "slug": "/does-testosterone-make-you-aggressive",
       "status": "live",
       "prio": 2,
-      "category": "Comparisons",
+      "category": "Effects of testosterone",
       "keyword": "does testosterone make you aggressive",
       "volume": 150,
       "kd": 25,

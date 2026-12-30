@@ -199,12 +199,12 @@
   "pills": [
     {
       "value": "22.7 ng/dL",
-      "label": "midcycle mean, LC-MS/MS",
+      "label": "midcycle mean, 14 women, LC-MS/MS",
       "source": "Rothman 2011"
     },
     {
       "value": "15.4 ng/dL",
-      "label": "early follicular, days 1 to 5",
+      "label": "early follicular (days 1 to 5), 14 women",
       "source": "Rothman 2011"
     },
     {

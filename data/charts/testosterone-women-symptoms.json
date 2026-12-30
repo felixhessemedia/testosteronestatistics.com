@@ -33,5 +33,7 @@
       ]
     }
   ],
-  "meta": "Total testosterone by symptom group, reproductive-age women seen at one endocrinology clinic"
+  "kind": "Clinical study",
+  "meta": "Total testosterone by symptom group, reproductive-age women seen at one endocrinology clinic",
+  "decimals": 1
 }

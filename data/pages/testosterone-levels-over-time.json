@@ -4,13 +4,13 @@
   "updated": "2026-12-22",
   "title": "Testosterone Levels Over Time: Are They Declining?",
   "h1": "Testosterone Levels in Men Over Time",
-  "metaDescription": "Average testosterone in young US men fell from 605 to 451 ng/dL between 1999 and 2016. See every long-term study in one table.",
-  "shortAnswer": "Two large studies measured a fall, a third did not. In US men aged 15 to 39, the mean dropped from 605 ng/dL in 1999 to 2000 to 451 ng/dL in 2015 to 2016, about 25%. In Boston-area men aged 45 to 79, age-matched levels fell 1.2% per year between 1987 and 2004. A comparison of US surveys from 1988 to 1991 and 1999 to 2004 found no decline after adjustment for age, weight and other factors.",
-  "plainWords": "A 60-year-old measured in the 2000s had less testosterone than a 60-year-old measured in the 1980s. In that Boston study, changes in obesity, smoking and health did not explain the fall, and in young US men the drop also shows up in men with normal BMI. Lab methods changed over these years, which adds uncertainty. Claims of a 50% drop are not supported by these studies.",
+  "metaDescription": "Average testosterone in young US men fell from 605 to 451 ng/dL between 1999 and 2016. See long-term studies from the US, Denmark and Finland in one table.",
+  "shortAnswer": "Two large US studies measured a fall, a third did not. In US men aged 15 to 39, the mean dropped from 605 ng/dL in 1999 to 2000 to 451 ng/dL in 2015 to 2016, about 25%. In Boston-area men aged 45 to 79, age-matched levels fell 1.2% per year between 1987 and 2004. A comparison of US surveys from 1988 to 1991 and 1999 to 2004 found no decline after adjustment for age, weight and other factors.",
+  "plainWords": "In Boston, a 60-year-old measured in the 2000s had less testosterone than a 60-year-old measured in the 1980s. Changes in obesity, smoking and health did not explain that fall, and in young US men the drop also shows up in men with normal BMI. Surveys from Denmark and Finland also found lower levels in men born later; in the Danish surveys the difference was no longer significant once body mass index was taken into account, in the Finnish ones it was. Lab methods changed over these years. In young US men the mean fell from 567 to 425 ng/dL between 2003 to 2004 and 2011 to 2012, when the lab test changed, and then rose to 451; the authors call the tests comparable. Claims of a 50% drop are not supported by these studies.",
   "faq": [
     {
       "q": "Why is testosterone declining?",
-      "a": "The cause is not settled. In the Boston study, changes in obesity, smoking and health did not explain the fall."
+      "a": "The cause is not settled. In the Boston study, changes in obesity, smoking and health did not explain the fall. In Danish surveys the difference between birth cohorts was no longer significant after adjustment for body mass index; in Finnish surveys it was."
     },
     {
       "q": "What was the average in the 1980s?",
@@ -41,6 +41,14 @@
     {
       "label": "Nyante 2012",
       "url": "https://pubmed.ncbi.nlm.nih.gov/22150314/"
+    },
+    {
+      "label": "Andersson 2007, JCEM (Denmark)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/17895324/"
+    },
+    {
+      "label": "Perheentupa 2013, European Journal of Endocrinology (Finland)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/23161753/"
     }
   ],
   "tables": [
@@ -70,7 +78,7 @@
           "Travison 2007",
           "1,532 Boston-area men, 45 to 79",
           "1987 to 2004",
-          "Median 501 to 435 to 391 ng/dL across three waves of the same ageing cohort (not age-matched)"
+          "Median 501 to 435 to 391 ng/dL across three waves of the same aging cohort (not age-matched)"
         ],
         [
           "Travison 2007",
@@ -89,6 +97,18 @@
           "2,315 US men, 20 and older",
           "1988 to 1991 vs 1999 to 2004",
           "No significant change after adjustment for age, weight and other factors (minus 3 ng/dL, p = 0.75)"
+        ],
+        [
+          "Andersson 2007",
+          "5,350 blood samples from Danish men, four surveys",
+          "1982 to 2001",
+          "Lower in men of the same age who were born later; not significant after adjustment for BMI; free testosterone unchanged"
+        ],
+        [
+          "Perheentupa 2013",
+          "3,271 Finnish men, 25 to 74, three surveys",
+          "1972 to 2002",
+          "Men aged 60 to 69: 21.9 nmol/L (632 ng/dL) if born 1913 to 1922, 13.8 nmol/L (398 ng/dL) if born 1942 to 1951; still significant after adjustment for BMI"
         ]
       ]
     }

@@ -33,7 +33,7 @@
     "pmcid": "PMC6735742",
     "type": "Cross-sectional analysis of NHANES III (1988–1991) and continuous NHANES (1999–2004)",
     "accessed": "2026-12-15",
-    "verified": "Checked 2026-12-15: full text read (PMC6735742): medians 5.42, 4.45 and 3.92 ng/mL with 25th–75th percentiles (continuous NHANES, ages 20–39, 40–59, 60+) and 5.99, 4.86, 4.35 ng/mL (NHANES III), Tables 1 and 3 by race (white 5.20/4.38/3.85, Black 6.44/5.83/4.26, Mexican-American 5.45/4.33/3.98 ng/mL), free testosterone 0.12 (0.10–0.14), 0.09 (0.07–0.11) and 0.06 (0.05–0.08) ng/mL."
+    "verified": "Checked 2026-12-15: full text read (PMC6735742): medians 5.42, 4.45 and 3.92 ng/mL with 25th–75th percentiles (continuous NHANES, ages 20–39, 40–59, 60+) and 5.99, 4.86, 4.35 ng/mL (NHANES III), Tables 1 and 3 by race (white 5.20/4.38/3.85, Black 6.44/5.83/4.26, Mexican-American 5.45/4.33/3.98 ng/mL), free testosterone 0.12 (0.10–0.14), 0.09 (0.07–0.11) and 0.06 (0.05–0.08) ng/mL. Checked 2026-12-23: the corrigendum (10.1210/jendso/bvz021) was read: it only renumbers Figures 1 to 4; no value changes."
   },
   "https://pubmed.ncbi.nlm.nih.gov/17456570/": {
     "authors": "Rohrmann S, Nelson WG, Rifai N, et al.",
@@ -68,7 +68,7 @@
     "pmcid": "PMC6920068",
     "type": "Structured review of 50 testosterone booster supplements",
     "accessed": "2026-12-16",
-    "verified": "Checked 2026-12-16: full text read (PMC6920068): the first 50 products of a Google search, 90% claimed to boost testosterone, 24.8% of the ingredients had data showing an increase, no data for 61.5%; 8.3 ingredients per product. Table 2 counts components in 45 supplements (zinc in 29, vitamin B6 in 20, vitamin B12 in 7). The percentages of the RDA (1,291% for vitamin B12, 807.6% for B6, 272% for zinc) are the median dose among the products that contain the nutrient (Table 4), not the median of all products."
+    "verified": "Checked 2026-12-16: full text read (PMC6920068): the first 50 products of a Google search, 90% claimed to boost testosterone, 24.8% of the ingredients had data showing an increase, no data for 61.5%; 8.3 ingredients per product. Table 2 counts components in 45 supplements (zinc in 29, vitamin B6 in 20, vitamin B12 in 7). The percentages of the RDA (1,291% for vitamin B12, 807.6% for B6, 272% for zinc) are the median dose among the products that contain the nutrient (Table 4), not the median of all products. Checked 2026-12-23, full text: 13 products reached or exceeded the upper intake level: 2 for zinc (40 mg), 2 for vitamin B3 (35 mg) and 9 for magnesium (350 mg)."
   },
   "https://pubmed.ncbi.nlm.nih.gov/37697053/": {
     "authors": "Morgado A, Tsampoukas G, Sokolakis I, et al.",
@@ -137,7 +137,7 @@
     "pmcid": "PMC4658772",
     "type": "Randomized placebo-controlled trial",
     "accessed": "2026-12-15",
-    "verified": "Checked 2026-12-15: abstract (PubMed): 57 men, 8 weeks of resistance training with ashwagandha or placebo; testosterone rose more with ashwagandha (96.2 versus 18.0 ng/dL). Checked 2026-12-16: full text (PMC4658772): extract (KSM-66) supplied by Shri Kartikeya Pharma and Ixoreal BioMed."
+    "verified": "Checked 2026-12-15: abstract (PubMed): 57 men, 8 weeks of resistance training with ashwagandha or placebo; testosterone rose more with ashwagandha (96.2 versus 18.0 ng/dL). Checked 2026-12-16: full text (PMC4658772): extract (KSM-66) supplied by Shri Kartikeya Pharma and Ixoreal BioMed. Checked 2026-12-23, full text: 57 men randomized, 50 completed; 300 mg root extract twice a day."
   },
   "https://pmc.ncbi.nlm.nih.gov/articles/PMC12020143/": {
     "authors": "Lak M, Forbes SC, Ashtary-Larky D, et al.",
@@ -246,7 +246,7 @@
     "pmid": "26763163",
     "type": "Systematic review and meta-analysis of observational studies",
     "accessed": "2026-12-15",
-    "verified": "Checked 2026-12-15: abstract (PubMed 26763163): 22 studies, 13,317 men; smokers had about 1.53 nmol/L higher total testosterone. Full text not read."
+    "verified": "Checked 2026-12-15: abstract (PubMed 26763163): 22 studies, 13,317 men; smokers had about 1.53 nmol/L higher total testosterone. Full text not read. Checked 2026-12-23, abstract: in 6 studies of 6,089 women smoking was not clearly associated with testosterone (0.11 nmol/L, 95% CI −0.08 to 0.30); cotinine inhibits testosterone breakdown; the authors call for studies of e-cigarettes and nicotine replacement."
   },
   "https://pmc.ncbi.nlm.nih.gov/articles/PMC7950239": {
     "authors": "Liu Q, Peng X, Gu Y, et al.",
@@ -270,7 +270,7 @@
     "pmcid": "PMC5817427",
     "type": "Cross-sectional analysis of a population cohort (SHIP-TREND), research letter",
     "accessed": "2026-12-15",
-    "verified": "Checked 2026-12-15: full text read (PMC5817427): LC-MS/MS-measured sex hormones showed no significant association with hair loss or the Norwood-Hamilton stage in 373 men (cross-sectional; total testosterone and Norwood-Hamilton scale: odds ratio 1.24, 95% CI 0.93-1.65)."
+    "verified": "Checked 2026-12-15: full text read (PMC5817427): LC-MS/MS-measured sex hormones showed no significant association with hair loss or the Norwood-Hamilton stage in 373 men (cross-sectional; total testosterone and Norwood-Hamilton scale: odds ratio 1.24, 95% CI 0.93-1.65). Checked 2026-12-23: the panel covered total and free testosterone, androstenedione, DHEAS and the estradiol-to-testosterone ratio, not DHT; the one difference between men with and without hair loss was a lower DHEAS (P = .001)."
   },
   "https://www.ncbi.nlm.nih.gov/books/NBK430924/": {
     "authors": "Ho CH, Sood T, Zito PM",
@@ -370,7 +370,7 @@
     "pmid": "41528735",
     "type": "Systematic review and meta-analysis",
     "accessed": "2026-12-15",
-    "verified": "Checked 2026-12-15: abstract (PubMed 41528735): PCOS prevalence 12.1% with the Rotterdam criteria and 7.9% with the NIH criteria in adult women. The publisher page blocks automated access; full text not read."
+    "verified": "Checked 2026-12-15: abstract (PubMed 41528735): PCOS prevalence 12.1% with the Rotterdam criteria and 7.9% with the NIH criteria in adult women. Checked 2026-12-23, abstract (PubMed): 92 studies with 157,181 participants pooled; by WHO region with the Rotterdam criteria: Eastern Mediterranean 15.1% (11.1–19.7), South-East Asia 14.3% (5.8–25.9), Europe 11.7% (5.1–20.3), the Americas 10.5% (3.0–21.7), Western Pacific 9.1% (6.2–12.5), no data from Africa; P = 0.022 between regions; I² 98.8%; certainty of evidence very low to low. The publisher page blocks automated access; full text not read."
   },
   "https://www.who.int/news-room/fact-sheets/detail/polycystic-ovary-syndrome": {
     "authors": "World Health Organization",
@@ -424,7 +424,7 @@
     "pmid": "32081788",
     "type": "Cross-sectional analysis of NHANES 1999–2016 (4,045 adolescent and young adult men)",
     "accessed": "2026-12-16",
-    "verified": "Checked 2026-12-16: abstract (PubMed): 4,045 men; mean testosterone lower in 2011–2016 than in 1999–2000; the 20% prevalence of testosterone deficiency in adolescent and young adult men is the opening background sentence of the abstract, without definition, data or reference (it is not a result of the study). The age range 15–39 and the means 605 to 451 ng/dL (and 665 to 529 ng/dL at normal BMI) were read in the AUA press release (archived copy); 605 to 451 ng/dL is also cited in a 2026 review (Fraile-Martínez et al., Int J Mol Sci, PMC12841019)."
+    "verified": "Checked 2026-12-16: abstract (PubMed): 4,045 men; mean testosterone lower in 2011–2016 than in 1999–2000; the 20% prevalence of testosterone deficiency in adolescent and young adult men is the opening background sentence of the abstract, without definition, data or reference (it is not a result of the study). The age range 15–39 and the means 605 to 451 ng/dL (and 665 to 529 ng/dL at normal BMI) were read in the AUA press release (archived copy); 605 to 451 ng/dL is also cited in a 2026 review (Fraile-Martínez et al., Int J Mol Sci, PMC12841019). The means of the single survey cycles come from the congress abstract MP78-01 of the same group, printed in the AUA press release."
   },
   "https://web.archive.org/web/20231014001731/https://www.auanet.org/press-center/studies-highlight-key-relationships-between-lifestyle-sexual-health": {
     "authors": "American Urological Association",
@@ -433,7 +433,7 @@
     "container": "AUA press release, May 2020 (archived copy of 14 October 2023; the original address no longer works)",
     "type": "Press release",
     "accessed": "2026-12-15",
-    "verified": "Checked 2026-12-15: archived copy read: mean testosterone 605.39 ng/dL (1999–2000) and 451.22 ng/dL (2015–2016) in men aged 15–39; 664.79 and 529.24 ng/dL at normal BMI; deficiency about 20% (Lokeshwar et al.)."
+    "verified": "Checked 2026-12-15: archived copy read: mean testosterone 605.39 ng/dL (1999–2000) and 451.22 ng/dL (2015–2016) in men aged 15–39; 664.79 and 529.24 ng/dL at normal BMI; deficiency about 20% (Lokeshwar et al.). Checked 2026-12-23: the page prints the congress abstract MP78-01 (Patel P, Fantus R, Lokeshwar S, et al.) with all five means: 605.39 (1999–2000), 567.44 (2003–2004), 424.96 (2011–2012), 431.76 (2013–2014) and 451.22 ng/dL (2015–2016); three assays were used, which “have shown comparable testosterone values”."
   },
   "https://pmc.ncbi.nlm.nih.gov/articles/PMC1569444": {
     "authors": "Mulligan T, Frick MF, Zuraw QC, Stemhagen A, McWhirter C",
@@ -456,7 +456,7 @@
     "pmid": "29601923",
     "type": "Clinical practice guideline",
     "accessed": "2026-12-15",
-    "verified": "Checked 2026-12-15: guideline abstract (PubMed). The 300 ng/dL cutoff is confirmed by a second source, the Dobs 2022 review (full text: “According to the AUA … 300 ng/dL”)."
+    "verified": "Checked 2026-12-15: guideline abstract (PubMed). The 300 ng/dL cutoff is confirmed by a second source, the Dobs 2022 review (full text: “According to the AUA … 300 ng/dL”). Checked 2026-12-23: the AUA lists the guideline of 2018 as reviewed and confirmed as valid in 2024."
   },
   "https://pmc.ncbi.nlm.nih.gov/articles/PMC6821450": {
     "authors": "Davis SR, Baber R, Panay N, et al.",
@@ -529,7 +529,7 @@
     "pmid": "20554979",
     "type": "Cross-sectional analysis of a population cohort (European Male Aging Study)",
     "accessed": "2026-12-15",
-    "verified": "Checked 2026-12-15: abstract (PubMed): 3,369 men aged 40–79; late-onset hypogonadism defined by three sexual symptoms plus total testosterone below 11 nmol/L (3.2 ng/mL). Full text not read. Checked again 2026-12-17 for /low-testosterone-symptoms, abstract (PubMed): random sample from eight European centres; poor morning erection, low sexual desire, erectile dysfunction, inability to perform vigorous activity, depression and fatigue related to testosterone; probabilities rose at 8.0–13.0 nmol/L (2.3–3.7 ng/mL) total testosterone; only the three sexual symptoms had a syndromic association; free testosterone criterion below 220 pmol/L (64 pg/mL)."
+    "verified": "Checked 2026-12-15: abstract (PubMed): 3,369 men aged 40–79; late-onset hypogonadism defined by three sexual symptoms plus total testosterone below 11 nmol/L (3.2 ng/mL). Full text not read. Checked again 2026-12-17 for /low-testosterone-symptoms, abstract (PubMed): random sample from eight European centres; poor morning erection, low sexual desire, erectile dysfunction, inability to perform vigorous activity, depression and fatigue related to testosterone; probabilities rose at 8.0–13.0 nmol/L (2.3–3.7 ng/mL) total testosterone; only the three sexual symptoms had a syndromic association; free testosterone criterion below 220 pmol/L (64 pg/mL). Checked 2026-12-23 for the calculator, abstract: free testosterone was calculated with Vermeulen’s formula."
   },
   "https://pmc.ncbi.nlm.nih.gov/articles/PMC9552794/figure/f0001": {
     "authors": "Dobs AS, Campbell KJ",
@@ -539,9 +539,9 @@
     "doi": "10.2147/IJGM.S364189",
     "pmid": "36238539",
     "pmcid": "PMC9552794",
-    "type": "Review with diagnostic algorithm",
+    "type": "Review with diagnostic algorithm; medical writing supported by Acerus Pharmaceuticals",
     "accessed": "2026-12-15",
-    "verified": "Checked 2026-12-15: full text read (PMC9552794): AUA cutoff 300 ng/dL, Endocrine Society 264 ng/dL (9.2 nmol/L); the EAU and ISSM guidelines use a 350 ng/dL cutoff (re-read 2026-12-16). Checked 2026-12-22 (full text): a footnote to Figure 1 calls for pituitary imaging in severe secondary hypogonadism, for example below 150 ng/dL."
+    "verified": "Checked 2026-12-15: full text read (PMC9552794): AUA cutoff 300 ng/dL, Endocrine Society 264 ng/dL (9.2 nmol/L); the EAU and ISSM guidelines use a 350 ng/dL cutoff (re-read 2026-12-16). Checked 2026-12-22 (full text): a footnote to Figure 1 calls for pituitary imaging in severe secondary hypogonadism, for example below 150 ng/dL. Checked 2026-12-23: Figure 1 is the diagnostic algorithm of the Endocrine Society guideline of 2018, adapted by permission."
   },
   "https://pubmed.ncbi.nlm.nih.gov/17698901": {
     "authors": "Araujo AB, Esche GR, Kupelian V, et al.",
@@ -680,8 +680,8 @@
     "title": "Testosterone Replacement Therapy Cost 2026",
     "container": "CoveredUSA, 19 September 2026",
     "type": "Price data (consumer price guide)",
-    "accessed": "2026-12-15",
-    "verified": "Checked 2026-12-15: page read: generic testosterone cypionate or enanthate injections 30–50 dollars a month at retail; generic gel 41–150 dollars a month."
+    "accessed": "2026-12-23",
+    "verified": "Checked 2026-12-15: page read: generic testosterone cypionate or enanthate injections 30–50 dollars a month at retail; generic gel 41–150 dollars a month. Checked 2026-12-23: page read again for brand gel: AndroGel “can list at $600 to $1,100 per bottle”, brand products “can run $600 to over $1,100 a month”."
   },
   "https://hauteliving.com/hautemd/costs/trt-cost": {
     "authors": "Haute Living",
@@ -732,7 +732,7 @@
     "pmcid": "PMC6396809",
     "type": "Cohort study of commercial insurance claims (research letter)",
     "accessed": "2026-12-15",
-    "verified": "Checked 2026-12-15: full text read (PMC6396809): 9,962,538 men aged 30 and older; use 0.52% (2002), 3.20% (2013) and 1.67% (2016), new users 0.28, 1.26 and 0.48%; relative fall 2013–2016 of 48% (established) and 62% (new users); use tripled 2001–2011; FDA safety bulletin 31 January 2014."
+    "verified": "Checked 2026-12-15: full text read (PMC6396809): 9,962,538 men aged 30 and older; use 0.52% (2002), 3.20% (2013) and 1.67% (2016), new users 0.28, 1.26 and 0.48%; relative fall 2013–2016 of 48% (established) and 62% (new users); use tripled 2001–2011; FDA safety bulletin 31 January 2014. Checked 2026-12-23: the text says that use tripled from 2001 to 2011, mostly in men without a clear indication."
   },
   "https://www.epicresearch.org/articles/after-nearly-a-decade-long-decrease-testosterone-prescribing-rates-rising-again": {
     "authors": "Bartelt K, et al.",
@@ -783,7 +783,7 @@
     "pmid": "14764747",
     "type": "Clinical case series (873 women with androgen excess, one US clinic)",
     "accessed": "2026-12-16",
-    "verified": "Checked 2026-12-16: abstract (PubMed): of 873 women with clinically evident androgen excess seen consecutively at one clinic, 82.0% had polycystic ovary syndrome; idiopathic hirsutism 4.7%, androgen-secreting tumours 0.2%. Source for the statement that PCOS is the condition most often behind high testosterone in women."
+    "verified": "Checked 2026-12-16: abstract (PubMed): of 873 women with clinically evident androgen excess seen consecutively at one clinic, 82.0% had polycystic ovary syndrome; idiopathic hirsutism 4.7%, androgen-secreting tumours 0.2%. Source for the statement that PCOS is the condition most often behind high testosterone in women. Checked 2026-12-23: nonclassic adrenal hyperplasia 1.6% (abstract)."
   },
   "https://pubmed.ncbi.nlm.nih.gov/22150314/": {
     "authors": "Nyante SJ, Graubard BI, Li Y, McQuillan GM, Platz EA, Rohrmann S, et al.",
@@ -884,8 +884,8 @@
     "title": "AndroGel 1.62% (testosterone gel) prescribing information",
     "container": "DailyMed, SPL version 131, effective 24 November 2026 (label revised 07/2026)",
     "type": "FDA-approved prescribing information (drug label)",
-    "verified": "Checked 2026-12-17: full label text read (set ID f4e8d29b-8707-4d47-e053-2a95a90aecee). TRAVERSE in 5,198 men aged 45–80 (section 6.1): MACE 7.0% vs 7.3%, hazard ratio 0.96 (0.78–1.17); nonfatal arrhythmias needing intervention 5.2% vs 3.3%, atrial fibrillation 3.5% vs 2.4%, acute kidney injury 2.3% vs 1.5%, adjudicated bone fracture 3.5% vs 2.5%; mean therapy about 22 months, follow-up 33 months, about 61% discontinued; venous thromboembolism 1.7% vs 1.2%, deep vein thrombosis 0.6% vs 0.5%, pulmonary embolism 0.9% vs 0.5% (5.3); systolic pressure +1.0 vs −0.5 mm Hg at 36 months (5.5). 182-day trial, 234 vs 40 men (Table 4): PSA increased 11.1%, emotional lability 2.6%, hypertension, hematocrit or hemoglobin increased and contact dermatitis 2.1% each, placebo 0%; 10.7% stopped for adverse reactions (17 for PSA); application-site reactions 2 of 234 (0.9%). 24-hour blood pressure +1.9/+1.3 mm Hg at week 16 (n = 169), +3.0/+2.2 in treated hypertension. Boxed warning on secondary exposure only. Section 8.3: reduced fertility in some men, impact “may be irreversible”; testicular atrophy and oligospermia identified during use. Second source: Lincoff 2023 abstract (MACE), Snyder 2024 abstract (fractures).",
-    "accessed": "2026-12-17"
+    "verified": "Checked 2026-12-17: full label text read (set ID f4e8d29b-8707-4d47-e053-2a95a90aecee). TRAVERSE in 5,198 men aged 45–80 (section 6.1): MACE 7.0% vs 7.3%, hazard ratio 0.96 (0.78–1.17); nonfatal arrhythmias needing intervention 5.2% vs 3.3%, atrial fibrillation 3.5% vs 2.4%, acute kidney injury 2.3% vs 1.5%, adjudicated bone fracture 3.5% vs 2.5%; mean therapy about 22 months, follow-up 33 months, about 61% discontinued; venous thromboembolism 1.7% vs 1.2%, deep vein thrombosis 0.6% vs 0.5%, pulmonary embolism 0.9% vs 0.5% (5.3); systolic pressure +1.0 vs −0.5 mm Hg at 36 months (5.5). 182-day trial, 234 vs 40 men (Table 4): PSA increased 11.1%, emotional lability 2.6%, hypertension, hematocrit or hemoglobin increased and contact dermatitis 2.1% each, placebo 0%; 10.7% stopped for adverse reactions (17 for PSA); application-site reactions 2 of 234 (0.9%). 24-hour blood pressure +1.9/+1.3 mm Hg at week 16 (n = 169), +3.0/+2.2 in treated hypertension. Boxed warning on secondary exposure only. Section 8.3: reduced fertility in some men, impact “may be irreversible”; testicular atrophy and oligospermia identified during use. Second source: Lincoff 2023 abstract (MACE), Snyder 2024 abstract (fractures). Checked 2026-12-23: still the current version (version 131 of 24 November 2026); limitation of use for age-related hypogonadism and contraindication for known or suspected prostate cancer unchanged.",
+    "accessed": "2026-12-23"
   },
   "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=ed7b5d41-7475-4c10-99b9-b62b3434ae60": {
     "authors": "Tolmar, Inc. (distributor); DailyMed, US National Library of Medicine",
@@ -893,8 +893,8 @@
     "title": "Jatenzo (testosterone undecanoate capsules) prescribing information",
     "container": "DailyMed, SPL version 16, effective 13 October 2026",
     "type": "FDA-approved prescribing information (drug label)",
-    "verified": "Checked 2026-12-17: full label text read (set ID ed7b5d41-7475-4c10-99b9-b62b3434ae60): 24-hour systolic/diastolic blood pressure +4.9/+2.5 mm Hg after 4 months (day 139, n = 135 of 166 monitored); +5.4/+3.2 mm Hg in men on antihypertensive therapy; average pressures had not plateaued at the end of the trial; boxed warning on blood pressure removed 03/2025. Second source: FDA class-wide labeling change of 28 February 2025 (blood pressure warning for all testosterone products).",
-    "accessed": "2026-12-17"
+    "verified": "Checked 2026-12-17: full label text read (set ID ed7b5d41-7475-4c10-99b9-b62b3434ae60): 24-hour systolic/diastolic blood pressure +4.9/+2.5 mm Hg after 4 months (day 139, n = 135 of 166 monitored); +5.4/+3.2 mm Hg in men on antihypertensive therapy; average pressures had not plateaued at the end of the trial; boxed warning on blood pressure removed 03/2025. Second source: FDA class-wide labeling change of 28 February 2025 (blood pressure warning for all testosterone products). Checked 2026-12-23: still the current version (version 16 of 13 October 2026); limitation of use for age-related hypogonadism and contraindication for known or suspected prostate cancer unchanged.",
+    "accessed": "2026-12-23"
   },
   "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=4b0b92e9-6d3c-a0e5-e1c7-342999f72580": {
     "authors": "Verity Pharmaceuticals, Inc. (manufactured for); DailyMed, US National Library of Medicine",
@@ -920,8 +920,8 @@
     "title": "Kyzatrex (testosterone undecanoate capsules) prescribing information",
     "container": "DailyMed, SPL version 24, effective 5 October 2026",
     "type": "FDA-approved prescribing information (drug label)",
-    "verified": "Checked 2026-12-17: full label text read (set ID 7f7167a7-2a25-47e2-acf5-33f499fce971): ambulatory monitoring in Study MRS-TU-2019EXT, systolic/diastolic blood pressure +1.7/+0.6 mm Hg after 4 months and +1.8/+0.6 mm Hg after 6 months; +3.4/+0.7 mm Hg in men on antihypertensive therapy; boxed warning on blood pressure increases removed 07/2025. Second source: FDA class-wide labeling change of 28 February 2025.",
-    "accessed": "2026-12-17"
+    "verified": "Checked 2026-12-17: full label text read (set ID 7f7167a7-2a25-47e2-acf5-33f499fce971): ambulatory monitoring in Study MRS-TU-2019EXT, systolic/diastolic blood pressure +1.7/+0.6 mm Hg after 4 months and +1.8/+0.6 mm Hg after 6 months; +3.4/+0.7 mm Hg in men on antihypertensive therapy; boxed warning on blood pressure increases removed 07/2025. Second source: FDA class-wide labeling change of 28 February 2025. Checked 2026-12-23: still the current version (version 24 of 5 October 2026); limitation of use for age-related hypogonadism and contraindication for known or suspected prostate cancer unchanged.",
+    "accessed": "2026-12-23"
   },
   "https://pmc.ncbi.nlm.nih.gov/articles/PMC8571812/": {
     "authors": "Wang Y",
@@ -1008,7 +1008,7 @@
     "pmid": "8654646",
     "type": "Prospective non-comparative contraceptive efficacy trial (WHO Task Force)",
     "accessed": "2026-12-17",
-    "verified": "Checked 2026-12-17: abstract (PubMed): 399 healthy fertile men in 15 centres in nine countries, weekly testosterone enanthate; 4 pregnancies in 49.5 person-years with oligozoospermia (0.1–3 million/mL), 8.1 per 100 person-years (95% CI 2.2–20.7); none in 230.4 person-years with azoospermia; 1.4 per 100 person-years combined (0.4–3.7); sperm output recovered after stopping and fertility was demonstrated in 33 couples. Full text not read. Second source: the reviews of McBride 2016 and Patel 2019 (full text) describe the WHO trials as showing reliable, reversible suppression."
+    "verified": "Checked 2026-12-17: abstract (PubMed): 399 healthy fertile men in 15 centres in nine countries, weekly testosterone enanthate; 4 pregnancies in 49.5 person-years with oligozoospermia (0.1–3 million/mL), 8.1 per 100 person-years (95% CI 2.2–20.7); none in 230.4 person-years with azoospermia; 1.4 per 100 person-years combined (0.4–3.7); sperm output recovered after stopping and fertility was demonstrated in 33 couples. Full text not read. Second source: the reviews of McBride 2016 and Patel 2019 (full text) describe the WHO trials as showing reliable, reversible suppression. Checked 2026-12-23: the correction (Fertil Steril 65(6):1267) was read: it replaces Table 4 (body measures and blood values: units and a footnote); the pregnancy rates cited here are unchanged."
   },
   "https://pubmed.ncbi.nlm.nih.gov/16650651/": {
     "authors": "Liu PY, Swerdloff RS, Christenson PD, Handelsman DJ, Wang C, Hormonal Male Contraception Summit Group",
@@ -1419,8 +1419,8 @@
     "pmid": "34585250",
     "pmcid": "PMC8600659",
     "type": "Cross-sectional study (2,935 young Danish men, 2008–2017)",
-    "accessed": "2026-12-17",
-    "verified": "Checked 2026-12-17: abstract (PubMed): 2,935 men, median age 19; highest sugar-sweetened beverage intake (median 1.1 servings, about 220 ml a day) vs none: 13.2 million/ml lower median sperm concentration, 28 million lower total count, 12 pg/ml lower inhibin B; total and free testosterone were measured, and the abstract names no association for them; authors note the cross-sectional design limits causal inference; no conflict of interest. Full text not read (PMC record without machine-readable body)."
+    "accessed": "2026-12-23",
+    "verified": "Checked 2026-12-17: abstract (PubMed): 2,935 men, median age 19; highest sugar-sweetened beverage intake (median 1.1 servings, about 220 ml a day) vs none: 13.2 million/ml lower median sperm concentration, 28 million lower total count, 12 pg/ml lower inhibin B; the abstract names no association for total or free testosterone; authors note the cross-sectional design limits causal inference; no conflict of interest. Checked 2026-12-23: full text read (PMC8600659): highest intake vs none: total testosterone +0.7 nmol/L (95% CI −0.2 to 1.5), p for trend 0.15."
   },
   "https://pubmed.ncbi.nlm.nih.gov/35545500/": {
     "authors": "Kiwitt-Cárdenas J, Arense-Gonzalo JJ, Mendiola-Olivares J, Adoamnei E, Torres-Cantero AM",
@@ -1575,7 +1575,7 @@
     "pmid": "9543161",
     "type": "Cross-sectional study with a sensitive immunoassay (34 healthy cycling women, 37 women with HIV)",
     "accessed": "2026-12-17",
-    "verified": "Checked 2026-12-17: abstract (PubMed): total testosterone by an antibody-based assay made more sensitive (detection limit 0.008 nmol/L), free testosterone by equilibrium dialysis; in healthy cycling women total and free testosterone did not differ between the follicular and luteal phases, with a modest rise 3 days before the LH peak; healthy women (n = 34) mean total testosterone 1.2 ± 0.7 nmol/L (34.3 ± 21.0 ng/dL), women with HIV (n = 37) 0.50 ± 0.32 nmol/L; free testosterone about 1.0% of total. US public funding (NIH). Full text not read."
+    "verified": "Checked 2026-12-17: abstract (PubMed): total testosterone by an antibody-based assay made more sensitive (detection limit 0.008 nmol/L), free testosterone by equilibrium dialysis; in healthy cycling women total and free testosterone did not differ between the follicular and luteal phases, with a modest rise 3 days before the LH peak; healthy women (n = 34) mean total testosterone 1.2 ± 0.7 nmol/L (34.3 ± 21.0 ng/dL), women with HIV (n = 37) 0.50 ± 0.32 nmol/L; free testosterone about 1.0% of total. US public funding (NIH). Full text not read. Checked 2026-12-23: PubMed lists an erratum (J Clin Endocrinol Metab 83(8):2959) that could not be opened; the figures cited here are those of the abstract, and its two units agree with each other (1.2 nmol/L is 34.6 ng/dL)."
   },
   "https://pmc.ncbi.nlm.nih.gov/articles/PMC12918223/": {
     "authors": "Salmi VM, Mikkonen RS, Löfberg IE, et al.",
@@ -1610,7 +1610,7 @@
     "pmid": "30136295",
     "type": "Narrative review",
     "accessed": "2026-12-17",
-    "verified": "Checked 2026-12-17: abstract (PubMed): in healthy men and women testosterone had a clear bimodal distribution, the lower end of the male range four- to fivefold higher than the upper end of the female range (men 8.8–30.9 nmol/L, women 0.4–2.0 nmol/L); women with polycystic ovary syndrome or congenital adrenal hyperplasia were above the female range but below the male range; people with 46,XY differences of sex development (5-alpha reductase type 2 deficiency, androgen insensitivity) had levels in the male range. Funding not stated in the abstract (PubMed: non-US government support). Full text not read. Second source: Handelsman 2018 (full text) pooled 7.7–29.4 nmol/L (men) and 0–1.7 nmol/L (women). Checked 2026-12-22: an erratum (10.1111/cen.14068) concerns Table 2, Figure 1 and the reference list; its full text could not be opened, the ranges cited here are those of the abstract."
+    "verified": "Checked 2026-12-17: abstract (PubMed): in healthy men and women testosterone had a clear bimodal distribution, the lower end of the male range four- to fivefold higher than the upper end of the female range (men 8.8–30.9 nmol/L, women 0.4–2.0 nmol/L); women with polycystic ovary syndrome or congenital adrenal hyperplasia were above the female range but below the male range; people with 46,XY differences of sex development (5-alpha reductase type 2 deficiency, androgen insensitivity) had levels in the male range. Funding not stated in the abstract (PubMed: non-US government support). Full text not read. Second source: Handelsman 2018 (full text) pooled 7.7–29.4 nmol/L (men) and 0–1.7 nmol/L (women). Checked 2026-12-23: the erratum (10.1111/cen.14068) was read at the publisher: it corrects Table 2 and Figure 1 for patients with 46,XY differences; the ranges of healthy men and women cited here are unchanged."
   },
   "https://uroweb.org/guidelines/sexual-and-reproductive-health/chapter/male-hypogonadism": {
     "authors": "Salonia A, Minhas S, Boeri L, et al. (EAU Sexual and Reproductive Health Guidelines Panel)",
@@ -1620,5 +1620,108 @@
     "type": "Clinical practice guideline",
     "accessed": "2026-12-17",
     "verified": "Checked 2026-12-17: full text read (web edition on uroweb.org, chapter 3 Male Hypogonadism, edition presented at the EAU Annual Congress, London 2026): summary of evidence “Total testosterone 12nmol/L (3.5ng/mL) represents a reliable threshold to diagnose LOH” (level of evidence 1a); strong recommendations to “Use 12nmol/L TT (3.5ng/mL) as a reliable threshold to diagnose late-onset hypogonadism (LOH)”, to measure total testosterone in the morning and fasting, and to repeat it on at least two separate occasions when below 12 nmol/L; diagnosis “based on specific signs and symptoms of androgen deficiency, together with consistently low serum testosterone levels” (1a). Second source: Dobs 2022 review (full text, PMC9552794): the EAU and ISSM guidelines use a 350 ng/dL cutoff."
+  },
+  "https://www.hhs.gov/press-room/fda-requests-updates-testosterone-therapy-labeling.html": {
+    "authors": "US Department of Health and Human Services; US Food and Drug Administration",
+    "year": "2026",
+    "title": "HHS Announces Requested Updates to Testosterone Therapy Product Labels",
+    "container": "HHS press release, 18 June 2026",
+    "type": "Regulatory announcement",
+    "accessed": "2026-12-23",
+    "verified": "Checked 2026-12-23: page read in the browser: the FDA requests label updates from all makers of testosterone products: removal of the limitation of use for age-related hypogonadism (required since 2015, “no longer warranted” after TRAVERSE), a contraindication “only in men with metastatic prostate cancer” and a revised warning on benign prostate enlargement; trial and epidemiologic data “have not generally shown an increased risk of prostate cancer”, but “important uncertainties remain because prostate cancer can take years to develop”. Second source: nine testosterone labels on DailyMed read the same day, all still with the earlier wording."
+  },
+  "https://www.endocrine.org/news-and-advocacy/news-room/2026/statement-on-testosterone-replacement-therapy": {
+    "authors": "Endocrine Society",
+    "year": "2026",
+    "title": "Statement on Testosterone Replacement Therapy",
+    "container": "Endocrine Society, 16 July 2026 (updated 9 September 2026)",
+    "type": "Professional society statement",
+    "accessed": "2026-12-23",
+    "verified": "Checked 2026-12-23: page read: at least two early-morning, fasting tests, “common clinical threshold near 300 ng/dL”; “The approach and definition of the diagnosis is the same for a man of any age”; insufficient evidence for population-level screening of men without symptoms; weight loss first when a BMI above 27 is the only cause; TRAVERSE: no meaningful increase in heart attack and stroke, roughly a 50% relative increase in pulmonary embolism, more bone fractures; long-term safety, including for prostate cancer, “remains unestablished”. The 300 ng/dL is also the cutoff of the AUA guideline of 2018."
+  },
+  "https://uroweb.org/guidelines/prostate-cancer/chapter/treatment": {
+    "authors": "EAU Prostate Cancer Guidelines Panel",
+    "year": "2026",
+    "title": "EAU Guidelines on Prostate Cancer, chapter 6: Treatment",
+    "container": "EAU Guidelines, edition presented at the EAU Annual Congress London 2026; EAU Guidelines Office, Arnhem, ISBN 978-94-92671-32-5",
+    "type": "Clinical practice guideline",
+    "accessed": "2026-12-23",
+    "verified": "Checked 2026-12-23: section 6.5.1.a read: castration level below 50 ng/dL (1.7 nmol/L), “defined more than 40 years ago”; mean value after surgical castration 15 ng/dL; “a preferred target level should be defined as below 20ng/dL (below 0.7 nmol/L)”; regulatory authorities and clinical trials still use below 50 ng/dL. Second source: Oefelein 2000 (abstract) for the 15 and 20 ng/dL."
+  },
+  "https://pubmed.ncbi.nlm.nih.gov/17895324/": {
+    "authors": "Andersson AM, Jensen TK, Juul A, et al.",
+    "year": "2007",
+    "title": "Secular decline in male testosterone and sex hormone binding globulin serum levels in Danish population surveys",
+    "container": "J Clin Endocrinol Metab 92(12):4696-705",
+    "doi": "10.1210/jc.2006-2633",
+    "pmid": "17895324",
+    "type": "Four Danish population surveys (1982–2001)",
+    "accessed": "2026-12-23",
+    "verified": "Checked 2026-12-23: abstract (PubMed): 5,350 male serum samples from four surveys (1982–1983, 1986–1987, 1991–1992, 1999–2001); lower testosterone and SHBG in men of the same age who were born later; no age-independent effect for calculated free testosterone; the change in testosterone was no longer significant after adjustment for body mass index, the change in SHBG was. Full text not read. Second source for a fall between birth cohorts: Perheentupa 2013 (Finland)."
+  },
+  "https://pubmed.ncbi.nlm.nih.gov/23161753/": {
+    "authors": "Perheentupa A, Mäkinen J, Laatikainen T, et al.",
+    "year": "2013",
+    "title": "A cohort effect on serum testosterone levels in Finnish men",
+    "container": "Eur J Endocrinol 168(2):227-33",
+    "doi": "10.1530/EJE-12-0288",
+    "pmid": "23161753",
+    "type": "Three Finnish population surveys (1972, 1977 and 2002)",
+    "accessed": "2026-12-23",
+    "verified": "Checked 2026-12-23: abstract (PubMed): 3,271 men aged 25–74; total and free testosterone lower in men of the same age who were born later; men aged 60–69: 21.9 nmol/L (born 1913–1922) and 13.8 nmol/L (born 1942–1951); the decreases remained significant after adjustment for BMI; the authors offer no explanation. Full text not read. Second source for a fall between birth cohorts: Andersson 2007 (Denmark)."
+  },
+  "https://pubmed.ncbi.nlm.nih.gov/1548337/": {
+    "authors": "Hartman ML, Veldhuis JD, Johnson ML, et al.",
+    "year": "1992",
+    "title": "Augmented growth hormone (GH) secretory burst frequency and amplitude mediate enhanced GH secretion during a two-day fast in normal men",
+    "container": "J Clin Endocrinol Metab 74(4):757-65",
+    "doi": "10.1210/jcem.74.4.1548337",
+    "pmid": "1548337",
+    "type": "Experimental study in nine normal men",
+    "accessed": "2026-12-23",
+    "verified": "Checked 2026-12-23: abstract (PubMed): nine normal men, blood every 5 minutes for 24 hours on a fed day and on the second day of a fast; 24-hour growth hormone production fivefold (78 to 371 µg per litre of distribution volume, P = 0.0001); insulin-like growth factor I unchanged after 56 hours. Full text not read. Second source for the rise: Ho 1988 (six men, 5-day fast)."
+  },
+  "https://pubmed.ncbi.nlm.nih.gov/10523012/": {
+    "authors": "Vermeulen A, Verdonck L, Kaufman JM",
+    "year": "1999",
+    "title": "A critical evaluation of simple methods for the estimation of free testosterone in serum",
+    "container": "J Clin Endocrinol Metab 84(10):3666-72",
+    "doi": "10.1210/jcem.84.10.6079",
+    "pmid": "10523012",
+    "type": "Method comparison study",
+    "accessed": "2026-12-23",
+    "verified": "Checked 2026-12-23: abstract (PubMed): free testosterone calculated from total testosterone and SHBG was almost identical to the value by equilibrium dialysis under all conditions studied except pregnancy, where the formula reads too low. Full text not read; the binding constants are taken from two later studies that state them (Sato 2017 and Kim 2015, PMC4825316). The calculator was tested with 120 combinations of inputs."
+  },
+  "https://pubmed.ncbi.nlm.nih.gov/20816687/": {
+    "authors": "Hackbarth JS, Hoyne JB, Grebe SK, Singh RJ",
+    "year": "2011",
+    "title": "Accuracy of calculated free testosterone differs between equations and depends on gender and SHBG concentration",
+    "container": "Steroids 76(1-2):48-55",
+    "doi": "10.1016/j.steroids.2010.08.008",
+    "pmid": "20816687",
+    "type": "Method comparison study (five equations)",
+    "accessed": "2026-12-23",
+    "verified": "Checked 2026-12-23: abstract (PubMed): three established and two new equations compared with isotope dilution equilibrium dialysis; at least 25% of samples showed an unacceptable deviation whichever equation was used; the poorest agreement was at high SHBG. Full text not read."
+  },
+  "https://pmc.ncbi.nlm.nih.gov/articles/PMC6276698/": {
+    "authors": "Sato Y, Tajima A, Katsurayama M, et al.",
+    "year": "2017",
+    "title": "An independent validation study of three single nucleotide polymorphisms at the sex hormone-binding globulin locus for testosterone levels identified by genome-wide association studies",
+    "container": "Hum Reprod Open 2017(1):hox002",
+    "doi": "10.1093/hropen/hox002",
+    "pmid": "30895971",
+    "pmcid": "PMC6276698",
+    "type": "Genetic study that states the constants of the Vermeulen formula",
+    "accessed": "2026-12-23",
+    "verified": "Checked 2026-12-23: full text (PMC6276698), methods: free and bioavailable testosterone calculated with the formula of Vermeulen 1999, association constants 1 × 10⁹ L/mol for SHBG and 3.6 × 10⁴ L/mol for albumin, albumin fixed at 43 g/L. Second source for the constants: Kim 2015 (PMC4825316). The erratum (10.1093/hropen/hox005) was read: it corrects statistics of the gene variants, not the formula or its constants."
+  },
+  "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=f4e8fc4e-d6ba-2783-e053-2a95a90a7ae7": {
+    "authors": "ASCEND Therapeutics US, LLC (labeler); DailyMed, US National Library of Medicine",
+    "year": "2026",
+    "title": "AndroGel 1% (testosterone gel) prescribing information",
+    "container": "DailyMed, SPL version 141, effective 24 November 2026 (label revised 02/2026)",
+    "type": "FDA-approved prescribing information (drug label)",
+    "accessed": "2026-12-23",
+    "verified": "Checked 2026-12-23: full label text read (set ID f4e8fc4e-d6ba-2783-e053-2a95a90a7ae7): Table 2, adverse events at least possibly related to the gel in the 180-day phase 3 trial: hair loss (alopecia) 1% of 77 men on 50 mg, 0% of 40 on 75 mg and 1% of 78 on 100 mg; the trial (227 men, section 14.1) compared the gel with a testosterone patch and had no placebo group; alopecia is also listed among the reactions reported after approval, as in the AndroGel 1.62% label."
   }
 }
