@@ -235,6 +235,9 @@
    of that width the keys may wrap at their hyphens and tables with 5 to 7 columns are set closer. Measured on 84 tables, too wide at
    1366 / 1440 / 1536 px: 15 / 11 / 4 before, 6 / 1 / 0 after, 9 to 13% less height; phones and wider boxes are unchanged. */
 @container (min-width:600px) and (max-width:860px){.data-table td a.src-ref{white-space:normal}.data-table:has(thead th:nth-child(5)):not(:has(thead th:nth-child(8))) :is(th,td){padding-inline:10px}.data-table:has(thead th:nth-child(5)):not(:has(thead th:nth-child(8))) :is(td,tbody th){font-size:.86rem}}
+/* 2026-12-30 multivitamin: tables with exactly 7 columns in boxes of 861 to 960 px (1440 px, side menu closed) were up to 17 px too wide
+   (2 of 119 tables). 11 instead of 14 px at the sides of a cell make them fit; all other widths are unchanged. */
+@container (min-width:861px) and (max-width:960px){.data-table:has(thead th:nth-child(7)):not(:has(thead th:nth-child(8))) :is(th,td){padding-inline:11px}}
 /* 2026-12-30 omega-3: the same for tables with 8 and more columns in boxes of 700 to 880 px (1440 px with the side menu open, 1024 px with it
    closed). Measured on 30 views of 15 pages with the menu open: 30 tables too wide before (up to 152 px, the source column was hidden), 9 after
    (at most 66 px). Wider boxes and phones are unchanged. */
@@ -299,7 +302,8 @@ main [id],[id].home-block{scroll-margin-top:88px}
 /* 2026-12-23 vitamin-b12: (1) short figures in tables (up to 14 characters: "below 133", "18.0–20.3") stay on one line, class nb set by the
    template; (2) units keep their spelling where labels are set in capitals (pmol/L, not PMOL/L), class u set by the template;
    (3) line above the chart library when a tag chip led there (site.js) */
-.data-table .nb{white-space:nowrap}
+/* 2026-12-30 weight-loss: a linked figure ({{stat:id}}) in a table broke into "7.1 / kg" on phones; class nb now covers it (template), and the link inside follows */
+.data-table .nb,.data-table .nb .stat-ref{white-space:nowrap}
 .data-table th .u,.stat-pill-label .u{text-transform:none}
 .lib-note{margin:0 0 16px;color:var(--ink-2);font-size:15px}.lib-note a{color:var(--accent)}
 /* 2026-12-23 sleep (owner order: every chart as good as the topic picture of the home page; chart master version 3): a chart brings its own ground
@@ -316,6 +320,9 @@ main [id],[id].home-block{scroll-margin-top:88px}
 /* 2026-12-30 glp-1 (owner rule of that day: nothing cut off): the titles in the right-hand column ended in "…" after two lines (46 different
    titles on glp-1 alone); they may take up to four lines now, about the height of the small picture beside them. */
 .rail-text b{-webkit-line-clamp:4}
+/* 2026-12-30 magnesium (owner rule of that day: nothing cut off): beside a title of four lines the small picture was stretched to the height of the
+   text and lost a strip at its left and right edge (first letters of the chart title). It keeps 2:1 now, whatever stands beside it. */
+.rail-thumb{align-self:flex-start}
 /* === end data polish === */
 /* chart at the top of a page: caption on the left, both buttons in one row beside it; on phones both centered under the caption */
 .hero-chart-wrap[data-chart-pills]:has(>.chart-pill.is-zoom){grid-template-columns:minmax(0,1fr) auto auto;column-gap:10px}
