@@ -3,5 +3,26 @@
   "buildCommand": "node build.mjs --production",
   "outputDirectory": "dist",
   "cleanUrls": true,
-  "trailingSlash": false
+  "trailingSlash": false,
+  "redirects": [
+    {
+      "source": "/advertise",
+      "destination": "/sponsors",
+      "permanent": true
+    }
+  ],
+  "rewrites": [
+    {
+      "source": "/supporters.json",
+      "destination": "https://fhm-stats-cms.vercel.app/api/ads/testosteronestatistics.com"
+    },
+    {
+      "source": "/badge/:file",
+      "destination": "https://fhm-stats-cms.vercel.app/api/sponsors/testosteronestatistics.com/badge/:file"
+    },
+    {
+      "source": "/sponsors/:path+",
+      "destination": "https://fhm-stats-cms.vercel.app/api/sponsors/testosteronestatistics.com/:path+"
+    }
+  ]
 }

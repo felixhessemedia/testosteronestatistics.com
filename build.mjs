@@ -5,7 +5,8 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { renderChart } from './src/chart.mjs';
 import { chartSVG } from './src/net-chart.mjs'; // network master, copy of _network/blocks/chart.mjs
-import { shareBar, topBand, footerSponsors, advertiseHTML } from './build/lib/placements.mjs'; // network master _network/blocks/placements.mjs (owner rule 2026-12-15)
+import SPN from './build/lib/sponsoring/page.js'; // sponsorships: a copy of the folder sponsoring/ of stat-sites-kit, the entries come from the CMS
+import { shareBar, footerSponsors } from './build/lib/placements.mjs'; // network master _network/blocks/placements.mjs (owner rule 2026-12-15)
 
 const ROOT = path.dirname(new URL(import.meta.url).pathname.replace(/^\/([A-Za-z]:)/, '$1'));
 const DIST = path.join(ROOT, 'dist');
@@ -140,7 +141,7 @@ ${BRAND}
 <button type="submit" aria-label="Search">${icon('search')}</button>
 <div class="shell-results shell-scroll" id="shell-results" role="listbox" hidden></div>
 </form>
-<div class="header-actions"><button type="button" class="shell-icon shell-search-open" id="shell-search-open" aria-label="Search" aria-controls="shell-search">${icon('search')}</button><a class="shell-adv" href="/advertise">Advertise</a></div>
+<div class="header-actions"><button type="button" class="shell-icon shell-search-open" id="shell-search-open" aria-label="Search" aria-controls="shell-search">${icon('search')}</button><a class="shell-adv" href="/sponsors">Become a sponsor</a></div>
 </header>`;
 }
 
@@ -168,7 +169,7 @@ function footer(updated) {
 <div class="fv4-head"><div class="fv4-id">${BRAND}<p class="fv4-tag">Independent data hub · Every figure sourced</p></div></div>
 <div class="fv4-grid">${col('Levels', levels)}${col('Trends and groups', trends)}${col('Site', siteLinks)}</div>
 ${network.length ? `<div class="fv4-partners"><p class="fv4-title">Statistics network</p><ul class="fv4-plist">${network.map((n) => `<li><a href="${n.url}/" target="_blank" rel="noopener">${icon('ext')}<span><b>${esc(n.name)}</b><small>${esc(n.cluster)}</small></span></a></li>`).join('')}</ul></div>` : ''}
-${footerSponsors(site)}
+${footerSponsors(site).replace(/<li class="pl-house"[\s\S]*?<\/li>/, () => SPN.footLink())}
 <p class="fv4-disclaimer"><strong>${ADVICE}</strong> Independent data hub. Published by Felix Hesse Media.</p>
 <div class="fv4-bottom"><div class="fv4-legal"><span>&copy; ${YEAR} testosteronestatistics.com · Published by Felix Hesse Media</span><a href="/about">About</a><a href="/contact">Contact</a><a href="/privacy">Privacy</a><a href="/terms">Terms</a><a href="/legal-notice">Legal notice</a></div><span class="fv4-updated">Last updated: ${updated}</span></div>
 </div></footer>`;
@@ -180,7 +181,7 @@ ${header()}
 <div class="shell">
 ${sidebar(current)}
 <div class="shell-main">
-${topBand(site)}
+${SPN.band()}
 ${rail ? `<div class="watch"><div class="watch-col">${main}</div>${rail}</div>` : main}
 ${shareBar(site, urlOf(current || '/'), bySlug[current]?.h1 || 'Testosterone Statistics', { copy: urlOf(current || '/') })}
 ${footer(updated)}
@@ -303,7 +304,7 @@ function railHtml(slug) {
 ${calcTeaser}
 <p class="rail-h">Related statistics</p>
 ${items}
-<a class="rail-ad" href="/advertise"><small>Partner space</small><b>Advertise on testosteronestatistics.com</b></a>
+<a class="rail-ad" href="/sponsors"><small>Support our independent work</small><b>Become a sponsor</b></a>
 </aside>`;
 }
 
@@ -522,8 +523,9 @@ for (const p of pages.filter((x) => x.num >= 2)) out(p.slug, statPage(p));
 out('/sources', sourcesPage());
 for (const l of LEGAL) out(l.slug, simplePage(l));
 out('/404', notFoundPage());
-// Booking page of the paid placements (owner rule 2026-12-15); noindex, so the page count of tools/check.mjs stays 36
-out('/advertise', simplePage({ slug: '/advertise', title: 'Advertise on Testosterone Statistics', desc: 'Book the top placement or a partner link in the footer by the month. Every placement is labelled as sponsored.', h1: 'Advertise', lead: 'Placements, rules and how to book.', body: advertiseHTML({ brand: { name: 'Testosterone Statistics' } }), noindex: true }));
+// Sponsorships (owner, 2027-01-02): texts and booking form are in build/lib/sponsoring/page.js; noindex, so the page count of tools/check.mjs stays
+const SPONSORS = SPN.META({ domain: 'testosteronestatistics.com' });
+out('/sponsors', simplePage({ slug: '/sponsors', title: SPONSORS.title, desc: SPONSORS.description, h1: SPONSORS.h1, lead: SPONSORS.tagline, body: SPN.page({ name: 'Testosterone Statistics', domain: 'testosteronestatistics.com', adult: false, publisher: { company: 'Felix Hesse Media', address: 'Wiener Str. 46a, 01069 Dresden, Germany' } }, { asset: (name) => `/assets/${name}?v=${SITE_UPDATED}` }), noindex: true, updated: '2027-01-02' }));
 for (const k of drafts) out(k.slug, draftPage(k));
 if (!PRODUCTION) out('/keyword-plan', planPage());
 
@@ -536,6 +538,10 @@ for (const f of fs.readdirSync(path.join(ROOT, 'src/assets'))) {
   const from = path.join(ROOT, 'src/assets', f), to = path.join(DIST, 'assets', f);
   if (f.endsWith('.css')) fs.writeFileSync(to, cssPublic(fs.readFileSync(from, 'utf8'))); else fs.copyFileSync(from, to);
 }
+const sx = (name) => fs.readFileSync(path.join(ROOT, 'build/lib/sponsoring', name), 'utf8');
+fs.appendFileSync(path.join(DIST, 'assets/site.css'), '\n' + cssPublic(sx('site.css')));
+fs.appendFileSync(path.join(DIST, 'assets/site.js'), '\n' + sx('site.js'));
+fs.writeFileSync(path.join(DIST, 'assets/badge.js'), sx('art.js')); // draws certificate and badge on /sponsors
 fs.writeFileSync(path.join(DIST, 'favicon.svg'), LOGO.replace('class="brand-mark" ', 'xmlns="http://www.w3.org/2000/svg" ').replace('var(--accent)', '#ff8a3d'));
 
 // search index + calculator data for the browser
@@ -556,6 +562,6 @@ fs.writeFileSync(path.join(DIST, 'llms.txt'), `# Testosterone Statistics (testos
 // sitemap + robots
 const urls = [['/', SITE_UPDATED], ...pages.filter((x) => x.num >= 2).map((x) => [x.slug, updatedOf(x)]), ['/sources', SITE_UPDATED], ...LEGAL.map((l) => [l.slug, updatedOf(l)])];
 fs.writeFileSync(path.join(DIST, 'sitemap.xml'), `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls.map(([u, d]) => `  <url><loc>${urlOf(u)}</loc><lastmod>${d}</lastmod></url>`).join('\n')}\n</urlset>\n`);
-fs.writeFileSync(path.join(DIST, 'robots.txt'), DOMAIN_LIVE ? `User-agent: *\nAllow: /\n\nSitemap: ${DOMAIN}/sitemap.xml\n` : `User-agent: *\nAllow: /\n\n# Domain not connected yet: every page carries noindex until it is (DOMAIN_LIVE in build.mjs).\n`);
+fs.writeFileSync(path.join(DIST, 'robots.txt'), DOMAIN_LIVE ? `User-agent: *\nAllow: /\nDisallow: /supporters.json\n\nSitemap: ${DOMAIN}/sitemap.xml\n` : `User-agent: *\nAllow: /\n\n# Domain not connected yet: every page carries noindex until it is (DOMAIN_LIVE in build.mjs).\n`);
 if (!DOMAIN_LIVE) console.log('Domain not connected yet: every page noindex, no sitemap line in robots.txt.');
 console.log(`built ${urls.length} pages, ${charts.length} charts -> dist/`);
